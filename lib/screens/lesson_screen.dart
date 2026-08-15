@@ -5,34 +5,126 @@ import 'quiz_screen.dart';
 
 const _languageLabels = ['Spanish', 'Portuguese', 'Italian', 'French'];
 
-class LessonScreen extends StatelessWidget {
+/// A chapter is read as a short sequence of parts (with a progress bar
+/// and Back/Next controls) rather than one long scroll — each part is a
+/// small enough bite to actually finish in one sitting.
+class LessonScreen extends StatefulWidget {
   final Chapter chapter;
 
   const LessonScreen({super.key, required this.chapter});
 
   @override
+  State<LessonScreen> createState() => _LessonScreenState();
+}
+
+class _LessonScreenState extends State<LessonScreen> {
+  final _controller = PageController();
+  int _page = 0;
+
+  void _goTo(int page) {
+    _controller.animateToPage(
+      page,
+      duration: const Duration(milliseconds: 250),
+      curve: Curves.easeOut,
+    );
+  }
+
+  @override
   Widget build(BuildContext context) {
+    final parts = widget.chapter.parts;
+    final theme = Theme.of(context);
+    final isLastPart = _page == parts.length - 1;
+
     return Scaffold(
-      appBar: AppBar(title: Text(chapter.title)),
-      body: ListView.builder(
-        padding: const EdgeInsets.all(16),
-        itemCount: chapter.topics.length + 1,
-        itemBuilder: (context, index) {
-          if (index == chapter.topics.length) {
-            return Padding(
-              padding: const EdgeInsets.only(top: 8, bottom: 24),
-              child: FilledButton.icon(
-                icon: const Icon(Icons.quiz_outlined),
-                label: const Text('Practice this chapter'),
-                onPressed: () => Navigator.of(context).push(
-                  MaterialPageRoute(builder: (_) => QuizScreen(chapter: chapter)),
+      appBar: AppBar(title: Text(widget.chapter.title)),
+      body: Column(
+        children: [
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 12, 16, 8),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    Text('Part ${_page + 1} of ${parts.length}', style: theme.textTheme.labelLarge),
+                    Text(
+                      parts[_page].title,
+                      style: theme.textTheme.labelLarge?.copyWith(color: theme.colorScheme.primary),
+                    ),
+                  ],
                 ),
+                const SizedBox(height: 6),
+                ClipRRect(
+                  borderRadius: BorderRadius.circular(8),
+                  child: TweenAnimationBuilder<double>(
+                    tween: Tween(begin: 0, end: (_page + 1) / parts.length),
+                    duration: const Duration(milliseconds: 300),
+                    curve: Curves.easeOut,
+                    builder: (context, value, _) => LinearProgressIndicator(value: value, minHeight: 8),
+                  ),
+                ),
+              ],
+            ),
+          ),
+          Expanded(
+            child: PageView.builder(
+              controller: _controller,
+              itemCount: parts.length,
+              onPageChanged: (i) => setState(() => _page = i),
+              itemBuilder: (context, index) => _PartPage(
+                chapter: widget.chapter,
+                part: parts[index],
+                isLastPart: index == parts.length - 1,
               ),
-            );
-          }
-          return _TopicCard(topic: chapter.topics[index]);
-        },
+            ),
+          ),
+          SafeArea(
+            top: false,
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+              child: Row(
+                children: [
+                  if (_page > 0)
+                    OutlinedButton(onPressed: () => _goTo(_page - 1), child: const Text('Back')),
+                  const Spacer(),
+                  if (!isLastPart)
+                    FilledButton(onPressed: () => _goTo(_page + 1), child: const Text('Next part')),
+                ],
+              ),
+            ),
+          ),
+        ],
       ),
+    );
+  }
+}
+
+class _PartPage extends StatelessWidget {
+  final Chapter chapter;
+  final LessonPart part;
+  final bool isLastPart;
+
+  const _PartPage({required this.chapter, required this.part, required this.isLastPart});
+
+  @override
+  Widget build(BuildContext context) {
+    return ListView(
+      padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
+      children: [
+        for (final topic in part.topics) _TopicCard(topic: topic),
+        if (isLastPart)
+          Padding(
+            padding: const EdgeInsets.only(top: 8),
+            child: FilledButton.icon(
+              icon: const Icon(Icons.quiz_outlined),
+              label: const Text('Practice this chapter'),
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute(builder: (_) => QuizScreen(chapter: chapter)),
+              ),
+            ),
+          ),
+      ],
     );
   }
 }

@@ -1,6 +1,10 @@
 import 'dart:math';
 import 'package:flutter/material.dart';
 import '../content/chapters.dart';
+import '../state/badges.dart';
+import '../state/game_state.dart';
+
+const _xpPerCorrectAnswer = 10;
 
 enum _Lang { es, pt, it, fr }
 
@@ -37,12 +41,14 @@ class _QuizScreenState extends State<QuizScreen> {
   int _index = 0;
   int _score = 0;
   _Lang? _picked;
+  late Set<String> _badgesBeforeQuiz;
 
   @override
   void initState() {
     super.initState();
+    _badgesBeforeQuiz = {...gameState.unlockedBadges};
     final questions = <_Question>[];
-    for (final topic in widget.chapter.topics) {
+    for (final topic in widget.chapter.allTopics) {
       for (final example in topic.examples) {
         questions.add(_Question(sentence: example.es.text, answer: _Lang.es));
         questions.add(_Question(sentence: example.pt.text, answer: _Lang.pt));
@@ -56,16 +62,31 @@ class _QuizScreenState extends State<QuizScreen> {
 
   void _pick(_Lang lang) {
     if (_picked != null) return;
+    final correct = lang == _questions[_index].answer;
     setState(() {
       _picked = lang;
-      if (lang == _questions[_index].answer) _score++;
+      if (correct) _score++;
     });
+    if (correct) {
+      gameState.addXp(_xpPerCorrectAnswer);
+      ScaffoldMessenger.of(context)
+        ..hideCurrentSnackBar()
+        ..showSnackBar(SnackBar(
+          content: Text('+$_xpPerCorrectAnswer XP 🎉'),
+          duration: const Duration(milliseconds: 700),
+          behavior: SnackBarBehavior.floating,
+          margin: const EdgeInsets.only(bottom: 96, left: 120, right: 120),
+        ));
+    }
   }
 
   void _next() {
     setState(() {
       _picked = null;
       _index++;
+      if (_index >= _questions.length) {
+        gameState.recordQuizResult(widget.chapter.id, _score, _questions.length);
+      }
     });
   }
 
@@ -74,19 +95,43 @@ class _QuizScreenState extends State<QuizScreen> {
     final theme = Theme.of(context);
 
     if (_questions.isEmpty || _index >= _questions.length) {
+      final newBadges = gameState.unlockedBadges.difference(_badgesBeforeQuiz);
+      final perfect = _questions.isNotEmpty && _score == _questions.length;
       return Scaffold(
         appBar: AppBar(title: Text('${widget.chapter.title} Practice')),
         body: Center(
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Text('Score: $_score / ${_questions.length}', style: theme.textTheme.headlineSmall),
-              const SizedBox(height: 16),
-              FilledButton(
-                onPressed: () => Navigator.of(context).pop(),
-                child: const Text('Back to lesson'),
-              ),
-            ],
+          child: Padding(
+            padding: const EdgeInsets.all(24),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(perfect ? '🎉' : '✅', style: const TextStyle(fontSize: 48)),
+                const SizedBox(height: 12),
+                Text('$_score / ${_questions.length} correct', style: theme.textTheme.headlineSmall),
+                const SizedBox(height: 4),
+                Text('+${_score * _xpPerCorrectAnswer} XP earned', style: theme.textTheme.bodyLarge),
+                if (newBadges.isNotEmpty) ...[
+                  const SizedBox(height: 20),
+                  Text('New badge!', style: theme.textTheme.titleMedium),
+                  const SizedBox(height: 8),
+                  Wrap(
+                    spacing: 8,
+                    children: [
+                      for (final id in newBadges)
+                        Chip(
+                          avatar: Text(allBadges.firstWhere((b) => b.id == id).emoji),
+                          label: Text(allBadges.firstWhere((b) => b.id == id).label),
+                        ),
+                    ],
+                  ),
+                ],
+                const SizedBox(height: 24),
+                FilledButton(
+                  onPressed: () => Navigator.of(context).popUntil((route) => route.isFirst),
+                  child: const Text('Back to dashboard'),
+                ),
+              ],
+            ),
           ),
         ),
       );
@@ -102,7 +147,10 @@ class _QuizScreenState extends State<QuizScreen> {
           children: [
             Text('Question ${_index + 1} of ${_questions.length}', style: theme.textTheme.labelLarge),
             const SizedBox(height: 8),
-            LinearProgressIndicator(value: (_index) / _questions.length),
+            ClipRRect(
+              borderRadius: BorderRadius.circular(8),
+              child: LinearProgressIndicator(value: _index / _questions.length, minHeight: 6),
+            ),
             const SizedBox(height: 32),
             Text('Which language is this?', style: theme.textTheme.titleMedium),
             const SizedBox(height: 12),

@@ -48,3 +48,12 @@ class GrammarTopic {
     this.watchOut,
   });
 }
+
+/// A chapter is chopped into parts so a lesson reads as a handful of
+/// short sittings (with a progress bar) instead of one long scroll.
+class LessonPart {
+  final String title;
+  final List<GrammarTopic> topics;
+
+  const LessonPart({required this.title, required this.topics});
+}
