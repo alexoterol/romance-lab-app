@@ -1,0 +1,2861 @@
+{
+  "schemaVersion": 1,
+  "course": {
+    "id": "romance-lab-core",
+    "title": "Romance Lab",
+    "subtitle": "Four languages, side by side",
+    "description": "Spanish, Portuguese, Italian and French taught as one system. Every rule is shown in all four at once, so you learn the pattern and the places it stops transferring cleanly.",
+    "languages": [
+      {
+        "code": "es",
+        "name": "Spanish",
+        "endonym": "Español",
+        "speechLocale": "es-ES"
+      },
+      {
+        "code": "pt",
+        "name": "Portuguese",
+        "endonym": "Português",
+        "speechLocale": "pt-PT"
+      },
+      {
+        "code": "it",
+        "name": "Italian",
+        "endonym": "Italiano",
+        "speechLocale": "it-IT"
+      },
+      {
+        "code": "fr",
+        "name": "French",
+        "endonym": "Français",
+        "speechLocale": "fr-FR"
+      }
+    ],
+    "cefrRange": "A1–B1",
+    "cefrLevels": [
+      "A1",
+      "A2",
+      "B1"
+    ],
+    "estimatedMinutes": 93,
+    "unitCount": 14,
+    "lessonCount": 31,
+    "topicCount": 36,
+    "exampleCount": 72,
+    "sentenceCount": 288,
+    "units": [
+      {
+        "id": "ch1",
+        "index": 0,
+        "label": "Chapter 1",
+        "title": "Nouns — gender & plurals",
+        "icon": "book-open",
+        "description": "Gender · Plurals",
+        "cefrLevels": [
+          "A1"
+        ],
+        "estimatedMinutes": 8,
+        "lessonCount": 2,
+        "topicCount": 3,
+        "lessons": [
+          {
+            "id": "ch1-l1",
+            "unitId": "ch1",
+            "index": 0,
+            "title": "Gender",
+            "estimatedMinutes": 5,
+            "topics": [
+              {
+                "id": "topic_gender_endings",
+                "unitId": "ch1",
+                "lessonId": "ch1-l1",
+                "index": 0,
+                "name": "Grammatical Gender & Noun Endings",
+                "cefrLevel": "A1",
+                "ruleSummary": "Every noun carries a grammatical gender. In Spanish, Portuguese, and Italian, the ending is a strong hint: -o usually marks masculine, -a usually marks feminine. French gives no such hint — gender has to be memorized with the noun.",
+                "watchOut": "livre is masculine in French despite ending in -e — exactly the kind of noun where the ES/PT/IT ending habit misleads you.",
+                "examples": [
+                  {
+                    "id": "topic_gender_endings:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "El libro es nuevo.",
+                        "literalGloss": "The book is new.",
+                        "naturalGloss": "The book is new."
+                      },
+                      "pt": {
+                        "text": "O livro é novo.",
+                        "literalGloss": "The book is new.",
+                        "naturalGloss": "The book is new."
+                      },
+                      "it": {
+                        "text": "Il libro è nuovo.",
+                        "literalGloss": "The book is new.",
+                        "naturalGloss": "The book is new."
+                      },
+                      "fr": {
+                        "text": "Le livre est neuf.",
+                        "literalGloss": "The book is new.",
+                        "naturalGloss": "The book is new."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_gender_endings:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "La casa es vieja.",
+                        "literalGloss": "The house is old.",
+                        "naturalGloss": "The house is old."
+                      },
+                      "pt": {
+                        "text": "A casa é velha.",
+                        "literalGloss": "The house is old.",
+                        "naturalGloss": "The house is old."
+                      },
+                      "it": {
+                        "text": "La casa è vecchia.",
+                        "literalGloss": "The house is old.",
+                        "naturalGloss": "The house is old."
+                      },
+                      "fr": {
+                        "text": "La maison est vieille.",
+                        "literalGloss": "The house is old.",
+                        "naturalGloss": "The house is old."
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "topic_feminine_formation",
+                "unitId": "ch1",
+                "lessonId": "ch1-l1",
+                "index": 1,
+                "name": "Forming the Feminine",
+                "cefrLevel": "A1",
+                "ruleSummary": "For nouns referring to people and animals, Spanish, Portuguese, and Italian form the feminine by swapping the ending vowel (-o becomes -a). French instead adds a final -e, which often makes a previously silent consonant audible.",
+                "watchOut": "French's change is easy to miss in writing (voisin → voisine) but is actually the biggest change out loud, since the final n goes from silent to pronounced — the opposite of ES/PT/IT, where the change is obvious on the page.",
+                "examples": [
+                  {
+                    "id": "topic_feminine_formation:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Mi vecino es simpático.",
+                        "literalGloss": "My neighbor(m) is nice.",
+                        "naturalGloss": "My neighbor is nice."
+                      },
+                      "pt": {
+                        "text": "Meu vizinho é simpático.",
+                        "literalGloss": "My neighbor(m) is nice.",
+                        "naturalGloss": "My neighbor is nice."
+                      },
+                      "it": {
+                        "text": "Il mio vicino è simpatico.",
+                        "literalGloss": "My neighbor(m) is nice.",
+                        "naturalGloss": "My neighbor is nice."
+                      },
+                      "fr": {
+                        "text": "Mon voisin est sympathique.",
+                        "literalGloss": "My neighbor(m) is nice.",
+                        "naturalGloss": "My neighbor is nice."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_feminine_formation:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Mi vecina es simpática.",
+                        "literalGloss": "My neighbor(f) is nice.",
+                        "naturalGloss": "My neighbor is nice."
+                      },
+                      "pt": {
+                        "text": "Minha vizinha é simpática.",
+                        "literalGloss": "My neighbor(f) is nice.",
+                        "naturalGloss": "My neighbor is nice."
+                      },
+                      "it": {
+                        "text": "La mia vicina è simpatica.",
+                        "literalGloss": "My neighbor(f) is nice.",
+                        "naturalGloss": "My neighbor is nice."
+                      },
+                      "fr": {
+                        "text": "Ma voisine est sympathique.",
+                        "literalGloss": "My neighbor(f) is nice.",
+                        "naturalGloss": "My neighbor is nice."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ch1-l2",
+            "unitId": "ch1",
+            "index": 1,
+            "title": "Plurals",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_plural_formation",
+                "unitId": "ch1",
+                "lessonId": "ch1-l2",
+                "index": 0,
+                "name": "Plural Formation",
+                "cefrLevel": "A1",
+                "ruleSummary": "Spanish, Portuguese, and French pluralize by adding -s (or -es after a consonant). Italian is the outlier: it changes the final vowel instead (-o becomes -i, -a becomes -e) and never adds -s.",
+                "watchOut": "Because Italian plurals never add -s, plural nouns can't be taught as one shared rule across all four — teach ES/PT/FR together, then Italian as its own pattern.",
+                "examples": [
+                  {
+                    "id": "topic_plural_formation:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "los libros",
+                        "literalGloss": "the books",
+                        "naturalGloss": "the books"
+                      },
+                      "pt": {
+                        "text": "os livros",
+                        "literalGloss": "the books",
+                        "naturalGloss": "the books"
+                      },
+                      "it": {
+                        "text": "i libri",
+                        "literalGloss": "the books",
+                        "naturalGloss": "the books"
+                      },
+                      "fr": {
+                        "text": "les livres",
+                        "literalGloss": "the books",
+                        "naturalGloss": "the books"
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_plural_formation:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "las casas",
+                        "literalGloss": "the houses",
+                        "naturalGloss": "the houses"
+                      },
+                      "pt": {
+                        "text": "as casas",
+                        "literalGloss": "the houses",
+                        "naturalGloss": "the houses"
+                      },
+                      "it": {
+                        "text": "le case",
+                        "literalGloss": "the houses",
+                        "naturalGloss": "the houses"
+                      },
+                      "fr": {
+                        "text": "les maisons",
+                        "literalGloss": "the houses",
+                        "naturalGloss": "the houses"
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch2",
+        "index": 1,
+        "label": "Chapter 2",
+        "title": "Adjectives — agreement, position & comparison",
+        "icon": "palette",
+        "description": "Agreement & Position · Comparison",
+        "cefrLevels": [
+          "A1",
+          "A2"
+        ],
+        "estimatedMinutes": 8,
+        "lessonCount": 2,
+        "topicCount": 3,
+        "lessons": [
+          {
+            "id": "ch2-l1",
+            "unitId": "ch2",
+            "index": 0,
+            "title": "Agreement & Position",
+            "estimatedMinutes": 5,
+            "topics": [
+              {
+                "id": "topic_adjective_agreement",
+                "unitId": "ch2",
+                "lessonId": "ch2-l1",
+                "index": 0,
+                "name": "Adjective Agreement",
+                "cefrLevel": "A1",
+                "ruleSummary": "Adjectives agree in gender and number with the noun they modify in all four languages — the feminine and plural endings largely mirror the noun endings from Chapter 1.",
+                "watchOut": "Notice the adjective takes the plural too, not just the noun — a single plural noun with a singular adjective is wrong in all four languages, unlike English where \"red\" never changes.",
+                "examples": [
+                  {
+                    "id": "topic_adjective_agreement:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Tengo un coche rojo.",
+                        "literalGloss": "I-have a car red.",
+                        "naturalGloss": "I have a red car."
+                      },
+                      "pt": {
+                        "text": "Tenho um carro vermelho.",
+                        "literalGloss": "I-have a car red.",
+                        "naturalGloss": "I have a red car."
+                      },
+                      "it": {
+                        "text": "Ho una macchina rossa.",
+                        "literalGloss": "I-have a car red.",
+                        "naturalGloss": "I have a red car."
+                      },
+                      "fr": {
+                        "text": "J'ai une voiture rouge.",
+                        "literalGloss": "I have a car red.",
+                        "naturalGloss": "I have a red car."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_adjective_agreement:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Los coches rojos son rápidos.",
+                        "literalGloss": "The cars red are fast.",
+                        "naturalGloss": "The red cars are fast."
+                      },
+                      "pt": {
+                        "text": "Os carros vermelhos são rápidos.",
+                        "literalGloss": "The cars red are fast.",
+                        "naturalGloss": "The red cars are fast."
+                      },
+                      "it": {
+                        "text": "Le macchine rosse sono veloci.",
+                        "literalGloss": "The cars red are fast.",
+                        "naturalGloss": "The red cars are fast."
+                      },
+                      "fr": {
+                        "text": "Les voitures rouges sont rapides.",
+                        "literalGloss": "The cars red are fast.",
+                        "naturalGloss": "The red cars are fast."
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "topic_adjective_position",
+                "unitId": "ch2",
+                "lessonId": "ch2-l1",
+                "index": 1,
+                "name": "Adjective Position & Meaning Shift",
+                "cefrLevel": "A1",
+                "ruleSummary": "Spanish, Portuguese, and Italian normally place descriptive adjectives after the noun. French places many short, common adjectives (beauty, age, goodness, size) before it instead. In Spanish, Portuguese, and Italian, a handful of adjectives — including this one — flip meaning depending on which side of the noun they land on.",
+                "watchOut": "French does not postpose grand for people to mean \"physically big\" the way ES/PT/IT postpose grande — French rephrases instead (Cet homme est grand). Don't force this one into the shared pattern; it genuinely stops transferring at French.",
+                "examples": [
+                  {
+                    "id": "topic_adjective_position:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Leo un libro interesante.",
+                        "literalGloss": "I-read a book interesting.",
+                        "naturalGloss": "I'm reading an interesting book."
+                      },
+                      "pt": {
+                        "text": "Leio um livro interessante.",
+                        "literalGloss": "I-read a book interesting.",
+                        "naturalGloss": "I'm reading an interesting book."
+                      },
+                      "it": {
+                        "text": "Leggo un libro interessante.",
+                        "literalGloss": "I-read a book interesting.",
+                        "naturalGloss": "I'm reading an interesting book."
+                      },
+                      "fr": {
+                        "text": "Je lis un livre intéressant.",
+                        "literalGloss": "I read a book interesting.",
+                        "naturalGloss": "I'm reading an interesting book."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_adjective_position:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "un gran hombre / un hombre grande",
+                        "literalGloss": "a great man / a big man",
+                        "naturalGloss": "same word, meaning flips with position."
+                      },
+                      "pt": {
+                        "text": "um grande homem / um homem grande",
+                        "literalGloss": "a great man / a big man",
+                        "naturalGloss": "same word, meaning flips with position."
+                      },
+                      "it": {
+                        "text": "un grand'uomo / un uomo grande",
+                        "literalGloss": "a great man / a big man",
+                        "naturalGloss": "same word, meaning flips with position."
+                      },
+                      "fr": {
+                        "text": "un grand homme (no postposed equivalent)",
+                        "literalGloss": "a great/tall man",
+                        "naturalGloss": "French doesn't move \"grand\" after homme for size."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ch2-l2",
+            "unitId": "ch2",
+            "index": 1,
+            "title": "Comparison",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_comparatives_superlatives",
+                "unitId": "ch2",
+                "lessonId": "ch2-l2",
+                "index": 0,
+                "name": "Comparatives & Superlatives",
+                "cefrLevel": "A2",
+                "ruleSummary": "All four build a comparative the same way: a word meaning \"more\" placed before the adjective, plus a word for \"than.\" The superlative just adds the definite article in front. One of the cleanest structural matches across all four languages.",
+                "watchOut": "Italian breaks from the other three on the word for \"than\" before a noun or pronoun: it uses di (contracting with the article, as in della), not che. Che is reserved for comparing two clauses or two adjectives about the same subject — using it here is a very common learner slip.",
+                "examples": [
+                  {
+                    "id": "topic_comparatives_superlatives:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Ana es más alta que Juan.",
+                        "literalGloss": "Ana is more tall than Juan.",
+                        "naturalGloss": "Ana is taller than Juan."
+                      },
+                      "pt": {
+                        "text": "Ana é mais alta que Juan.",
+                        "literalGloss": "Ana is more tall than Juan.",
+                        "naturalGloss": "Ana is taller than Juan."
+                      },
+                      "it": {
+                        "text": "Ana è più alta di Juan.",
+                        "literalGloss": "Ana is more tall than Juan.",
+                        "naturalGloss": "Ana is taller than Juan."
+                      },
+                      "fr": {
+                        "text": "Ana est plus grande que Juan.",
+                        "literalGloss": "Ana is more tall than Juan.",
+                        "naturalGloss": "Ana is taller than Juan."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_comparatives_superlatives:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Ana es la más alta de la clase.",
+                        "literalGloss": "Ana is the more tall of the class.",
+                        "naturalGloss": "Ana is the tallest in the class."
+                      },
+                      "pt": {
+                        "text": "Ana é a mais alta da turma.",
+                        "literalGloss": "Ana is the more tall of-the class.",
+                        "naturalGloss": "Ana is the tallest in the class."
+                      },
+                      "it": {
+                        "text": "Ana è la più alta della classe.",
+                        "literalGloss": "Ana is the more tall of-the class.",
+                        "naturalGloss": "Ana is the tallest in the class."
+                      },
+                      "fr": {
+                        "text": "Ana est la plus grande de la classe.",
+                        "literalGloss": "Ana is the more tall of the class.",
+                        "naturalGloss": "Ana is the tallest in the class."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch3",
+        "index": 2,
+        "label": "Chapter 3",
+        "title": "Adverbs — formation, position & irregulars",
+        "icon": "gauge",
+        "description": "Formation & Position · Irregular Adverbs",
+        "cefrLevels": [
+          "A1",
+          "A2"
+        ],
+        "estimatedMinutes": 8,
+        "lessonCount": 2,
+        "topicCount": 3,
+        "lessons": [
+          {
+            "id": "ch3-l1",
+            "unitId": "ch3",
+            "index": 0,
+            "title": "Formation & Position",
+            "estimatedMinutes": 5,
+            "topics": [
+              {
+                "id": "topic_adverb_formation",
+                "unitId": "ch3",
+                "lessonId": "ch3-l1",
+                "index": 0,
+                "name": "Forming Adverbs from Adjectives",
+                "cefrLevel": "A1",
+                "ruleSummary": "All four languages build manner adverbs the same way: take the feminine form of the adjective and add a suffix — -mente in Spanish, Portuguese, and Italian; -ment in French. Near-perfect cognates, one of the cleanest \"teach once\" rules in the whole curriculum.",
+                "watchOut": "Italian's root here is chiar-, not clar- like the other three — the suffix mechanism transfers perfectly, the underlying word doesn't always look identical.",
+                "examples": [
+                  {
+                    "id": "topic_adverb_formation:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Ella camina lentamente.",
+                        "literalGloss": "She walks slowly.",
+                        "naturalGloss": "She walks slowly."
+                      },
+                      "pt": {
+                        "text": "Ela caminha lentamente.",
+                        "literalGloss": "She walks slowly.",
+                        "naturalGloss": "She walks slowly."
+                      },
+                      "it": {
+                        "text": "Lei cammina lentamente.",
+                        "literalGloss": "She walks slowly.",
+                        "naturalGloss": "She walks slowly."
+                      },
+                      "fr": {
+                        "text": "Elle marche lentement.",
+                        "literalGloss": "She walks slowly.",
+                        "naturalGloss": "She walks slowly."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_adverb_formation:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Habla claramente.",
+                        "literalGloss": "(You) speak clearly.",
+                        "naturalGloss": "Speak clearly."
+                      },
+                      "pt": {
+                        "text": "Fala claramente.",
+                        "literalGloss": "(You) speak clearly.",
+                        "naturalGloss": "Speak clearly."
+                      },
+                      "it": {
+                        "text": "Parla chiaramente.",
+                        "literalGloss": "(You) speak clearly.",
+                        "naturalGloss": "Speak clearly."
+                      },
+                      "fr": {
+                        "text": "Parle clairement.",
+                        "literalGloss": "(You) speak clearly.",
+                        "naturalGloss": "Speak clearly."
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "topic_adverb_position",
+                "unitId": "ch3",
+                "lessonId": "ch3-l1",
+                "index": 1,
+                "name": "Adverb Position",
+                "cefrLevel": "A2",
+                "ruleSummary": "A manner adverb normally follows the verb it modifies in all four. But with a compound past tense, Italian and French typically insert short adverbs like \"already\" between the auxiliary and the participle — Spanish and Portuguese instead place the equivalent word before the whole verb phrase.",
+                "watchOut": "Notice já/ya sits before the whole verb phrase in Portuguese and Spanish, while già/déjà slot inside it in Italian and French — copying one pair's word order onto the other pair reads as foreign, even though the meaning survives either way.",
+                "examples": [
+                  {
+                    "id": "topic_adverb_position:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Ya he comido.",
+                        "literalGloss": "Already I-have eaten.",
+                        "naturalGloss": "I have already eaten."
+                      },
+                      "pt": {
+                        "text": "Já comi.",
+                        "literalGloss": "Already I-ate.",
+                        "naturalGloss": "I have already eaten."
+                      },
+                      "it": {
+                        "text": "Ho già mangiato.",
+                        "literalGloss": "I-have already eaten.",
+                        "naturalGloss": "I have already eaten."
+                      },
+                      "fr": {
+                        "text": "J'ai déjà mangé.",
+                        "literalGloss": "I have already eaten.",
+                        "naturalGloss": "I have already eaten."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_adverb_position:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Habla bien.",
+                        "literalGloss": "(He) speaks well.",
+                        "naturalGloss": "He speaks well."
+                      },
+                      "pt": {
+                        "text": "Fala bem.",
+                        "literalGloss": "(He) speaks well.",
+                        "naturalGloss": "He speaks well."
+                      },
+                      "it": {
+                        "text": "Parla bene.",
+                        "literalGloss": "(He) speaks well.",
+                        "naturalGloss": "He speaks well."
+                      },
+                      "fr": {
+                        "text": "Il parle bien.",
+                        "literalGloss": "He speaks well.",
+                        "naturalGloss": "He speaks well."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ch3-l2",
+            "unitId": "ch3",
+            "index": 1,
+            "title": "Irregular Adverbs",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_irregular_adverbs",
+                "unitId": "ch3",
+                "lessonId": "ch3-l2",
+                "index": 0,
+                "name": "Well & Badly — the Adverbs That Break the Rule",
+                "cefrLevel": "A1",
+                "ruleSummary": "A handful of the most common adverbs are irregular: they never take -mente/-ment, and their form doesn't visually derive from the matching adjective the way lenta→lentamente does. \"Well\" and \"badly\" are the two you'll use constantly.",
+                "watchOut": "The good news: this exception is aligned across all four — none of them build \"well\" from bueno/bom/buono/bon with a suffix, so once you've learned it's irregular in one, expect irregular in all four, not just the one you're studying.",
+                "examples": [
+                  {
+                    "id": "topic_irregular_adverbs:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Canta bien.",
+                        "literalGloss": "(He) sings well.",
+                        "naturalGloss": "He sings well."
+                      },
+                      "pt": {
+                        "text": "Canta bem.",
+                        "literalGloss": "(He) sings well.",
+                        "naturalGloss": "He sings well."
+                      },
+                      "it": {
+                        "text": "Canta bene.",
+                        "literalGloss": "(He) sings well.",
+                        "naturalGloss": "He sings well."
+                      },
+                      "fr": {
+                        "text": "Il chante bien.",
+                        "literalGloss": "He sings well.",
+                        "naturalGloss": "He sings well."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_irregular_adverbs:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Canta mal.",
+                        "literalGloss": "(He) sings badly.",
+                        "naturalGloss": "He sings badly."
+                      },
+                      "pt": {
+                        "text": "Canta mal.",
+                        "literalGloss": "(He) sings badly.",
+                        "naturalGloss": "He sings badly."
+                      },
+                      "it": {
+                        "text": "Canta male.",
+                        "literalGloss": "(He) sings badly.",
+                        "naturalGloss": "He sings badly."
+                      },
+                      "fr": {
+                        "text": "Il chante mal.",
+                        "literalGloss": "He sings badly.",
+                        "naturalGloss": "He sings badly."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch4",
+        "index": 3,
+        "label": "Chapter 4",
+        "title": "Articles — definite, indefinite & partitive",
+        "icon": "file-text",
+        "description": "Definite Article · Indefinite & Partitive",
+        "cefrLevels": [
+          "A1",
+          "A2"
+        ],
+        "estimatedMinutes": 8,
+        "lessonCount": 2,
+        "topicCount": 3,
+        "lessons": [
+          {
+            "id": "ch4-l1",
+            "unitId": "ch4",
+            "index": 0,
+            "title": "Definite Article",
+            "estimatedMinutes": 5,
+            "topics": [
+              {
+                "id": "topic_article_contraction",
+                "unitId": "ch4",
+                "lessonId": "ch4-l1",
+                "index": 0,
+                "name": "Definite Article + Preposition Contraction",
+                "cefrLevel": "A1",
+                "ruleSummary": "The definite article fuses with certain prepositions. Portuguese contracts the most pervasively; Spanish and Italian contract narrowly (a/de + el/il); French contracts only à and de with le. All four converge on the same underlying idea, which makes this one of the best \"teach once\" points in the curriculum.",
+                "watchOut": null,
+                "examples": [
+                  {
+                    "id": "topic_article_contraction:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Vengo del mercado.",
+                        "literalGloss": "I-come of-the market.",
+                        "naturalGloss": "I'm coming from the market."
+                      },
+                      "pt": {
+                        "text": "Venho do mercado.",
+                        "literalGloss": "I-come of-the market.",
+                        "naturalGloss": "I'm coming from the market."
+                      },
+                      "it": {
+                        "text": "Vengo dal mercato.",
+                        "literalGloss": "I-come from-the market.",
+                        "naturalGloss": "I'm coming from the market."
+                      },
+                      "fr": {
+                        "text": "Je viens du marché.",
+                        "literalGloss": "I come of-the market.",
+                        "naturalGloss": "I'm coming from the market."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_article_contraction:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Voy al cine.",
+                        "literalGloss": "I-go to-the cinema.",
+                        "naturalGloss": "I'm going to the movies."
+                      },
+                      "pt": {
+                        "text": "Vou ao cinema.",
+                        "literalGloss": "I-go to-the cinema.",
+                        "naturalGloss": "I'm going to the movies."
+                      },
+                      "it": {
+                        "text": "Vado al cinema.",
+                        "literalGloss": "I-go to-the cinema.",
+                        "naturalGloss": "I'm going to the movies."
+                      },
+                      "fr": {
+                        "text": "Je vais au cinéma.",
+                        "literalGloss": "I go to-the cinema.",
+                        "naturalGloss": "I'm going to the movies."
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "topic_article_omission_professions",
+                "unitId": "ch4",
+                "lessonId": "ch4-l1",
+                "index": 1,
+                "name": "Dropping the Article with Professions",
+                "cefrLevel": "A1",
+                "ruleSummary": "After \"to be,\" a bare, unmodified profession drops the article in all four languages — this is a genuine Romance-wide convergence, not just an ES/PT/IT pattern. The article comes back the moment the profession is modified by an adjective.",
+                "watchOut": "French adds its own extra wrinkle here: once the noun phrase carries an article, French switches from il est to c'est. Spanish, Portuguese, and Italian have no equivalent choice to make — ser/estar-type verbs stay the same either way.",
+                "examples": [
+                  {
+                    "id": "topic_article_omission_professions:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Soy médico.",
+                        "literalGloss": "(I-)am doctor.",
+                        "naturalGloss": "I'm a doctor."
+                      },
+                      "pt": {
+                        "text": "Sou médico.",
+                        "literalGloss": "(I-)am doctor.",
+                        "naturalGloss": "I'm a doctor."
+                      },
+                      "it": {
+                        "text": "Sono medico.",
+                        "literalGloss": "(I-)am doctor.",
+                        "naturalGloss": "I'm a doctor."
+                      },
+                      "fr": {
+                        "text": "Je suis médecin.",
+                        "literalGloss": "I am doctor.",
+                        "naturalGloss": "I'm a doctor."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_article_omission_professions:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Es un buen médico.",
+                        "literalGloss": "(He-)is a good doctor.",
+                        "naturalGloss": "He is a good doctor."
+                      },
+                      "pt": {
+                        "text": "É um bom médico.",
+                        "literalGloss": "(He-)is a good doctor.",
+                        "naturalGloss": "He is a good doctor."
+                      },
+                      "it": {
+                        "text": "È un buon medico.",
+                        "literalGloss": "(He-)is a good doctor.",
+                        "naturalGloss": "He is a good doctor."
+                      },
+                      "fr": {
+                        "text": "C'est un bon médecin.",
+                        "literalGloss": "It-is a good doctor.",
+                        "naturalGloss": "He is a good doctor."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ch4-l2",
+            "unitId": "ch4",
+            "index": 1,
+            "title": "Indefinite & Partitive",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_indefinite_partitive",
+                "unitId": "ch4",
+                "lessonId": "ch4-l2",
+                "index": 0,
+                "name": "The Indefinite Article & Partitive \"Some\"",
+                "cefrLevel": "A2",
+                "ruleSummary": "For a single countable thing (\"a coffee\"), all four line up closely. For an unspecified amount (\"some coffee\"), Italian and French require a partitive article (del/della, du/de la) — Spanish and Portuguese instead just drop the article entirely.",
+                "watchOut": "This is the reverse of most patterns in this app: Spanish and Portuguese are the ones that agree with each other here, while Italian sides with French, not with its usual ES/PT partners. Dropping del/du in Italian or French reads as terse and foreign, not just informal.",
+                "examples": [
+                  {
+                    "id": "topic_indefinite_partitive:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Quiero un café.",
+                        "literalGloss": "I-want a coffee.",
+                        "naturalGloss": "I want a coffee."
+                      },
+                      "pt": {
+                        "text": "Quero um café.",
+                        "literalGloss": "I-want a coffee.",
+                        "naturalGloss": "I want a coffee."
+                      },
+                      "it": {
+                        "text": "Voglio un caffè.",
+                        "literalGloss": "I-want a coffee.",
+                        "naturalGloss": "I want a coffee."
+                      },
+                      "fr": {
+                        "text": "Je veux un café.",
+                        "literalGloss": "I want a coffee.",
+                        "naturalGloss": "I want a coffee."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_indefinite_partitive:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Quiero café.",
+                        "literalGloss": "I-want coffee.",
+                        "naturalGloss": "I want (some) coffee."
+                      },
+                      "pt": {
+                        "text": "Quero café.",
+                        "literalGloss": "I-want coffee.",
+                        "naturalGloss": "I want (some) coffee."
+                      },
+                      "it": {
+                        "text": "Voglio del caffè.",
+                        "literalGloss": "I-want some-the coffee.",
+                        "naturalGloss": "I want some coffee."
+                      },
+                      "fr": {
+                        "text": "Je veux du café.",
+                        "literalGloss": "I want of-the coffee.",
+                        "naturalGloss": "I want some coffee."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch5",
+        "index": 4,
+        "label": "Chapter 5",
+        "title": "Pronouns — subject, object, possessive & demonstrative",
+        "icon": "users",
+        "description": "Subject Pronouns · Object Pronouns · Possessives · Demonstratives",
+        "cefrLevels": [
+          "A1",
+          "A2"
+        ],
+        "estimatedMinutes": 13,
+        "lessonCount": 4,
+        "topicCount": 5,
+        "lessons": [
+          {
+            "id": "ch5-l1",
+            "unitId": "ch5",
+            "index": 0,
+            "title": "Subject Pronouns",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_subject_pronouns",
+                "unitId": "ch5",
+                "lessonId": "ch5-l1",
+                "index": 0,
+                "name": "Subject Pronouns & Pro-Drop",
+                "cefrLevel": "A1",
+                "ruleSummary": "Spanish, Portuguese, and Italian are pro-drop: the verb ending already encodes the subject, so the pronoun is normally left out. French is not pro-drop — the subject pronoun is grammatically required.",
+                "watchOut": "Learners coming from French (or English) over-use subject pronouns in ES/PT/IT — grammatically tolerated but marked and unnatural, and in some contexts it changes emphasis.",
+                "examples": [
+                  {
+                    "id": "topic_subject_pronouns:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Hablo español.",
+                        "literalGloss": "(I-)speak Spanish.",
+                        "naturalGloss": "I speak Spanish."
+                      },
+                      "pt": {
+                        "text": "Falo português.",
+                        "literalGloss": "(I-)speak Portuguese.",
+                        "naturalGloss": "I speak Portuguese."
+                      },
+                      "it": {
+                        "text": "Parlo italiano.",
+                        "literalGloss": "(I-)speak Italian.",
+                        "naturalGloss": "I speak Italian."
+                      },
+                      "fr": {
+                        "text": "Je parle français.",
+                        "literalGloss": "I speak French.",
+                        "naturalGloss": "I speak French."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_subject_pronouns:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "¿Dónde vives?",
+                        "literalGloss": "Where (you-)live?",
+                        "naturalGloss": "Where do you live?"
+                      },
+                      "pt": {
+                        "text": "Onde você mora?",
+                        "literalGloss": "Where you live?",
+                        "naturalGloss": "Where do you live?"
+                      },
+                      "it": {
+                        "text": "Dove abiti?",
+                        "literalGloss": "Where (you-)live?",
+                        "naturalGloss": "Where do you live?"
+                      },
+                      "fr": {
+                        "text": "Où habites-tu ?",
+                        "literalGloss": "Where live-you?",
+                        "naturalGloss": "Where do you live?"
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ch5-l2",
+            "unitId": "ch5",
+            "index": 1,
+            "title": "Object Pronouns",
+            "estimatedMinutes": 5,
+            "topics": [
+              {
+                "id": "topic_direct_object_pronouns",
+                "unitId": "ch5",
+                "lessonId": "ch5-l2",
+                "index": 0,
+                "name": "Direct Object Pronouns",
+                "cefrLevel": "A2",
+                "ruleSummary": "A direct object pronoun replaces the direct object noun and, in all four languages, goes before the conjugated verb — unlike English, which puts it after.",
+                "watchOut": "With an infinitive, Spanish, Portuguese, and Italian all attach the pronoun onto the end of it (verlo, vê-lo, vederlo) — French keeps it separate and still in front (le voir). Attaching a pronoun to a French infinitive is a very ES/PT/IT-shaped mistake.",
+                "examples": [
+                  {
+                    "id": "topic_direct_object_pronouns:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Lo veo.",
+                        "literalGloss": "It I-see.",
+                        "naturalGloss": "I see it."
+                      },
+                      "pt": {
+                        "text": "Eu o vejo.",
+                        "literalGloss": "I it see.",
+                        "naturalGloss": "I see it."
+                      },
+                      "it": {
+                        "text": "Lo vedo.",
+                        "literalGloss": "It I-see.",
+                        "naturalGloss": "I see it."
+                      },
+                      "fr": {
+                        "text": "Je le vois.",
+                        "literalGloss": "I it see.",
+                        "naturalGloss": "I see it."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_direct_object_pronouns:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Las compro.",
+                        "literalGloss": "Them(f) I-buy.",
+                        "naturalGloss": "I'm buying them."
+                      },
+                      "pt": {
+                        "text": "Eu as compro.",
+                        "literalGloss": "I them(f) buy.",
+                        "naturalGloss": "I'm buying them."
+                      },
+                      "it": {
+                        "text": "Le compro.",
+                        "literalGloss": "Them(f) I-buy.",
+                        "naturalGloss": "I'm buying them."
+                      },
+                      "fr": {
+                        "text": "Je les achète.",
+                        "literalGloss": "I them buy.",
+                        "naturalGloss": "I'm buying them."
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "topic_indirect_object_pronouns",
+                "unitId": "ch5",
+                "lessonId": "ch5-l2",
+                "index": 1,
+                "name": "Indirect Object Pronouns",
+                "cefrLevel": "A2",
+                "ruleSummary": "Indirect object pronouns (\"to/for someone\") also precede the conjugated verb in all four. In the third person, all four use a form that's distinct from the direct object pronoun for the same person — le/lhe/gli/lui.",
+                "watchOut": "Notice the first/second-person forms (nos/nous, ci) are identical whether the pronoun is direct or indirect — only the third person (le/lhe/gli/lui vs. lo/o/lo/le) actually distinguishes the two roles in any of these languages.",
+                "examples": [
+                  {
+                    "id": "topic_indirect_object_pronouns:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Le doy el libro.",
+                        "literalGloss": "To-him/her I-give the book.",
+                        "naturalGloss": "I give him/her the book."
+                      },
+                      "pt": {
+                        "text": "Eu lhe dou o livro.",
+                        "literalGloss": "I to-him give the book.",
+                        "naturalGloss": "I give him the book."
+                      },
+                      "it": {
+                        "text": "Gli do il libro.",
+                        "literalGloss": "To-him I-give the book.",
+                        "naturalGloss": "I give him the book."
+                      },
+                      "fr": {
+                        "text": "Je lui donne le livre.",
+                        "literalGloss": "I to-him give the book.",
+                        "naturalGloss": "I give him the book."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_indirect_object_pronouns:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Nos escriben.",
+                        "literalGloss": "To-us (they-)write.",
+                        "naturalGloss": "They write to us."
+                      },
+                      "pt": {
+                        "text": "Eles nos escrevem.",
+                        "literalGloss": "They to-us write.",
+                        "naturalGloss": "They write to us."
+                      },
+                      "it": {
+                        "text": "Ci scrivono.",
+                        "literalGloss": "To-us (they-)write.",
+                        "naturalGloss": "They write to us."
+                      },
+                      "fr": {
+                        "text": "Ils nous écrivent.",
+                        "literalGloss": "They to-us write.",
+                        "naturalGloss": "They write to us."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ch5-l3",
+            "unitId": "ch5",
+            "index": 2,
+            "title": "Possessives",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_possessive_adjectives",
+                "unitId": "ch5",
+                "lessonId": "ch5-l3",
+                "index": 0,
+                "name": "Possessive Adjectives",
+                "cefrLevel": "A1",
+                "ruleSummary": "Possessive adjectives agree with the thing possessed, not the possessor — true in all four, unlike English \"his/her.\" Portuguese, Italian, and French show this with full gender agreement (meu/minha, mio/mia, mon/ma). Spanish is the outlier: mi/tu/su don't change for gender at all, only for number (mis/tus/sus).",
+                "watchOut": "mi stayed exactly the same in both Spanish examples above — that's not a mistake, Spanish singular possessives simply don't inflect for gender. Expect the opposite instinct to misfire in both directions: Spanish speakers forgetting to change meu/mio/mon for gender, and PT/IT/FR speakers inventing a nonexistent \"mia\" in Spanish.",
+                "examples": [
+                  {
+                    "id": "topic_possessive_adjectives:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Mi hermano es alto.",
+                        "literalGloss": "My brother is tall.",
+                        "naturalGloss": "My brother is tall."
+                      },
+                      "pt": {
+                        "text": "Meu irmão é alto.",
+                        "literalGloss": "My(m) brother is tall.",
+                        "naturalGloss": "My brother is tall."
+                      },
+                      "it": {
+                        "text": "Mio fratello è alto.",
+                        "literalGloss": "My(m) brother is tall.",
+                        "naturalGloss": "My brother is tall."
+                      },
+                      "fr": {
+                        "text": "Mon frère est grand.",
+                        "literalGloss": "My(m) brother is tall.",
+                        "naturalGloss": "My brother is tall."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_possessive_adjectives:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Mi hermana es alta.",
+                        "literalGloss": "My brother is tall. (mi unchanged)",
+                        "naturalGloss": "My sister is tall."
+                      },
+                      "pt": {
+                        "text": "Minha irmã é alta.",
+                        "literalGloss": "My(f) sister is tall.",
+                        "naturalGloss": "My sister is tall."
+                      },
+                      "it": {
+                        "text": "Mia sorella è alta.",
+                        "literalGloss": "My(f) sister is tall.",
+                        "naturalGloss": "My sister is tall."
+                      },
+                      "fr": {
+                        "text": "Ma sœur est grande.",
+                        "literalGloss": "My(f) sister is tall.",
+                        "naturalGloss": "My sister is tall."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ch5-l4",
+            "unitId": "ch5",
+            "index": 3,
+            "title": "Demonstratives",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_demonstratives",
+                "unitId": "ch5",
+                "lessonId": "ch5-l4",
+                "index": 0,
+                "name": "This, That, and That Over There",
+                "cefrLevel": "A2",
+                "ruleSummary": "Demonstratives agree in gender and number in all four. Spanish and Portuguese keep a full three-way distance distinction (this / that / that-over-there). Italian and French only distinguish two degrees, with French needing an extra -ci/-là suffix to be explicit about distance.",
+                "watchOut": "Italian's quel covers both \"that\" and \"that over there\" — it doesn't mark the extra distance the way aquel/aquele do. Don't go looking for a third Italian demonstrative word; it simply doesn't have one in everyday use.",
+                "examples": [
+                  {
+                    "id": "topic_demonstratives:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Este libro es mío.",
+                        "literalGloss": "This book is mine.",
+                        "naturalGloss": "This book is mine."
+                      },
+                      "pt": {
+                        "text": "Este livro é meu.",
+                        "literalGloss": "This book is mine.",
+                        "naturalGloss": "This book is mine."
+                      },
+                      "it": {
+                        "text": "Questo libro è mio.",
+                        "literalGloss": "This book is mine.",
+                        "naturalGloss": "This book is mine."
+                      },
+                      "fr": {
+                        "text": "Ce livre-ci est à moi.",
+                        "literalGloss": "This book-here is to me.",
+                        "naturalGloss": "This book is mine."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_demonstratives:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Aquel libro es interesante.",
+                        "literalGloss": "That book (over there) is interesting.",
+                        "naturalGloss": "That book over there is interesting."
+                      },
+                      "pt": {
+                        "text": "Aquele livro é interessante.",
+                        "literalGloss": "That book (over there) is interesting.",
+                        "naturalGloss": "That book over there is interesting."
+                      },
+                      "it": {
+                        "text": "Quel libro è interessante.",
+                        "literalGloss": "That book is interesting.",
+                        "naturalGloss": "That book is interesting."
+                      },
+                      "fr": {
+                        "text": "Ce livre-là est intéressant.",
+                        "literalGloss": "That book-there is interesting.",
+                        "naturalGloss": "That book over there is interesting."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch6",
+        "index": 5,
+        "label": "Chapter 6",
+        "title": "Verbs — to be, present tense & key irregulars",
+        "icon": "zap",
+        "description": "\"To Be\" · Present Tense · Key Irregulars",
+        "cefrLevels": [
+          "A1"
+        ],
+        "estimatedMinutes": 8,
+        "lessonCount": 3,
+        "topicCount": 3,
+        "lessons": [
+          {
+            "id": "ch6-l1",
+            "unitId": "ch6",
+            "index": 0,
+            "title": "\"To Be\"",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_ser_estar",
+                "unitId": "ch6",
+                "lessonId": "ch6-l1",
+                "index": 0,
+                "name": "\"To Be\" — the ser/estar Split",
+                "cefrLevel": "A1",
+                "ruleSummary": "Spanish and Portuguese split \"to be\" into two verbs: ser (identity, inherent traits) vs. estar (state, location, temporary condition). Italian and French use a single verb (essere/être) for both meanings — the distinction is expressed by context, not a different verb.",
+                "watchOut": "Highest-value flag in the whole curriculum: this is the single point most likely to cause interference errors between Spanish and Portuguese speakers learning Italian/French (over-analyzing which \"to be\" to use where none exists) and from Italian/French speakers learning Spanish/Portuguese (picking the wrong one, with no instinct to draw on).",
+                "examples": [
+                  {
+                    "id": "topic_ser_estar:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Soy profesor.",
+                        "literalGloss": "I-am(perm.) teacher.",
+                        "naturalGloss": "I'm a teacher."
+                      },
+                      "pt": {
+                        "text": "Sou professor.",
+                        "literalGloss": "I-am(perm.) teacher.",
+                        "naturalGloss": "I'm a teacher."
+                      },
+                      "it": {
+                        "text": "Sono professore.",
+                        "literalGloss": "I-am teacher.",
+                        "naturalGloss": "I'm a teacher."
+                      },
+                      "fr": {
+                        "text": "Je suis professeur.",
+                        "literalGloss": "I am teacher.",
+                        "naturalGloss": "I'm a teacher."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_ser_estar:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Estoy cansado.",
+                        "literalGloss": "I-am(temp.) tired.",
+                        "naturalGloss": "I'm tired."
+                      },
+                      "pt": {
+                        "text": "Estou cansado.",
+                        "literalGloss": "I-am(temp.) tired.",
+                        "naturalGloss": "I'm tired."
+                      },
+                      "it": {
+                        "text": "Sono stanco.",
+                        "literalGloss": "I-am tired.",
+                        "naturalGloss": "I'm tired."
+                      },
+                      "fr": {
+                        "text": "Je suis fatigué.",
+                        "literalGloss": "I am tired.",
+                        "naturalGloss": "I'm tired."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ch6-l2",
+            "unitId": "ch6",
+            "index": 1,
+            "title": "Present Tense",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_present_regular",
+                "unitId": "ch6",
+                "lessonId": "ch6-l2",
+                "index": 0,
+                "name": "Present Tense — Regular Verb Classes",
+                "cefrLevel": "A1",
+                "ruleSummary": "Each language groups regular verbs by infinitive ending — Spanish/Portuguese: -ar/-er/-ir; Italian: -are/-ere/-ire; French: -er/-ir/-re — each with its own present-tense endings. Class membership for the same word isn't guaranteed to line up across languages, only the internal regularity within each one.",
+                "watchOut": "French requires the partitive article (du/de la/des) before uncountable or plural nouns in object position — \"bread\" can't stand bare the way it does in the other three. Systematic French rule, not a random exception (see Chapter 4's partitive topic).",
+                "examples": [
+                  {
+                    "id": "topic_present_regular:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Nosotros hablamos español.",
+                        "literalGloss": "We speak Spanish.",
+                        "naturalGloss": "We speak Spanish."
+                      },
+                      "pt": {
+                        "text": "Nós falamos português.",
+                        "literalGloss": "We speak Portuguese.",
+                        "naturalGloss": "We speak Portuguese."
+                      },
+                      "it": {
+                        "text": "Noi parliamo italiano.",
+                        "literalGloss": "We speak Italian.",
+                        "naturalGloss": "We speak Italian."
+                      },
+                      "fr": {
+                        "text": "Nous parlons français.",
+                        "literalGloss": "We speak French.",
+                        "naturalGloss": "We speak French."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_present_regular:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Nosotros comemos pan.",
+                        "literalGloss": "We eat bread.",
+                        "naturalGloss": "We eat bread."
+                      },
+                      "pt": {
+                        "text": "Nós comemos pão.",
+                        "literalGloss": "We eat bread.",
+                        "naturalGloss": "We eat bread."
+                      },
+                      "it": {
+                        "text": "Noi mangiamo pane.",
+                        "literalGloss": "We eat bread.",
+                        "naturalGloss": "We eat bread."
+                      },
+                      "fr": {
+                        "text": "Nous mangeons du pain.",
+                        "literalGloss": "We eat of-the bread.",
+                        "naturalGloss": "We eat bread."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ch6-l3",
+            "unitId": "ch6",
+            "index": 2,
+            "title": "Key Irregulars",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_key_irregulars",
+                "unitId": "ch6",
+                "lessonId": "ch6-l3",
+                "index": 0,
+                "name": "\"To Go\" & \"To Want\" — Frequent, Irregular, Not Cognate-Safe",
+                "cefrLevel": "A1",
+                "ruleSummary": "A small set of extremely common verbs — go, want, can, do — are irregular in all four. Even where the infinitives are obvious cognates, the irregular stems often aren't: don't assume an irregular pattern transfers just because the verb's dictionary form looks the same.",
+                "watchOut": "querer/querer/volere/vouloir share a Latin root and look like safe cognates, but their irregular stems don't match: Spanish and Italian both stem-change in the singular (quiero/voglio) while Portuguese and French use a different irregular pattern (quero/veux). The infinitive transfers; the conjugation doesn't.",
+                "examples": [
+                  {
+                    "id": "topic_key_irregulars:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Voy al mercado.",
+                        "literalGloss": "I-go to-the market.",
+                        "naturalGloss": "I'm going to the market."
+                      },
+                      "pt": {
+                        "text": "Vou ao mercado.",
+                        "literalGloss": "I-go to-the market.",
+                        "naturalGloss": "I'm going to the market."
+                      },
+                      "it": {
+                        "text": "Vado al mercato.",
+                        "literalGloss": "I-go to-the market.",
+                        "naturalGloss": "I'm going to the market."
+                      },
+                      "fr": {
+                        "text": "Je vais au marché.",
+                        "literalGloss": "I go to-the market.",
+                        "naturalGloss": "I'm going to the market."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_key_irregulars:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Queremos viajar.",
+                        "literalGloss": "We-want to-travel.",
+                        "naturalGloss": "We want to travel."
+                      },
+                      "pt": {
+                        "text": "Queremos viajar.",
+                        "literalGloss": "We-want to-travel.",
+                        "naturalGloss": "We want to travel."
+                      },
+                      "it": {
+                        "text": "Vogliamo viaggiare.",
+                        "literalGloss": "We-want to-travel.",
+                        "naturalGloss": "We want to travel."
+                      },
+                      "fr": {
+                        "text": "Nous voulons voyager.",
+                        "literalGloss": "We want to travel.",
+                        "naturalGloss": "We want to travel."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch7",
+        "index": 6,
+        "label": "Chapter 7",
+        "title": "Prepositions — location & accompaniment",
+        "icon": "compass",
+        "description": "Location · Accompaniment",
+        "cefrLevels": [
+          "A1"
+        ],
+        "estimatedMinutes": 5,
+        "lessonCount": 2,
+        "topicCount": 2,
+        "lessons": [
+          {
+            "id": "ch7-l1",
+            "unitId": "ch7",
+            "index": 0,
+            "title": "Location",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_location_prepositions",
+                "unitId": "ch7",
+                "lessonId": "ch7-l1",
+                "index": 0,
+                "name": "Location Prepositions (\"in,\" \"at,\" \"to\" + place names)",
+                "cefrLevel": "A1",
+                "ruleSummary": "One of the least transferable patterns in the curriculum — each language carves it differently. Spanish and Portuguese use one preposition (en/em) for both cities and countries. Italian splits by type: a for cities, in for countries. French splits by the grammatical gender of the country name: à for cities, en for feminine countries, au for masculine ones.",
+                "watchOut": "Do not treat this as a shared rule — forcing one explanation across all four would actively mislead. Teach ES/PT together as one pattern, then IT and FR each as their own rule.",
+                "examples": [
+                  {
+                    "id": "topic_location_prepositions:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Vivo en Madrid.",
+                        "literalGloss": "I-live in Madrid.",
+                        "naturalGloss": "I live in Madrid."
+                      },
+                      "pt": {
+                        "text": "Moro em Lisboa.",
+                        "literalGloss": "I-live in Lisbon.",
+                        "naturalGloss": "I live in Lisbon."
+                      },
+                      "it": {
+                        "text": "Vivo a Roma.",
+                        "literalGloss": "I-live in Rome.",
+                        "naturalGloss": "I live in Rome."
+                      },
+                      "fr": {
+                        "text": "J'habite à Paris.",
+                        "literalGloss": "I live at Paris.",
+                        "naturalGloss": "I live in Paris."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_location_prepositions:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Vivo en España.",
+                        "literalGloss": "I-live in Spain.",
+                        "naturalGloss": "I live in Spain."
+                      },
+                      "pt": {
+                        "text": "Moro em Portugal.",
+                        "literalGloss": "I-live in Portugal.",
+                        "naturalGloss": "I live in Portugal."
+                      },
+                      "it": {
+                        "text": "Vivo in Italia.",
+                        "literalGloss": "I-live in Italy.",
+                        "naturalGloss": "I live in Italy."
+                      },
+                      "fr": {
+                        "text": "J'habite en France.",
+                        "literalGloss": "I live in France.",
+                        "naturalGloss": "I live in France."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ch7-l2",
+            "unitId": "ch7",
+            "index": 1,
+            "title": "Accompaniment",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_accompaniment_preposition",
+                "unitId": "ch7",
+                "lessonId": "ch7-l2",
+                "index": 0,
+                "name": "\"With\" — con/com/con/avec",
+                "cefrLevel": "A1",
+                "ruleSummary": "The preposition for \"with\" is a near-perfect cognate across all four and behaves identically — one of the simplest, most transferable prepositions in the curriculum. Spanish's only quirk: con fuses with mí/ti/sí into special forms (conmigo, contigo, consigo).",
+                "watchOut": "Spanish uniquely fuses con with the first/second-person and reflexive pronouns (conmigo, contigo, consigo) — Portuguese, Italian, and French just place com/con/avec in front of the ordinary pronoun, no fusion involved.",
+                "examples": [
+                  {
+                    "id": "topic_accompaniment_preposition:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Voy contigo.",
+                        "literalGloss": "I-go with-you(fused).",
+                        "naturalGloss": "I'm going with you."
+                      },
+                      "pt": {
+                        "text": "Vou com você.",
+                        "literalGloss": "I-go with you.",
+                        "naturalGloss": "I'm going with you."
+                      },
+                      "it": {
+                        "text": "Vado con te.",
+                        "literalGloss": "I-go with you.",
+                        "naturalGloss": "I'm going with you."
+                      },
+                      "fr": {
+                        "text": "Je vais avec toi.",
+                        "literalGloss": "I go with you.",
+                        "naturalGloss": "I'm going with you."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_accompaniment_preposition:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Trabajo con mi hermano.",
+                        "literalGloss": "I-work with my brother.",
+                        "naturalGloss": "I work with my brother."
+                      },
+                      "pt": {
+                        "text": "Trabalho com meu irmão.",
+                        "literalGloss": "I-work with my brother.",
+                        "naturalGloss": "I work with my brother."
+                      },
+                      "it": {
+                        "text": "Lavoro con mio fratello.",
+                        "literalGloss": "I-work with my brother.",
+                        "naturalGloss": "I work with my brother."
+                      },
+                      "fr": {
+                        "text": "Je travaille avec mon frère.",
+                        "literalGloss": "I work with my brother.",
+                        "naturalGloss": "I work with my brother."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch8",
+        "index": 7,
+        "label": "Chapter 8",
+        "title": "Syntax — negation & questions",
+        "icon": "messages-square",
+        "description": "Negation · Questions",
+        "cefrLevels": [
+          "A1"
+        ],
+        "estimatedMinutes": 5,
+        "lessonCount": 2,
+        "topicCount": 2,
+        "lessons": [
+          {
+            "id": "ch8-l1",
+            "unitId": "ch8",
+            "index": 0,
+            "title": "Negation",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_negation",
+                "unitId": "ch8",
+                "lessonId": "ch8-l1",
+                "index": 0,
+                "name": "Negation",
+                "cefrLevel": "A1",
+                "ruleSummary": "All four are SVO with a preverbal negator — French is the outlier with two-part negation (ne...pas) where the others use one word.",
+                "watchOut": "Two things at once here: first, no...nada / não...nada / non...niente is the required, standard structure in those three — not a mistake to avoid, unlike English's single-negative rule. Second, French swaps pas out entirely for rien rather than stacking them — French negation is a slot (ne + pas/rien/jamais/personne...), not \"always add pas.\"",
+                "examples": [
+                  {
+                    "id": "topic_negation:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "No hablo francés.",
+                        "literalGloss": "Not (I-)speak French.",
+                        "naturalGloss": "I don't speak French."
+                      },
+                      "pt": {
+                        "text": "Não falo francês.",
+                        "literalGloss": "Not (I-)speak French.",
+                        "naturalGloss": "I don't speak French."
+                      },
+                      "it": {
+                        "text": "Non parlo francese.",
+                        "literalGloss": "Not (I-)speak French.",
+                        "naturalGloss": "I don't speak French."
+                      },
+                      "fr": {
+                        "text": "Je ne parle pas français.",
+                        "literalGloss": "I not speak not French.",
+                        "naturalGloss": "I don't speak French."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_negation:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "No como nada.",
+                        "literalGloss": "Not (I-)eat nothing.",
+                        "naturalGloss": "I don't eat anything."
+                      },
+                      "pt": {
+                        "text": "Não como nada.",
+                        "literalGloss": "Not (I-)eat nothing.",
+                        "naturalGloss": "I don't eat anything."
+                      },
+                      "it": {
+                        "text": "Non mangio niente.",
+                        "literalGloss": "Not (I-)eat nothing.",
+                        "naturalGloss": "I don't eat anything."
+                      },
+                      "fr": {
+                        "text": "Je ne mange rien.",
+                        "literalGloss": "I not eat nothing.",
+                        "naturalGloss": "I don't eat anything."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ch8-l2",
+            "unitId": "ch8",
+            "index": 1,
+            "title": "Questions",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_questions",
+                "unitId": "ch8",
+                "lessonId": "ch8-l2",
+                "index": 0,
+                "name": "Question Formation",
+                "cefrLevel": "A1",
+                "ruleSummary": "Yes/no questions are formed by intonation alone in ES/PT/IT. French allows formal subject-verb inversion, and — more common in speech — wraps the sentence in est-ce que instead of inverting at all.",
+                "watchOut": "Est-ce que looks intimidating but is just a fixed wrapper that lets French ask a question without inverting the verb — in casual speech it's actually more common than inversion (Que manges-tu ?). Portuguese, notably, doesn't invert for questions at all, even with a question word — it keeps ordinary SVO order and relies on the word itself and intonation.",
+                "examples": [
+                  {
+                    "id": "topic_questions:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "¿Hablas inglés?",
+                        "literalGloss": "(You-)speak English?",
+                        "naturalGloss": "Do you speak English?"
+                      },
+                      "pt": {
+                        "text": "Você fala inglês?",
+                        "literalGloss": "You speak English?",
+                        "naturalGloss": "Do you speak English?"
+                      },
+                      "it": {
+                        "text": "Parli inglese?",
+                        "literalGloss": "(You-)speak English?",
+                        "naturalGloss": "Do you speak English?"
+                      },
+                      "fr": {
+                        "text": "Parles-tu anglais ?",
+                        "literalGloss": "Speak-you English?",
+                        "naturalGloss": "Do you speak English?"
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_questions:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "¿Qué comes?",
+                        "literalGloss": "What (you-)eat?",
+                        "naturalGloss": "What are you eating?"
+                      },
+                      "pt": {
+                        "text": "O que você come?",
+                        "literalGloss": "What you eat?",
+                        "naturalGloss": "What are you eating?"
+                      },
+                      "it": {
+                        "text": "Cosa mangi?",
+                        "literalGloss": "What (you-)eat?",
+                        "naturalGloss": "What are you eating?"
+                      },
+                      "fr": {
+                        "text": "Qu'est-ce que tu manges ?",
+                        "literalGloss": "What-is-it-that you eat?",
+                        "naturalGloss": "What are you eating?"
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch9",
+        "index": 8,
+        "label": "Chapter 9",
+        "title": "Reflexive Verbs — pronouns & meaning shift",
+        "icon": "repeat",
+        "description": "Reflexive Pronouns · Reflexive vs. Non-Reflexive",
+        "cefrLevels": [
+          "A2"
+        ],
+        "estimatedMinutes": 5,
+        "lessonCount": 2,
+        "topicCount": 2,
+        "lessons": [
+          {
+            "id": "ch9-l1",
+            "unitId": "ch9",
+            "index": 0,
+            "title": "Reflexive Pronouns",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_reflexive_pronouns",
+                "unitId": "ch9",
+                "lessonId": "ch9-l1",
+                "index": 0,
+                "name": "Reflexive Pronouns & Conjugation",
+                "cefrLevel": "A2",
+                "ruleSummary": "Reflexive verbs take a pronoun matching the subject (myself, yourself...) placed before the conjugated verb, the same way other object pronouns behave. English rarely uses a reflexive for these meanings (\"my name is,\" not \"I call myself\"), which is why dropping the pronoun is a common error regardless of a learner's native language.",
+                "watchOut": "llamarse/chamar-se/chiamarsi/s'appeler is the single most common reflexive verb a beginner needs, and it has no reflexive-shaped English equivalent at all — memorize this one first, since intuition won't help you here.",
+                "examples": [
+                  {
+                    "id": "topic_reflexive_pronouns:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Me levanto a las siete.",
+                        "literalGloss": "Myself I-get-up at the seven.",
+                        "naturalGloss": "I get up at seven."
+                      },
+                      "pt": {
+                        "text": "Eu me levanto às sete.",
+                        "literalGloss": "I myself get-up at seven.",
+                        "naturalGloss": "I get up at seven."
+                      },
+                      "it": {
+                        "text": "Mi alzo alle sette.",
+                        "literalGloss": "Myself I-get-up at-the seven.",
+                        "naturalGloss": "I get up at seven."
+                      },
+                      "fr": {
+                        "text": "Je me lève à sept heures.",
+                        "literalGloss": "I myself get-up at seven hours.",
+                        "naturalGloss": "I get up at seven."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_reflexive_pronouns:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Me llamo Ana.",
+                        "literalGloss": "Myself I-call Ana.",
+                        "naturalGloss": "My name is Ana."
+                      },
+                      "pt": {
+                        "text": "Eu me chamo Ana.",
+                        "literalGloss": "I myself call Ana.",
+                        "naturalGloss": "My name is Ana."
+                      },
+                      "it": {
+                        "text": "Mi chiamo Ana.",
+                        "literalGloss": "Myself I-call Ana.",
+                        "naturalGloss": "My name is Ana."
+                      },
+                      "fr": {
+                        "text": "Je m'appelle Ana.",
+                        "literalGloss": "I myself-call Ana.",
+                        "naturalGloss": "My name is Ana."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ch9-l2",
+            "unitId": "ch9",
+            "index": 1,
+            "title": "Reflexive vs. Non-Reflexive",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_reflexive_meaning_shift",
+                "unitId": "ch9",
+                "lessonId": "ch9-l2",
+                "index": 0,
+                "name": "Same Verb, Different Meaning",
+                "cefrLevel": "A2",
+                "ruleSummary": "Many verbs pair a transitive form (action done to someone else) with a reflexive form (action done to oneself), and the shift is consistent — except in Portuguese, which often uses the same bare verb for both meanings, relying on context and the missing object instead of a reflexive pronoun.",
+                "watchOut": "Portuguese is the outlier: it doesn't need -se to flip acordar from \"wake someone\" to \"wake up (myself)\" — the missing object already does that work. Adding \"me\" (Eu me acordo cedo) isn't wrong, just noticeably more formal/written than the bare form everyone actually says.",
+                "examples": [
+                  {
+                    "id": "topic_reflexive_meaning_shift:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Despierto a mi hijo.",
+                        "literalGloss": "I-wake to my son.",
+                        "naturalGloss": "I wake up my son."
+                      },
+                      "pt": {
+                        "text": "Acordo meu filho.",
+                        "literalGloss": "I-wake my son.",
+                        "naturalGloss": "I wake up my son."
+                      },
+                      "it": {
+                        "text": "Sveglio mio figlio.",
+                        "literalGloss": "I-wake my son.",
+                        "naturalGloss": "I wake up my son."
+                      },
+                      "fr": {
+                        "text": "Je réveille mon fils.",
+                        "literalGloss": "I wake my son.",
+                        "naturalGloss": "I wake up my son."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_reflexive_meaning_shift:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Me despierto temprano.",
+                        "literalGloss": "Myself I-wake early.",
+                        "naturalGloss": "I wake up early."
+                      },
+                      "pt": {
+                        "text": "Acordo cedo.",
+                        "literalGloss": "I-wake early.",
+                        "naturalGloss": "I wake up early."
+                      },
+                      "it": {
+                        "text": "Mi sveglio presto.",
+                        "literalGloss": "Myself I-wake early.",
+                        "naturalGloss": "I wake up early."
+                      },
+                      "fr": {
+                        "text": "Je me réveille tôt.",
+                        "literalGloss": "I myself wake early.",
+                        "naturalGloss": "I wake up early."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch10",
+        "index": 9,
+        "label": "Chapter 10",
+        "title": "The Conversational Past — formation & auxiliaries",
+        "icon": "history",
+        "description": "Forming the Past · Auxiliary Choice",
+        "cefrLevels": [
+          "A2",
+          "B1"
+        ],
+        "estimatedMinutes": 5,
+        "lessonCount": 2,
+        "topicCount": 2,
+        "lessons": [
+          {
+            "id": "ch10-l1",
+            "unitId": "ch10",
+            "index": 0,
+            "title": "Forming the Past",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_compound_past",
+                "unitId": "ch10",
+                "lessonId": "ch10-l1",
+                "index": 0,
+                "name": "The Compound Past — and Portuguese's Exception",
+                "cefrLevel": "A2",
+                "ruleSummary": "Spanish, Italian, and French form their everyday past tense with an auxiliary verb (\"have\") plus a past participle. Portuguese can build the same-looking form, but it means something different there — for a simple completed action, Portuguese instead uses a one-word simple past.",
+                "watchOut": "Portuguese's compound form (\"Tenho comido\") isn't a direct translation of he comido/ho mangiato/j'ai mangé — it means \"I have been eating (repeatedly/habitually),\" a different meaning entirely. Reaching for it as the everyday past is the single most common ES/IT/FR-speaker mistake in Portuguese.",
+                "examples": [
+                  {
+                    "id": "topic_compound_past:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "He comido.",
+                        "literalGloss": "I-have eaten.",
+                        "naturalGloss": "I have eaten / I ate."
+                      },
+                      "pt": {
+                        "text": "Comi.",
+                        "literalGloss": "I-ate.",
+                        "naturalGloss": "I ate."
+                      },
+                      "it": {
+                        "text": "Ho mangiato.",
+                        "literalGloss": "I-have eaten.",
+                        "naturalGloss": "I have eaten / I ate."
+                      },
+                      "fr": {
+                        "text": "J'ai mangé.",
+                        "literalGloss": "I have eaten.",
+                        "naturalGloss": "I have eaten / I ate."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_compound_past:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Hemos trabajado mucho.",
+                        "literalGloss": "We-have worked a-lot.",
+                        "naturalGloss": "We have worked a lot."
+                      },
+                      "pt": {
+                        "text": "Trabalhamos muito.",
+                        "literalGloss": "We-worked a-lot.",
+                        "naturalGloss": "We worked a lot."
+                      },
+                      "it": {
+                        "text": "Abbiamo lavorato molto.",
+                        "literalGloss": "We-have worked a-lot.",
+                        "naturalGloss": "We have worked a lot."
+                      },
+                      "fr": {
+                        "text": "Nous avons beaucoup travaillé.",
+                        "literalGloss": "We have a-lot worked.",
+                        "naturalGloss": "We have worked a lot."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ch10-l2",
+            "unitId": "ch10",
+            "index": 1,
+            "title": "Auxiliary Choice",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_auxiliary_choice",
+                "unitId": "ch10",
+                "lessonId": "ch10-l2",
+                "index": 0,
+                "name": "Have vs. Be as the Auxiliary",
+                "cefrLevel": "B1",
+                "ruleSummary": "Italian and French choose between two auxiliary verbs (\"have\" or \"be\") depending on the main verb — \"be\" mostly for motion/change-of-state verbs, \"have\" for everything else. Spanish and Portuguese never make this choice: they use a single auxiliary (haber/ter) for every compound tense.",
+                "watchOut": "Italian and French switch to \"be\" specifically for motion verbs like \"go\" — and once \"be\" is the auxiliary, the participle also agrees in gender/number with the subject (andato/andata, allé/allée), which never happens with \"have.\" Spanish and Portuguese never have to think about either of these.",
+                "examples": [
+                  {
+                    "id": "topic_auxiliary_choice:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "He comido pan.",
+                        "literalGloss": "I-have eaten bread.",
+                        "naturalGloss": "I have eaten bread."
+                      },
+                      "pt": {
+                        "text": "Comi pão.",
+                        "literalGloss": "I-ate bread.",
+                        "naturalGloss": "I ate bread."
+                      },
+                      "it": {
+                        "text": "Ho mangiato pane.",
+                        "literalGloss": "I-have(avere) eaten bread.",
+                        "naturalGloss": "I have eaten bread."
+                      },
+                      "fr": {
+                        "text": "J'ai mangé du pain.",
+                        "literalGloss": "I have(avoir) eaten of-the bread.",
+                        "naturalGloss": "I have eaten bread."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_auxiliary_choice:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "He ido al cine.",
+                        "literalGloss": "I-have gone to-the cinema.",
+                        "naturalGloss": "I have gone to the movies."
+                      },
+                      "pt": {
+                        "text": "Fui ao cinema.",
+                        "literalGloss": "I-went to-the cinema.",
+                        "naturalGloss": "I went to the movies."
+                      },
+                      "it": {
+                        "text": "Sono andato al cinema.",
+                        "literalGloss": "I-am(essere) gone to-the cinema.",
+                        "naturalGloss": "I have gone to the movies."
+                      },
+                      "fr": {
+                        "text": "Je suis allé au cinéma.",
+                        "literalGloss": "I am(être) gone to-the cinema.",
+                        "naturalGloss": "I have gone to the movies."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch11",
+        "index": 10,
+        "label": "Chapter 11",
+        "title": "Future & Progressive — plans & ongoing actions",
+        "icon": "trending-up",
+        "description": "Near Future · Progressive Tense",
+        "cefrLevels": [
+          "A2"
+        ],
+        "estimatedMinutes": 5,
+        "lessonCount": 2,
+        "topicCount": 2,
+        "lessons": [
+          {
+            "id": "ch11-l1",
+            "unitId": "ch11",
+            "index": 0,
+            "title": "Near Future",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_near_future",
+                "unitId": "ch11",
+                "lessonId": "ch11-l1",
+                "index": 0,
+                "name": "\"Going to\" — and Italian's Exception",
+                "cefrLevel": "A2",
+                "ruleSummary": "Spanish, Portuguese, and French all commonly build a near future with \"to go\" + infinitive (Spanish and French need a linking preposition, Portuguese doesn't). Italian doesn't extend andare this way — Italians default to the simple future, or just the present tense, for the same meaning.",
+                "watchOut": "\"Vado a viaggiare domani\" is not idiomatic Italian the way the ES/PT/FR pattern would suggest — it reads as \"I'm going somewhere in order to travel,\" not as a stated plan. Reach for the simple future in Italian instead of forcing this pattern across.",
+                "examples": [
+                  {
+                    "id": "topic_near_future:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Voy a viajar mañana.",
+                        "literalGloss": "I-go to to-travel tomorrow.",
+                        "naturalGloss": "I'm going to travel tomorrow."
+                      },
+                      "pt": {
+                        "text": "Vou viajar amanhã.",
+                        "literalGloss": "I-go travel tomorrow.",
+                        "naturalGloss": "I'm going to travel tomorrow."
+                      },
+                      "it": {
+                        "text": "Viaggerò domani.",
+                        "literalGloss": "I-will-travel tomorrow.",
+                        "naturalGloss": "I'm going to travel tomorrow."
+                      },
+                      "fr": {
+                        "text": "Je vais voyager demain.",
+                        "literalGloss": "I go to-travel tomorrow.",
+                        "naturalGloss": "I'm going to travel tomorrow."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_near_future:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Voy a llamar a mi madre.",
+                        "literalGloss": "I-go to to-call to my mother.",
+                        "naturalGloss": "I'm going to call my mother."
+                      },
+                      "pt": {
+                        "text": "Vou ligar para minha mãe.",
+                        "literalGloss": "I-go call for my mother.",
+                        "naturalGloss": "I'm going to call my mother."
+                      },
+                      "it": {
+                        "text": "Chiamerò mia madre.",
+                        "literalGloss": "I-will-call my mother.",
+                        "naturalGloss": "I'm going to call my mother."
+                      },
+                      "fr": {
+                        "text": "Je vais appeler ma mère.",
+                        "literalGloss": "I go to-call my mother.",
+                        "naturalGloss": "I'm going to call my mother."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ch11-l2",
+            "unitId": "ch11",
+            "index": 1,
+            "title": "Progressive Tense",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_progressive",
+                "unitId": "ch11",
+                "lessonId": "ch11-l2",
+                "index": 0,
+                "name": "The Progressive — and French's Missing Tense",
+                "cefrLevel": "A2",
+                "ruleSummary": "Spanish, Portuguese, and Italian form the progressive with \"to be\" + gerund. French has no grammaticalized progressive tense at all — the simple present covers it, with être en train de + infinitive available when the \"actively in progress\" nuance needs to be spelled out.",
+                "watchOut": "\"Je suis mangeant\" is not correct French — unlike ES/PT/IT, there is no gerund-based progressive to reach for. Note also: the Portuguese examples above are Brazilian; European Portuguese typically says Estou a comer instead of Estou comendo for the same meaning.",
+                "examples": [
+                  {
+                    "id": "topic_progressive:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Estoy comiendo.",
+                        "literalGloss": "I-am eating(ger).",
+                        "naturalGloss": "I am eating."
+                      },
+                      "pt": {
+                        "text": "Estou comendo.",
+                        "literalGloss": "I-am eating(ger).",
+                        "naturalGloss": "I am eating."
+                      },
+                      "it": {
+                        "text": "Sto mangiando.",
+                        "literalGloss": "I-am eating(ger).",
+                        "naturalGloss": "I am eating."
+                      },
+                      "fr": {
+                        "text": "Je mange.",
+                        "literalGloss": "I eat.",
+                        "naturalGloss": "I am eating."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_progressive:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Están estudiando.",
+                        "literalGloss": "They-are studying(ger).",
+                        "naturalGloss": "They are studying."
+                      },
+                      "pt": {
+                        "text": "Estão estudando.",
+                        "literalGloss": "They-are studying(ger).",
+                        "naturalGloss": "They are studying."
+                      },
+                      "it": {
+                        "text": "Stanno studiando.",
+                        "literalGloss": "They-are studying(ger).",
+                        "naturalGloss": "They are studying."
+                      },
+                      "fr": {
+                        "text": "Ils étudient.",
+                        "literalGloss": "They study.",
+                        "naturalGloss": "They are studying."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch12",
+        "index": 11,
+        "label": "Chapter 12",
+        "title": "The Imperfect — habitual & background past",
+        "icon": "scroll-text",
+        "description": "The Imperfect · Preterite vs. Imperfect",
+        "cefrLevels": [
+          "B1"
+        ],
+        "estimatedMinutes": 5,
+        "lessonCount": 2,
+        "topicCount": 2,
+        "lessons": [
+          {
+            "id": "ch12-l1",
+            "unitId": "ch12",
+            "index": 0,
+            "title": "The Imperfect",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_imperfect_formation",
+                "unitId": "ch12",
+                "lessonId": "ch12-l1",
+                "index": 0,
+                "name": "The Imperfect — the Reliable Past Tense",
+                "cefrLevel": "B1",
+                "ruleSummary": "All four have a dedicated past tense for ongoing, habitual, or background actions — the imperfect. Unlike the compound past (Chapter 10), all four, including Portuguese, build it as a single synthetic form. No exceptions to flag here: this is one of the most reliably convergent tenses in the curriculum.",
+                "watchOut": "Notice the second example already combines this chapter with Chapter 10's auxiliary-choice pattern (sono uscito, je suis parti) — a background imperfect action interrupted by a completed past event is one of the most common sentence shapes in all four languages.",
+                "examples": [
+                  {
+                    "id": "topic_imperfect_formation:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Cuando era niño, jugaba mucho.",
+                        "literalGloss": "When (I-)was child, (I-)played a-lot.",
+                        "naturalGloss": "When I was a kid, I used to play a lot."
+                      },
+                      "pt": {
+                        "text": "Quando era criança, jogava muito.",
+                        "literalGloss": "When (I-)was child, (I-)played a-lot.",
+                        "naturalGloss": "When I was a kid, I used to play a lot."
+                      },
+                      "it": {
+                        "text": "Quando ero bambino, giocavo molto.",
+                        "literalGloss": "When I-was child, I-played a-lot.",
+                        "naturalGloss": "When I was a kid, I used to play a lot."
+                      },
+                      "fr": {
+                        "text": "Quand j'étais enfant, je jouais beaucoup.",
+                        "literalGloss": "When I-was child, I played a-lot.",
+                        "naturalGloss": "When I was a kid, I used to play a lot."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_imperfect_formation:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Llovía cuando salí.",
+                        "literalGloss": "(It-)was-raining when (I-)left.",
+                        "naturalGloss": "It was raining when I left."
+                      },
+                      "pt": {
+                        "text": "Chovia quando eu saí.",
+                        "literalGloss": "(It-)was-raining when I left.",
+                        "naturalGloss": "It was raining when I left."
+                      },
+                      "it": {
+                        "text": "Pioveva quando sono uscito.",
+                        "literalGloss": "(It-)was-raining when I-am(essere) gone-out.",
+                        "naturalGloss": "It was raining when I left."
+                      },
+                      "fr": {
+                        "text": "Il pleuvait quand je suis parti.",
+                        "literalGloss": "It was-raining when I am(être) left.",
+                        "naturalGloss": "It was raining when I left."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ch12-l2",
+            "unitId": "ch12",
+            "index": 1,
+            "title": "Preterite vs. Imperfect",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_preterite_vs_imperfect",
+                "unitId": "ch12",
+                "lessonId": "ch12-l2",
+                "index": 0,
+                "name": "Completed Event vs. Ongoing Background",
+                "cefrLevel": "B1",
+                "ruleSummary": "Completed, bounded past actions use the preterite/compound past; ongoing, habitual, or background actions use the imperfect. All four make this exact aspectual split — a distinction English past tense doesn't make at all, which is why it has to be learned as a concept first, not just drilled as vocabulary.",
+                "watchOut": "The second example is a true minimal pair: the exact same verb and object, with meaning hinging entirely on which past tense is chosen. Get comfortable with this pair in one language and the same mental test — \"one completed event, or a repeated/ongoing one?\" — transfers directly to the other three.",
+                "examples": [
+                  {
+                    "id": "topic_preterite_vs_imperfect:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Comía cuando sonó el teléfono.",
+                        "literalGloss": "(I-)was-eating when rang the phone.",
+                        "naturalGloss": "I was eating when the phone rang."
+                      },
+                      "pt": {
+                        "text": "Eu comia quando o telefone tocou.",
+                        "literalGloss": "I was-eating when the phone rang.",
+                        "naturalGloss": "I was eating when the phone rang."
+                      },
+                      "it": {
+                        "text": "Mangiavo quando è squillato il telefono.",
+                        "literalGloss": "I-was-eating when is(essere) rung the phone.",
+                        "naturalGloss": "I was eating when the phone rang."
+                      },
+                      "fr": {
+                        "text": "Je mangeais quand le téléphone a sonné.",
+                        "literalGloss": "I was-eating when the phone has(avoir) rung.",
+                        "naturalGloss": "I was eating when the phone rang."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_preterite_vs_imperfect:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Le llamé ayer. / Le llamaba cada semana.",
+                        "literalGloss": "To-him I-called yesterday. / To-him I-was-calling each week.",
+                        "naturalGloss": "I called him yesterday. / I used to call him every week."
+                      },
+                      "pt": {
+                        "text": "Liguei para ele ontem. / Ligava para ele toda semana.",
+                        "literalGloss": "I-called for him yesterday. / I-was-calling for him every week.",
+                        "naturalGloss": "I called him yesterday. / I used to call him every week."
+                      },
+                      "it": {
+                        "text": "L'ho chiamato ieri. / Lo chiamavo ogni settimana.",
+                        "literalGloss": "Him-I-have called yesterday. / Him I-was-calling every week.",
+                        "naturalGloss": "I called him yesterday. / I used to call him every week."
+                      },
+                      "fr": {
+                        "text": "Je l'ai appelé hier. / Je l'appelais chaque semaine.",
+                        "literalGloss": "I him-have called yesterday. / I him-was-calling every week.",
+                        "naturalGloss": "I called him yesterday. / I used to call him every week."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch13",
+        "index": 12,
+        "label": "Chapter 13",
+        "title": "Simple Future & Conditional",
+        "icon": "calendar-clock",
+        "description": "Simple Future · Conditional",
+        "cefrLevels": [
+          "B1"
+        ],
+        "estimatedMinutes": 5,
+        "lessonCount": 2,
+        "topicCount": 2,
+        "lessons": [
+          {
+            "id": "ch13-l1",
+            "unitId": "ch13",
+            "index": 0,
+            "title": "Simple Future",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_simple_future",
+                "unitId": "ch13",
+                "lessonId": "ch13-l1",
+                "index": 0,
+                "name": "The Synthetic Future",
+                "cefrLevel": "B1",
+                "ruleSummary": "All four build a one-word future tense by adding endings directly onto (mostly) the infinitive — the endings themselves are close cognates across all four, making this an easy \"teach once\" tense once the near-future from Chapter 11 is solid.",
+                "watchOut": "The endings transfer almost perfectly, but a handful of very common verbs (have, be, go, do) use an irregular stem in the future in every one of the four — tendré/terei/avrò/aurai above is exactly that case. The endings are free; the irregular stems still have to be memorized per verb, per language.",
+                "examples": [
+                  {
+                    "id": "topic_simple_future:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Viajaré el próximo año.",
+                        "literalGloss": "I-will-travel the next year.",
+                        "naturalGloss": "I will travel next year."
+                      },
+                      "pt": {
+                        "text": "Viajarei no próximo ano.",
+                        "literalGloss": "I-will-travel in-the next year.",
+                        "naturalGloss": "I will travel next year."
+                      },
+                      "it": {
+                        "text": "Viaggerò il prossimo anno.",
+                        "literalGloss": "I-will-travel the next year.",
+                        "naturalGloss": "I will travel next year."
+                      },
+                      "fr": {
+                        "text": "Je voyagerai l'année prochaine.",
+                        "literalGloss": "I will-travel the-year next.",
+                        "naturalGloss": "I will travel next year."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_simple_future:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "Tendré tiempo mañana.",
+                        "literalGloss": "I-will-have time tomorrow.",
+                        "naturalGloss": "I will have time tomorrow."
+                      },
+                      "pt": {
+                        "text": "Terei tempo amanhã.",
+                        "literalGloss": "I-will-have time tomorrow.",
+                        "naturalGloss": "I will have time tomorrow."
+                      },
+                      "it": {
+                        "text": "Avrò tempo domani.",
+                        "literalGloss": "I-will-have time tomorrow.",
+                        "naturalGloss": "I will have time tomorrow."
+                      },
+                      "fr": {
+                        "text": "J'aurai le temps demain.",
+                        "literalGloss": "I will-have the time tomorrow.",
+                        "naturalGloss": "I will have time tomorrow."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ch13-l2",
+            "unitId": "ch13",
+            "index": 1,
+            "title": "Conditional",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_conditional",
+                "unitId": "ch13",
+                "lessonId": "ch13-l2",
+                "index": 0,
+                "name": "The Conditional Mood",
+                "cefrLevel": "B1",
+                "ruleSummary": "The conditional is built the same way as the future — infinitive plus ending — with a different but related set of endings. Critically, it reuses the exact same irregular stems as the future, so a stem memorized for one tense is free for the other.",
+                "watchOut": "poder/poder/potere/pouvoir uses the same irregular stem in the conditional (podr-/poder-/potr-/pourr-) that it uses in the future — if you've already memorized a verb's irregular future stem, its conditional is nearly free in every one of the four.",
+                "examples": [
+                  {
+                    "id": "topic_conditional:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "Viajaría si tuviera dinero.",
+                        "literalGloss": "(I-)would-travel if (I-)had money.",
+                        "naturalGloss": "I would travel if I had money."
+                      },
+                      "pt": {
+                        "text": "Viajaria se tivesse dinheiro.",
+                        "literalGloss": "(I-)would-travel if (I-)had money.",
+                        "naturalGloss": "I would travel if I had money."
+                      },
+                      "it": {
+                        "text": "Viaggerei se avessi soldi.",
+                        "literalGloss": "I-would-travel if I-had money.",
+                        "naturalGloss": "I would travel if I had money."
+                      },
+                      "fr": {
+                        "text": "Je voyagerais si j'avais de l'argent.",
+                        "literalGloss": "I would-travel if I had of the-money.",
+                        "naturalGloss": "I would travel if I had money."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_conditional:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "¿Podrías ayudarme?",
+                        "literalGloss": "(You-)would-can help-me?",
+                        "naturalGloss": "Could you help me?"
+                      },
+                      "pt": {
+                        "text": "Você poderia me ajudar?",
+                        "literalGloss": "You would-can me help?",
+                        "naturalGloss": "Could you help me?"
+                      },
+                      "it": {
+                        "text": "Potresti aiutarmi?",
+                        "literalGloss": "(You-)would-can help-me?",
+                        "naturalGloss": "Could you help me?"
+                      },
+                      "fr": {
+                        "text": "Pourrais-tu m'aider ?",
+                        "literalGloss": "Would-can-you me-help?",
+                        "naturalGloss": "Could you help me?"
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch14",
+        "index": 13,
+        "label": "Chapter 14",
+        "title": "Relative Pronouns — that, which, whose & where",
+        "icon": "link",
+        "description": "\"That / Which / Who\" · \"Whose\" & \"Where\"",
+        "cefrLevels": [
+          "B1"
+        ],
+        "estimatedMinutes": 5,
+        "lessonCount": 2,
+        "topicCount": 2,
+        "lessons": [
+          {
+            "id": "ch14-l1",
+            "unitId": "ch14",
+            "index": 0,
+            "title": "\"That / Which / Who\"",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_relative_que",
+                "unitId": "ch14",
+                "lessonId": "ch14-l1",
+                "index": 0,
+                "name": "The All-Purpose Relative Pronoun",
+                "cefrLevel": "B1",
+                "ruleSummary": "Spanish, Portuguese, and Italian use the same word — que/que/che — as the relative pronoun whether it's the subject or the object of its clause. French is the odd one out: it distinguishes qui (subject) from que (object), a distinction the other three don't make at all.",
+                "watchOut": "Compare the two French examples: que in the first (object of \"bought\"), qui in the second (subject of \"speaks\") — the other three use the exact same word, que/que/che, in both sentences. Spanish, Portuguese, and Italian speakers moving into French have to learn a distinction their own language doesn't make; French speakers moving the other way can safely collapse qui/que into one word.",
+                "examples": [
+                  {
+                    "id": "topic_relative_que:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "El libro que compré es interesante.",
+                        "literalGloss": "The book that (I-)bought is interesting.",
+                        "naturalGloss": "The book that I bought is interesting."
+                      },
+                      "pt": {
+                        "text": "O livro que comprei é interessante.",
+                        "literalGloss": "The book that (I-)bought is interesting.",
+                        "naturalGloss": "The book that I bought is interesting."
+                      },
+                      "it": {
+                        "text": "Il libro che ho comprato è interessante.",
+                        "literalGloss": "The book that I-have bought is interesting.",
+                        "naturalGloss": "The book that I bought is interesting."
+                      },
+                      "fr": {
+                        "text": "Le livre que j'ai acheté est intéressant.",
+                        "literalGloss": "The book that I have bought is interesting.",
+                        "naturalGloss": "The book that I bought is interesting."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_relative_que:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "La mujer que habla español es mi profesora.",
+                        "literalGloss": "The woman that speaks Spanish is my teacher.",
+                        "naturalGloss": "The woman who speaks Spanish is my teacher."
+                      },
+                      "pt": {
+                        "text": "A mulher que fala português é minha professora.",
+                        "literalGloss": "The woman that speaks Portuguese is my teacher.",
+                        "naturalGloss": "The woman who speaks Portuguese is my teacher."
+                      },
+                      "it": {
+                        "text": "La donna che parla italiano è la mia insegnante.",
+                        "literalGloss": "The woman that speaks Italian is the my teacher.",
+                        "naturalGloss": "The woman who speaks Italian is my teacher."
+                      },
+                      "fr": {
+                        "text": "La femme qui parle français est mon professeur.",
+                        "literalGloss": "The woman who(subject) speaks French is my teacher.",
+                        "naturalGloss": "The woman who speaks French is my teacher."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ch14-l2",
+            "unitId": "ch14",
+            "index": 1,
+            "title": "\"Whose\" & \"Where\"",
+            "estimatedMinutes": 3,
+            "topics": [
+              {
+                "id": "topic_relative_whose_where",
+                "unitId": "ch14",
+                "lessonId": "ch14-l2",
+                "index": 0,
+                "name": "\"Whose\" and \"Where\" in a Relative Clause",
+                "cefrLevel": "B1",
+                "ruleSummary": "All four have dedicated relative words for location (\"where\") and possession (\"whose\") — but French's dont is unusually broad and restructures the sentence around it, rather than slotting a possessive word in before the noun the way the other three do.",
+                "watchOut": "Spanish, Portuguese, and Italian all insert a possessive relative word directly before the possessed noun (cuyo libro, cujo livro, il cui libro) — French instead keeps \"le livre\" as an ordinary direct object and moves dont to the front of the clause. Translating word-for-word from the other three into French produces the wrong sentence shape, not just a wrong word.",
+                "examples": [
+                  {
+                    "id": "topic_relative_whose_where:0",
+                    "index": 0,
+                    "sentences": {
+                      "es": {
+                        "text": "La ciudad donde nací es pequeña.",
+                        "literalGloss": "The city where (I-)was-born is small.",
+                        "naturalGloss": "The city where I was born is small."
+                      },
+                      "pt": {
+                        "text": "A cidade onde nasci é pequena.",
+                        "literalGloss": "The city where (I-)was-born is small.",
+                        "naturalGloss": "The city where I was born is small."
+                      },
+                      "it": {
+                        "text": "La città dove sono nato è piccola.",
+                        "literalGloss": "The city where I-am(essere) born is small.",
+                        "naturalGloss": "The city where I was born is small."
+                      },
+                      "fr": {
+                        "text": "La ville où je suis né est petite.",
+                        "literalGloss": "The city where I am(être) born is small.",
+                        "naturalGloss": "The city where I was born is small."
+                      }
+                    }
+                  },
+                  {
+                    "id": "topic_relative_whose_where:1",
+                    "index": 1,
+                    "sentences": {
+                      "es": {
+                        "text": "El escritor cuyo libro leí es famoso.",
+                        "literalGloss": "The writer whose book (I-)read is famous.",
+                        "naturalGloss": "The writer whose book I read is famous."
+                      },
+                      "pt": {
+                        "text": "O escritor cujo livro li é famoso.",
+                        "literalGloss": "The writer whose book (I-)read is famous.",
+                        "naturalGloss": "The writer whose book I read is famous."
+                      },
+                      "it": {
+                        "text": "Lo scrittore il cui libro ho letto è famoso.",
+                        "literalGloss": "The writer the whose book I-have read is famous.",
+                        "naturalGloss": "The writer whose book I read is famous."
+                      },
+                      "fr": {
+                        "text": "L'écrivain dont j'ai lu le livre est célèbre.",
+                        "literalGloss": "The-writer of-whom I-have read the book is famous.",
+                        "naturalGloss": "The writer whose book I read is famous."
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Romance Lab",
+    "slug": "romance-lab",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "romancelab",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "backgroundColor": "#FAF8F5",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.romancelab.app"
+    },
+    "android": {
+      "package": "com.romancelab.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#3E5C55"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-sqlite",
+      [
+        "expo-notifications",
+        {
+          "color": "#3E5C55"
+        }
+      ],
+      "expo-status-bar",
+      "expo-splash-screen"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

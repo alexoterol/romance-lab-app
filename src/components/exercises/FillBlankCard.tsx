@@ -1,0 +1,76 @@
+import React from 'react';
+import { TextInput, View } from 'react-native';
+
+import type { Draft } from '../../exercises/grade';
+import { useTheme } from '../../theme/ThemeProvider';
+import type { FillBlankExercise } from '../../types/exercise';
+import { Text } from '../ui/Text';
+import { ExerciseInstruction, PromptSentence } from './ExercisePrompt';
+
+export interface FillBlankCardProps {
+  exercise: FillBlankExercise;
+  draft: Draft;
+  onDraftChange: (draft: Draft) => void;
+  revealed: boolean;
+  correct: boolean | null;
+}
+
+export function FillBlankCard({
+  exercise,
+  draft,
+  onDraftChange,
+  revealed,
+  correct,
+}: FillBlankCardProps) {
+  const theme = useTheme();
+  const text = draft.kind === 'text' ? draft.text : '';
+
+  const borderColor = !revealed
+    ? text.length > 0
+      ? theme.colors.primary
+      : theme.colors.border
+    : correct
+      ? theme.colors.success
+      : theme.colors.error;
+
+  return (
+    <View testID="exercise-fill_blank">
+      <ExerciseInstruction>{exercise.instruction}</ExerciseInstruction>
+      <PromptSentence text={exercise.prompt} sublabel={exercise.promptSublabel} />
+
+      <TextInput
+        testID="fill-blank-input"
+        accessibilityLabel="Your answer"
+        value={text}
+        editable={!revealed}
+        onChangeText={(next) => onDraftChange({ kind: 'text', text: next })}
+        placeholder="Type the missing word"
+        placeholderTextColor={theme.colors.textTertiary}
+        autoCapitalize="none"
+        autoCorrect={false}
+        // Autocomplete would hand the learner the answer.
+        autoComplete="off"
+        spellCheck={false}
+        style={[
+          theme.typography.body,
+          {
+            color: theme.colors.textPrimary,
+            backgroundColor: theme.colors.surface,
+            borderWidth: 1.5,
+            borderColor,
+            borderRadius: theme.radius.md,
+            paddingHorizontal: theme.spacing.lg,
+            paddingVertical: theme.spacing.lg,
+            minHeight: 56,
+          },
+        ]}
+      />
+
+      {revealed && !correct ? (
+        <Text variant="small" color="secondary" style={{ marginTop: theme.spacing.md }}>
+          Answer: <Text variant="smallStrong" color="success">{exercise.answer}</Text>
+        </Text>
+      ) : null}
+    </View>
+  );
+}
