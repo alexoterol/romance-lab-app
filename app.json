@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Romanica",
+    "slug": "romanica",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.romanica.app"
+    },
+    "android": {
+      "package": "com.romanica.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#FAFAF8"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
