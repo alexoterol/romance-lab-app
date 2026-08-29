@@ -1,0 +1,229 @@
+{
+  "id": "topic_01_nouns_gender",
+  "chapterNumber": 1,
+  "title": "Gender of Nouns",
+  "cefr": "A1",
+  "introduction": "Spanish, Portuguese, Italian, and French all inherited grammatical gender from Latin, but they didn't inherit it identically. Three of the four languages still give you a hint in the noun's ending; French mostly doesn't. This topic builds the habit you'll use for the rest of the course: look at the ending, check the article, and watch for the cognates that quietly switch gender between languages.",
+  "prerequisites": [],
+  "comparisonTable": [
+    {
+      "id": "row_o_masculine",
+      "concept": "-o ending → usually masculine",
+      "rule": {
+        "es": "Most nouns ending in -o are masculine. Use el / los.",
+        "pt": "Most nouns ending in -o are masculine. Use o / os.",
+        "it": "Most nouns ending in -o are masculine. Use il / i (lo before s+consonant, z, gn, ps, x).",
+        "fr": "French dropped the final -o from Latin, so this shortcut doesn't exist — gender has to be learned with each word."
+      },
+      "example": {
+        "es": "El libro está sobre la mesa.",
+        "pt": "O livro está sobre a mesa.",
+        "it": "Il libro è sul tavolo.",
+        "fr": "Le livre est sur la table.",
+        "enLiteral": "The book is on the table.",
+        "enNatural": "The book is on the table."
+      }
+    },
+    {
+      "id": "row_a_feminine",
+      "concept": "-a ending → usually feminine",
+      "rule": {
+        "es": "Most nouns ending in -a are feminine. Use la / las.",
+        "pt": "Most nouns ending in -a are feminine. Use a / as.",
+        "it": "Most nouns ending in -a are feminine. Use la / le (l' before a vowel sound).",
+        "fr": "Same note as above: no reliable ending clue in French."
+      },
+      "example": {
+        "es": "La casa es grande.",
+        "pt": "A casa é grande.",
+        "it": "La casa è grande.",
+        "fr": "La maison est grande.",
+        "enLiteral": "The house is big.",
+        "enNatural": "The house is big."
+      }
+    },
+    {
+      "id": "row_e_unpredictable",
+      "concept": "-e ending → gender not predictable from the vowel",
+      "rule": {
+        "es": "-e nouns can be either gender and must be memorized: el coche, la calle.",
+        "pt": "-e nouns can be either gender and must be memorized: o pente, a chave.",
+        "it": "-e nouns can be either gender and must be memorized: il fiore, la notte.",
+        "fr": "This is simply the normal case in French — almost every noun works this way, not just the -e ones."
+      },
+      "example": {
+        "es": "La noche es hermosa.",
+        "pt": "A noite é bonita.",
+        "it": "La notte è bella.",
+        "fr": "La nuit est belle.",
+        "enLiteral": "The night is beautiful.",
+        "enNatural": "The night is beautiful."
+      }
+    },
+    {
+      "id": "row_greek_ma",
+      "concept": "Greek-derived -ma words break the -a rule (in all four languages)",
+      "rule": {
+        "es": "Words from Greek ending in -ma are masculine despite the -a: el problema, el sistema, el tema.",
+        "pt": "Same words, same exception: o problema, o sistema, o tema.",
+        "it": "Same pattern holds: il problema, il sistema, il tema.",
+        "fr": "Their French descendants are masculine too: le problème, le système, le thème — a rare spot where all four languages agree, even though French spells the word differently."
+      },
+      "example": {
+        "es": "El problema no tiene una solución simple.",
+        "pt": "O problema não tem uma solução simples.",
+        "it": "Il problema non ha una soluzione semplice.",
+        "fr": "Le problème n'a pas de solution simple.",
+        "enLiteral": "The problem not has a solution simple.",
+        "enNatural": "The problem doesn't have a simple solution."
+      }
+    },
+    {
+      "id": "row_tree_divergence",
+      "concept": "Cognates can silently switch gender: \"tree\"",
+      "rule": {
+        "es": "árbol is masculine: el árbol.",
+        "pt": "árvore is feminine: a árvore — the same Latin root as Spanish, opposite gender.",
+        "it": "albero is masculine: l'albero.",
+        "fr": "arbre is masculine: l'arbre."
+      },
+      "note": "Portuguese is the outlier here. Don't assume a cognate keeps its gender across languages — check each one.",
+      "example": {
+        "es": "El árbol es muy viejo.",
+        "pt": "A árvore é muito antiga.",
+        "it": "L'albero è molto vecchio.",
+        "fr": "L'arbre est très vieux.",
+        "enLiteral": "The tree is very old.",
+        "enNatural": "The tree is very old."
+      }
+    },
+    {
+      "id": "row_milk_divergence",
+      "concept": "Cognates can silently switch gender: \"milk\"",
+      "rule": {
+        "es": "leche is feminine: la leche.",
+        "pt": "leite is masculine: o leite — the opposite of Spanish this time.",
+        "it": "latte is masculine: il latte.",
+        "fr": "lait is masculine: le lait."
+      },
+      "note": "This time Spanish is the outlier. The lesson is the same: check gender per word, per language, every time.",
+      "example": {
+        "es": "Bebo leche todas las mañanas.",
+        "pt": "Eu bebo leite todas as manhãs.",
+        "it": "Bevo il latte ogni mattina.",
+        "fr": "Je bois du lait tous les matins.",
+        "enLiteral": "I drink milk all the mornings.",
+        "enNatural": "I drink milk every morning."
+      }
+    },
+    {
+      "id": "row_adjective_agreement",
+      "concept": "Gender isn't just about the noun — adjectives have to agree with it",
+      "rule": {
+        "es": "bueno (m) / buena (f)",
+        "pt": "bom (m) / boa (f)",
+        "it": "buono (m) / buona (f)",
+        "fr": "bon (m) / bonne (f) — often only a spelling difference in speech"
+      },
+      "example": {
+        "es": "Este café es bueno.",
+        "pt": "Este café é bom.",
+        "it": "Questo caffè è buono.",
+        "fr": "Ce café est bon.",
+        "enLiteral": "This coffee is good.",
+        "enNatural": "This coffee is good."
+      }
+    }
+  ],
+  "vocabCards": [
+    {
+      "id": "vocab_book",
+      "topicId": "topic_01_nouns_gender",
+      "prompt": "book",
+      "answers": { "es": "el libro", "pt": "o livro", "it": "il libro", "fr": "le livre" },
+      "tags": ["nouns", "gender", "chapter1"],
+      "cefr": "A1"
+    },
+    {
+      "id": "vocab_house",
+      "topicId": "topic_01_nouns_gender",
+      "prompt": "house",
+      "answers": { "es": "la casa", "pt": "a casa", "it": "la casa", "fr": "la maison" },
+      "tags": ["nouns", "gender", "chapter1"],
+      "cefr": "A1"
+    },
+    {
+      "id": "vocab_night",
+      "topicId": "topic_01_nouns_gender",
+      "prompt": "night",
+      "answers": { "es": "la noche", "pt": "a noite", "it": "la notte", "fr": "la nuit" },
+      "tags": ["nouns", "gender", "chapter1"],
+      "cefr": "A1"
+    },
+    {
+      "id": "vocab_problem",
+      "topicId": "topic_01_nouns_gender",
+      "prompt": "problem",
+      "answers": { "es": "el problema", "pt": "o problema", "it": "il problema", "fr": "le problème" },
+      "tags": ["nouns", "gender", "chapter1", "false-friend-of-gender"],
+      "cefr": "A1"
+    },
+    {
+      "id": "vocab_tree",
+      "topicId": "topic_01_nouns_gender",
+      "prompt": "tree",
+      "answers": { "es": "el árbol", "pt": "a árvore", "it": "l'albero", "fr": "l'arbre" },
+      "tags": ["nouns", "gender", "chapter1", "false-friend-of-gender"],
+      "cefr": "A1"
+    },
+    {
+      "id": "vocab_milk",
+      "topicId": "topic_01_nouns_gender",
+      "prompt": "milk",
+      "answers": { "es": "la leche", "pt": "o leite", "it": "il latte", "fr": "le lait" },
+      "tags": ["nouns", "gender", "chapter1", "false-friend-of-gender"],
+      "cefr": "A1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_es_problema",
+      "type": "multiple_choice",
+      "language": "es",
+      "prompt": "Choose the correct article: ___ problema es difícil.",
+      "options": ["El", "La"],
+      "correctAnswer": "El",
+      "explanation": "Problema is a Greek-derived -ma noun. It's masculine despite ending in -a."
+    },
+    {
+      "id": "ex_fr_maison",
+      "type": "fill_in_blank",
+      "language": "fr",
+      "prompt": "___ maison est grande. (le / la)",
+      "correctAnswer": "La",
+      "explanation": "Maison is feminine in French. There's no vowel-ending shortcut here, so this one has to be memorized directly."
+    },
+    {
+      "id": "ex_pt_arvore",
+      "type": "translation",
+      "language": "pt",
+      "prompt": "Translate: \"The tree is old.\"",
+      "correctAnswer": "A árvore é antiga.",
+      "explanation": "Árvore is feminine in Portuguese even though its Spanish cognate árbol is masculine — a reminder to check gender per language, not by analogy."
+    }
+  ],
+  "culturalNotes": [
+    {
+      "id": "note_latin_neuter",
+      "title": "Where Romance gender comes from",
+      "body": "Classical Latin had three genders: masculine, feminine, and neuter. As Latin evolved into these four languages, the neuter mostly merged into the masculine, which is why you end up with two-gender systems today. A few fossils survive — Italian has a small class of nouns that are masculine in the singular but switch to a feminine-looking plural, like l'uovo / le uova (\"egg / eggs\"), a leftover of the old Latin neuter plural.",
+      "relatedLanguages": ["es", "pt", "it", "fr"]
+    },
+    {
+      "id": "note_french_sound_change",
+      "title": "Why French lost the vowel clue",
+      "body": "Toward the end of the Roman Empire, French speakers gradually stopped pronouncing most final vowels and consonants — a sound change that never went nearly as far in Spanish, Portuguese, or Italian. That's the historical reason Spanish libro, Portuguese livro, and Italian libro all still show a masculine -o, while French livre doesn't show gender in its spelling at all.",
+      "relatedLanguages": ["fr"]
+    }
+  ]
+}
