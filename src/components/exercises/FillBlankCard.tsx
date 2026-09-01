@@ -28,7 +28,9 @@ export function FillBlankCard({
   const borderColor = !revealed
     ? text.length > 0
       ? theme.colors.primary
-      : theme.colors.border
+      : // An empty input must still be findable: the decorative hairline is
+        // only ~1.2:1 on white, so controls use the stronger border token.
+        theme.colors.borderStrong
     : correct
       ? theme.colors.success
       : theme.colors.error;

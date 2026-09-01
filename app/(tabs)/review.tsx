@@ -10,8 +10,8 @@ import { Screen, ScreenHeader, SectionLabel } from '../../src/components/ui/Scre
 import { Text } from '../../src/components/ui/Text';
 import { getSentence, getTopic, totalSentenceCount } from '../../src/content';
 import { reviewRepo } from '../../src/db/repositories';
-import { MASTERED_INTERVAL_DAYS } from '../../src/progress/commitSession';
-import { MS_PER_DAY } from '../../src/srs/sm2';
+import { MASTERED_STABILITY_DAYS } from '../../src/progress/commitSession';
+import { MS_PER_DAY } from '../../src/srs/time';
 import { useProgress } from '../../src/state/ProgressProvider';
 import { useTheme } from '../../src/theme/ThemeProvider';
 import type { ReviewItem } from '../../src/types/progress';
@@ -47,7 +47,7 @@ export default function ReviewScreen() {
     const items = await reviewRepo.all();
 
     const due = items.filter((item) => item.dueAt <= now);
-    const known = items.filter((item) => item.intervalDays >= MASTERED_INTERVAL_DAYS);
+    const known = items.filter((item) => (item.stability ?? 0) >= MASTERED_STABILITY_DAYS);
     const upcomingItems = items.filter((item) => item.dueAt > now);
 
     const buckets = [
@@ -70,10 +70,10 @@ export default function ReviewScreen() {
         ? Math.min(...upcomingItems.map((item) => item.dueAt))
         : null,
       upcoming,
-      // Lowest ease = the items fighting back hardest.
+      // Highest FSRS difficulty = the items fighting back hardest.
       hardest: [...items]
         .filter((item) => item.lapses > 0)
-        .sort((a, b) => a.easeFactor - b.easeFactor)
+        .sort((a, b) => (b.difficulty ?? 0) - (a.difficulty ?? 0))
         .slice(0, 4),
     });
   }, []);
@@ -109,7 +109,7 @@ export default function ReviewScreen() {
             <Icon
               name={overview.due > 0 ? 'repeat' : 'check'}
               size={24}
-              color={overview.due > 0 ? theme.colors.accent : theme.colors.success}
+              color={overview.due > 0 ? theme.colors.accentText : theme.colors.successText}
             />
           </View>
           <View style={{ flex: 1 }}>
@@ -162,12 +162,12 @@ export default function ReviewScreen() {
             <ProgressBar value={coverage} accessibilityLabel="Share of course sentences in review" />
 
             <View style={{ flexDirection: 'row', gap: theme.spacing.xl, marginTop: theme.spacing.xl }}>
-              <Metric label="Learning" value={overview.learning} tone={theme.colors.accent} />
-              <Metric label="Known" value={overview.known} tone={theme.colors.success} />
+              <Metric label="Learning" value={overview.learning} tone={theme.colors.accentText} />
+              <Metric label="Known" value={overview.known} tone={theme.colors.successText} />
             </View>
 
             <Text variant="caption" color="tertiary" style={{ marginTop: theme.spacing.lg }}>
-              “Known” means the interval has grown past {MASTERED_INTERVAL_DAYS} days.
+              “Known” means memory stability has passed {MASTERED_STABILITY_DAYS} days.
             </Text>
           </Card>
 
@@ -206,8 +206,8 @@ export default function ReviewScreen() {
                     </Text>
                   ) : null}
                   <Text variant="caption" color="secondary" style={{ marginTop: theme.spacing.xs }}>
-                    {item.lapses} {item.lapses === 1 ? 'lapse' : 'lapses'} · ease{' '}
-                    {item.easeFactor.toFixed(2)}
+                    {item.lapses} {item.lapses === 1 ? 'lapse' : 'lapses'} · difficulty{' '}
+                    {(item.difficulty ?? 0).toFixed(1)}/10
                   </Text>
                 </Card>
               );

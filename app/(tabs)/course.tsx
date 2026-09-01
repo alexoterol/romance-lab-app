@@ -26,13 +26,15 @@ export default function CourseScreen() {
   const [expandedId, setExpandedId] = useState<string | null>(units[0]?.id ?? null);
 
   const toggle = (unitId: string) => {
-    LayoutAnimation.configureNext(
-      LayoutAnimation.create(
-        theme.durations.base,
-        LayoutAnimation.Types.easeInEaseOut,
-        LayoutAnimation.Properties.opacity,
-      ),
-    );
+    if (!theme.reduceMotion) {
+      LayoutAnimation.configureNext(
+        LayoutAnimation.create(
+          theme.durations.base,
+          LayoutAnimation.Types.easeInEaseOut,
+          LayoutAnimation.Properties.opacity,
+        ),
+      );
+    }
     setExpandedId((current) => (current === unitId ? null : unitId));
   };
 
@@ -202,7 +204,7 @@ function UnitRow({
           value={summary.total > 0 ? summary.completed / summary.total : 0}
           height={6}
           animated={false}
-          color={summary.mastery === 'mastered' ? theme.colors.success : theme.colors.primary}
+          color={summary.mastery === 'mastered' ? theme.colors.successText : theme.colors.primary}
         />
       </View>
 

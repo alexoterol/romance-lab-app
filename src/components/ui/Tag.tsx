@@ -21,9 +21,9 @@ export function Tag({ label, tone = 'neutral', icon, style }: TagProps) {
   const tones: Record<TagTone, { background: string; text: string }> = {
     neutral: { background: theme.colors.surfaceMuted, text: theme.colors.textSecondary },
     brand: { background: theme.colors.primarySoft, text: theme.colors.primary },
-    accent: { background: theme.colors.accentSoft, text: theme.colors.accent },
-    success: { background: theme.colors.successSoft, text: theme.colors.success },
-    error: { background: theme.colors.errorSoft, text: theme.colors.error },
+    accent: { background: theme.colors.accentSoft, text: theme.colors.accentText },
+    success: { background: theme.colors.successSoft, text: theme.colors.successText },
+    error: { background: theme.colors.errorSoft, text: theme.colors.errorText },
   };
 
   const palette = tones[tone];

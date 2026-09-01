@@ -72,6 +72,7 @@ function ChoiceOption({
   // Only the correct answer animates, and only once, on reveal.
   useEffect(() => {
     if (!revealed || !isAnswer) return;
+    if (theme.reduceMotion) return;
     Animated.sequence([
       Animated.timing(scale, {
         toValue: 1.02,
@@ -84,7 +85,7 @@ function ChoiceOption({
         useNativeDriver: true,
       }),
     ]).start();
-  }, [isAnswer, revealed, scale, theme.durations]);
+  }, [isAnswer, revealed, scale, theme.durations, theme.reduceMotion]);
 
   const showAsCorrect = revealed && isAnswer;
   const showAsWrong = revealed && selected && !isAnswer;
@@ -138,8 +139,8 @@ function ChoiceOption({
           ) : null}
         </View>
 
-        {showAsCorrect ? <Icon name="check" size={18} color={theme.colors.success} /> : null}
-        {showAsWrong ? <Icon name="x" size={18} color={theme.colors.error} /> : null}
+        {showAsCorrect ? <Icon name="check" size={18} color={theme.colors.successText} /> : null}
+        {showAsWrong ? <Icon name="x" size={18} color={theme.colors.errorText} /> : null}
       </Pressable>
     </Animated.View>
   );

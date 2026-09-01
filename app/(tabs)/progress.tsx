@@ -13,7 +13,7 @@ import { Text } from '../../src/components/ui/Text';
 import { getUnit, totalSentenceCount, units } from '../../src/content';
 import { attemptRepo, reviewRepo } from '../../src/db/repositories';
 import { ACHIEVEMENTS, achievementsById } from '../../src/progress/achievements';
-import { MASTERED_INTERVAL_DAYS } from '../../src/progress/commitSession';
+import { MASTERED_STABILITY_DAYS } from '../../src/progress/commitSession';
 import { useProgress } from '../../src/state/ProgressProvider';
 import { useTheme } from '../../src/theme/ThemeProvider';
 
@@ -45,7 +45,7 @@ export default function ProgressScreen() {
   const load = useCallback(async () => {
     const [rows, known, tracked] = await Promise.all([
       attemptRepo.accuracyByUnit(),
-      reviewRepo.countMastered(MASTERED_INTERVAL_DAYS),
+      reviewRepo.countMastered(MASTERED_STABILITY_DAYS),
       reviewRepo.countAll(),
     ]);
 
@@ -124,13 +124,13 @@ export default function ProgressScreen() {
 
       {/* Headline numbers */}
       <View style={{ flexDirection: 'row', gap: theme.spacing.md, marginBottom: theme.spacing['2xl'] }}>
-        <StatTile icon="flame" value={String(displayStreak)} label="Day streak" tone={theme.colors.accent} />
+        <StatTile icon="flame" value={String(displayStreak)} label="Day streak" tone={theme.colors.accentText} />
         <StatTile icon="clock" value={`${totals.minutes}m`} label="Studied" tone={theme.colors.primary} />
         <StatTile
           icon="target"
           value={`${Math.round(totals.accuracy * 100)}%`}
           label="Accuracy"
-          tone={theme.colors.success}
+          tone={theme.colors.successText}
         />
       </View>
 
@@ -191,7 +191,7 @@ export default function ProgressScreen() {
           <SectionLabel>Strongest areas</SectionLabel>
           <Card style={{ marginBottom: theme.spacing.xl, gap: theme.spacing.lg }}>
             {strongest.map((unit) => (
-              <UnitAccuracyRow key={unit.unitId} unit={unit} tone={theme.colors.success} />
+              <UnitAccuracyRow key={unit.unitId} unit={unit} tone={theme.colors.successText} />
             ))}
           </Card>
 
@@ -200,7 +200,7 @@ export default function ProgressScreen() {
               <SectionLabel>Worth revisiting</SectionLabel>
               <Card style={{ marginBottom: theme.spacing['2xl'], gap: theme.spacing.lg }}>
                 {weakest.map((unit) => (
-                  <UnitAccuracyRow key={unit.unitId} unit={unit} tone={theme.colors.error} />
+                  <UnitAccuracyRow key={unit.unitId} unit={unit} tone={theme.colors.errorText} />
                 ))}
               </Card>
             </>
@@ -239,7 +239,7 @@ export default function ProgressScreen() {
                 <Icon
                   name={unlocked ? (definition?.icon ?? 'star') : 'lock'}
                   size={20}
-                  color={unlocked ? theme.colors.accent : theme.colors.textTertiary}
+                  color={unlocked ? theme.colors.accentText : theme.colors.textTertiary}
                 />
               </View>
               <Text variant="smallStrong" align="center">

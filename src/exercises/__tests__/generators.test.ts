@@ -3,6 +3,7 @@ import type { Lesson, SentenceRef } from '../../types/content';
 import type { Exercise } from '../../types/exercise';
 import { createRng, hashString } from '../../utils/random';
 import {
+  blockByTopic,
   buildLessonSession,
   buildReviewSession,
   interleaveKinds,
@@ -244,6 +245,47 @@ describe('interleaveKinds', () => {
   });
 });
 
+describe('blockByTopic', () => {
+  it('keeps every exercise for one topic together', () => {
+    const exercises = [
+      { kind: 'fill_blank', topicId: 'a', id: '1' },
+      { kind: 'listening', topicId: 'b', id: '2' },
+      { kind: 'reorder', topicId: 'a', id: '3' },
+      { kind: 'fill_blank', topicId: 'b', id: '4' },
+    ] as unknown as Exercise[];
+
+    const ordered = blockByTopic(exercises);
+    const topicRun = ordered.map((exercise) => exercise.topicId);
+
+    // Each topic should appear as one contiguous run.
+    const runs = topicRun.filter((topic, index) => topic !== topicRun[index - 1]);
+    expect(runs).toHaveLength(new Set(topicRun).size);
+  });
+
+  it('still varies exercise kind inside a block', () => {
+    const exercises = [
+      { kind: 'fill_blank', topicId: 'a', id: '1' },
+      { kind: 'fill_blank', topicId: 'a', id: '2' },
+      { kind: 'listening', topicId: 'a', id: '3' },
+      { kind: 'listening', topicId: 'a', id: '4' },
+    ] as unknown as Exercise[];
+
+    const ordered = blockByTopic(exercises);
+    for (let i = 1; i < ordered.length; i++) {
+      expect(ordered[i]!.kind).not.toBe(ordered[i - 1]!.kind);
+    }
+  });
+
+  it('keeps every exercise', () => {
+    const exercises = [
+      { kind: 'fill_blank', topicId: 'a', id: '1' },
+      { kind: 'listening', topicId: 'b', id: '2' },
+      { kind: 'reorder', topicId: 'c', id: '3' },
+    ] as unknown as Exercise[];
+    expect(blockByTopic(exercises)).toHaveLength(3);
+  });
+});
+
 describe('buildLessonSession', () => {
   it('is deterministic for a given seed', () => {
     const a = buildLessonSession(firstLesson, { seed: 42 });
@@ -259,6 +301,28 @@ describe('buildLessonSession', () => {
 
   it('respects the exercise cap', () => {
     expect(buildLessonSession(firstLesson, { seed: 1, maxExercises: 4 })).toHaveLength(4);
+  });
+
+  it('blocks by topic on a first pass and interleaves afterwards', () => {
+    // Hwang et al. (2025) found early interleaving is an *undesirable*
+    // difficulty; the first pass through a lesson should be blocked.
+    const multiTopic = getLessonPath().find((lesson) => lesson.topics.length > 1);
+    if (!multiTopic) return;
+
+    const blocked = buildLessonSession(multiTopic, { seed: 5, practiceOrder: 'blocked' });
+    const topics = blocked.map((exercise) => exercise.topicId);
+    const transitions = topics.filter((topic, index) => topic !== topics[index - 1]).length;
+
+    expect(transitions).toBe(new Set(topics).size);
+
+    const interleaved = buildLessonSession(multiTopic, { seed: 5, practiceOrder: 'interleaved' });
+    expect(interleaved.map((e) => e.id).sort()).toEqual(blocked.map((e) => e.id).sort());
+  });
+
+  it('defaults to interleaved ordering', () => {
+    const explicit = buildLessonSession(firstLesson, { seed: 9, practiceOrder: 'interleaved' });
+    const implicit = buildLessonSession(firstLesson, { seed: 9 });
+    expect(implicit.map((e) => e.id)).toEqual(explicit.map((e) => e.id));
   });
 
   it('only uses the languages it is given', () => {

@@ -36,7 +36,8 @@ interface ReviewItemRow {
   lesson_id: string;
   unit_id: string;
   language: string;
-  ease_factor: number;
+  stability: number | null;
+  difficulty: number | null;
   interval_days: number;
   repetitions: number;
   due_at: number;
@@ -73,7 +74,8 @@ function toReviewItem(row: ReviewItemRow): ReviewItem {
     lessonId: row.lesson_id,
     unitId: row.unit_id,
     language: row.language as LanguageCode,
-    easeFactor: row.ease_factor,
+    stability: row.stability,
+    difficulty: row.difficulty,
     intervalDays: row.interval_days,
     repetitions: row.repetitions,
     dueAt: row.due_at,
@@ -141,10 +143,11 @@ export const reviewRepo = {
   async due(now: number, limit = 50): Promise<ReviewItem[]> {
     const db = await getDatabase();
     const rows = await db.getAllAsync<ReviewItemRow>(
-      // Hardest-first among equally overdue items, matching selectDueItems().
+      // Never-reviewed items first, then longest overdue. Final ordering by
+      // predicted recall is done in selectDueItems(), which needs the model.
       `SELECT * FROM review_items
        WHERE due_at <= ?
-       ORDER BY due_at ASC, ease_factor ASC, id ASC
+       ORDER BY (stability IS NULL) DESC, due_at ASC, id ASC
        LIMIT ?`,
       [now, limit],
     );
@@ -166,12 +169,16 @@ export const reviewRepo = {
     return row?.count ?? 0;
   },
 
-  /** Items whose interval has grown past the "learned it" threshold. */
-  async countMastered(minIntervalDays: number): Promise<number> {
+  /**
+   * Items whose memory stability has grown past the "learned it" threshold.
+   * Stability rather than interval, so the count doesn't move when the
+   * learner changes their desired retention.
+   */
+  async countMastered(minStabilityDays: number): Promise<number> {
     const db = await getDatabase();
     const row = await db.getFirstAsync<{ count: number }>(
-      'SELECT COUNT(*) AS count FROM review_items WHERE interval_days >= ?',
-      [minIntervalDays],
+      'SELECT COUNT(*) AS count FROM review_items WHERE stability >= ?',
+      [minStabilityDays],
     );
     return row?.count ?? 0;
   },
@@ -183,11 +190,12 @@ export const reviewRepo = {
       for (const item of items) {
         await db.runAsync(
           `INSERT INTO review_items
-             (id, topic_id, lesson_id, unit_id, language, ease_factor, interval_days,
+             (id, topic_id, lesson_id, unit_id, language, stability, difficulty, interval_days,
               repetitions, due_at, last_reviewed_at, lapses)
-           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
            ON CONFLICT(id) DO UPDATE SET
-             ease_factor = excluded.ease_factor,
+             stability = excluded.stability,
+             difficulty = excluded.difficulty,
              interval_days = excluded.interval_days,
              repetitions = excluded.repetitions,
              due_at = excluded.due_at,
@@ -199,7 +207,8 @@ export const reviewRepo = {
             item.lessonId,
             item.unitId,
             item.language,
-            item.easeFactor,
+            item.stability,
+            item.difficulty,
             item.intervalDays,
             item.repetitions,
             item.dueAt,
@@ -222,16 +231,17 @@ export const reviewRepo = {
       for (const item of items) {
         await db.runAsync(
           `INSERT OR IGNORE INTO review_items
-             (id, topic_id, lesson_id, unit_id, language, ease_factor, interval_days,
+             (id, topic_id, lesson_id, unit_id, language, stability, difficulty, interval_days,
               repetitions, due_at, last_reviewed_at, lapses)
-           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
           [
             item.id,
             item.topicId,
             item.lessonId,
             item.unitId,
             item.language,
-            item.easeFactor,
+            item.stability,
+            item.difficulty,
             item.intervalDays,
             item.repetitions,
             item.dueAt,

@@ -127,7 +127,7 @@ export default function PlacementScreen() {
               marginBottom: theme.spacing['2xl'],
             }}
           >
-            <Icon name="circle-check" size={30} color={theme.colors.success} />
+            <Icon name="circle-check" size={30} color={theme.colors.successText} />
           </View>
 
           <Text variant="h1">

@@ -28,11 +28,32 @@ export interface Palette {
   /** Soft rust — "needs review", never an alarm red. */
   error: string;
   errorSoft: string;
+
+  /**
+   * Text-safe variants of the three status hues.
+   *
+   * The brand hues above are tuned for *fills* — at their given lightness they
+   * only reach ~2.2-2.8:1 against the ivory background, well under the 4.5:1
+   * WCAG AA needs for body text. These darker siblings keep the same hue and
+   * are what `<Text color="accent" | "success" | "error">` actually renders,
+   * so a status colour never becomes unreadable to carry brand.
+   */
+  accentText: string;
+  successText: string;
+  errorText: string;
+
   textPrimary: string;
   textSecondary: string;
   /** For text on muted surfaces that must stay legible but recede. */
   textTertiary: string;
+  /** Hairline separator for cards. Decorative only. */
   border: string;
+  /**
+   * Border for interactive controls (text inputs, unselected options).
+   * WCAG 1.4.11 wants 3:1 for the boundary of a control the user must find,
+   * which the decorative `border` above deliberately doesn't meet.
+   */
+  borderStrong: string;
   /** Locked/disabled nodes on the course map. */
   locked: string;
 }
@@ -46,15 +67,21 @@ const lightPalette: Palette = {
   onPrimary: '#FFFFFF',
   accent: '#E8956B',
   accentSoft: '#FBEBE1',
-  onAccent: '#FFFFFF',
+  // White on terracotta is only 2.35:1. The warm near-black reaches 6.11:1
+  // on the same fill, so the brand colour is kept and the text is darkened.
+  onAccent: '#2B2A28',
   success: '#7FA98D',
   successSoft: '#E7F0EA',
   error: '#D97B66',
   errorSoft: '#FAE8E3',
+  accentText: '#945F44',
+  successText: '#56725F',
+  errorText: '#9C5849',
   textPrimary: '#2B2A28',
   textSecondary: '#6B6862',
-  textTertiary: '#8F8B83',
+  textTertiary: '#706D67',
   border: '#E8E3DB',
+  borderStrong: '#93908B',
   locked: '#DDD7CD',
 };
 
@@ -77,10 +104,15 @@ const darkPalette: Palette = {
   successSoft: '#26332B',
   error: '#C97A67',
   errorSoft: '#372622',
+  // Dark mode starts from lighter hues, so only the rust needs nudging.
+  accentText: '#D68C6A',
+  successText: '#87AE95',
+  errorText: '#CB7F6D',
   textPrimary: '#F2EEE7',
   textSecondary: '#A9A49B',
-  textTertiary: '#837E75',
+  textTertiary: '#97938B',
   border: '#37342F',
+  borderStrong: '#6F6D69',
   locked: '#3A3733',
 };
 

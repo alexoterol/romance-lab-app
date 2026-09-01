@@ -29,6 +29,10 @@ export default function LessonSessionScreen() {
     return buildLessonSession(lesson, {
       seed: hashSeed(`${lesson.id}#${attempts}`),
       languages: settings.comparisonLanguages,
+      // First pass through a lesson is blocked by topic so the rule can be
+      // built before it has to be discriminated from others; later passes
+      // interleave. See PracticeOrder in exercises/generators.ts.
+      practiceOrder: attempts === 0 ? 'blocked' : 'interleaved',
     });
     // Exercises must not regenerate mid-session, so this depends only on the
     // lesson identity — the attempt count is read once when the screen mounts.

@@ -24,7 +24,7 @@ Then press `i` for iOS or `a` for Android. Targets are iOS and Android; web is n
 | Command | What it does |
 | --- | --- |
 | `npm start` | Expo dev server |
-| `npm test` | Jest suite (168 tests) |
+| `npm test` | Jest suite (263 tests) |
 | `npm run typecheck` | `tsc --noEmit` |
 | `npm run content:build` | Re-import content from the legacy Dart files (see below) |
 
@@ -90,6 +90,14 @@ exercise types are *generated* from the glossed sentences by
 Generation is **deterministic given a seed**, so re-entering a lesson gives the same exercises;
 the seed includes the attempt count, so a *replay* gives a fresh set.
 
+**Sequencing is blocked first, interleaved after.** Interleaving is the famous "desirable
+difficulty", but it isn't universally good: Hwang et al. (2025, *Language Learning*) found early
+interleaving acted as an *undesirable* difficulty for lower-achieving learners, who first needed
+blocked practice to build and automate the underlying knowledge before they could benefit from
+discriminating between topics. So a learner's **first pass** through a lesson groups all exercises
+for one grammar topic together, and **every pass after that** interleaves. Exercise *kind* still
+varies within a block — that varies the task, not the topic.
+
 Adding a sixth type means adding a variant to [`src/types/exercise.ts`](src/types/exercise.ts),
 a case in [`ExerciseRenderer.tsx`](src/components/exercises/ExerciseRenderer.tsx), and a card
 component. The session screen never learns about it — it only knows `Exercise`.
@@ -100,7 +108,7 @@ Components emit a `Draft`; grading is a pure function of `(exercise, draft)`.
 ### Notable decisions
 
 - **Accents are forgiven, but flagged.** Typing `esta` for `está` counts as correct with a
-  "watch the accent" note, and lowers the SM-2 grade so the item returns sooner. Mobile keyboards
+  "watch the accent" note, and downgrades the FSRS rating to Hard so the item returns sooner. Mobile keyboards
   make accents genuinely hard and the course is about grammar, not orthography.
 - **Distractors never come from the same example set.** Within one set all four languages share
   an English gloss, so a sibling would be a second correct answer.
@@ -111,16 +119,25 @@ Components emit a `Draft`; grading is a pure function of `(exercise, draft)`.
 
 ## Progress, review and streaks
 
-- **Spaced repetition** ([`src/srs/sm2.ts`](src/srs/sm2.ts)) is textbook SM-2 with three
-  decisions written down in the file: ease updates on *every* review including failures; a lapse
-  resets repetitions and interval but **not** ease; and scheduling is day-granular, so an item
-  reviewed at 23:50 is due next morning rather than next night.
+- **Spaced repetition** ([`src/srs/fsrs.ts`](src/srs/fsrs.ts)) is **FSRS-6**, replacing the SM-2
+  implementation this app originally shipped. SM-2 tracks one "ease factor" and multiplies the
+  interval by it; FSRS models memory with two variables — *stability* (days until recall falls to
+  90%) and *difficulty* (1–10) — and predicts a recall **probability**. That is what lets the
+  schedule be driven by a target the learner understands ("remember 90% of what I've learned")
+  instead of an opaque ease number, and it is why difficulty uses damping plus mean reversion:
+  together they prevent SM-2's "ease hell", where a few lapses trap an item at minimum ease
+  forever. Formulas and the 21-parameter default vector follow the reference implementation.
   Because there is no vocabulary list, **the scheduled unit is a sentence** (`topicId:index:lang`,
   288 of them). Topic mastery aggregates its sentences, and "words learned" is reported honestly
-  as *sentences held long-term* (interval ≥ 21 days).
-- **Exercise attempts are translated into SM-2 grades** by `gradeFromAttempt` — fast+correct = 5,
-  correct = 4, hesitant or accent-slipped = 3, wrong = 2, wrong after a hint = 1. Grade 0 is never
-  produced: it means "total blackout", which a tap-based app can't distinguish from a mis-tap.
+  as *sentences held long-term* (stability ≥ 21 days).
+- **Desired retention is a user setting** (Profile → Review intensity: 85 / 90 / 95%). Raising it
+  shortens intervals — fewer forgotten items, more reviews. It reschedules; it never erases.
+- **Exercise attempts are translated into FSRS ratings** by `ratingFromAttempt` — fast+correct =
+  Easy, correct = Good, slow/hinted/accent-slipped = Hard, wrong = Again. Using response latency
+  as a proxy for confidence is an approximation, and it's documented as one: it only ever moves a
+  correct answer between Good and Hard/Easy.
+- **Due items are ordered by predicted recall, not by due date.** FSRS knows how close each item
+  is to being forgotten, so the most at-risk item leads even if another has been due longer.
 - **Mastery** needs a high score *twice* — one lucky run is `practiced`, not `mastered`.
 - **Streak forgiveness**: one freeze is earned every 7 consecutive days (max 3), and freezes are
   spent automatically to bridge a gap of up to 2 days. The learner is always told a freeze was
@@ -143,13 +160,35 @@ component contains a hex code.**
 | Error | `#D97B66` soft rust | `#C97A67` |
 | Text primary | `#2B2A28` | `#F2EEE7` |
 | Text secondary | `#6B6862` | `#A9A49B` |
-| Border | `#E8E3DB` soft sand | `#37342F` |
+| Border (decorative) | `#E8E3DB` soft sand | `#37342F` |
+| Border (controls) | `#93908B` | `#6F6D69` |
+| Accent text | `#945F44` | `#D68C6A` |
+| Success text | `#56725F` | `#87AE95` |
+| Error text | `#9C5849` | `#CB7F6D` |
 
 Type is Plus Jakarta Sans at exactly **two weights** (Regular 400, SemiBold 600) so no screen can
 drift to three. Access it through `<Text variant="…">` — the component takes no raw font size.
 
 Dark mode is wired up and follows the OS setting; the dark values above are derived from the
 charcoal you sketched. Say the word if you'd rather spec them exactly.
+
+**The palette needed accessibility work, and this is the honest state of it.** An audit against
+WCAG 2.2 AA found the brand hues are tuned for *fills*, not text: the terracotta accent was
+2.22:1 on the ivory background and white-on-terracotta — the primary CTA — was 2.35:1, against a
+4.5:1 requirement. Rather than change your brand, the palette now carries **text-safe siblings**
+of each status hue (`accentText`, `successText`, `errorText`); `<Text color="accent">` renders
+those, while `accent` stays the fill. Button text on terracotta is now the warm near-black
+(6.11:1). Interactive controls get `borderStrong` (3:1), because the decorative hairline is only
+~1.2:1 and an empty input has to be findable.
+
+One limitation is *not* fixed and is pinned by a test rather than papered over: the three status
+**fills** sit at 2.0–2.8:1 against the background, below the 3:1 WCAG 1.4.11 asks of meaningful
+non-text content. They are kept at your specified values, and the app never lets a fill carry
+meaning alone — every one is paired with a text label or a text-safe icon.
+
+Motion respects the OS "reduce motion" setting throughout (`theme.reduceMotion`): the button
+press-scale, the correct-answer settle, progress-bar tweens and the course-menu expansion all
+jump straight to their final state.
 
 Other conventions: 12–16px radii, a hairline `border` in preference to a shadow (the one
 `elevation.subtle` token is reserved for genuinely floating things), lucide icons at a single
@@ -169,7 +208,7 @@ app/                        expo-router routes
 src/
   content/                  bundled JSON + lookup indices
   exercises/                generators, grading, scoring
-  srs/                      SM-2
+  srs/                      FSRS-6 scheduler + date helpers
   progress/                 streaks, achievements, session commit
   db/                       schema, migrations, repositories
   state/                    ProgressProvider
@@ -192,8 +231,12 @@ npm test
 
 168 tests, concentrated on the logic that is easy to get subtly wrong:
 
-- `src/srs/__tests__/sm2.test.ts` — interval progression, the ease floor, lapse behaviour,
-  day-granular due times, DST-safe date maths, grade derivation
+- `src/srs/__tests__/fsrs.test.ts` — forgetting-curve calibration (recall is *exactly* 90% after
+  one stability period), interval growth, lapse behaviour, the difficulty damping that avoids ease
+  hell, retention trade-offs, risk-ordered queueing, rating derivation
+- `src/srs/__tests__/time.test.ts` — day keys, study-day rollover, DST-safe date maths
+- `src/theme/__tests__/contrast.test.ts` — every foreground/background pairing the UI renders,
+  checked against WCAG AA in both colour schemes
 - `src/exercises/__tests__/scoring.test.ts` — answer normalisation, the accent rule, XP, mastery
 - `src/progress/__tests__/streak.test.ts` — freeze earning and spending, the forgiveness cap,
   backwards clocks, stale-streak display
@@ -217,3 +260,8 @@ Note that React Native Testing Library v14 made `render`, `rerender`, `unmount` 
   the app work fully offline.
 - **Unit descriptions are derived** from lesson titles at import time rather than authored, so
   they stay truthful when content changes.
+- **FSRS runs on default parameters.** The algorithm is designed to be *optimised* against a
+  learner's own review history; that trainer isn't built. Defaults are the published starting
+  point and are what most users would get on day one regardless, but a learner with a long
+  history would do better with fitted parameters.
+- **Status fills fall short of 3:1** — see the design section above.

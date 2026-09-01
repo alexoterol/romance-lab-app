@@ -42,12 +42,16 @@ export function FeedbackBar({
   const opacity = useRef(new Animated.Value(0)).current;
 
   useEffect(() => {
+    if (theme.reduceMotion) {
+      opacity.setValue(revealed ? 1 : 0);
+      return;
+    }
     Animated.timing(opacity, {
       toValue: revealed ? 1 : 0,
       duration: theme.durations.base,
       useNativeDriver: true,
     }).start();
-  }, [opacity, revealed, theme.durations.base]);
+  }, [opacity, revealed, theme.durations.base, theme.reduceMotion]);
 
   const background = !revealed
     ? theme.colors.background
@@ -73,7 +77,7 @@ export function FeedbackBar({
             <Icon
               name={correct ? 'circle-check' : 'triangle-alert'}
               size={18}
-              color={correct ? theme.colors.success : theme.colors.error}
+              color={correct ? theme.colors.successText : theme.colors.errorText}
             />
             <Text variant="bodyStrong" color={correct ? 'success' : 'error'}>
               {correct ? 'Correct' : 'Not quite'}

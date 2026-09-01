@@ -44,7 +44,7 @@ export default function LearnScreen() {
         right={
           <View style={{ alignItems: 'flex-end', gap: theme.spacing.xs }}>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: theme.spacing.xs }}>
-              <Icon name="flame" size={18} color={theme.colors.accent} />
+              <Icon name="flame" size={18} color={theme.colors.accentText} />
               <Text variant="title" color="accent">
                 {displayStreak}
               </Text>

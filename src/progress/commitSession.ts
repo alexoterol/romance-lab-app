@@ -2,7 +2,7 @@
  * Commit a finished session to the database.
  *
  * This is the one place where a lesson result fans out into every store it
- * touches — lesson mastery, SM-2 schedules, the attempt log, daily stats, the
+ * touches — lesson mastery, review schedules, the attempt log, daily stats, the
  * streak and achievements. Keeping it in a single function means the ordering
  * (and the "did today count?" decision) is written down once.
  */
@@ -18,7 +18,8 @@ import {
   type LoggedAttempt,
 } from '../db/repositories';
 import { accuracyOf, calculateXp, levelFromXp, masteryFor } from '../exercises/scoring';
-import { createReviewItem, dayKey, gradeFromAttempt, scheduleReview } from '../srs/sm2';
+import { createReviewItem, ratingFromAttempt, scheduleReview } from '../srs/fsrs';
+import { dayKey } from '../srs/time';
 import type { LanguageCode } from '../types/content';
 import type {
   ExerciseAttempt,
@@ -32,8 +33,12 @@ import { evaluateAchievements, unitsMasteredCount, type AchievementSnapshot } fr
 import { applyStudyDay, type StreakUpdate } from './streak';
 import { units } from '../content';
 
-/** An item at or beyond this interval counts as "known", not "learning". */
-export const MASTERED_INTERVAL_DAYS = 21;
+/**
+ * An item whose memory stability reaches this many days counts as "known"
+ * rather than "learning". Stability is used instead of the scheduled interval
+ * so the count doesn't shift when the learner changes desired retention.
+ */
+export const MASTERED_STABILITY_DAYS = 21;
 
 export interface CommitInput {
   result: SessionResult;
@@ -137,11 +142,14 @@ export async function commitSession(input: CommitInput): Promise<CommitOutcome> 
   // the same grade — the learner demonstrated the same thing about all of them.
   const updates = new Map<string, ReviewItem>();
   for (const attempt of result.attempts) {
-    const grade = gradeFromAttempt({ correct: attempt.correct, elapsedMs: attempt.elapsedMs });
+    const rating = ratingFromAttempt({ correct: attempt.correct, elapsedMs: attempt.elapsedMs });
     for (const sentenceId of attempt.sentenceIds) {
       const base = updates.get(sentenceId) ?? existingItems.get(sentenceId);
       if (!base) continue;
-      updates.set(sentenceId, scheduleReview(base, grade, { now }));
+      updates.set(
+        sentenceId,
+        scheduleReview(base, rating, { now, desiredRetention: settings.desiredRetention }),
+      );
     }
   }
   await reviewRepo.upsertMany([...updates.values()]);
@@ -186,7 +194,7 @@ export async function commitSession(input: CommitInput): Promise<CommitOutcome> 
   const allProgress = await lessonProgressRepo.all();
   const masteryByLesson = new Map(allProgress.map((p) => [p.lessonId, p.mastery]));
   const allStats = await statsRepo.all();
-  const sentencesMastered = await reviewRepo.countMastered(MASTERED_INTERVAL_DAYS);
+  const sentencesMastered = await reviewRepo.countMastered(MASTERED_STABILITY_DAYS);
 
   const languagesPracticed = new Set<LanguageCode>();
   for (const item of existingItems.values()) {

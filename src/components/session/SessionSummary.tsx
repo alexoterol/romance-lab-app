@@ -69,7 +69,7 @@ export function SessionSummary({ result, title, onDone, secondaryAction }: Sessi
           <Icon
             name={accuracyPercent >= 80 ? 'sparkles' : 'target'}
             size={32}
-            color={accuracyPercent >= 80 ? theme.colors.success : theme.colors.accent}
+            color={accuracyPercent >= 80 ? theme.colors.successText : theme.colors.accentText}
           />
         </View>
 
@@ -117,7 +117,7 @@ export function SessionSummary({ result, title, onDone, secondaryAction }: Sessi
                       justifyContent: 'center',
                     }}
                   >
-                    <Icon name={achievement.icon} size={20} color={theme.colors.accent} />
+                    <Icon name={achievement.icon} size={20} color={theme.colors.accentText} />
                   </View>
                   <View style={{ flex: 1 }}>
                     <Text variant="smallStrong">{achievement.title}</Text>

@@ -342,6 +342,45 @@ export interface SessionOptions {
   maxExercises?: number;
   /** Restricts which languages appear as prompts. Defaults to all four. */
   languages?: LanguageCode[];
+  /**
+   * Sequencing strategy. Defaults to `interleaved`; callers should pass
+   * `blocked` for a learner's first pass through a lesson.
+   */
+  practiceOrder?: PracticeOrder;
+}
+
+/**
+ * How a lesson's exercises are sequenced.
+ *
+ * `blocked` groups everything for one grammar topic together before moving to
+ * the next; `interleaved` mixes topics and exercise kinds throughout.
+ *
+ * Interleaving is the better-known "desirable difficulty", but it is not
+ * universally better. Hwang et al. (2025, *Language Learning*) found that
+ * interleaving imposed early was an *undesirable* difficulty for lower-
+ * achieving learners, who first needed blocked practice to build and automate
+ * the underlying declarative knowledge; a hybrid blocked-then-interleaved
+ * sequence let them benefit from interleaving once they had it. The app
+ * therefore blocks a learner's first pass through a lesson and interleaves
+ * every pass after that.
+ */
+export type PracticeOrder = 'blocked' | 'interleaved';
+
+/**
+ * Group exercises by topic, keeping content order between topics and varying
+ * exercise kind within each block.
+ */
+export function blockByTopic(exercises: Exercise[]): Exercise[] {
+  const blocks = new Map<string, Exercise[]>();
+  for (const exercise of exercises) {
+    const block = blocks.get(exercise.topicId);
+    if (block) block.push(exercise);
+    else blocks.set(exercise.topicId, [exercise]);
+  }
+
+  // Within a block, still avoid two identical kinds back to back — that is
+  // varying the *task*, not the *topic*, so it doesn't undo the blocking.
+  return [...blocks.values()].flatMap((block) => interleaveKinds(block));
 }
 
 /** Spread exercise kinds out so the same type never lands twice in a row. */
@@ -391,6 +430,7 @@ export function buildLessonSession(lesson: Lesson, options: SessionOptions = {})
     seed = hashString(lesson.id),
     maxExercises = 10,
     languages: allowed = [...LANGUAGE_CODES],
+    practiceOrder = 'interleaved',
   } = options;
 
   const rng = createRng(seed);
@@ -437,7 +477,11 @@ export function buildLessonSession(lesson: Lesson, options: SessionOptions = {})
     if (matching) generated.push(matching);
   }
 
-  return interleaveKinds(rng.shuffle(generated)).slice(0, maxExercises);
+  // Cap first, then order: trimming after sequencing could lop the tail off a
+  // topic block and leave the lesson lopsided.
+  const selected = rng.shuffle(generated).slice(0, maxExercises);
+
+  return practiceOrder === 'blocked' ? blockByTopic(selected) : interleaveKinds(selected);
 }
 
 /**

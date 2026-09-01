@@ -39,6 +39,10 @@ export function Button({
   const scale = useRef(new Animated.Value(1)).current;
 
   const animateTo = (value: number) => {
+    if (theme.reduceMotion) {
+      scale.setValue(1);
+      return;
+    }
     Animated.timing(scale, {
       toValue: value,
       duration: theme.durations.fast,

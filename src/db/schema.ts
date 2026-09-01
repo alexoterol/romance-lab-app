@@ -87,6 +87,25 @@ export const MIGRATIONS: readonly string[] = [
   CREATE INDEX IF NOT EXISTS idx_attempt_log_created ON attempt_log (created_at);
   CREATE INDEX IF NOT EXISTS idx_attempt_log_topic ON attempt_log (topic_id);
   `,
+
+  // 2 — FSRS: replace the single SM-2 ease factor with the two-variable
+  // stability/difficulty memory model.
+  //
+  // Existing schedules are carried over rather than reset. At the 90% default
+  // retention FSRS's interval is very close to its stability, so the current
+  // interval is a sound starting estimate for stability; difficulty is mapped
+  // from ease factor across its 1.3..2.7 range onto FSRS's 10..1 scale
+  // (low ease meant a hard item). Rows that were never reviewed keep NULL and
+  // are treated as new.
+  `
+  ALTER TABLE review_items ADD COLUMN stability REAL;
+  ALTER TABLE review_items ADD COLUMN difficulty REAL;
+
+  UPDATE review_items
+     SET stability = MAX(interval_days, 0.001),
+         difficulty = MAX(1.0, MIN(10.0, 10.0 - ((ease_factor - 1.3) / 1.4) * 9.0))
+   WHERE last_reviewed_at IS NOT NULL;
+  `,
 ];
 
 /** Keys used in the `key_value` table. */

@@ -32,9 +32,10 @@ export function Text({
     secondary: theme.colors.textSecondary,
     tertiary: theme.colors.textTertiary,
     brand: theme.colors.primary,
-    accent: theme.colors.accent,
-    success: theme.colors.success,
-    error: theme.colors.error,
+    // The text-safe siblings, not the fill hues — see Palette in tokens.ts.
+    accent: theme.colors.accentText,
+    success: theme.colors.successText,
+    error: theme.colors.errorText,
     onPrimary: theme.colors.onPrimary,
     onAccent: theme.colors.onAccent,
   };

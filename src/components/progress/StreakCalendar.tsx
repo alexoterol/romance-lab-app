@@ -7,7 +7,7 @@
 import React, { useMemo } from 'react';
 import { View } from 'react-native';
 
-import { MS_PER_DAY, dayKey } from '../../srs/sm2';
+import { MS_PER_DAY, dayKey } from '../../srs/time';
 import { useTheme } from '../../theme/ThemeProvider';
 import type { DailyStat } from '../../types/progress';
 import { Icon } from '../ui/Icon';
@@ -120,7 +120,7 @@ function DayCell({
         justifyContent: 'center',
       }}
     >
-      {frozen && !goalMet ? <Icon name="snowflake" size={12} color={theme.colors.accent} /> : null}
+      {frozen && !goalMet ? <Icon name="snowflake" size={12} color={theme.colors.accentText} /> : null}
     </View>
   );
 }

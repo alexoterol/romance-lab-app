@@ -29,7 +29,7 @@ export function ProgressBar({
   const width = useRef(new Animated.Value(clamped)).current;
 
   useEffect(() => {
-    if (!animated) {
+    if (!animated || theme.reduceMotion) {
       width.setValue(clamped);
       return;
     }
@@ -39,7 +39,7 @@ export function ProgressBar({
       // Width can't be driven natively; these bars are short-lived and cheap.
       useNativeDriver: false,
     }).start();
-  }, [animated, clamped, theme.durations.base, width]);
+  }, [animated, clamped, theme.durations.base, theme.reduceMotion, width]);
 
   return (
     <View

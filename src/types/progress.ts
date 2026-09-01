@@ -30,15 +30,22 @@ export interface LessonProgress {
   lastCompletedAt: number | null;
 }
 
-/** One SM-2 scheduled item. Subject is a sentence id (see SentenceRef). */
+/**
+ * One FSRS-scheduled item. The subject is a sentence (see SentenceRef).
+ *
+ * `stability` and `difficulty` are the two-variable memory model; both are
+ * null until the item has been reviewed at least once.
+ */
 export interface ReviewItem {
   id: string;
   topicId: string;
   lessonId: string;
   unitId: string;
   language: LanguageCode;
-  /** SM-2 ease factor, floored at 1.3. */
-  easeFactor: number;
+  /** Days until recall probability falls to 90%. Null before first review. */
+  stability: number | null;
+  /** How hard this item is relative to average, 1..10. Null before first review. */
+  difficulty: number | null;
   /** Current inter-repetition interval, in days. */
   intervalDays: number;
   /** Consecutive successful reviews; resets to 0 on a lapse. */
@@ -48,9 +55,6 @@ export interface ReviewItem {
   lastReviewedAt: number | null;
   lapses: number;
 }
-
-/** SM-2 input grade. */
-export type ReviewGrade = 0 | 1 | 2 | 3 | 4 | 5;
 
 export interface StreakState {
   current: number;
@@ -85,6 +89,11 @@ export interface UserSettings {
   hapticsEnabled: boolean;
   onboardingCompletedAt: number | null;
   startingCefr: string | null;
+  /**
+   * FSRS target: the probability of recalling an item when it comes up.
+   * Higher means more reviews for stronger retention.
+   */
+  desiredRetention: number;
   /**
    * Lessons at or before this index in the course path are open regardless of
    * whether the previous one was attempted. Set by the placement check so a

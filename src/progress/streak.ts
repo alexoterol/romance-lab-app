@@ -8,7 +8,7 @@
  */
 
 import type { StreakState } from '../types/progress';
-import { MS_PER_DAY } from '../srs/sm2';
+import { MS_PER_DAY, dayKeyToTimestamp, daysBetween } from '../srs/time';
 
 /** Earn one freeze for every this many consecutive days. */
 export const FREEZE_EARNED_EVERY_DAYS = 7;
@@ -25,16 +25,8 @@ export const INITIAL_STREAK: StreakState = {
   frozenDays: [],
 };
 
-/** Parse a `YYYY-MM-DD` key into a local-midnight timestamp. */
-export function dayKeyToTimestamp(key: string): number {
-  const [year, month, day] = key.split('-').map(Number);
-  return new Date(year ?? 1970, (month ?? 1) - 1, day ?? 1).getTime();
-}
-
-/** Whole days from `fromKey` to `toKey`; negative if `toKey` is earlier. */
-export function daysBetween(fromKey: string, toKey: string): number {
-  return Math.round((dayKeyToTimestamp(toKey) - dayKeyToTimestamp(fromKey)) / MS_PER_DAY);
-}
+// Re-exported so callers of the streak module don't need to reach into ./time.
+export { dayKeyToTimestamp, daysBetween };
 
 /** The date keys strictly between two keys. */
 export function daysInGap(fromKey: string, toKey: string): string[] {

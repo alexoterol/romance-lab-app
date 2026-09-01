@@ -16,6 +16,17 @@ import type { LanguageCode } from '../../src/types/content';
 const GOAL_OPTIONS = [5, 10, 20, 30];
 const REMINDER_TIMES = ['08:00', '12:00', '19:00', '21:00'];
 
+/**
+ * FSRS desired-retention presets. Higher retention means the scheduler brings
+ * items back sooner, so the learner forgets less but reviews more — the core
+ * trade-off the algorithm exposes, surfaced in plain language.
+ */
+const RETENTION_OPTIONS = [
+  { value: 0.85, label: 'Relaxed', hint: 'Fewer reviews' },
+  { value: 0.9, label: 'Balanced', hint: 'Recommended' },
+  { value: 0.95, label: 'Thorough', hint: 'More reviews' },
+];
+
 export default function ProfileScreen() {
   const theme = useTheme();
   const { settings, updateSettings, xp, level, streak, achievements, resetProgress } = useProgress();
@@ -143,6 +154,49 @@ export default function ProfileScreen() {
             );
           })}
         </View>
+      </Card>
+
+      {/* Review intensity */}
+      <SectionLabel>Review intensity</SectionLabel>
+      <Card style={{ marginBottom: theme.spacing['2xl'] }}>
+        <Text variant="small" color="secondary" style={{ marginBottom: theme.spacing.lg }}>
+          How much you want to remember when an item comes back around. Aiming higher schedules
+          reviews sooner, so you forget less but practise more.
+        </Text>
+        <View style={{ flexDirection: 'row', gap: theme.spacing.sm }}>
+          {RETENTION_OPTIONS.map((option) => {
+            const selected = Math.abs(settings.desiredRetention - option.value) < 0.001;
+            return (
+              <Pressable
+                key={option.value}
+                testID={`retention-${option.value}`}
+                accessibilityRole="radio"
+                accessibilityState={{ selected }}
+                accessibilityLabel={`${option.label}, ${Math.round(option.value * 100)} percent retention`}
+                onPress={() => updateSettings({ desiredRetention: option.value })}
+                style={{
+                  flex: 1,
+                  paddingVertical: theme.spacing.md,
+                  borderRadius: theme.radius.sm,
+                  borderWidth: selected ? 2 : 1,
+                  borderColor: selected ? theme.colors.primary : theme.colors.border,
+                  backgroundColor: selected ? theme.colors.primarySoft : theme.colors.surface,
+                  alignItems: 'center',
+                }}
+              >
+                <Text variant="smallStrong" color={selected ? 'brand' : 'secondary'}>
+                  {option.label}
+                </Text>
+                <Text variant="caption" color="tertiary" style={{ marginTop: 2 }}>
+                  {Math.round(option.value * 100)}%
+                </Text>
+              </Pressable>
+            );
+          })}
+        </View>
+        <Text variant="caption" color="tertiary" style={{ marginTop: theme.spacing.md }}>
+          Changing this reschedules future reviews; it doesn’t erase what you’ve learned.
+        </Text>
       </Card>
 
       {/* Reminder */}
@@ -293,7 +347,7 @@ export default function ProfileScreen() {
             opacity: pressed || busy ? 0.6 : 1,
           })}
         >
-          <Icon name="rotate-ccw" size={16} color={theme.colors.error} />
+          <Icon name="rotate-ccw" size={16} color={theme.colors.errorText} />
           <Text variant="smallStrong" color="error">
             Reset all progress
           </Text>

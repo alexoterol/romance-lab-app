@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useMemo } from 'react';
 import { useColorScheme } from 'react-native';
 
+import { useReducedMotion } from './useReducedMotion';
 import {
   durations,
   elevation,
@@ -22,6 +23,8 @@ export interface Theme {
   elevation: typeof elevation;
   durations: typeof durations;
   iconStroke: number;
+  /** True when the OS asks for reduced motion; animations should be skipped. */
+  reduceMotion: boolean;
 }
 
 const ThemeContext = createContext<Theme | null>(null);
@@ -36,6 +39,7 @@ export function ThemeProvider({
 }) {
   const systemScheme = useColorScheme();
   const scheme: ColorScheme = forcedScheme ?? (systemScheme === 'dark' ? 'dark' : 'light');
+  const reduceMotion = useReducedMotion();
 
   const value = useMemo<Theme>(
     () => ({
@@ -47,8 +51,9 @@ export function ThemeProvider({
       elevation,
       durations,
       iconStroke,
+      reduceMotion,
     }),
-    [scheme],
+    [reduceMotion, scheme],
   );
 
   return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>;

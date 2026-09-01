@@ -29,7 +29,8 @@ import {
 import { levelFromXp } from '../exercises/scoring';
 import { commitSession, summarizeSession, type CommitOutcome } from '../progress/commitSession';
 import { INITIAL_STREAK, currentStreakValue, isStreakAtRisk } from '../progress/streak';
-import { dayKey } from '../srs/sm2';
+import { DEFAULT_DESIRED_RETENTION } from '../srs/fsrs';
+import { dayKey } from '../srs/time';
 import type {
   DailyStat,
   ExerciseAttempt,
@@ -50,6 +51,7 @@ export const DEFAULT_SETTINGS: UserSettings = {
   onboardingCompletedAt: null,
   startingCefr: null,
   unlockedThroughIndex: 0,
+  desiredRetention: DEFAULT_DESIRED_RETENTION,
 };
 
 interface ProgressContextValue {
