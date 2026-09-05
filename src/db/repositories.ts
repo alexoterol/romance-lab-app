@@ -1,6 +1,7 @@
 /**
- * Data access. Every SQL statement in the app lives in this file; the rest of
- * the codebase talks in domain types and never sees a row shape.
+ * Data access. SQL lives here and in ./ledger.ts (which owns the transactional
+ * session commit); the rest of the codebase talks in domain types and never
+ * sees a row shape.
  */
 
 import type {
@@ -310,6 +311,8 @@ export interface LoggedAttempt extends ExerciseAttempt {
   lessonId: string | null;
   unitId: string | null;
   createdAt: number;
+  /** Ties the answer back to its ledger row. */
+  sessionId: string;
 }
 
 export const attemptRepo = {
@@ -443,6 +446,7 @@ export async function resetAllProgress(): Promise<void> {
     DELETE FROM daily_stats;
     DELETE FROM achievements;
     DELETE FROM attempt_log;
+    DELETE FROM study_sessions;
     DELETE FROM key_value;
   `);
 }

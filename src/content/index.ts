@@ -8,6 +8,7 @@
  */
 
 import courseBundle from './course.json';
+import { assertValidContent } from './validate';
 import {
   LANGUAGE_CODES,
   type Course,
@@ -20,6 +21,10 @@ import {
   type Unit,
 } from '../types/content';
 
+// Nothing from the bundle reaches the app without passing validation first.
+// A bad content ship fails loudly here rather than as an undefined-property
+// crash deep inside exercise generation on a learner's device.
+assertValidContent(courseBundle);
 const bundle = courseBundle as unknown as CourseBundle;
 
 export const course: Course = bundle.course;
@@ -123,6 +128,16 @@ export function getTopicSentences(topicId: string): SentenceRef[] {
     }
   }
   return refs;
+}
+
+/**
+ * Shape guard for ids that arrive from outside the app — router params, deep
+ * links, stored rows written by an older version.
+ */
+const CONTENT_ID_PATTERN = /^[A-Za-z0-9_:-]{1,120}$/;
+
+export function isContentId(value: unknown): value is string {
+  return typeof value === 'string' && CONTENT_ID_PATTERN.test(value);
 }
 
 export const totalSentenceCount = sentencesById.size;

@@ -6,7 +6,7 @@
  */
 
 import * as Haptics from 'expo-haptics';
-import React, { useCallback, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Alert, Pressable, ScrollView, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
@@ -20,6 +20,8 @@ import {
 } from '../../exercises/grade';
 import { useProgress } from '../../state/ProgressProvider';
 import { useTheme } from '../../theme/ThemeProvider';
+import { useActiveTimer } from '../../utils/activeTime';
+import { createId } from '../../utils/id';
 import type { Exercise } from '../../types/exercise';
 import type { ExerciseAttempt, SessionResult } from '../../types/progress';
 import { ExerciseRenderer } from '../exercises/ExerciseRenderer';
@@ -62,16 +64,33 @@ export function SessionRunner({
 
   const attempts = useRef<ExerciseAttempt[]>([]);
   const sessionStart = useRef(Date.now());
-  const exerciseStart = useRef(Date.now());
+
+  /**
+   * Generated once, when the session begins, and carried through to the
+   * ledger. Because it is stable for the life of the run, a retry after a
+   * crash presents the same id and is rejected as a duplicate rather than
+   * counted twice.
+   */
+  const sessionId = useRef(createId());
+
+  const timer = useActiveTimer();
 
   const exercise = exercises[index];
   const total = exercises.length;
+
+  // Begin timing the first exercise once the screen is up.
+  useEffect(() => {
+    timer.startExercise();
+    // Only on mount: later exercises are started in advance().
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const check = useCallback(() => {
     if (!exercise || revealed) return;
 
     const response = gradeExercise(exercise, draft);
-    const elapsedMs = Date.now() - exerciseStart.current;
+    // Foreground-only, and capped — see utils/activeTime.
+    const elapsedMs = timer.commitExercise();
 
     attempts.current.push({
       exerciseId: exercise.id,
@@ -101,7 +120,7 @@ export function SessionRunner({
           : Haptics.NotificationFeedbackType.Warning,
       ).catch(() => undefined);
     }
-  }, [draft, exercise, revealed, settings.hapticsEnabled]);
+  }, [draft, exercise, revealed, settings.hapticsEnabled, timer]);
 
   const advance = useCallback(async () => {
     stopSpeaking();
@@ -115,24 +134,26 @@ export function SessionRunner({
       setRevealed(false);
       setCorrect(null);
       setNote(undefined);
-      exerciseStart.current = Date.now();
+      timer.startExercise();
       return;
     }
 
     if (submitting) return;
     setSubmitting(true);
 
-    const elapsedSeconds = Math.round((Date.now() - sessionStart.current) / 1000);
     const { result } = await completeSession({
+      sessionId: sessionId.current,
       kind,
       lessonId,
       unitId,
       attempts: attempts.current,
-      elapsedSeconds,
+      startedAt: sessionStart.current,
+      endedAt: Date.now(),
+      activeMs: timer.totalActiveMs(),
     });
 
     onFinished(result);
-  }, [completeSession, exercises, index, kind, lessonId, onFinished, submitting, total, unitId]);
+  }, [completeSession, exercises, index, kind, lessonId, onFinished, submitting, timer, total, unitId]);
 
   const confirmExit = useCallback(() => {
     if (attempts.current.length === 0) {

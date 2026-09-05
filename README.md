@@ -24,7 +24,7 @@ Then press `i` for iOS or `a` for Android. Targets are iOS and Android; web is n
 | Command | What it does |
 | --- | --- |
 | `npm start` | Expo dev server |
-| `npm test` | Jest suite (263 tests) |
+| `npm test` | Jest suite (287 tests) |
 | `npm run typecheck` | `tsc --noEmit` |
 | `npm run content:build` | Re-import content from the legacy Dart files (see below) |
 
@@ -145,6 +145,88 @@ Components emit a `Draft`; grading is a pure function of `(exercise, draft)`.
 
 ---
 
+## Session accounting
+
+Finishing a lesson or a review writes exactly one row to a **study-session
+ledger** ([`src/db/ledger.ts`](src/db/ledger.ts)) — the app's book of record.
+XP and the daily-stats table are *derived* from it and can be recomputed from
+it at any time.
+
+This replaced a design where a finished session fanned out into five tables
+with no record that the session itself happened, which had two real bugs:
+
+- **Non-atomic commits.** Writes happened one after another with reads in
+  between. A failure part-way through left XP awarded for a session whose
+  stats never landed. Every commit is now a single transaction: the whole
+  session lands or none of it does.
+- **Double counting.** The only guard against a double submit was an
+  in-memory ref, which a remount or a crash-and-retry defeated. The session id
+  is now a UUID generated when the session *starts* and used as the ledger's
+  primary key, so a replay hits the conflict, writes nothing, and reports
+  itself as a duplicate.
+
+The commit is structured as **read → compute → write**: gather state in one
+batch, derive every consequence purely in memory (including achievements,
+which used to be evaluated by re-reading tables mid-commit), then hand the
+whole payload to one transaction.
+
+### Time is counted properly now
+
+Study time was wall-clock, which was wrong in two directions and corrupted
+more than the statistics:
+
+- A session left in the background booked that time as study.
+- Per-exercise `elapsedMs` feeds `ratingFromAttempt`, so a backgrounded app
+  came back to an answer that looked agonisingly slow and was downgraded to
+  **Hard** — pulling that item's next review forward for no reason the learner
+  could see.
+
+[`src/utils/activeTime.ts`](src/utils/activeTime.ts) counts foreground time
+only, in segments closed by `AppState`, and caps any single exercise at two
+minutes. Past that the learner had stepped away, whatever the app state said.
+
+### Auditing it
+
+**Profile → Study record** shows how many sessions are recorded, the XP the
+ledger implies, and whether the derived totals agree with it.
+[`src/progress/reconcile.ts`](src/progress/reconcile.ts) does the comparison in
+both directions — a day the aggregate undercounts, and the more serious case of
+counted activity with no session behind it — and offers a rebuild that
+recomputes XP and daily stats from the ledger. The ledger itself is never
+modified or pruned.
+
+---
+
+## Security
+
+There is no account, no server and no network call, so the usual surface is
+absent. What's here is what a local-first app can actually get wrong:
+
+| Area | State |
+| --- | --- |
+| SQL injection | Every statement is parameterised. The one interpolation is a loop counter in a `PRAGMA`, which cannot take bound parameters. |
+| Untrusted input | The typed answer is the only learner-controlled string that reaches storage. The input is capped at 120 chars and truncated again at 200 on write. |
+| Unbounded growth | The attempt log is pruned to 180 days / 20k rows at startup. The ledger is kept (one small row per session). |
+| Deep links | `lessonId` from the router is shape-checked before use as a lookup key. |
+| Content integrity | The bundle is validated on every launch ([`src/content/validate.ts`](src/content/validate.ts)) — ids, uniqueness, unit/lesson agreement, and all four languages per example. This is the gate that would have to exist before content could ever be delivered over the air. |
+| Randomness | Session ids come from the platform CSPRNG via `expo-crypto`, not `Math.random`. |
+| Logging | Nothing is logged; no learner data leaves the device. |
+
+**Known, unfixed:** `npm audit` reports 14 moderate advisories, all transitive
+dependencies of Expo's own tooling (`decode-uri-component` via `query-string`).
+`npm audit fix` cannot resolve them without `--force`, which downgrades the SDK
+and breaks the install, so they are left in place. Most are build-time only;
+`expo-router` does pull `query-string` into the runtime, where the advisory is
+a denial-of-service on a malformed URL — reachable in principle through a
+hostile deep link. They should clear with a future Expo release.
+
+**Not a security measure, but worth knowing:** the database is not encrypted.
+`expo-sqlite` ships no SQLCipher, and the stored data is lesson progress rather
+than anything sensitive. If that changes — notes, recordings, anything personal
+— it should move behind an encrypted store before shipping.
+
+---
+
 ## Design system
 
 Every colour, size and radius comes from [`src/theme/tokens.ts`](src/theme/tokens.ts). **No
@@ -210,16 +292,16 @@ src/
   exercises/                generators, grading, scoring
   srs/                      FSRS-6 scheduler + date helpers
   progress/                 streaks, achievements, session commit
-  db/                       schema, migrations, repositories
+  db/                       schema, migrations, repositories, session ledger
   state/                    ProgressProvider
   components/               ui primitives, exercise cards, course map
   theme/                    design tokens
 scripts/                    one-time Dart → JSON importer
 ```
 
-`src/db/repositories.ts` holds **every** SQL statement in the app; nothing else sees a row shape.
-Migrations are an append-only array in `src/db/schema.ts` tracked by `PRAGMA user_version` —
-never edit a shipped migration.
+SQL lives in `src/db/repositories.ts` and `src/db/ledger.ts` (which owns the transactional session
+commit); nothing else sees a row shape. Migrations are an append-only array in `src/db/schema.ts`
+tracked by `PRAGMA user_version` — never edit a shipped migration.
 
 ---
 
@@ -245,6 +327,11 @@ npm test
   correctly
 - `src/components/exercises/__tests__/ExerciseRenderer.test.tsx` — the renderer contract for all
   five types with mock exercises, in both colour schemes
+- `src/utils/__tests__/activeTime.test.ts` — the exercise-time cap, including the backgrounded-app
+  case that used to corrupt review scheduling
+- `src/progress/__tests__/reconcile.test.ts` — ledger/aggregate drift detection in both directions
+- `src/content/__tests__/validate.test.ts` — the shipped bundle passes, and each way it could be
+  broken is caught
 
 Note that React Native Testing Library v14 made `render`, `rerender`, `unmount` and every
 `fireEvent` method **async** — await them.

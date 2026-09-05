@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import { useFocusEffect } from 'expo-router';
+import React, { useCallback, useState } from 'react';
 import { Alert, Pressable, Switch, View } from 'react-native';
 
 import { Card } from '../../src/components/ui/Card';
@@ -8,7 +9,13 @@ import { Tag } from '../../src/components/ui/Tag';
 import { Text } from '../../src/components/ui/Text';
 import { course, languages } from '../../src/content';
 import { ACHIEVEMENTS } from '../../src/progress/achievements';
+import { ledgerRepo } from '../../src/db/ledger';
 import { requestReminderPermission } from '../../src/notifications/reminders';
+import {
+  reconcileLedger,
+  repairFromLedger,
+  type ReconciliationReport,
+} from '../../src/progress/reconcile';
 import { useProgress } from '../../src/state/ProgressProvider';
 import { useTheme } from '../../src/theme/ThemeProvider';
 import type { LanguageCode } from '../../src/types/content';
@@ -29,8 +36,41 @@ const RETENTION_OPTIONS = [
 
 export default function ProfileScreen() {
   const theme = useTheme();
-  const { settings, updateSettings, xp, level, streak, achievements, resetProgress } = useProgress();
+  const { settings, updateSettings, xp, level, streak, achievements, resetProgress, refresh } =
+    useProgress();
   const [busy, setBusy] = useState(false);
+  const [sessionCount, setSessionCount] = useState(0);
+  const [report, setReport] = useState<ReconciliationReport | null>(null);
+  const [checking, setChecking] = useState(false);
+
+  const loadLedger = useCallback(async () => {
+    const [count, audit] = await Promise.all([ledgerRepo.count(), reconcileLedger()]);
+    setSessionCount(count);
+    setReport(audit);
+  }, []);
+
+  useFocusEffect(
+    useCallback(() => {
+      loadLedger();
+    }, [loadLedger]),
+  );
+
+  const repair = async () => {
+    setChecking(true);
+    try {
+      const repaired = await repairFromLedger();
+      setReport(repaired);
+      await refresh();
+      Alert.alert(
+        repaired.balanced ? 'Totals rebuilt' : 'Rebuild incomplete',
+        repaired.balanced
+          ? 'Your XP and daily stats were recomputed from the session record.'
+          : 'Some figures still disagree with the session record.',
+      );
+    } finally {
+      setChecking(false);
+    }
+  };
 
   const toggleReminder = async (enabled: boolean) => {
     if (!enabled) {
@@ -325,6 +365,73 @@ export default function ProfileScreen() {
             />
           }
         />
+      </Card>
+
+      {/* Study record */}
+      <SectionLabel>Study record</SectionLabel>
+      <Card style={{ marginBottom: theme.spacing['2xl'] }}>
+        <Text variant="small" color="secondary" style={{ marginBottom: theme.spacing.lg }}>
+          Every finished lesson and review is written once to a session record. Your XP and daily
+          stats are added up from it, so they can always be checked and rebuilt.
+        </Text>
+
+        <View style={{ flexDirection: 'row', gap: theme.spacing.xl }}>
+          <View>
+            <Text variant="h2">{sessionCount}</Text>
+            <Text variant="caption" color="tertiary" style={{ marginTop: theme.spacing.xs }}>
+              {sessionCount === 1 ? 'session' : 'sessions'} recorded
+            </Text>
+          </View>
+          <View>
+            <Text variant="h2">{report?.ledgerXp ?? 0}</Text>
+            <Text variant="caption" color="tertiary" style={{ marginTop: theme.spacing.xs }}>
+              XP from the record
+            </Text>
+          </View>
+        </View>
+
+        {report ? (
+          <View
+            style={{
+              flexDirection: 'row',
+              alignItems: 'center',
+              gap: theme.spacing.sm,
+              marginTop: theme.spacing.lg,
+            }}
+          >
+            <Icon
+              name={report.balanced ? 'circle-check' : 'triangle-alert'}
+              size={16}
+              color={report.balanced ? theme.colors.successText : theme.colors.errorText}
+            />
+            <Text variant="small" color={report.balanced ? 'success' : 'error'}>
+              {report.balanced
+                ? 'Totals match the session record'
+                : `${report.discrepancies.length} figure${report.discrepancies.length === 1 ? '' : 's'} disagree`}
+            </Text>
+          </View>
+        ) : null}
+
+        {report && !report.balanced ? (
+          <Pressable
+            testID="repair-totals"
+            accessibilityRole="button"
+            disabled={checking}
+            onPress={repair}
+            style={({ pressed }) => ({
+              flexDirection: 'row',
+              alignItems: 'center',
+              gap: theme.spacing.sm,
+              marginTop: theme.spacing.lg,
+              opacity: pressed || checking ? 0.6 : 1,
+            })}
+          >
+            <Icon name="rotate-ccw" size={16} color={theme.colors.primary} />
+            <Text variant="smallStrong" color="brand">
+              Rebuild totals from the record
+            </Text>
+          </Pressable>
+        ) : null}
       </Card>
 
       {/* Data */}

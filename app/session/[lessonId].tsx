@@ -6,7 +6,7 @@ import { SessionSummary } from '../../src/components/session/SessionSummary';
 import { Button } from '../../src/components/ui/Button';
 import { Screen } from '../../src/components/ui/Screen';
 import { Text } from '../../src/components/ui/Text';
-import { getLesson, getNextLesson } from '../../src/content';
+import { getLesson, getNextLesson, isContentId } from '../../src/content';
 import { buildLessonSession } from '../../src/exercises/generators';
 import { useProgress } from '../../src/state/ProgressProvider';
 import type { SessionResult } from '../../src/types/progress';
@@ -17,7 +17,11 @@ export default function LessonSessionScreen() {
   const { settings, lessonProgress } = useProgress();
   const [result, setResult] = useState<SessionResult | null>(null);
 
-  const lesson = lessonId ? getLesson(lessonId) : undefined;
+  // `lessonId` arrives from the router and can therefore come from a deep
+  // link. Shape-check before it is used as a lookup key: getLesson() would
+  // return undefined for anything unknown anyway, but rejecting malformed
+  // input at the boundary keeps that guarantee from depending on the lookup.
+  const lesson = isContentId(lessonId) ? getLesson(lessonId) : undefined;
 
   /**
    * Seeded by lesson id *and* attempt count, so a repeat of the same lesson

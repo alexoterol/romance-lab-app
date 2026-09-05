@@ -106,7 +106,60 @@ export const MIGRATIONS: readonly string[] = [
          difficulty = MAX(1.0, MIN(10.0, 10.0 - ((ease_factor - 1.3) / 1.4) * 9.0))
    WHERE last_reviewed_at IS NOT NULL;
   `,
+
+  // 3 — the study-session ledger.
+  //
+  // Before this, a finished session fanned out into five tables with no record
+  // that the session itself happened: XP was a bare counter, daily stats were
+  // blind increments, and nothing could be audited or recomputed. A crash or a
+  // double submit between those writes left permanently inconsistent state.
+  //
+  // Every commit now writes exactly one row here, keyed by a client-generated
+  // UUID, inside the same transaction as its side effects. The primary key is
+  // the idempotency guard: a replayed commit hits the conflict and the whole
+  // transaction becomes a no-op.
+  `
+  CREATE TABLE IF NOT EXISTS study_sessions (
+    id             TEXT PRIMARY KEY NOT NULL,
+    kind           TEXT NOT NULL,
+    lesson_id      TEXT,
+    unit_id        TEXT,
+    started_at     INTEGER NOT NULL,
+    ended_at       INTEGER NOT NULL,
+    active_ms      INTEGER NOT NULL DEFAULT 0,
+    total_count    INTEGER NOT NULL DEFAULT 0,
+    correct_count  INTEGER NOT NULL DEFAULT 0,
+    accuracy       REAL NOT NULL DEFAULT 0,
+    xp_earned      INTEGER NOT NULL DEFAULT 0,
+    schema_version INTEGER NOT NULL DEFAULT 3,
+    day            TEXT NOT NULL
+  );
+
+  CREATE INDEX IF NOT EXISTS idx_study_sessions_day ON study_sessions (day);
+  CREATE INDEX IF NOT EXISTS idx_study_sessions_ended ON study_sessions (ended_at);
+
+  -- Tie each logged answer back to its session so the ledger can be audited
+  -- down to the individual attempt.
+  ALTER TABLE attempt_log ADD COLUMN session_id TEXT;
+
+  CREATE INDEX IF NOT EXISTS idx_attempt_log_session ON attempt_log (session_id);
+  `,
 ];
+
+/**
+ * Hard caps on stored free text. The learner controls `given`, so it is the
+ * one field in the database with untrusted length; without a bound a pasted
+ * novel would be written verbatim on every attempt.
+ */
+export const MAX_STORED_ANSWER_CHARS = 200;
+
+/**
+ * Attempt-log retention. The log exists to power the mistakes list and the
+ * per-unit accuracy panel, both of which only look at recent history, so rows
+ * older than this are pruned to keep local storage bounded.
+ */
+export const ATTEMPT_LOG_RETENTION_DAYS = 180;
+export const ATTEMPT_LOG_MAX_ROWS = 20_000;
 
 /** Keys used in the `key_value` table. */
 export const KV_KEYS = {

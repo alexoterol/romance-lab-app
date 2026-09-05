@@ -28,6 +28,7 @@ import {
 } from '../db/repositories';
 import { levelFromXp } from '../exercises/scoring';
 import { commitSession, summarizeSession, type CommitOutcome } from '../progress/commitSession';
+import { pruneHistory } from '../progress/reconcile';
 import { INITIAL_STREAK, currentStreakValue, isStreakAtRisk } from '../progress/streak';
 import { DEFAULT_DESIRED_RETENTION } from '../srs/fsrs';
 import { dayKey } from '../srs/time';
@@ -75,11 +76,14 @@ interface ProgressContextValue {
   unitSummary: (unitId: string) => { completed: number; total: number; mastery: MasteryLevel };
 
   completeSession: (params: {
+    sessionId: string;
     kind: SessionResult['kind'];
     lessonId: string | null;
     unitId: string | null;
     attempts: ExerciseAttempt[];
-    elapsedSeconds: number;
+    startedAt: number;
+    endedAt: number;
+    activeMs: number;
   }) => Promise<{ result: SessionResult; outcome: CommitOutcome }>;
   updateSettings: (patch: Partial<UserSettings>) => Promise<void>;
   refresh: () => Promise<void>;
@@ -132,6 +136,10 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       } finally {
         if (!cancelled) setReady(true);
       }
+
+      // Routine maintenance, after the UI is unblocked. Bounds the attempt
+      // log; the session ledger itself is never pruned.
+      pruneHistory().catch(() => undefined);
     })();
     return () => {
       cancelled = true;
@@ -190,9 +198,10 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       const result = summarizeSession(params);
 
       if (committing.current) {
-        // A double-submit from a fast double tap: return the summary without
-        // writing it twice.
-        return { result, outcome: emptyOutcome(xp, streak) };
+        // Fast path for a double tap. The real guarantee is the ledger's
+        // primary key, which rejects a replay of this session id even across
+        // a remount or a crash — this just avoids the round trip.
+        return { result: { ...result, duplicate: true }, outcome: emptyOutcome(xp, streak) };
       }
       committing.current = true;
 
@@ -208,7 +217,14 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
         });
 
         await refresh();
-        return { result: { ...result, newAchievements: outcome.newAchievements }, outcome };
+        return {
+          result: {
+            ...result,
+            newAchievements: outcome.newAchievements,
+            duplicate: !outcome.committed,
+          },
+          outcome,
+        };
       } finally {
         committing.current = false;
       }
@@ -291,6 +307,7 @@ function emptyOutcome(xp: number, streak: StreakState): CommitOutcome {
     newAchievements: [],
     lessonProgress: null,
     scheduledCount: 0,
+    committed: false,
   };
 }
 

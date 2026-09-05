@@ -10,6 +10,12 @@
 
 import type { SessionResult } from '../types/progress';
 
+/**
+ * Longest answer the input will accept. Answers are a single word or a short
+ * phrase; the cap keeps unbounded pasted text out of the attempt log.
+ */
+export const MAX_ANSWER_INPUT_CHARS = 120;
+
 /** Punctuation stripped before comparison. Includes Spanish openers. */
 const TRAILING_PUNCTUATION = /[.,;:!?¡¿"»«]+$/g;
 const LEADING_PUNCTUATION = /^[¡¿"«»]+/g;

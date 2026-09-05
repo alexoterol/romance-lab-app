@@ -116,6 +116,37 @@ export interface UserProgress {
   achievements: Achievement[];
 }
 
+/**
+ * One row of the study-session ledger.
+ *
+ * The ledger is the app's book of record: every XP award, every counted
+ * exercise and every second of study time traces back to exactly one of these
+ * rows. Daily stats and the XP counter are derived aggregates and can be
+ * recomputed from here (see progress/reconcile.ts), which is what makes drift
+ * detectable rather than permanent.
+ */
+export interface StudySession {
+  /** Client-generated UUID. Doubles as the commit idempotency key. */
+  id: string;
+  kind: 'lesson' | 'review';
+  lessonId: string | null;
+  unitId: string | null;
+  startedAt: number;
+  endedAt: number;
+  /**
+   * Time actually spent answering, in milliseconds. Excludes time the app
+   * spent backgrounded and clamps absurd per-exercise gaps, so this is not
+   * simply `endedAt - startedAt`.
+   */
+  activeMs: number;
+  totalCount: number;
+  correctCount: number;
+  accuracy: number;
+  xpEarned: number;
+  /** Schema version at write time, so old rows stay interpretable. */
+  schemaVersion: number;
+}
+
 /** Result of one exercise attempt inside a lesson run. */
 export interface ExerciseAttempt {
   exerciseId: string;
@@ -131,6 +162,8 @@ export interface ExerciseAttempt {
 
 /** Aggregated outcome of a completed lesson or review session. */
 export interface SessionResult {
+  /** Idempotency key; the same id can only ever be committed once. */
+  sessionId: string;
   lessonId: string | null;
   unitId: string | null;
   kind: 'lesson' | 'review';
@@ -138,7 +171,14 @@ export interface SessionResult {
   correctCount: number;
   totalCount: number;
   accuracy: number;
+  startedAt: number;
+  endedAt: number;
+  /** Answering time only — see StudySession.activeMs. */
+  activeMs: number;
+  /** Rounded `activeMs`, kept for display and the daily stats aggregate. */
   elapsedSeconds: number;
   xpEarned: number;
   newAchievements: string[];
+  /** True when this result was already in the ledger and was not re-counted. */
+  duplicate?: boolean;
 }

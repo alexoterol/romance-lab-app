@@ -4,6 +4,7 @@ import { TextInput, View } from 'react-native';
 import type { Draft } from '../../exercises/grade';
 import { useTheme } from '../../theme/ThemeProvider';
 import type { FillBlankExercise } from '../../types/exercise';
+import { MAX_ANSWER_INPUT_CHARS } from '../../exercises/scoring';
 import { Text } from '../ui/Text';
 import { ExerciseInstruction, PromptSentence } from './ExercisePrompt';
 
@@ -50,6 +51,9 @@ export function FillBlankCard({
         placeholderTextColor={theme.colors.textTertiary}
         autoCapitalize="none"
         autoCorrect={false}
+        // The answer is one word; the bound also keeps a pasted wall of text
+        // out of the attempt log, which stores what the learner typed.
+        maxLength={MAX_ANSWER_INPUT_CHARS}
         // Autocomplete would hand the learner the answer.
         autoComplete="off"
         spellCheck={false}
