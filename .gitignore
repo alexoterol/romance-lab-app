@@ -1,7 +1,9 @@
 node_modules/
 dist/
 .expo/
-.expo-shared/
+android/
+ios/
 *.log
 .DS_Store
 coverage/
+expo-env.d.ts

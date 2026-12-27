@@ -2,10 +2,11 @@
   "expo": {
     "name": "Romanica",
     "slug": "romanica",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "orientation": "portrait",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "romanica",
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.romanica.app"
@@ -13,11 +14,17 @@
     "android": {
       "package": "com.romanica.app",
       "adaptiveIcon": {
-        "backgroundColor": "#FAFAF8"
+        "foregroundImage": "./assets/icon-android.png",
+        "backgroundColor": "#FFFFFF"
       }
     },
     "web": {
-      "bundler": "metro"
-    }
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      ["expo-splash-screen", { "image": "./assets/splash.png", "imageWidth": 180, "backgroundColor": "#FFFFFF", "dark": { "image": "./assets/splash.png", "backgroundColor": "#1A1722" } }],
+      "expo-font"
+    ]
   }
 }

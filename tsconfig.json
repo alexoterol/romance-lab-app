@@ -15,6 +15,6 @@
     "noUnusedLocals": true,
     "noUnusedParameters": true
   },
-  "include": ["src", "tests", "App.tsx"],
+  "include": ["src", "tests", "scripts", "App.tsx", "index.ts"],
   "exclude": ["node_modules", "dist"]
 }
