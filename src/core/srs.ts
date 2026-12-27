@@ -1,88 +1,73 @@
 /**
- * Spaced-repetition engine.
+ * Repaso espaciado con FSRS (librería ts-fsrs).
  *
- * Built on `ts-fsrs`, the TypeScript port of FSRS (Free Spaced Repetition
- * Scheduler) — the algorithm that has replaced SM-2 as the state of the art
- * (Anki and RemNote both ship it as their default/recommended scheduler).
- * Published benchmarks report ~20-30% fewer reviews than SM-2 for the same
- * retention, because it fits a per-user forgetting curve instead of using
- * fixed ease-factor multipliers. We use the real library rather than a
- * hand-rolled scheduler so the math matches the published, benchmarked
- * algorithm exactly.
- *
- * Source: open-spaced-repetition/fsrs4anki (GitHub), "A Stochastic Shortest
- * Path Algorithm for Optimizing Spaced Repetition Scheduling" (ACM SIGKDD).
+ * Cada tarjeta es una palabra EN UNA lengua. Olvidar «notte» no dice nada de
+ * «nuit», así que cada una lleva su propia curva. Los pasos de minutos de FSRS
+ * están desactivados: lo que fallas vuelve al final de la misma sesión.
  */
-
-import {
-  fsrs,
-  createEmptyCard,
-  generatorParameters,
-  Rating,
-  State,
-  type Card,
-  type Grade,
-} from "ts-fsrs";
+import { createEmptyCard, fsrs, generatorParameters, Rating, State, type Card as FsrsCard, type Grade } from "ts-fsrs";
+import type { Lang } from "./types";
 
 export { Rating, State };
+export type { Grade };
 
-export type StudyLanguageFocus = "es" | "pt" | "it" | "fr" | "all";
-
-/** A due-for-review card, tied back to a piece of Romanica content. */
-export interface StudyCard extends Card {
+export interface Card {
+  /** "w:noche:pt" para palabras, "g:genero.d1" para huecos de gramática. */
   id: string;
-  /** ID of the VocabCard or ComparisonRow this card drills. */
-  contentId: string;
-  /** Which language this card tests recall in — "all" for a four-way comparative drill. */
-  language: StudyLanguageFocus;
+  kind: "word" | "drill";
+  /** Id de la palabra o del hueco. */
+  ref: string;
+  lang: Lang;
+  /** Fechas en ISO para poder guardarlas tal cual. */
+  due: string;
+  last?: string;
+  stability: number;
+  difficulty: number;
+  reps: number;
+  lapses: number;
+  state: State;
+  scheduled: number;
 }
 
-const params = generatorParameters({
-  enable_fuzz: true, // spreads out due dates so reviews don't all clump on one day
-  maximum_interval: 36500, // cap at 100 years, i.e. effectively unbounded
-});
+const scheduler = fsrs(generatorParameters({ enable_fuzz: true, enable_short_term: false, request_retention: 0.9 }));
 
-const scheduler = fsrs(params);
+export const cardId = (kind: Card["kind"], ref: string, lang: Lang) => (kind === "word" ? `w:${ref}:${lang}` : `g:${ref}`);
 
-/** Create a brand-new, never-reviewed study card. */
-export function newStudyCard(
-  id: string,
-  contentId: string,
-  language: StudyLanguageFocus,
-  now: Date = new Date()
-): StudyCard {
-  return { ...createEmptyCard(now), id, contentId, language };
-}
-
-/**
- * Grade a review and return the updated card with its next due date.
- * `rating` should come from the four user-facing buttons: Again / Hard / Good / Easy.
- */
-export function gradeCard(card: StudyCard, rating: Grade, now: Date = new Date()): StudyCard {
-  const { card: updated } = scheduler.next(card, now, rating);
-  return { ...card, ...updated };
-}
-
-/** All cards currently due, oldest-due first — this is the day's review queue. */
-export function getDueCards(cards: StudyCard[], now: Date = new Date()): StudyCard[] {
-  return cards
-    .filter((c) => c.due.getTime() <= now.getTime())
-    .sort((a, b) => a.due.getTime() - b.due.getTime());
-}
-
-/** How many cards are due today, split by state — useful for the home screen summary. */
-export function reviewSummary(cards: StudyCard[], now: Date = new Date()) {
-  const due = getDueCards(cards, now);
+export function newCard(kind: Card["kind"], ref: string, lang: Lang, now = new Date()): Card {
   return {
-    dueCount: due.length,
-    newCount: due.filter((c) => c.state === State.New).length,
-    learningCount: due.filter((c) => c.state === State.Learning || c.state === State.Relearning)
-      .length,
-    reviewCount: due.filter((c) => c.state === State.Review).length,
+    id: cardId(kind, ref, lang), kind, ref, lang,
+    due: now.toISOString(), stability: 0, difficulty: 0, reps: 0, lapses: 0, state: State.New, scheduled: 0,
   };
 }
 
-/** Model's current estimate of recall probability for a card, 0-1. Useful for progress UI. */
-export function retrievability(card: StudyCard, now: Date = new Date()): number {
-  return scheduler.get_retrievability(card, now, false);
+const toFsrs = (c: Card): FsrsCard => ({
+  ...createEmptyCard(new Date(c.due)),
+  stability: c.stability,
+  difficulty: c.difficulty,
+  reps: c.reps,
+  lapses: c.lapses,
+  state: c.state,
+  scheduled_days: c.scheduled,
+  ...(c.last ? { last_review: new Date(c.last) } : {}),
+});
+
+export function grade(card: Card, rating: Grade, now = new Date()): Card {
+  const { card: n } = scheduler.next(toFsrs(card), now, rating);
+  return {
+    ...card,
+    due: n.due.toISOString(),
+    last: now.toISOString(),
+    stability: n.stability,
+    difficulty: n.difficulty,
+    reps: n.reps,
+    lapses: n.lapses,
+    state: n.state,
+    scheduled: n.scheduled_days,
+  };
 }
+
+export const recall = (card: Card, now = new Date()): number =>
+  card.state === State.New ? 0 : scheduler.get_retrievability(toFsrs(card), now, false);
+
+/** Una tarjeta está firme cuando aguantaría tres semanas sin repasarla. */
+export const isSolid = (c: Card) => c.state === State.Review && c.stability >= 21;
