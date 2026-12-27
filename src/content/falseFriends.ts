@@ -1,0 +1,51 @@
+import type { FalseFriend, Lang, Text } from "../core/types";
+
+const t = (es: string, en: string): Text => ({ es, en });
+const f = (lang: Lang, word: string, looksEs: string, looksEn: string, meansEs: string, meansEn: string, instead: string): FalseFriend => ({
+  id: `${lang}-${word}`,
+  lang,
+  word,
+  looksLike: t(looksEs, looksEn),
+  means: t(meansEs, meansEn),
+  instead,
+});
+
+/** Palabras que engañan a quien viene del español. */
+export const FALSE_FRIENDS: FalseFriend[] = [
+  f("it", "burro", "burro", "donkey", "mantequilla", "butter", "asino"),
+  f("it", "salire", "salir", "to go out", "subir", "to go up", "uscire"),
+  f("it", "gamba", "gamba", "shrimp", "pierna", "leg", "gambero"),
+  f("it", "caldo", "caldo", "broth", "caliente", "hot", "brodo"),
+  f("it", "topo", "topo", "mole", "ratón", "mouse", "talpa"),
+  f("it", "guardare", "guardar", "to keep", "mirar", "to look at", "conservare"),
+  f("it", "largo", "largo", "long", "ancho", "wide", "lungo"),
+  f("it", "seta", "seta", "mushroom", "seda", "silk", "fungo"),
+  f("it", "pronto", "pronto", "soon", "listo", "ready", "presto"),
+  f("it", "aceto", "aceite", "oil", "vinagre", "vinegar", "olio"),
+  f("it", "officina", "oficina", "office", "taller mecánico", "garage, workshop", "ufficio"),
+  f("it", "negozio", "negocio", "business", "tienda", "shop", "affare"),
+  f("pt", "esquisito", "exquisito", "exquisite", "raro, extraño", "weird", "delicioso"),
+  f("pt", "polvo", "polvo", "dust", "pulpo", "octopus", "pó"),
+  f("pt", "rato", "rato", "a while", "ratón", "mouse", "momento"),
+  f("pt", "oficina", "oficina", "office", "taller", "workshop", "escritório"),
+  f("pt", "vaso", "vaso", "glass", "maceta, jarrón", "flowerpot, vase", "copo"),
+  f("pt", "largo", "largo", "long", "ancho", "wide", "comprido"),
+  f("pt", "salada", "salada", "salty", "ensalada", "salad", "salgada"),
+  f("pt", "borracha", "borracha", "drunk", "goma de borrar", "eraser, rubber", "bêbada"),
+  f("pt", "cena", "cena", "dinner", "escena", "scene", "jantar"),
+  f("pt", "acordar", "acordar", "to agree", "despertar", "to wake up", "combinar"),
+  f("pt", "brincar", "brincar", "to jump", "jugar", "to play", "pular"),
+  f("pt", "presunto", "presunto", "alleged", "jamón", "ham", "suposto"),
+  f("fr", "entendre", "entender", "to understand", "oír", "to hear", "comprendre"),
+  f("fr", "gâteau", "gato", "cat", "pastel", "cake", "chat"),
+  f("fr", "nombre", "nombre", "name", "número, cantidad", "number", "nom"),
+  f("fr", "subir", "subir", "to go up", "sufrir, padecer", "to undergo", "monter"),
+  f("fr", "salir", "salir", "to go out", "ensuciar", "to make dirty", "sortir"),
+  f("fr", "équipage", "equipaje", "luggage", "tripulación", "crew", "bagages"),
+  f("fr", "sol", "sol", "sun", "suelo", "floor, ground", "soleil"),
+  f("fr", "discuter", "discutir", "to argue", "conversar", "to chat", "se disputer"),
+  f("fr", "quitter", "quitar", "to remove", "dejar, irse de", "to leave", "enlever"),
+  f("fr", "demander", "demandar", "to sue", "preguntar, pedir", "to ask", "poursuivre en justice"),
+  f("fr", "constipé", "constipado", "having a cold", "estreñido", "constipated", "enrhumé"),
+  f("fr", "pourtant", "por lo tanto", "therefore", "sin embargo", "however", "donc"),
+];

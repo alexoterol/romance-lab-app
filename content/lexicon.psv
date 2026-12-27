@@ -1,0 +1,298 @@
+# es | pt (Brasil) | it | fr | en | pos | tema | nivel | extras
+# Los sustantivos llevan artículo. ":m" / ":f" marca el género cuando el artículo no lo muestra.
+# extras: la=étimo latino, ptpt=forma usada en Portugal, nc=lenguas cuya palabra NO viene del mismo origen
+la noche | a noite | la notte | la nuit | night | n | tiempo | A1 | la=noctem
+la leche | o leite | il latte | le lait | milk | n | comida | A1 | la=lactem
+ocho | oito | otto | huit | eight | num | basicos | A1 | la=octo
+el techo | o teto | il tetto | le toit | roof | n | casa | A2 | la=tectum
+el pecho | o peito | il petto | la poitrine | chest | n | cuerpo | A2 | la=pectus
+derecho | direito | diritto | droit | right, straight | adj | basicos | A2 | la=directum
+lleno | cheio | pieno | plein | full | adj | adjetivos | A2 | la=plenum
+la llave | a chave | la chiave | la clé | key | n | casa | A1 | la=clavem
+la llama | a chama | la fiamma | la flamme | flame | n | naturaleza | B1 | la=flammam
+llover | chover | piovere | pleuvoir | to rain | v | naturaleza | A1 | la=plovere
+llorar | chorar | piangere | pleurer | to cry | v | gente | A2 | la=plorare;nc=it
+llamar | chamar | chiamare | appeler | to call | v | verbos | A1 | la=clamare;nc=fr
+la lluvia | a chuva | la pioggia | la pluie | rain | n | naturaleza | A1 | la=pluviam
+el hijo | o filho | il figlio | le fils | son | n | gente | A1 | la=filium
+hacer | fazer | fare | faire | to do, to make | v | verbos | A1 | la=facere
+el hierro | o ferro | il ferro | le fer | iron | n | naturaleza | B1 | la=ferrum
+la hoja | a folha | la foglia | la feuille | leaf | n | naturaleza | A2 | la=folia
+la harina | a farinha | la farina | la farine | flour | n | comida | A2 | la=farinam
+el hambre:f | a fome | la fame | la faim | hunger | n | cuerpo | A1 | la=famem
+el horno | o forno | il forno | le four | oven | n | casa | A2 | la=furnum
+el humo | a fumaça | il fumo | la fumée | smoke | n | naturaleza | A2 | la=fumum
+el hilo | o fio | il filo | le fil | thread | n | casa | B1 | la=filum
+el higo | o figo | il fico | la figue | fig | n | comida | B1 | la=ficum
+la mujer | a mulher | la donna | la femme | woman | n | gente | A1 | la=mulierem;nc=it,fr
+el ojo | o olho | l'occhio:m | l'œil:m | eye | n | cuerpo | A1 | la=oculum
+el ajo | o alho | l'aglio:m | l'ail:m | garlic | n | comida | A2 | la=alium
+la oreja | a orelha | l'orecchio:m | l'oreille:f | ear | n | cuerpo | A1 | la=auriculam
+viejo | velho | vecchio | vieux | old | adj | adjetivos | A1 | la=vetulum
+la abeja | a abelha | l'ape:f | l'abeille:f | bee | n | naturaleza | A2 | la=apiculam
+el espejo | o espelho | lo specchio | le miroir | mirror | n | casa | A2 | la=speculum;nc=fr
+el conejo | o coelho | il coniglio | le lapin | rabbit | n | naturaleza | A2 | la=cuniculum;nc=fr
+la paja | a palha | la paglia | la paille | straw | n | naturaleza | B1 | la=paleam
+el trabajo | o trabalho | il lavoro | le travail | work | n | trabajo | A1 | la=tripalium;nc=it
+la puerta | a porta | la porta | la porte | door | n | casa | A1 | la=portam
+el fuego | o fogo | il fuoco | le feu | fire | n | naturaleza | A1 | la=focum
+nuevo | novo | nuovo | nouveau | new | adj | adjetivos | A1 | la=novum
+nueve | nove | nove | neuf | nine | num | basicos | A1 | la=novem
+el huevo | o ovo | l'uovo:m | l'œuf:m | egg | n | comida | A1 | la=ovum
+el juego | o jogo | il gioco | le jeu | game | n | gente | A1 | la=iocum
+la muerte | a morte | la morte | la mort | death | n | abstracto | A2 | la=mortem
+el cuerpo | o corpo | il corpo | le corps | body | n | cuerpo | A2 | la=corpus
+el puente | a ponte | il ponte | le pont | bridge | n | ciudad | A1 | la=pontem
+fuerte | forte | forte | fort | strong | adj | adjetivos | A1 | la=fortem
+la cuerda | a corda | la corda | la corde | rope | n | casa | B1 | la=chordam
+la escuela | a escola | la scuola | l'école:f | school | n | ciudad | A1 | la=scholam
+bueno | bom | buono | bon | good | adj | adjetivos | A1 | la=bonum
+la tierra | a terra | la terra | la terre | earth, land | n | naturaleza | A1 | la=terram
+siete | sete | sette | sept | seven | num | basicos | A1 | la=septem
+diez | dez | dieci | dix | ten | num | basicos | A1 | la=decem
+la piedra | a pedra | la pietra | la pierre | stone | n | naturaleza | A2 | la=petram
+el cielo | o céu | il cielo | le ciel | sky | n | naturaleza | A1 | la=caelum
+la miel | o mel | il miele | le miel | honey | n | comida | A2 | la=mel
+el viento | o vento | il vento | le vent | wind | n | naturaleza | A1 | la=ventum
+el tiempo | o tempo | il tempo | le temps | time, weather | n | tiempo | A1 | la=tempus
+el diente | o dente | il dente | la dent | tooth | n | cuerpo | A1 | la=dentem
+el invierno | o inverno | l'inverno:m | l'hiver:m | winter | n | tiempo | A1 | la=hibernum
+la fiesta | a festa | la festa | la fête | party | n | gente | A1 | la=festa
+cien | cem | cento | cent | hundred | num | basicos | A1 | la=centum
+la fiebre | a febre | la febbre | la fièvre | fever | n | cuerpo | A2 | la=febrem
+el gato | o gato | il gatto | le chat | cat | n | naturaleza | A1 | la=cattum
+cantar | cantar | cantare | chanter | to sing | v | gente | A1 | la=cantare
+el caballo | o cavalo | il cavallo | le cheval | horse | n | naturaleza | A1 | la=caballum
+el campo | o campo | il campo | le champ | field | n | naturaleza | A2 | la=campum
+la cabra | a cabra | la capra | la chèvre | goat | n | naturaleza | A2 | la=capram
+caro | caro | caro | cher | expensive, dear | adj | adjetivos | A1 | la=carum
+la vaca | a vaca | la mucca | la vache | cow | n | naturaleza | A1 | la=vaccam;nc=it
+la boca | a boca | la bocca | la bouche | mouth | n | cuerpo | A1 | la=buccam
+la camisa | a camisa | la camicia | la chemise | shirt | n | casa | A1 | la=camisiam
+la cadena | a corrente | la catena | la chaîne | chain | n | casa | B1 | la=catenam;nc=pt
+el estado | o estado | lo stato | l'état:m | state | n | abstracto | A2 | la=statum
+la estrella | a estrela | la stella | l'étoile:f | star | n | naturaleza | A1 | la=stellam
+escribir | escrever | scrivere | écrire | to write | v | verbos | A1 | la=scribere
+estudiar | estudar | studiare | étudier | to study | v | trabajo | A1 | la=studium
+el estudiante | o estudante | lo studente | l'étudiant:m | student | n | trabajo | A1 | la=studentem
+la isla | a ilha | l'isola:f | l'île:f | island | n | naturaleza | A1 | la=insulam
+agosto | agosto | agosto | août | August | adv | tiempo | A1 | la=Augustum
+el gusto | o gosto | il gusto | le goût | taste | n | abstracto | A2 | la=gustum
+el hospital | o hospital | l'ospedale:m | l'hôpital:m | hospital | n | ciudad | A1 | la=hospitalem
+el castillo | o castelo | il castello | le château | castle | n | ciudad | A2 | la=castellum
+el maestro | o mestre | il maestro | le maître | master | n | trabajo | A2 | la=magistrum
+la costa | a costa | la costa | la côte | coast | n | naturaleza | A2 | la=costam
+la bestia | a besta | la bestia | la bête | beast | n | naturaleza | B1 | la=bestiam
+la luna | a lua | la luna | la lune | moon | n | naturaleza | A1 | la=lunam
+la mano | a mão | la mano | la main | hand | n | cuerpo | A1 | la=manum
+el dolor | a dor | il dolore | la douleur | pain | n | cuerpo | A2 | la=dolorem
+el color | a cor | il colore | la couleur | color | n | abstracto | A1 | la=colorem
+la arena | a areia | la sabbia | le sable | sand | n | naturaleza | A2 | la=arenam;nc=it,fr
+volar | voar | volare | voler | to fly | v | verbos | A2 | la=volare
+el pan | o pão | il pane | le pain | bread | n | comida | A1 | la=panem
+el león | o leão | il leone | le lion | lion | n | naturaleza | A1 | la=leonem
+la lana | a lã | la lana | la laine | wool | n | casa | B1 | la=lanam
+el molino | o moinho | il mulino | le moulin | mill | n | ciudad | B1 | la=molinum
+la vida | a vida | la vita | la vie | life | n | abstracto | A1 | la=vitam
+la rueda | a roda | la ruota | la roue | wheel | n | ciudad | A2 | la=rotam
+el amigo | o amigo | l'amico:m | l'ami:m | friend | n | gente | A1 | la=amicum
+el sabor | o sabor | il sapore | la saveur | flavor | n | comida | A2 | la=saporem
+la madre | a mãe | la madre | la mère | mother | n | gente | A1 | la=matrem
+el padre | o pai | il padre | le père | father | n | gente | A1 | la=patrem
+el lobo | o lobo | il lupo | le loup | wolf | n | naturaleza | A2 | la=lupum
+el jabón | o sabão | il sapone | le savon | soap | n | casa | A2 | la=saponem
+la moneda | a moeda | la moneta | la pièce | coin | n | trabajo | A2 | la=monetam;nc=fr
+la seda | a seda | la seta | la soie | silk | n | casa | B1 | la=saetam
+el oro | o ouro | l'oro:m | l'or:m | gold | n | naturaleza | A2 | la=aurum
+el toro | o touro | il toro | le taureau | bull | n | naturaleza | A2 | la=taurum
+la cosa | a coisa | la cosa | la chose | thing | n | abstracto | A1 | la=causam
+poco | pouco | poco | peu | little, few | adv | basicos | A1 | la=paucum
+pobre | pobre | povero | pauvre | poor | adj | adjetivos | A2 | la=pauperem
+el otoño | o outono | l'autunno:m | l'automne:m | autumn | n | tiempo | A1 | la=autumnum
+otro | outro | altro | autre | other | adj | basicos | A1 | la=alterum
+el tesoro | o tesouro | il tesoro | le trésor | treasure | n | abstracto | B1 | la=thesaurum
+la casa | a casa | la casa | la maison | house | n | casa | A1 | nc=fr
+el árbol | a árvore | l'albero:m | l'arbre:m | tree | n | naturaleza | A1 | la=arborem
+el libro | o livro | il libro | le livre | book | n | trabajo | A1 | la=librum
+el agua:f | a água | l'acqua:f | l'eau:f | water | n | comida | A1 | la=aquam
+el vino | o vinho | il vino | le vin | wine | n | comida | A1 | la=vinum
+el queso | o queijo | il formaggio | le fromage | cheese | n | comida | A1 | nc=it,fr
+la carne | a carne | la carne | la viande | meat | n | comida | A1 | nc=fr
+el pescado | o peixe | il pesce | le poisson | fish | n | comida | A1 |
+la fruta | a fruta | la frutta | le fruit | fruit | n | comida | A1 |
+la manzana | a maçã | la mela | la pomme | apple | n | comida | A1 | nc=it,fr
+la naranja | a laranja | l'arancia:f | l'orange:f | orange | n | comida | A1 |
+el jugo | o suco | il succo | le jus | juice | n | comida | A1 | ptpt=o sumo
+el café | o café | il caffè | le café | coffee | n | comida | A1 |
+el azúcar | o açúcar | lo zucchero | le sucre | sugar | n | comida | A1 |
+la sal | o sal | il sale | le sel | salt | n | comida | A1 | la=salem
+el arroz | o arroz | il riso | le riz | rice | n | comida | A1 |
+la sopa | a sopa | la zuppa | la soupe | soup | n | comida | A1 |
+el desayuno | o café da manhã | la colazione | le petit-déjeuner | breakfast | n | comida | A1 | ptpt=o pequeno-almoço
+el almuerzo | o almoço | il pranzo | le déjeuner | lunch | n | comida | A1 | nc=it,fr
+la cena | o jantar | la cena | le dîner | dinner | n | comida | A1 | nc=pt,fr
+el helado | o sorvete | il gelato | la glace | ice cream | n | comida | A1 | ptpt=o gelado;nc=pt
+el vaso | o copo | il bicchiere | le verre | glass | n | comida | A1 | nc=pt,it,fr
+la cuchara | a colher | il cucchiaio | la cuillère | spoon | n | comida | A2 |
+el tenedor | o garfo | la forchetta | la fourchette | fork | n | comida | A2 | nc=pt,it,fr
+el cuchillo | a faca | il coltello | le couteau | knife | n | comida | A2 | nc=pt
+el plato | o prato | il piatto | le plat | dish | n | comida | A1 |
+la mesa | a mesa | il tavolo | la table | table | n | casa | A1 | nc=it,fr
+la silla | a cadeira | la sedia | la chaise | chair | n | casa | A1 | nc=pt,fr
+la cama | a cama | il letto | le lit | bed | n | casa | A1 | nc=it,fr
+la ventana | a janela | la finestra | la fenêtre | window | n | casa | A1 | nc=es,pt
+la cocina | a cozinha | la cucina | la cuisine | kitchen | n | casa | A1 | la=coquinam
+el baño | o banheiro | il bagno | la salle de bains | bathroom | n | casa | A1 | ptpt=a casa de banho
+la habitación | o quarto | la camera | la chambre | bedroom | n | casa | A1 | nc=es,pt
+la calle | a rua | la strada | la rue | street | n | ciudad | A1 | nc=es,it
+la ciudad | a cidade | la città | la ville | city | n | ciudad | A1 | la=civitatem;nc=fr
+la plaza | a praça | la piazza | la place | square | n | ciudad | A1 | la=plateam
+la iglesia | a igreja | la chiesa | l'église:f | church | n | ciudad | A1 | la=ecclesiam
+la tienda | a loja | il negozio | le magasin | shop | n | ciudad | A1 | nc=es,pt,it,fr
+el mercado | o mercado | il mercato | le marché | market | n | ciudad | A1 | la=mercatum
+la estación | a estação | la stazione | la gare | station | n | ciudad | A1 | la=stationem;nc=fr
+el tren | o trem | il treno | le train | train | n | ciudad | A1 | ptpt=o comboio
+el autobús | o ônibus | l'autobus:m | le bus | bus | n | ciudad | A1 | ptpt=o autocarro
+el avión | o avião | l'aereo:m | l'avion:m | plane | n | ciudad | A1 | nc=it
+el carro | o carro | la macchina | la voiture | car | n | ciudad | A1 | nc=es,pt,it,fr
+el boleto | o bilhete | il biglietto | le billet | ticket | n | ciudad | A1 |
+la playa | a praia | la spiaggia | la plage | beach | n | naturaleza | A1 |
+el mar | o mar | il mare | la mer | sea | n | naturaleza | A1 | la=mare
+el río | o rio | il fiume | la rivière | river | n | naturaleza | A1 | la=rivum;nc=it,fr
+la montaña | a montanha | la montagna | la montagne | mountain | n | naturaleza | A1 |
+el sol | o sol | il sole | le soleil | sun | n | naturaleza | A1 | la=solem
+la nieve | a neve | la neve | la neige | snow | n | naturaleza | A1 | la=nivem
+la flor | a flor | il fiore | la fleur | flower | n | naturaleza | A1 | la=florem
+el perro | o cachorro | il cane | le chien | dog | n | naturaleza | A1 | ptpt=o cão;nc=es,pt
+el pájaro | o pássaro | l'uccello:m | l'oiseau:m | bird | n | naturaleza | A1 | nc=it,fr
+el día | o dia | il giorno | le jour | day | n | tiempo | A1 | nc=it,fr
+la semana | a semana | la settimana | la semaine | week | n | tiempo | A1 | la=septimanam
+el mes | o mês | il mese | le mois | month | n | tiempo | A1 | la=mensem
+el año | o ano | l'anno:m | l'an:m | year | n | tiempo | A1 | la=annum
+la hora | a hora | l'ora:f | l'heure:f | hour | n | tiempo | A1 | la=horam
+hoy | hoje | oggi | aujourd'hui | today | adv | tiempo | A1 | la=hodie
+ayer | ontem | ieri | hier | yesterday | adv | tiempo | A1 | la=heri;nc=pt
+mañana | amanhã | domani | demain | tomorrow | adv | tiempo | A1 | nc=es,pt
+siempre | sempre | sempre | toujours | always | adv | tiempo | A1 | la=semper;nc=fr
+nunca | nunca | mai | jamais | never | adv | tiempo | A1 | nc=es,pt
+ahora | agora | adesso | maintenant | now | adv | tiempo | A1 | nc=it,fr
+el verano | o verão | l'estate:f | l'été:m | summer | n | tiempo | A1 | nc=es,pt
+la primavera | a primavera | la primavera | le printemps | spring | n | tiempo | A1 | nc=fr
+el hombre | o homem | l'uomo:m | l'homme:m | man | n | gente | A1 | la=hominem
+el niño | o menino | il bambino | l'enfant:m | child, boy | n | gente | A1 | nc=es,pt,it,fr
+el hermano | o irmão | il fratello | le frère | brother | n | gente | A1 | nc=it,fr
+la hermana | a irmã | la sorella | la sœur | sister | n | gente | A1 | nc=it,fr
+el abuelo | o avô | il nonno | le grand-père | grandfather | n | gente | A1 | nc=it,fr
+la gente | as pessoas | la gente | les gens | people | n | gente | A1 | nc=pt
+el nombre | o nome | il nome | le nom | name | n | gente | A1 | la=nomen
+el corazón | o coração | il cuore | le cœur | heart | n | cuerpo | A1 | la=cor
+la cabeza | a cabeça | la testa | la tête | head | n | cuerpo | A1 | nc=it,fr
+el brazo | o braço | il braccio | le bras | arm | n | cuerpo | A1 | la=bracchium
+la pierna | a perna | la gamba | la jambe | leg | n | cuerpo | A1 | nc=it,fr
+el pie | o pé | il piede | le pied | foot | n | cuerpo | A1 | la=pedem
+la nariz | o nariz | il naso | le nez | nose | n | cuerpo | A1 |
+la sangre | o sangue | il sangue | le sang | blood | n | cuerpo | A2 | la=sanguinem
+la voz | a voz | la voce | la voix | voice | n | cuerpo | A2 | la=vocem
+la cara | o rosto | la faccia | le visage | face | n | cuerpo | A2 | nc=es,pt
+el dinero | o dinheiro | i soldi | l'argent:m | money | n | trabajo | A1 | nc=it,fr
+la oficina | o escritório | l'ufficio:m | le bureau | office | n | trabajo | A1 | nc=pt,fr
+el teléfono | o telefone | il telefono | le téléphone | telephone | n | trabajo | A1 |
+el celular | o celular | il cellulare | le portable | mobile phone | n | trabajo | A1 | ptpt=o telemóvel;nc=fr
+la computadora | o computador | il computer | l'ordinateur:m | computer | n | trabajo | A1 | nc=fr
+la carta | a carta | la lettera | la lettre | letter | n | trabajo | A2 | nc=it,fr
+la pregunta | a pergunta | la domanda | la question | question | n | trabajo | A1 | nc=it,fr
+la respuesta | a resposta | la risposta | la réponse | answer | n | trabajo | A1 |
+la palabra | a palavra | la parola | le mot | word | n | trabajo | A1 | nc=fr
+la lengua | a língua | la lingua | la langue | language, tongue | n | trabajo | A1 | la=linguam
+el problema | o problema | il problema | le problème | problem | n | abstracto | A1 |
+el sistema | o sistema | il sistema | le système | system | n | abstracto | A2 |
+el mundo | o mundo | il mondo | le monde | world | n | abstracto | A1 | la=mundum
+el país | o país | il paese | le pays | country | n | ciudad | A1 |
+el amor | o amor | l'amore:m | l'amour:m | love | n | abstracto | A1 | la=amorem
+la paz | a paz | la pace | la paix | peace | n | abstracto | A2 | la=pacem
+la guerra | a guerra | la guerra | la guerre | war | n | abstracto | A2 |
+la ley | a lei | la legge | la loi | law | n | abstracto | B1 | la=legem
+el rey | o rei | il re | le roi | king | n | gente | A2 | la=regem
+la verdad | a verdade | la verità | la vérité | truth | n | abstracto | A2 | la=veritatem
+la suerte | a sorte | la fortuna | la chance | luck | n | abstracto | A2 | la=sortem;nc=it,fr
+el sueño | o sonho | il sogno | le rêve | dream | n | abstracto | A2 | la=somnium;nc=fr
+el miedo | o medo | la paura | la peur | fear | n | abstracto | A2 | nc=it,fr
+el animal | o animal | l'animale:m | l'animal:m | animal | n | naturaleza | A1 | la=animal
+el regalo | o presente | il regalo | le cadeau | present, gift | n | gente | A1 |
+la película | o filme | il film | le film | film | n | trabajo | A1 |
+jugar | jogar | giocare | jouer | to play | v | gente | A1 | la=iocare
+el limón | o limão | il limone | le citron | lemon | n | comida | A2 |
+el jamón | o presunto | il prosciutto | le jambon | ham | n | comida | A2 |
+grande | grande | grande | grand | big | adj | adjetivos | A1 | la=grandem
+pequeño | pequeno | piccolo | petit | small | adj | adjetivos | A1 | nc=it,fr
+blanco | branco | bianco | blanc | white | adj | adjetivos | A1 |
+negro | preto | nero | noir | black | adj | adjetivos | A1 | la=nigrum;nc=pt
+rojo | vermelho | rosso | rouge | red | adj | adjetivos | A1 | nc=pt
+verde | verde | verde | vert | green | adj | adjetivos | A1 | la=viridem
+azul | azul | blu | bleu | blue | adj | adjetivos | A1 | nc=it,fr
+joven | jovem | giovane | jeune | young | adj | adjetivos | A1 | la=iuvenem
+largo | comprido | lungo | long | long | adj | adjetivos | A1 | nc=es,pt
+corto | curto | corto | court | short | adj | adjetivos | A1 | la=curtum
+alto | alto | alto | haut | high, tall | adj | adjetivos | A1 | la=altum
+bajo | baixo | basso | bas | low, short | adj | adjetivos | A1 | la=bassum
+dulce | doce | dolce | doux | sweet | adj | adjetivos | A2 | la=dulcem
+libre | livre | libero | libre | free | adj | adjetivos | A2 | la=liberum
+feliz | feliz | felice | heureux | happy | adj | adjetivos | A1 | la=felicem;nc=fr
+frío | frio | freddo | froid | cold | adj | adjetivos | A1 | la=frigidum
+caliente | quente | caldo | chaud | hot | adj | adjetivos | A1 |
+difícil | difícil | difficile | difficile | difficult | adj | adjetivos | A1 |
+fácil | fácil | facile | facile | easy | adj | adjetivos | A1 |
+bonito | bonito | bello | beau | beautiful | adj | adjetivos | A1 | nc=it,fr
+mejor | melhor | migliore | meilleur | better | adj | adjetivos | A2 | la=meliorem
+uno | um | uno | un | one | num | basicos | A1 | la=unum
+dos | dois | due | deux | two | num | basicos | A1 | la=duos
+tres | três | tre | trois | three | num | basicos | A1 | la=tres
+cuatro | quatro | quattro | quatre | four | num | basicos | A1 | la=quattuor
+cinco | cinco | cinque | cinq | five | num | basicos | A1 | la=quinque
+seis | seis | sei | six | six | num | basicos | A1 | la=sex
+mil | mil | mille | mille | thousand | num | basicos | A1 | la=mille
+sí | sim | sì | oui | yes | adv | basicos | A1 | nc=fr
+no | não | no | non | no | adv | basicos | A1 | la=non
+gracias | obrigado | grazie | merci | thank you | adv | basicos | A1 | nc=pt,fr
+bien | bem | bene | bien | well | adv | basicos | A1 | la=bene
+mal | mal | male | mal | badly | adv | basicos | A1 | la=male
+mucho | muito | molto | beaucoup | a lot | adv | basicos | A1 | la=multum;nc=fr
+más | mais | più | plus | more | adv | basicos | A1 | nc=it,fr
+aquí | aqui | qui | ici | here | adv | basicos | A1 |
+también | também | anche | aussi | also | adv | basicos | A1 | nc=it,fr
+con | com | con | avec | with | adv | basicos | A1 | la=cum;nc=fr
+sin | sem | senza | sans | without | adv | basicos | A1 |
+entre | entre | tra | entre | between | adv | basicos | A2 |
+hablar | falar | parlare | parler | to speak | v | verbos | A1 | nc=it,fr
+comer | comer | mangiare | manger | to eat | v | verbos | A1 | nc=it,fr
+beber | beber | bere | boire | to drink | v | verbos | A1 | la=bibere
+vivir | viver | vivere | vivre | to live | v | verbos | A1 | la=vivere
+ser | ser | essere | être | to be | v | verbos | A1 |
+tener | ter | avere | avoir | to have | v | verbos | A1 | nc=it,fr
+ir | ir | andare | aller | to go | v | verbos | A1 | nc=it,fr
+venir | vir | venire | venir | to come | v | verbos | A1 | la=venire
+poder | poder | potere | pouvoir | to be able | v | verbos | A1 |
+querer | querer | volere | vouloir | to want | v | verbos | A1 | nc=it,fr
+deber | dever | dovere | devoir | must, to owe | v | verbos | A1 | la=debere
+saber | saber | sapere | savoir | to know | v | verbos | A1 | la=sapere
+decir | dizer | dire | dire | to say | v | verbos | A1 | la=dicere
+ver | ver | vedere | voir | to see | v | verbos | A1 | la=videre
+dar | dar | dare | donner | to give | v | verbos | A1 | la=dare;nc=fr
+poner | pôr | mettere | mettre | to put | v | verbos | A1 | la=ponere;nc=it,fr
+salir | sair | uscire | sortir | to go out | v | verbos | A1 | la=salire;nc=it,fr
+leer | ler | leggere | lire | to read | v | verbos | A1 | la=legere
+dormir | dormir | dormire | dormir | to sleep | v | verbos | A1 | la=dormire
+trabajar | trabalhar | lavorare | travailler | to work | v | trabajo | A1 | nc=it
+abrir | abrir | aprire | ouvrir | to open | v | verbos | A1 | la=aperire
+cerrar | fechar | chiudere | fermer | to close | v | verbos | A1 | nc=es,pt,it,fr
+entender | entender | capire | comprendre | to understand | v | verbos | A1 | nc=it,fr
+llegar | chegar | arrivare | arriver | to arrive | v | verbos | A1 | nc=it,fr
+pagar | pagar | pagare | payer | to pay | v | verbos | A1 | la=pacare
+empezar | começar | cominciare | commencer | to begin | v | verbos | A1 | nc=es
+esperar | esperar | aspettare | attendre | to wait | v | verbos | A1 | nc=it,fr
+buscar | procurar | cercare | chercher | to look for | v | verbos | A1 | nc=es,pt
+encontrar | encontrar | trovare | trouver | to find | v | verbos | A1 | nc=it,fr
+comprar | comprar | comprare | acheter | to buy | v | ciudad | A1 | nc=fr
+vender | vender | vendere | vendre | to sell | v | ciudad | A2 | la=vendere
+perder | perder | perdere | perdre | to lose | v | verbos | A2 | la=perdere
+aprender | aprender | imparare | apprendre | to learn | v | trabajo | A1 | nc=it
