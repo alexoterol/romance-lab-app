@@ -1,153 +1,79 @@
 # Romanica
 
-A mobile app (iOS + Android) that teaches Spanish, Portuguese, Italian, and French
-**comparatively** — as one connected system of patterns, rather than four separate
-courses — using spaced repetition to schedule review.
+App para aprender portugués, italiano, francés y español como un solo sistema. Lo que ya hablas es el punto de partida: *noche, noite, notte, nuit* no son cuatro palabras, son una regla.
 
-Conceptually inspired by Mikhail Petrunin's *Comparative Grammar of Spanish,
-Portuguese, Italian and French*. No text from that book (or any other copyrighted
-source) is reproduced here — all grammar explanations, comparison tables, and
-example sentences in this repo are original content, written for this project.
+Expo SDK 58, React Native, TypeScript. Funciona sin conexión y sin cuenta.
 
-## What's actually built vs. what's scaffolded
-
-To be precise about where things stand:
-
-**Built, tested, and passing (`npm test` — 22/22):**
-- The FSRS-based spaced-repetition engine (`src/core/srs.ts`)
-- The comparative content schema + validator (`src/core/types.ts`, `contentLoader.ts`)
-- The save/bookmark system (`src/core/bookmarks.ts`)
-- The deck builder that turns curriculum content into review cards (`src/core/deck.ts`)
-- Chapter 1 content in full: "Gender of Nouns" across all four languages (`content/topics/01-nouns-gender.json`)
-
-**Written and typechecked (`npm run typecheck` — clean), but not yet runnable —**
-**this sandbox has no iOS/Android SDK or simulator, so these haven't been run on a device:**
-- All five screens (Home, Review, Lesson, Saved, Progress) and the tab/stack navigation
-- The AsyncStorage persistence adapters
-
-**Not started:**
-- Chapters 2 onward (adjectives, pronouns, verb conjugation, prepositions, syntax)
-- Audio/pronunciation (see the note in Roadmap below)
-- Exercises beyond the three sample types included in Chapter 1
-- Onboarding flow, settings, account/sync
-
-## Try it
+## Arrancar
 
 ```bash
 npm install
-npx expo start
+npx expo start      # escanea el código con Expo Go
 ```
 
-Scan the QR code with Expo Go (iOS/Android) or press `i` / `a` for a simulator.
+| Comando | Qué hace |
+|---|---|
+| `npm test` | Pruebas del motor y del contenido |
+| `npm run typecheck` | Tipos de toda la app |
+| `npm run content` | Recompila `content/*.psv` a `src/content/generated.ts` |
+| `npm run check` | Lista las excepciones de cada puente |
+| `npx eas build -p android --profile preview` | APK para instalar (pide cuenta de Expo) |
 
-To run just the tested core logic (no device needed):
+Al subirlo a GitHub, `.github/workflows/app.yml` pasa las pruebas y deja un APK de prueba en la pestaña Actions. Ese flujo todavía no se ha ejecutado nunca.
 
-```bash
-npm test         # runs the 22 tests
-npm run typecheck
-```
+## Qué hay
 
-## Architecture, and why
+- **Ruta:** 14 unidades de A1 a B1, con cuatro lenguas comparadas en cada patrón y 142 huecos con explicación.
+- **Puentes:** 12 cambios de sonido y 21 terminaciones, con un probador que predice una palabra en las otras lenguas.
+- **Repaso:** FSRS, una tarjeta por palabra y lengua.
+- **Diccionario:** 415 palabras con género, étimo y frases de ejemplo; 31 verbos en seis tiempos.
+- **Diálogos, falsos amigos y juegos.** Fichas de nueve exámenes oficiales con su fuente.
+- Interfaz en español e inglés, modo oscuro, voz del propio teléfono, portugués de Brasil o de Portugal, copia de seguridad.
 
-**Cross-platform: Expo / React Native.** One TypeScript codebase for iOS and
-Android, large ecosystem, and — practically — it's the stack that could actually
-be installed and typechecked in the environment this was built in, which mattered
-for being able to verify the code rather than just write it and hope.
+## Tres decisiones que conviene conocer
 
-**Core logic is framework-free.** Everything under `src/core/` has zero
-dependency on React Native. It's plain TypeScript, unit-tested with Vitest,
-and would work unchanged in a web app, a CLI, or a different mobile framework.
-`src/storage/` is the one file that's RN-specific (it wraps AsyncStorage) — swap
-it for a SQLite-backed adapter later without touching anything else.
+**Una tarjeta por lengua.** La versión 0.1 ponía las cuatro formas en una sola tarjeta. Era un error: fallar una obligaba a repasar las cuatro, y la curva de memoria no describía ninguna.
 
-**Offline-first.** The whole deck and all bookmarks live in AsyncStorage on
-device. There's no backend in this scaffold; sync across devices is a `Roadmap`
-item, not a v0.1 requirement.
+**Lenguas escalonadas.** Cada lengua va dos unidades por detrás de la anterior. En un estudio del Instituto Max Planck, aprender palabras en español empeoró el acceso a las mismas palabras en inglés que los participantes ya sabían. Otro, con una lengua artificial parecida al inglés y al español, encontró que el parecido estorba al principio y ayuda después. No conozco un estudio que compare este escalonado concreto con aprenderlas a la vez, así que es una apuesta razonada y se puede desactivar en Ajustes. El README anterior decía que la investigación demostraba que aprenderlas juntas es más rápido; no lo demuestra.
 
-## Spaced repetition: FSRS, not SM-2
+**La app reconoce a las hermanas.** Si preguntas por *noite* y escribes *notte*, no lo trata como errata: te dice que es italiano y lleva la cuenta de qué lengua se te cuela en cuál.
 
-The engine uses [`ts-fsrs`](https://www.npmjs.com/package/ts-fsrs), the official
-TypeScript port of **FSRS** (Free Spaced Repetition Scheduler) — real library,
-not a reimplementation, so the scheduling math matches the published, benchmarked
-algorithm exactly.
+## Cómo se comprobó el contenido
 
-Why FSRS over the older SM-2 algorithm (which is what most textbook
-"spaced repetition" explanations still describe): FSRS fits a per-card, per-user
-forgetting curve instead of applying fixed ease-factor multipliers, and it grew
-out of published research — originally *A Stochastic Shortest Path Algorithm for
-Optimizing Spaced Repetition Scheduling* (ACM SIGKDD) — that's since been refined
-through several versions (FSRS-4.5, 5, 6) by the open-source
-[open-spaced-repetition](https://github.com/open-spaced-repetition) project.
-Anki adopted it as its own scheduler in 2023; RemNote's own comparison reports
-20–30% fewer reviews than SM-2 for the same retention, because the model adapts
-to the individual learner instead of using one-size-fits-all multipliers.
+El contenido es original. Se contrastó con herramientas independientes:
 
-Each vocab card and grammar point becomes **one comparative review card**, not
-four separate per-language cards (`src/core/deck.ts`). You're graded on recalling
-the pattern across all four languages together, which matches the app's whole
-premise: the four forms are meant to be learned as one connected shape, not
-memorized in isolation per language.
+- **Ortografía:** todas las palabras y frases, contra los diccionarios Hunspell de cada lengua.
+- **Conjugación:** 4.428 formas contra `verbecc`. Salió un error propio (*faca* por *faça*), corregido. Las demás diferencias son variantes antiguas o fallos de la herramienta.
+- **Género:** 1.040 sustantivos contra los modelos de spaCy. Las ocho discrepancias eran errores del modelo.
 
-## The comparative method: what the research says
+Eso no sustituye a un hablante nativo. Antes de cobrar por la app, alguien debería leer las explicaciones y las frases en cada lengua.
 
-The core bet of this app — that learning closely related languages together is
-*faster*, not just more convenient — has real backing in cross-linguistic
-transfer research. Cognates and shared grammatical patterns get noticed, processed,
-and retained faster than unrelated vocabulary, because resemblance to a language
-you already know facilitates recognition and retention (this is sometimes called
-the "cognate advantage" in the literature on multilingual learners). More broadly,
-the transfer-of-learning literature on related languages consistently finds that
-linguistic similarity — shared cognates, shared word order, shared morphology —
-measurably eases acquisition of the next related language.
+El español de las lecciones tiene un hueco por unidad: la ruta está pensada para quien ya lo habla.
 
-That's also why Chapter 1 deliberately includes gender-divergent cognates
-(*árbol* vs. *árvore*, *leche* vs. *leite*) right alongside the regular patterns —
-the research on cross-linguistic transfer only helps when the *exceptions* are
-flagged too, or false confidence from over-generalizing across languages becomes
-its own source of errors.
-
-## Certification alignment (CEFR)
-
-Content is designed to build toward these exams, verified as of testing this
-project (2026) — worth re-checking periodically since exam formats do change:
-
-| Language   | Exams              | CEFR coverage |
-|------------|---------------------|----------------|
-| Spanish    | DELE, SIELE          | DELE: A1–C2. SIELE: A1–C1, computer-adaptive, on-demand. |
-| French     | DELF, DALF, TCF      | DELF: A1–B2. DALF: C1–C2. Diplomas don't expire. |
-| Italian    | CILS, CELI, PLIDA     | CILS & PLIDA: A1–C2. CELI: roughly A2–C2 across five levels. |
-| Portuguese | CAPLE, CELPE-Bras     | CAPLE (European Portuguese): A1–C2. CELPE-Bras (Brazilian) uses its own proficiency bands rather than a direct CEFR label — flagged here as something to verify precisely before building exam-prep content around it. |
-
-## Roadmap
-
-**Next (MVP completion):**
-1. Chapters 2–4: adjectives, pronouns, present-tense verb conjugation — the
-   next-highest-leverage comparative topics after noun gender.
-2. Get the app actually running on a simulator/device (this sandbox can write
-   and typecheck the code but can't launch iOS/Android tooling).
-3. Onboarding: track selection (all four vs. pick a subset), daily goal.
-
-**v1:**
-4. Audio. Recording native speakers for 4 languages × the full curriculum isn't
-   realistic for a small team — start with a TTS API (per-language voices) for
-   coverage, and layer in real recordings for the highest-traffic content later.
-5. Full CEFR A1→B2 curriculum across the remaining grammar topics.
-6. Exercise variety: listening, conjugation drills at scale.
-
-**Later:**
-7. Account + cross-device sync (would need a backend — currently fully offline/local).
-8. Exam-specific prep tracks per certification.
-
-## Project layout
+## Estructura
 
 ```
-src/
-  core/            framework-free, unit-tested: srs.ts, types.ts, bookmarks.ts,
-                    contentLoader.ts, deck.ts
-  storage/          AsyncStorage adapters (the one RN-specific piece of storage code)
-  content/          loads + indexes the curriculum JSON
-  screens/          Home, Review, Lesson, Saved, Progress
-  navigation/       tab + stack navigation
-content/topics/     curriculum content, one JSON file per grammar topic
-tests/              22 tests covering srs, content validation, bookmarks, deck building
+content/        léxico, cognados y frases en texto plano
+scripts/        compilan y revisan el contenido
+src/core/       motor sin dependencias de React Native: corrección, repaso, plan, conjugador, predicción
+src/content/    unidades, puentes, verbos, diálogos, exámenes
+src/ui/         tema, componentes, almacenamiento, voz
+src/screens/    pantallas
+tests/
 ```
+
+Para añadir una palabra, escribe una línea en `content/lexicon.psv` y ejecuta `npm run content`. Si falta una traducción o el género no queda claro, el comando falla y dice dónde.
+
+## Lo que falta
+
+- Probarla en teléfonos reales: hasta ahora se ha ejecutado en navegador, y los paquetes de Android e iOS compilan.
+- Revisión por hablantes nativos.
+- Unidades de B1 en adelante y más huecos de español.
+- Cuentas y sincronización, si se quieren; hoy el progreso vive en el teléfono.
+
+## Fuentes
+
+- [New in, old out: Does learning a new language make you forget previously learned foreign languages?](https://forms.mpi.nl/node/55663)
+- [Bartolotti y Marian, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC7451201)
+- [FSRS](https://github.com/open-spaced-repetition/awesome-fsrs)
+- Exámenes: la fuente de cada uno está en `src/content/exams.ts`.
