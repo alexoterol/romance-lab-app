@@ -12,7 +12,7 @@ Comprobado el 28 de diciembre de 2026 en las páginas de ayuda enlazadas. Google
 
 ## Cuenta
 
-6. Crea la cuenta en [Play Console](https://play.google.com/console). Se paga una vez, 25 dólares, y hay que verificar la identidad.
+6. Crea la cuenta en [Play Console](https://play.google.com/console). Se paga una vez, 25 dólares, y hay que verificar la identidad. Ten el documento a mano y con el mismo nombre: [el pago no se devuelve](https://support.google.com/googleplay/thread/440172763/paid-25-google-play-console-fee-unable-to-complete-verification-request-refund?hl=en) si la verificación falla. A las cuentas personales nuevas también se les pide [comprobar que tienen un Android real](https://support.google.com/googleplay/android-developer/answer/14316361) con la app de Play Console.
 7. Crea el perfil de pagos, que hace falta para vender también dentro de la app. Ecuador [admite registro de desarrolladores y de comerciantes](https://support.google.com/googleplay/android-developer/answer/9306917), en dólares.
 8. Lo que se queda Google [depende del país y está cambiando](https://support.google.com/googleplay/android-developer/answer/16954621). Donde ya rige lo nuevo (Europa, Reino Unido y Estados Unidos, y otros países después), es un 10 % del primer millón anual más un 5 % por el cobro. En América Latina entra el 30 de septiembre de 2027. Cuenta con que de cada venta de 4,99 te queden alrededor de 4,20 antes de impuestos.
 
