@@ -4,16 +4,18 @@ import { Linking, Platform, Pressable, View } from "react-native";
 import { bridgesOf, UNITS, WORDS } from "../content";
 import { squares } from "../core/decipher";
 import { tomorrow } from "../core/remind";
+import { atTurn } from "../core/turns";
 import { dayKey, streakOf } from "../core/state";
 import type { Lang } from "../core/types";
 import { Button, Icon, LinkRow, Screen, Tag, Txt, Unsaved, WordWall } from "../ui/kit";
+import { turnOn } from "../ui/launch";
 import { useShop } from "../ui/shop";
 import { useVoices, voicesKnown } from "../ui/speech";
 import { useApp } from "../ui/store";
 import { LANG_NAME, usePalette } from "../ui/theme";
 import { usePlan } from "../ui/usePlan";
 
-/** La palabra del día sale de las que tienen un puente de sonido y étimo latino. */
+/** La palabra de la portada sale de las que tienen un puente de sonido y étimo latino. Cambia cada vez que se abre la app. */
 const POOL = WORDS.filter((w) => w.latin && !w.otherOrigin && bridgesOf(w.id).some((b) => b.kind === "sound"));
 
 /** Una línea del plan. Hecha, se marca y se apaga. */
@@ -45,10 +47,7 @@ export default function Today() {
   const plan = usePlan();
   const voice = useVoices();
   const today = dayKey();
-  const word = useMemo(() => {
-    const [y, m, d] = today.split("-").map(Number) as [number, number, number];
-    return POOL[(Math.floor(Date.UTC(y, m - 1, d) / 864e5) * 17) % POOL.length]!;
-  }, [today]);
+  const word = useMemo(() => atTurn(POOL, turnOn(today)), [today]);
   const bridge = bridgesOf(word.id).find((b) => b.kind === "sound")!;
   const { run, used } = streakOf(state.days);
   const fresh = !Object.keys(state.done).length && !state.half.length;
@@ -122,7 +121,7 @@ export default function Today() {
       ) : null}
 
       <View style={{ gap: 6 }}>
-        <Txt k="head">{L("La palabra de hoy", "Today's word")}</Txt>
+        <Txt k="head">{L("Una palabra, cuatro lenguas", "One word, four languages")}</Txt>
         <Txt>
           {L("Del latín", "From Latin")} <Txt style={{ fontStyle: "italic" }}>{word.latin}</Txt>. {T(bridge.text)}
         </Txt>

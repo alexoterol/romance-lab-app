@@ -3,6 +3,7 @@ import React, { createContext, useContext, useEffect, useMemo, useReducer, useRe
 import { dayKey, DEFAULTS, EMPTY, reduce, type Action, type AppState, type Settings } from "../core/state";
 import { diff, MAIN, open } from "../core/storage";
 import { AppState as Phone } from "react-native";
+import { loadTurn } from "./launch";
 import { loadPaused } from "./paused";
 import { planReminders } from "./remind";
 import { refreshVoices } from "./speech";
@@ -52,7 +53,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     let alive = true;
-    Promise.all([open(read), loadPaused(dayKey())]).then(([got]) => got)
+    Promise.all([open(read), loadPaused(dayKey()), tries ? undefined : loadTurn(dayKey())]).then(([got]) => got)
       .then(async (got) => {
         // Hay algo guardado y no se entiende: mejor parar que empezar de cero encima.
         if (!got && (await AsyncStorage.getItem(MAIN))) throw new Error("ilegible");

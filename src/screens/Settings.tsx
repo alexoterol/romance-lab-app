@@ -6,16 +6,17 @@ import { RETENTION } from "../core/srs";
 import { dayKey, EMPTY, parseBackup, type AppState } from "../core/state";
 import { backup } from "../core/storage";
 import { LANGS, type Lang } from "../core/types";
+import { placeOf } from "../core/voices";
 import type { Props } from "../Navigation";
 import { openText, saveText } from "../ui/files";
 import { dropMedia } from "../ui/media";
 import { Disclosure } from "../ui/deep";
-import { Button, Chip, s, Screen, Txt } from "../ui/kit";
+import { Button, Chip, IconButton, s, Screen, Tag, Txt } from "../ui/kit";
 import { forgetPaused } from "../ui/paused";
 import { RemindCard } from "../ui/RemindCard";
 import { canRemind, planReminders } from "../ui/remind";
 import { useShop } from "../ui/shop";
-import { useVoices } from "../ui/speech";
+import { say, useVoices, voiceChoice } from "../ui/speech";
 import { useApp } from "../ui/store";
 import { F, LANG_NAME, usePalette } from "../ui/theme";
 
@@ -26,6 +27,31 @@ function Group({ title, help, children }: { title: string; help?: string; childr
       <Txt k="sub">{title}</Txt>
       <View style={s.wrap}>{children}</View>
       {help ? <Txt k="small" soft>{help}</Txt> : null}
+    </View>
+  );
+}
+
+const SAMPLE: Record<Lang, string> = { es: "Hola, ¿cómo estás? El color de la flor es rojo.", pt: "Olá, tudo bem? A cor da flor é vermelha.", it: "Ciao, come stai? Il colore del fiore è rosso.", fr: "Salut, ça va ? La couleur de la fleur est rouge." };
+
+/** La voz de una lengua: cuál es, oírla y pasar a la siguiente. */
+function VoiceRow({ lang }: { lang: Lang }) {
+  const { st, dispatch, L, ui } = useApp();
+  const { list, now, at } = voiceChoice(lang, st);
+  if (!now) return null;
+  const next = () => {
+    const voices = { ...st.voices, [lang]: list[(at + 1) % list.length]!.identifier };
+    dispatch({ type: "settings", patch: { voices } });
+    say(SAMPLE[lang], lang, { ...st, voices });
+  };
+  return (
+    <View style={{ flexDirection: "row", alignItems: "center", gap: 10, width: "100%" }}>
+      <Tag lang={lang} />
+      <View style={{ flex: 1 }}>
+        <Txt>{placeOf(now, ui) || LANG_NAME[lang].own}</Txt>
+        {list.length > 1 ? <Txt k="small" soft>{L(`Voz ${at + 1} de ${list.length}`, `Voice ${at + 1} of ${list.length}`)}</Txt> : null}
+      </View>
+      <IconButton name="sound" label={L(`Oír la voz de ${LANG_NAME[lang].es}`, `Hear the ${LANG_NAME[lang].en} voice`)} onPress={() => say(SAMPLE[lang], lang, st)} />
+      {list.length > 1 ? <Chip label={L("Otra", "Next")} onPress={next} /> : null}
     </View>
   );
 }
@@ -82,6 +108,11 @@ export default function Settings({ navigation }: Props<"Settings">) {
         <Chip label={L("Sonar al responder", "Speak after answering")} on={st.autoplay} onPress={() => set({ autoplay: true })} />
         <Chip label={L("Solo si la toco", "Only when tapped")} on={!st.autoplay} onPress={() => set({ autoplay: false })} />
       </Group>
+      {LANGS.some((l) => voice(l)) ? (
+        <Group title={L("Qué voz lee cada lengua", "Which voice reads each language")} help={L("Son las de tu teléfono. Si una te suena rara, prueba otra. Para añadir más, instálalas en sus ajustes de texto a voz.", "They're your phone's. If one sounds off, try another. To add more, install them in its text-to-speech settings.")}>
+          {LANGS.map((l) => <VoiceRow key={l} lang={l} />)}
+        </Group>
+      ) : null}
       <Group title={L("Al grabarte", "When you record yourself")} help={L("Si tu teléfono sabe reconocer esa lengua sin conexión, te dice qué palabras entendió. No es una nota de acento, y a veces se equivoca.", "If your phone can recognize that language offline, it tells you which words it understood. It isn't a grade for your accent, and sometimes it's wrong.")}>
         <Chip label={L("Decirme qué se entendió", "Tell me what came through")} on={st.marks} onPress={() => set({ marks: true })} />
         <Chip label={L("Solo compararme de oído", "Just compare by ear")} on={!st.marks} onPress={() => set({ marks: false })} />

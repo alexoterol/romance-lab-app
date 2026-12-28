@@ -15,6 +15,8 @@ export interface Settings {
   /** Tarjetas nuevas al día. */
   dailyNew: number;
   ptVariant: "BR" | "PT";
+  /** Voz del aparato elegida a mano para una lengua. Sin ella, la mejor que haya. */
+  voices: Partial<Record<Lang, string>>;
   autoplay: boolean;
   /** Al grabarse, que el teléfono diga qué palabras entendió, si sabe hacerlo sin conexión. */
   marks: boolean;
@@ -147,7 +149,7 @@ export type Action =
   | { type: "note"; word: string; text: string }
   | { type: "reset" };
 
-export const DEFAULTS: Settings = { ui: "es", knows: ["es"], learning: ["pt", "it", "fr"], staggered: true, dailyNew: 8, ptVariant: "BR", autoplay: true, marks: true, deckNew: 10, retention: 0.9, deckDir: "read", deckEar: false, remind: null };
+export const DEFAULTS: Settings = { ui: "es", knows: ["es"], learning: ["pt", "it", "fr"], staggered: true, dailyNew: 8, ptVariant: "BR", voices: {}, autoplay: true, marks: true, deckNew: 10, retention: 0.9, deckDir: "read", deckEar: false, remind: null };
 
 export const halfKey = (unit: string, lang: Lang) => `${unit}:${lang}`;
 

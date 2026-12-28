@@ -24,7 +24,7 @@ export function quiet() {
   void hush();
 }
 
-export async function hear(x: DeckItem, st: Pick<Settings, "ptVariant">, { example = false, slow = false } = {}): Promise<void> {
+export async function hear(x: DeckItem, st: Pick<Settings, "ptVariant" | "voices">, { example = false, slow = false } = {}): Promise<void> {
   const mine = ++turn;
   stop();
   const file = example ? x.media?.exampleAudio : x.media?.audio;

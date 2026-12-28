@@ -42,7 +42,7 @@ Al subirlo a GitHub, `.github/workflows/app.yml` pasa las pruebas y deja un APK 
 - **Guías:** 17 técnicas de memoria con sus fuentes, la pronunciación de cada lengua con palabras para oír, y de dónde vienen las cuatro.
 - **Diccionario:** 2.528 palabras en las cuatro lenguas, 2.452 de ellas con frase de ejemplo. Aparte, 197 palabras muy usadas que solo tiene una lengua (*jeito*, *magari*, *truc*).
 - **338 frases, 78 verbos en seis tiempos, 24 diálogos, 113 falsos amigos,** también para quien aprende español. Fichas de nueve exámenes oficiales con su fuente.
-- Interfaz en español e inglés, modo oscuro, voz del propio teléfono, portugués de Brasil o de Portugal, copia de seguridad en archivo.
+- Interfaz en español e inglés, modo oscuro, voz del propio teléfono (se puede elegir cuál lee cada lengua), portugués de Brasil o de Portugal, copia de seguridad en archivo.
 
 ## Qué es gratis y qué se paga
 
@@ -209,6 +209,7 @@ Los textos largos marcan las formas que citan, y la app las pinta con el color d
 - Decidir el nombre: hubo un juego del Ministerio de Cultura francés que se llamaba igual. Está explicado en `store/LANZAMIENTO.md`.
 - Revisión por hablantes nativos.
 - Voces grabadas: hoy la voz es la del teléfono, y su calidad depende del aparato.
+  Al tocar `src/core/voices.ts`: a Android se le pide la lengua sin región («es», no «es-MX»). Con ella, `expo-speech` 58 falla por dentro y pone el idioma del teléfono, y el español podía sonar a inglés.
 - La copia de seguridad guarda las tarjetas y el progreso, pero no los audios ni las imágenes traídos de Anki. Se recuperan volviendo a traer el mazo.
 - Probar el importador con mazos reales de AnkiWeb: hasta ahora solo ha leído paquetes creados para las pruebas.
 - Cuentas y sincronización, si se quieren; hoy el progreso vive en el teléfono.

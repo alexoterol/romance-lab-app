@@ -1,6 +1,6 @@
 # De aquí a Play Store
 
-Comprobado el 27 de diciembre de 2026 en las páginas de ayuda enlazadas. Google cambia estas reglas: míralas otra vez el día que publiques.
+Comprobado el 28 de diciembre de 2026 en las páginas de ayuda enlazadas. Google cambia estas reglas: míralas otra vez el día que publiques.
 
 ## Antes de pagar nada
 
@@ -20,7 +20,7 @@ Comprobado el 27 de diciembre de 2026 en las páginas de ayuda enlazadas. Google
 
 9. `npm install`, `npm test` y `npx expo-doctor`.
 10. `npx eas-cli build -p android --profile preview` da un APK para tu teléfono, **con todo abierto** y sin tienda. Prueba esto a mano, porque aquí no se ha podido:
-    - la voz en las cuatro lenguas, y el aviso de Hoy si falta una;
+    - la voz en las cuatro lenguas, también con el teléfono puesto en inglés y sin conexión, el aviso de Hoy si falta una y el cambio de voz en Ajustes;
     - una lección entera, con el teclado abierto en los pasos de escribir;
     - grabarte y compararte, y qué pasa si niegas el micrófono;
     - «En voz alta» en las cuatro lenguas, con el modo avión puesto: qué palabras marca, si ofrece bajar la lengua que falta y si vuelve sola al terminar. En un Android anterior al 13 debe quedarse en comparar de oído;

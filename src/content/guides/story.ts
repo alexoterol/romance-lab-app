@@ -44,6 +44,6 @@ export const STORY: Guide[] = [
         ],
       },
     ],
-    now: t("Mira la palabra del día en Hoy y busca otra que haya cambiado igual. Con una basta.", "Look at the word of the day in Today and find another that changed the same way. One is enough."),
+    now: t("Mira la palabra que sale en Hoy y busca otra que haya cambiado igual. Con una basta.", "Look at the word shown in Today and find another that changed the same way. One is enough."),
   },
 ];

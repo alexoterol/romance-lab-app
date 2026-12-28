@@ -1,6 +1,6 @@
 {
   "name": "romanica",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "private": true,
   "description": "Aprende portugués, italiano, francés y español como un solo sistema.",
   "main": "index.ts",
