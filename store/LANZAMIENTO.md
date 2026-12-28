@@ -23,6 +23,7 @@ Comprobado el 27 de diciembre de 2026 en las páginas de ayuda enlazadas. Google
     - la voz en las cuatro lenguas, y el aviso de Hoy si falta una;
     - una lección entera, con el teclado abierto en los pasos de escribir;
     - grabarte y compararte, y qué pasa si niegas el micrófono;
+    - «En voz alta» en las cuatro lenguas, con el modo avión puesto: qué palabras marca, si ofrece bajar la lengua que falta y si vuelve sola al terminar. En un Android anterior al 13 debe quedarse en comparar de oído;
     - el recordatorio diario: ponlo dentro de unos minutos cambiando la hora del teléfono;
     - traer un `.apkg` con audios, estudiarlo sin conexión, borrarlo y volver a traerlo;
     - guardar una copia, borrar la app, instalarla y recuperarla;
@@ -50,8 +51,8 @@ Comprobado el 27 de diciembre de 2026 en las páginas de ayuda enlazadas. Google
 18. Imágenes: `store/imagenes`. El icono de 512, el gráfico de 1024 × 500 y ocho capturas de 1080 × 1920 en cada idioma. Orden que mejor cuenta la app: 1, 4, 7, 8, 3, 6, 5 y 2.
 19. Política de privacidad: rellena los corchetes de `store/privacidad.html`, súbela a una dirección tuya y pega el enlace. Con permiso de micrófono es imprescindible.
 20. Formularios:
-    - **Seguridad de los datos**: no recoge ni comparte datos. Las grabaciones se quedan en el teléfono y se borran al salir de la pantalla, los avisos los pone el propio teléfono y el pago lo gestiona Play. La librería de avisos trae dentro la mensajería de Firebase, que sin configurar no se conecta.
-    - **Permisos**: micrófono (grabarse para compararse), avisos (el recordatorio) y compras.
+    - **Seguridad de los datos**: no recoge ni comparte datos. Las grabaciones se quedan en el teléfono, donde también se reconocen, y se borran al salir de la pantalla, los avisos los pone el propio teléfono y el pago lo gestiona Play. La librería de avisos trae dentro la mensajería de Firebase, que sin configurar no se conecta.
+    - **Permisos**: micrófono (leer en voz alta, compararse y saber qué se entendió), avisos (el recordatorio) y compras.
     - **Anuncios**: no tiene.
     - **Acceso a la app**: sin cuenta. Explica a quien la revise que de A2 a B2 se abre con la compra.
     - **Clasificación de contenido**: categoría de referencia o educación. En las frases y el vocabulario hay palabras como guerra, robo, asesino o alcohol, sin imágenes. Contéstalo tal cual, y marca que hay compras.

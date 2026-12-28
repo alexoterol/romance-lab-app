@@ -2,7 +2,7 @@
   "expo": {
     "name": "Romanica",
     "slug": "romanica",
-    "version": "0.7.0",
+    "version": "0.8.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -32,6 +32,7 @@
       ["expo-splash-screen", {"image": "./assets/splash.png", "imageWidth": 180, "backgroundColor": "#FFFFFF", "dark": {"image": "./assets/splash.png", "backgroundColor": "#1A1722"}}],
       "expo-font",
       ["expo-audio", {"microphonePermission": "Para grabarte y compararte con el modelo. La grabación no sale del teléfono.", "recordAudioAndroid": true, "enableBackgroundPlayback": false}],
+      ["expo-speech-recognition", {"microphonePermission": "Para grabarte y compararte con el modelo. La grabación no sale del teléfono.", "speechRecognitionPermission": "Para decirte qué palabras se entienden cuando lees en voz alta. Se hace dentro del teléfono."}],
       ["expo-notifications", {"icon": "./assets/aviso.png", "color": "#2440B3", "enableRemoteNotifications": false}],
       ["expo-iap", {"android": {"store": "play"}}],
       "./plugins/anki",

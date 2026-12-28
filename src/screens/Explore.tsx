@@ -29,6 +29,7 @@ export default function Explore() {
       <Shelf title={L("Leer, oír y hablar", "Read, hear and speak")}>
         <LinkRow title={L("Lecturas", "Readings")} detail={L(`${READINGS.length} textos de A1 a B2, con dictado`, `${READINGS.length} texts from A1 to B2, with dictation`)} onPress={() => nav.navigate("Readings")} />
         <LinkRow title={L("Diálogos", "Dialogues")} detail={L(`${DIALOGUES.length} conversaciones para oír e interpretar`, `${DIALOGUES.length} conversations to hear and act out`)} onPress={() => nav.navigate("Dialogues")} />
+        <LinkRow title={L("En voz alta", "Out loud")} detail={L("Di las frases que ya has estudiado", "Say the sentences you've already studied")} onPress={() => nav.navigate("Aloud")} />
         <LinkRow title={L("Cómo suenan", "How they sound")} detail={L("De la letra al sonido, con palabras para oír", "From letter to sound, with words to listen to")} onPress={() => nav.navigate("Guides", { group: "sounds" })} />
       </Shelf>
       <Shelf title={L("Consultar", "Look up")}>

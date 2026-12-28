@@ -1,7 +1,9 @@
 import { useIsFocused, useNavigation } from "@react-navigation/native";
 import { useMemo } from "react";
+import { linesFor } from "../content/aloud";
 import { DIALOGUES, PUZZLES, READINGS, UNITS, wordsById } from "../content";
 import { freeLevel, freeUnit } from "../core/access";
+import { BATCH, countLines } from "../core/aloud";
 import { dailyPuzzle, type Daily } from "../core/decipher";
 import { countDue, dayKey, deckDue, nextLesson, startOf, type NextLesson } from "../core/state";
 import type { Lang, Level, Text } from "../core/types";
@@ -15,6 +17,9 @@ const RANK: Record<Level, number> = { A1: 0, A2: 1, B1: 2, B2: 3 };
 const PER_CARD = 9;
 export const LESSON_MIN = 6;
 const READ_MIN = 4;
+const ALOUD_MIN = 2;
+/** Con menos frases estudiadas, todavía no merece la pena ofrecerlo. */
+const ENOUGH = 3;
 
 export interface Next { label: string; go: () => void }
 
@@ -48,17 +53,22 @@ export function usePlan() {
       reading && (turn || !dialogue) ? { kind: "Reading", id: reading.id, title: reading.title } : dialogue ? { kind: "Dialogue", id: dialogue.id, title: dialogue.title } : null;
     const daily: Daily = dailyPuzzle(PUZZLES, day, st, wordsById);
 
+    // Hablar toca en la lengua con más frases esperando.
+    const aloud = st.learning.map((l) => ({ lang: l, ...countLines(linesFor(state, l), state.spoken) })).filter((x) => x.total >= ENOUGH).sort((a, b) => b.due - a.due)[0] ?? null;
+    const said = Object.values(state.days[day] ?? {}).reduce((a, x) => a + (x?.said ?? 0), 0);
+
     const minutes = {
       review: Math.max(1, Math.round((due * PER_CARD) / 60)),
       lesson: LESSON_MIN,
       extra: READ_MIN,
+      aloud: ALOUD_MIN,
     };
     const left = {
       review: due > 0,
       lesson: !!lesson && (open || !done.includes("lesson")),
       extra: !!text && !done.includes("extra"),
     };
-    const total = (left.review ? minutes.review : 0) + (left.lesson ? minutes.lesson : 0) + (left.extra ? minutes.extra : 0) + (state.decoded[day] ? 0 : 1);
+    const total = (left.review ? minutes.review : 0) + (left.lesson ? minutes.lesson : 0) + (left.extra ? minutes.extra : 0) + (state.decoded[day] ? 0 : 1) + (aloud?.due && !said ? ALOUD_MIN : 0);
     /** Una unidad de antes de donde empezó: lo de después es de pago. */
     const behind = !!lesson && UNITS.indexOf(lesson.unit) < startOf(state, UNITS, lesson.lang);
 
@@ -72,7 +82,7 @@ export function usePlan() {
     };
     /** El siguiente paso del plan, para encadenarlos sin volver a la portada. */
     const next: Next | null = open ? { label: label.lesson, go: goLesson } : left.review ? { label: label.review, go: goReview } : left.lesson ? { label: label.lesson, go: goLesson } : left.extra ? { label: label.extra, go: goText } : null;
-    return { due, lesson, locked, behind, open, lang, text, daily, minutes, left, total, done, next, label, goReview, goLesson, goText, ready: !left.review && !left.lesson };
+    return { due, lesson, locked, behind, open, lang, text, daily, aloud: aloud && { lang: aloud.lang, n: Math.min(BATCH, aloud.due || aloud.total), due: aloud.due }, said, minutes, left, total, done, next, label, goReview, goLesson, goText, ready: !left.review && !left.lesson };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state, st, full, day, ui, nav, useIsFocused()]);
 }

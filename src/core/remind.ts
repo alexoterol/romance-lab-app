@@ -1,6 +1,6 @@
 /** Qué avisar y cuándo. Los avisos los pone el propio teléfono: nada sale de él. */
 import { State } from "./srs";
-import { cutoff, dayKey, type AppState } from "./state";
+import { cutoff, dayKey, studiedOn, type AppState } from "./state";
 import type { Text } from "./types";
 
 export interface Notice { at: Date; text: Text }
@@ -26,7 +26,7 @@ function textFor(n: number, last: boolean): Text {
 export function notices(s: AppState, now = new Date()): Notice[] {
   const time = s.settings?.remind;
   if (time === null || time === undefined) return [];
-  const studied = Object.values(s.days[dayKey(now)] ?? {}).some((x) => (x?.n ?? 0) > 0);
+  const studied = studiedOn(s.days, dayKey(now));
   const out: Notice[] = [];
   for (let i = 0; i <= AHEAD; i++) {
     const at = new Date(now.getFullYear(), now.getMonth(), now.getDate() + i, Math.floor(time / 60), time % 60);

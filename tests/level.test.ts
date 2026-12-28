@@ -209,7 +209,7 @@ describe("qué es gratis", () => {
     // Lo que promete la pantalla de compra.
     const refs = (list: typeof decks) => new Set(list.flatMap((d) => d.items.map((x) => `${x.kind}:${x.ref}`)));
     expect(refs(decks).size - refs(decks.filter((d) => deckIsFree(d.id, [mine]))).size).toBeGreaterThanOrEqual(2500);
-    expect(UNITS.length - 9).toBe(26);
+    expect(UNITS.length - 9).toBe(28);
     expect(READINGS.filter((x) => x.level !== "A1")).toHaveLength(18);
     expect(DIALOGUES.filter((x) => x.level !== "A1")).toHaveLength(18);
   });

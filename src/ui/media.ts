@@ -29,6 +29,17 @@ export async function dropMedia(deck?: string): Promise<void> {
   if (dir.exists) dir.delete();
 }
 
+/** Al abrir la app: tomas que quedaron de un cierre a media frase. Se vacían las carpetas de la grabadora, en iOS y en Android. */
+export function sweepTakes() {
+  try {
+    for (const name of ["ExpoAudio", "Audio"]) {
+      const dir = new Directory(Paths.cache, name);
+      if (dir.exists) for (const x of dir.list()) if (x instanceof File) x.delete();
+    }
+    const last = new File(Paths.cache, "romanica-toma.wav");
+    if (last.exists) last.delete();
+  } catch { /* El sistema vacía la caché cuando le parece. */ }
+}
 /** Borra lo que uno se grabó para oírse. */
 export function dropTake(uri: string) {
   try { new File(uri).delete(); } catch { /* Ya no estaba. */ }

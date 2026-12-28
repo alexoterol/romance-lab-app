@@ -167,7 +167,8 @@ export default function Session({ route, navigation }: Props<"Session">) {
       params.mode === "lesson" && part === 1 ? { label: L("Seguir con la segunda parte", "Go on to part two"), go: () => navigation.replace("Session", { ...params, part: 2 }) }
       : params.mode === "lesson" || params.mode === "review" ? plan.next && { ...plan.next, go: () => { navigation.popToTop(); plan.next!.go(); } }
       : null;
-    return <Summary score={score} misses={misses} onDone={navigation.goBack} next={again} mode={params.mode} unit={params.mode === "lesson" && part === 2 ? unitsById.get(params.unit) : undefined} lang={params.mode === "lesson" ? params.lang : undefined} advice={adviceFor(trace)} onGuide={(id) => navigation.replace("Guide", { id })} />;
+    return <Summary score={score} misses={misses} onDone={navigation.goBack} next={again} mode={params.mode} unit={params.mode === "lesson" && part === 2 ? unitsById.get(params.unit) : undefined} lang={params.mode === "lesson" ? params.lang : undefined} advice={adviceFor(trace)} onGuide={(id) => navigation.replace("Guide", { id })}
+      onAloud={params.mode === "lesson" ? () => navigation.replace("Aloud", { lang: params.lang, unit: params.unit }) : undefined} />;
   }
 
   const passive = step.kind === "row" || step.kind === "meet" || step.kind === "speak";
@@ -572,7 +573,7 @@ function Footer({ step, result, passive, byEar, onNext, canCheck, onCheck, onSki
   );
 }
 
-function Summary({ score, misses, onDone, next, mode, unit, lang, advice, onGuide }: { score: { right: number; total: number }; misses: Miss[]; onDone: () => void; next: Next | null; mode: string; unit?: Unit; lang?: Lang; advice: string | null; onGuide: (id: string) => void }) {
+function Summary({ score, misses, onDone, next, mode, unit, lang, advice, onGuide, onAloud }: { score: { right: number; total: number }; misses: Miss[]; onDone: () => void; next: Next | null; mode: string; unit?: Unit; lang?: Lang; advice: string | null; onGuide: (id: string) => void; onAloud?: () => void }) {
   const { L, ui, T, state } = useApp();
   const later = tomorrow(state);
   const guide = advice ? guidesById.get(advice) : undefined;
@@ -599,6 +600,7 @@ function Summary({ score, misses, onDone, next, mode, unit, lang, advice, onGuid
           {misses.map((m) => <Phrase key={m.step.id} lang={m.step.lang} text={label(m)} />)}
         </View>
       ) : null}
+      {onAloud ? <LinkRow title={L("Dilas en voz alta", "Say them out loud")} detail={L("Las frases de esta lección, un par de minutos", "This lesson's sentences, a couple of minutes")} onPress={onAloud} /> : null}
       {guide ? (
         <View>
           <Txt k="head">{L("Por lo que fallaste, te conviene", "Given what you missed, try")}</Txt>

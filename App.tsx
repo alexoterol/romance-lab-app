@@ -9,6 +9,7 @@ import { StatusBar } from "expo-status-bar";
 import React, { useEffect } from "react";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import Navigation from "./src/Navigation";
+import { sweepTakes } from "./src/ui/media";
 import { ShopProvider } from "./src/ui/shop";
 import { AppProvider } from "./src/ui/store";
 
@@ -23,6 +24,7 @@ export default function App() {
     SofiaSansCondensed_800ExtraBold,
   });
   const ready = loaded || !!error;
+  useEffect(sweepTakes, []);
   useEffect(() => {
     if (ready) void SplashScreen.hideAsync().catch(() => undefined);
   }, [ready]);

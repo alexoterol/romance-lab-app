@@ -35,7 +35,7 @@ export default function Paywall({ onBack }: { onBack: () => void }) {
     >
       <View style={{ gap: 12 }}>
         {[
-          L("26 unidades más, de A2 a B2, en portugués, italiano, francés y español", "26 more units, A2 to B2, in Portuguese, Italian, French and Spanish"),
+          L("28 unidades más, de A2 a B2, en portugués, italiano, francés y español", "28 more units, A2 to B2, in Portuguese, Italian, French and Spanish"),
           L("Unas 2.500 tarjetas más por lengua, con sus frases", "About 2,500 more cards per language, with sentences"),
           L("Los 78 verbos, las 126 expresiones y todos los mazos de frases y temas", "All 78 verbs, all 126 expressions and every phrase and topic deck"),
           L("18 lecturas y 18 diálogos más, para oír, escribir al dictado e interpretar", "18 more readings and 18 more dialogues to hear, write down and act out"),

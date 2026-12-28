@@ -1,6 +1,6 @@
 {
   "name": "romanica",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "private": true,
   "description": "Aprende portugués, italiano, francés y español como un solo sistema.",
   "main": "index.ts",
@@ -35,6 +35,7 @@
     "expo-notifications": "~58.1.12",
     "expo-sharing": "~58.0.25",
     "expo-speech": "~58.0.4",
+    "expo-speech-recognition": "~58.2.0",
     "expo-splash-screen": "~58.0.16",
     "expo-status-bar": "~58.0.6",
     "expo-system-ui": "~58.0.7",

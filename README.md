@@ -11,7 +11,7 @@ npm install
 npx expo start      # escanea el código con Expo Go
 ```
 
-En Expo Go no hay tienda y los avisos pueden no funcionar: para probar eso hace falta compilar.
+En Expo Go no hay tienda, los avisos pueden no funcionar y al grabarse solo se puede comparar de oído: para probar la compra, los avisos y que el teléfono diga qué entendió hace falta compilar.
 
 | Comando | Qué hace |
 |---|---|
@@ -29,15 +29,16 @@ Al subirlo a GitHub, `.github/workflows/app.yml` pasa las pruebas y deja un APK 
 - **Plan de hoy:** repasar, media lección de unos seis minutos y algo que leer u oír, encadenados con un botón. Una prueba de dos minutos dice por qué unidad empezar en cada lengua.
 - **Lecciones:** palabras antes que teoría, y seis maneras de practicar: elegir, reconocer de oído, completar, montar la frase con una ficha de otra lengua de sobra, escribir al dictado y decirlo en voz alta. Salir a medias no obliga a empezar otra vez ese día.
 - **Descifra:** una frase al día en una lengua hermana, a poder ser una que no se estudia. Se comparte el resultado, no la frase. Hay 322 frases.
-- **Hablar:** en lecciones, diálogos, lecturas y tarjetas, uno se graba y se compara con el modelo. En los diálogos se hace de una de las dos personas. La app no pone nota: no hay reconocimiento de voz.
+- **En voz alta:** cada día, seis frases de las que ya se han estudiado en lecciones y mazos, para leerlas en voz alta. El teléfono dice qué palabras entendió, sin conexión, y la app explica el sonido que falló. También se puede hacer en lecciones, diálogos, lecturas y tarjetas. No es una nota de acento.
 - **Pruebas de nivel:** veinte preguntas de gramática, palabras y oído, de A1 a B2. Se aprueban con 16. Cada unidad dice qué se sabe hacer al terminarla, y Progreso lo va juntando.
-- **Ruta:** 35 unidades de A1 a B2 y 139 patrones, cada uno comparado en las cuatro lenguas. Cada patrón tiene una explicación larga con su porqué, una tabla, frases de ejemplo y un truco para recordarlo en la lengua que se estudia. Hay 425 huecos con explicación, al menos tres por lengua y unidad, también en español.
+- **Ruta:** 37 unidades de A1 a B2 y 147 patrones, cada uno comparado en las cuatro lenguas. Cada patrón tiene una explicación larga con su porqué, una tabla, frases de ejemplo y un truco para recordarlo en la lengua que se estudia. Hay 450 huecos con explicación, al menos tres por lengua y unidad, también en español.
 - **Mazos:** tarjetas de dos caras con voz. Unas 3.130 por lengua, repartidas por nivel, por tema (34), por situación (25), por expresiones (9) y por lectura (24), más los que quien estudia cree o traiga de Anki.
 - **Lecturas:** 24 textos originales de A1 a B2, seis por nivel, alineados frase a frase en las cuatro lenguas: cuentos, cartas, noticias, reseñas, una entrevista, artículos de opinión. Se leen o se oyen a ciegas; al tocar una frase salen su traducción y sus hermanas. Cada una acaba con preguntas, notas, un mazo con sus palabras y algo que escribir, que después se compara con un ejemplo.
 - **Expresiones:** 126 modismos y refranes con la imagen que usa cada lengua: *hay gato encerrado, nesse mato tem coelho, gatta ci cova, il y a anguille sous roche*.
 - **Acertijos y retos:** cada lección abre con algo que se resuelve deduciendo, sin nota, y cierra con algo que hacer fuera de la app.
 - **Puentes:** 12 cambios de sonido y 21 terminaciones, con su historia y un probador que predice una palabra en las otras lenguas. Están en Explorar.
 - **Ganchos:** 151 parentescos o imágenes para las palabras a las que no llega ningún puente (*maison* es *mansión*). Quien estudia puede escribir los suyos.
+- **Racha que perdona e hitos:** cada siete días seguidos se gana uno libre, que se gasta solo si un día se falta. En Progreso hay nueve metas grandes, plegadas, sin puntos ni avisos.
 - **Guías:** 17 técnicas de memoria con sus fuentes, la pronunciación de cada lengua con palabras para oír, y de dónde vienen las cuatro.
 - **Diccionario:** 2.528 palabras en las cuatro lenguas, 2.452 de ellas con frase de ejemplo. Aparte, 197 palabras muy usadas que solo tiene una lengua (*jeito*, *magari*, *truc*).
 - **338 frases, 78 verbos en seis tiempos, 24 diálogos, 113 falsos amigos,** también para quien aprende español. Fichas de nueve exámenes oficiales con su fuente.
@@ -85,11 +86,31 @@ El lector de zip, de SQLite y de los paquetes es TypeScript sin código nativo (
 
 El progreso se guarda en 32 cajones compactos en lugar de uno solo, porque Android no lee filas de más de 2 MB. Lo guardado por la 0.3 se convierte solo al abrir.
 
-## Tres decisiones que conviene conocer
+## Cómo funciona «En voz alta»
+
+- **Solo frases ya estudiadas:** las de los patrones vistos, las de las tarjetas contestadas alguna vez, los ejemplos de sus palabras y las de los mazos propios. Entre 2 y 12 palabras.
+- **Calendario propio:** 1, 3, 7, 16, 35 y 70 días si sale clara a la primera. Lo que no se entendió vuelve antes, y ocupa como mucho la mitad de la sesión. Nunca mueve los repasos de FSRS: leer una frase no demuestra que se recuerde.
+- **Se compara el sonido, no la ortografía** (`src/core/sounds.ts`): *chante* y *chantent* son lo mismo dicho en voz alta, y «a las 7» es «a las siete».
+- **Quien habla tiene la última palabra:** «La dije bien: oyó mal». Los reconocedores fallan con frases cortas, también con nativos.
+- **Los consejos** salen de las guías de pronunciación. `src/content/soundTips.ts` solo dice en qué palabras aparece cada sonido.
+
+**La voz no sale del teléfono**, y hay que conservarlo así al tocar `src/ui/listen.ts`:
+
+- En iOS la app solo pide el micrófono, nunca el permiso de reconocimiento de voz. Sin él, Apple no puede reconocer en sus servidores. No hay que añadirlo.
+- En Android se usa el reconocedor propio del teléfono, que existe desde Android 13. Antes de esa versión, se compara de oído. Si falta una lengua, se ofrece bajarla, y solo si se acepta.
+- La grabación es un archivo temporal: se borra al hacer otra, al seguir, al salir y, si la app se cerró de golpe, al volver a abrirla.
+
+Con voces sintéticas y un reconocedor pequeño sin conexión, las nativas sacaron de media 0,93 en francés, 0,85 en español, 0,77 en italiano y 0,75 en portugués de Brasil; las mismas frases con voz de otra lengua, 0,40, 0,68, 0,69 y 0,65. Es decir: en francés distingue bien, y en las otras tres solo por encima. No se ha medido en teléfonos, y no dice nada del ritmo ni de la entonación.
+
+Un metaanálisis de 15 estudios encontró un efecto medio al practicar la pronunciación con reconocimiento de voz (g = 0,69), mayor en los sonidos sueltos que en la entonación, y mayor cuando se corrige que cuando solo se transcribe. Eran estudiantes de inglés.
+
+## Cuatro decisiones que conviene conocer
 
 **Una tarjeta por lengua.** La versión 0.1 ponía las cuatro formas en una sola tarjeta. Era un error: fallar una obligaba a repasar las cuatro, y la curva de memoria no describía ninguna.
 
 **Lenguas escalonadas.** Cada lengua espera a que la anterior haya hecho dos lecciones más. En un estudio del Instituto Max Planck, aprender palabras en español empeoró el acceso a las mismas palabras en inglés que los participantes ya sabían. Otro, con una lengua artificial parecida al inglés y al español, encontró que el parecido estorba al principio y ayuda después. No conozco un estudio que compare este escalonado concreto con aprenderlas a la vez, así que es una apuesta razonada y se puede desactivar en Ajustes. El README anterior decía que la investigación demostraba que aprenderlas juntas es más rápido; no lo demuestra.
+
+**Una sola app.** La 0.8 reúne lo que tenía Romance Lab, otra app del mismo autor: la práctica en voz alta, los reflexivos, los adverbios y la racha que perdona. Lo demás ya estaba en Romanica, o no encajaba con ella, como los puntos y los niveles.
 
 **La app reconoce a las hermanas.** Si preguntas por *noite* y escribes *notte*, no lo trata como errata: te dice que es italiano y lleva la cuenta de qué lengua se te cuela en cuál.
 
@@ -130,6 +151,8 @@ Las traducciones nuevas no se compararon con Apertium, como sí se hizo en la 0.
 
 En la 0.7, otro modelo de lenguaje leyó todo el contenido en portugués, italiano y francés, como lo haría un lector nativo exigente. Hizo 202 observaciones: 42 huecos en los que una opción «mala» también valía o podía valer, calcos del español en frases sueltas y unas veinticinco palabras del diccionario poco naturales (*fameux* por *célèbre*, *ordenado* por *salário*). Se revisaron una por una y se corrigieron casi todas. Las lecturas y los diálogos fueron lo que mejor salió. El español no pasó por esa lectura.
 
+Lo añadido en la 0.8 (dos unidades de A2, 25 huecos y 8 patrones) pasó por Hunspell y por las reglas de las pruebas. No lo ha leído ningún otro modelo ni ningún hablante nativo.
+
 Nada de eso sustituye a un hablante nativo. Las frases y las explicaciones las escribió un modelo de lenguaje, y una frase puede ser correcta y sonar rara. Antes de cobrar por la app, alguien debería leerlas en cada lengua.
 
 ## Estructura
@@ -140,9 +163,9 @@ scripts/        compilan y revisan el contenido
 src/core/       motor sin dependencias de React Native: corrección, repaso, plan, conjugador, predicción
 src/content/    unidades, puentes, ganchos, verbos, diálogos, exámenes
   depth/        la explicación larga de cada unidad, por niveles, y los trucos por lengua
-  late/         las unidades de B1 y B2 añadidas en la 0.4
+  late/         las unidades de B1 y B2 añadidas en la 0.4, y las dos de A2 de la 0.8
   guides/       memoria, pronunciación e historia
-src/ui/         tema, componentes, almacenamiento, voz, grabación, avisos y compra
+src/ui/         tema, componentes, almacenamiento, voz, grabación, reconocimiento, avisos y compra
 src/screens/    pantallas
 plugins/        ajustes de Android: mazos de Anki y micrófono opcional
 store/          textos, imágenes, privacidad y pasos para Play Store
@@ -182,7 +205,7 @@ Los textos largos marcan las formas que citan, y la app las pinta con el color d
 
 ## Lo que falta
 
-- Probarla en teléfonos reales: hasta ahora se ha ejecutado en navegador y se ha empaquetado el código para Android e iOS, pero no se ha compilado un APK. La compra, los avisos y la grabación en el teléfono no se han probado nunca; la compra ni siquiera se puede probar hasta que la app esté en Play Console.
+- Probarla en teléfonos reales: hasta ahora se ha ejecutado en navegador y se ha empaquetado el código para Android e iOS, pero no se ha compilado un APK. La compra, los avisos, la grabación y el reconocimiento de voz no se han probado nunca en un teléfono; la compra ni siquiera se puede probar hasta que la app esté en Play Console.
 - Decidir el nombre: hubo un juego del Ministerio de Cultura francés que se llamaba igual. Está explicado en `store/LANZAMIENTO.md`.
 - Revisión por hablantes nativos.
 - Voces grabadas: hoy la voz es la del teléfono, y su calidad depende del aparato.
@@ -198,6 +221,7 @@ El camino hasta la tienda está en `store/LANZAMIENTO.md`.
 - [Bartolotti y Marian, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC7451201)
 - Memoria: cada guía enlaza sus estudios. Los principales son [Dunlosky et al., 2013](https://doi.org/10.1177/1529100612453266), [Cepeda et al., 2008](https://pubmed.ncbi.nlm.nih.gov/19076480/), [Kornell et al., 2009](https://pubmed.ncbi.nlm.nih.gov/19586265/) y [Pan et al., 2024](https://sc-pan.github.io/pdf/PRKL_2024.pdf), este con verbos de español y francés.
 - Mazos: [Nakata y Suzuki, 2019](https://www.cambridge.org/core/product/F58BA8D70385603B9C42E408BFCB8A10), [Webb, 2005](https://www.cambridge.org/core/product/DDF362AE7B13D1949B1CD591DA2F3414), [Vaughn et al., 2016](https://link.springer.com/10.3758/s13421-016-0606-y) y [Schmitt et al., 2015](https://www.cambridge.org/core/product/1D217A56A2E0056E67802A6A8360FDDE).
+- Pronunciación: [Ngo, Chen y Lai, 2024](https://www.cambridge.org/core/journals/recall/article/effectiveness-of-automatic-speech-recognition-in-eslefl-pronunciation-a-metaanalysis/A915444CF252B61D14961D2FE733822D).
 - [FSRS](https://github.com/open-spaced-repetition/awesome-fsrs) y los formatos de Anki: [texto](https://docs.ankiweb.net/importing/text-files.html) y [SQLite](https://www.sqlite.org/fileformat2.html), que es lo que hay dentro de un `.apkg`.
 - [FrequencyWords](https://github.com/hermitdave/FrequencyWords), solo para medir.
 - Exámenes: la fuente de cada uno está en `src/content/exams.ts`.

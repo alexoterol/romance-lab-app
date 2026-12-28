@@ -4,6 +4,8 @@ import type { Settings } from "../core/state";
 import type { Lang } from "../core/types";
 
 const LOCALE: Record<Lang, string> = { es: "es-MX", pt: "pt-BR", it: "it-IT", fr: "fr-FR" };
+/** La variedad con la que se habla y se escucha cada lengua. */
+export const localeOf = (lang: Lang, st: Pick<Settings, "ptVariant">): string => (lang === "pt" && st.ptVariant === "PT" ? "pt-PT" : LOCALE[lang]);
 
 /** Lenguas con voz en el aparato. Sin voz propia, mejor callar que leer italiano con acento inglés. */
 let voices: Speech.Voice[] | null = null;
@@ -45,7 +47,7 @@ export function say(text: string, lang: Lang, st: Pick<Settings, "ptVariant">, o
     onDone?.();
     return;
   }
-  const language = lang === "pt" && st.ptVariant === "PT" ? "pt-PT" : LOCALE[lang];
+  const language = localeOf(lang, st);
   const pick = voices?.find((v) => v.language.replace("_", "-") === language) ?? voices?.find((v) => base(v.language) === lang);
   Speech.stop();
   // «el collar (de un animal)»: la aclaración se lee, no se dice.

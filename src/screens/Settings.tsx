@@ -82,6 +82,10 @@ export default function Settings({ navigation }: Props<"Settings">) {
         <Chip label={L("Sonar al responder", "Speak after answering")} on={st.autoplay} onPress={() => set({ autoplay: true })} />
         <Chip label={L("Solo si la toco", "Only when tapped")} on={!st.autoplay} onPress={() => set({ autoplay: false })} />
       </Group>
+      <Group title={L("Al grabarte", "When you record yourself")} help={L("Si tu teléfono sabe reconocer esa lengua sin conexión, te dice qué palabras entendió. No es una nota de acento, y a veces se equivoca.", "If your phone can recognize that language offline, it tells you which words it understood. It isn't a grade for your accent, and sometimes it's wrong.")}>
+        <Chip label={L("Decirme qué se entendió", "Tell me what came through")} on={st.marks} onPress={() => set({ marks: true })} />
+        <Chip label={L("Solo compararme de oído", "Just compare by ear")} on={!st.marks} onPress={() => set({ marks: false })} />
+      </Group>
 
       <Disclosure label={L("Avanzado", "Advanced")}>
       {st.learning.length > 1 ? (
@@ -146,7 +150,7 @@ export default function Settings({ navigation }: Props<"Settings">) {
 
       <View style={{ gap: 8, borderTopWidth: 1, borderTopColor: p.line, paddingTop: 16 }}>
         <Txt k="sub">{L("Privacidad", "Privacy")}</Txt>
-        <Txt k="small" soft>{L("Sin cuentas, sin anuncios y sin seguimiento. Romanica no envía a ningún sitio lo que estudias, y lo que te grabas para oírte se borra al salir de la pantalla. La compra la gestiona la tienda de tu teléfono. Si tienes activada la copia de seguridad de Android, Google guarda una en tu propia cuenta.", "No accounts, no ads, no tracking. Romanica doesn't send what you study anywhere, and recordings you make of yourself are deleted when you leave the screen. Purchases are handled by your phone's store. If Android backup is on, Google keeps a copy in your own account.")}</Txt>
+        <Txt k="small" soft>{L("Sin cuentas, sin anuncios y sin seguimiento. Romanica no envía a ningún sitio lo que estudias, y lo que te grabas se comprueba dentro del teléfono y se borra al salir de la pantalla. La compra la gestiona la tienda de tu teléfono. Si tienes activada la copia de seguridad de Android, Google guarda una en tu propia cuenta.", "No accounts, no ads, no tracking. Romanica doesn't send what you study anywhere, and recordings you make of yourself are checked on the phone and deleted when you leave the screen. Purchases are handled by your phone's store. If Android backup is on, Google keeps a copy in your own account.")}</Txt>
         <Txt k="sub" style={{ marginTop: 8 }}>{L("Con ayuda de", "With help from")}</Txt>
         <Txt k="small" soft>{L("El calendario de repasos es FSRS, de Open Spaced Repetition (licencia MIT). La letra es Sofia Sans, de Lettersoup (SIL OFL 1.1). La voz es la de tu aparato. Los mazos siguen el método que popularizó Anki, pero la app no tiene relación con Anki.", "The review schedule is FSRS, by Open Spaced Repetition (MIT license). The typeface is Sofia Sans, by Lettersoup (SIL OFL 1.1). The voice is your device's. Decks follow the method Anki made popular, but the app isn't affiliated with Anki.")}</Txt>
         <Txt k="small" soft>Romanica {VERSION}{full ? L(", completa", ", full version") : ""}</Txt>

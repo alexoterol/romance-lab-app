@@ -1,5 +1,7 @@
 import type { Grade } from "ts-fsrs";
 import { grade, isExercise, newCard, Rating, RETENTION, State, unpackCard, type Card, type PackedCard } from "./srs";
+import { nextSpoken, type Spoken } from "./aloud";
+import type { Clarity } from "./spoken";
 import { LANGS, type Lang, type Level, type UiLang, type Unit, type Word } from "./types";
 
 export interface Settings {
@@ -14,6 +16,8 @@ export interface Settings {
   dailyNew: number;
   ptVariant: "BR" | "PT";
   autoplay: boolean;
+  /** Al grabarse, que el teléfono diga qué palabras entendió, si sabe hacerlo sin conexión. */
+  marks: boolean;
   /** Tarjetas nuevas por tanda en los mazos. */
   deckNew: number;
   /** Cuánto se quiere recordar: 0.85, 0.9 o 0.95. */
@@ -59,6 +63,8 @@ export interface DayLog {
   fresh: number;
   /** Tarjetas de mazo estrenadas. No gastan el cupo de las lecciones. */
   deck?: number;
+  /** Frases dichas en voz alta. No cuentan como acierto ni como fallo. */
+  said?: number;
 }
 
 export interface AppState {
@@ -89,11 +95,13 @@ export interface AppState {
   exams: Partial<Record<Lang, Pass[]>>;
   /** Fecha → resultado de «Descifra», una cifra por palabra: 2 a la primera, 1 con pista, 0 no. */
   decoded: Record<string, string>;
+  /** Frase y lengua → cómo salió la última vez y cuándo vuelve. */
+  spoken: Record<string, Spoken>;
 }
 
 export const EMPTY: AppState = {
   v: 2, settings: null, done: {}, cards: {}, days: {}, mixups: {}, saved: [], heard: {}, notes: {}, mine: [],
-  placed: {}, sample: {}, half: [], plan: { day: "", done: [] }, exams: {}, decoded: {},
+  placed: {}, sample: {}, half: [], plan: { day: "", done: [] }, exams: {}, decoded: {}, spoken: {},
 };
 
 export function dayKey(d = new Date()): string {
@@ -133,12 +141,13 @@ export type Action =
   | { type: "exam"; lang: Lang; pass: Pass }
   | { type: "tick"; item: PlanItem; now?: Date }
   | { type: "decoded"; day: string; marks: string }
+  | { type: "spoke"; lang: Lang; id: string; clarity: Clarity; tries: number; missed: number[]; now?: Date }
   | { type: "toggleSaved"; key: string }
   | { type: "heard"; id: string; lang: Lang }
   | { type: "note"; word: string; text: string }
   | { type: "reset" };
 
-export const DEFAULTS: Settings = { ui: "es", knows: ["es"], learning: ["pt", "it", "fr"], staggered: true, dailyNew: 8, ptVariant: "BR", autoplay: true, deckNew: 10, retention: 0.9, deckDir: "read", deckEar: false, remind: null };
+export const DEFAULTS: Settings = { ui: "es", knows: ["es"], learning: ["pt", "it", "fr"], staggered: true, dailyNew: 8, ptVariant: "BR", autoplay: true, marks: true, deckNew: 10, retention: 0.9, deckDir: "read", deckEar: false, remind: null };
 
 export const halfKey = (unit: string, lang: Lang) => `${unit}:${lang}`;
 
@@ -192,6 +201,17 @@ export function reduce(s: AppState, a: Action): AppState {
       // Con dos meses basta para enseñar la racha.
       const kept = Object.fromEntries(Object.entries(s.decoded).sort(([x], [y]) => (x < y ? 1 : -1)).slice(0, 60));
       return s.decoded[a.day] ? s : { ...s, decoded: { ...kept, [a.day]: a.marks } };
+    }
+    case "spoke": {
+      const now = a.now ?? new Date();
+      const k = dayKey(now);
+      const prev = s.days[k]?.[a.lang] ?? { n: 0, ok: 0, fresh: 0 };
+      return {
+        ...s,
+        days: { ...s.days, [k]: { ...s.days[k], [a.lang]: { ...prev, said: (prev.said ?? 0) + 1 } } },
+        // Leerla no demuestra que se recuerde: las tarjetas no se tocan.
+        spoken: { ...s.spoken, [a.id]: nextSpoken(s.spoken[a.id], a, now) },
+      };
     }
     case "toggleSaved":
       return { ...s, saved: s.saved.includes(a.key) ? s.saved.filter((x) => x !== a.key) : [a.key, ...s.saved] };
@@ -255,7 +275,7 @@ export function parseBackup(raw: string): AppState | null {
     const whole = <T,>(v: T | undefined, or: T): T => (v && typeof v === "object" && Array.isArray(v) === Array.isArray(or) ? v : or);
     return {
       ...EMPTY, ...x, cards, notes, mine, settings,
-      placed: whole(x.placed, {}), sample: whole(x.sample, {}), half: whole(x.half, []), exams: whole(x.exams, {}), decoded: whole(x.decoded, {}),
+      placed: whole(x.placed, {}), sample: whole(x.sample, {}), half: whole(x.half, []), exams: whole(x.exams, {}), decoded: whole(x.decoded, {}), spoken: whole(x.spoken, {}),
       plan: Array.isArray(x.plan?.done) ? x.plan : EMPTY.plan,
     } as AppState;
   } catch {
@@ -265,18 +285,49 @@ export function parseBackup(raw: string): AppState | null {
 
 // ── Consultas ──────────────────────────────────────────────────────────────
 
-/** Días seguidos con actividad. Hoy todavía no cuenta en contra. */
-export function streak(days: AppState["days"], now = new Date()): number {
-  const active = (d: Date) => Object.values(days[dayKey(d)] ?? {}).some((x) => (x?.n ?? 0) > 0);
-  const d = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  if (!active(d)) d.setDate(d.getDate() - 1);
-  let n = 0;
-  while (active(d)) {
-    n++;
-    d.setDate(d.getDate() - 1);
-  }
-  return n;
+/** Lo hecho un día en una lengua: respuestas y frases dichas. */
+export const effort = (x?: DayLog): number => (x?.n ?? 0) + (x?.said ?? 0);
+export const studiedOn = (days: AppState["days"], day: string): boolean => Object.values(days[day] ?? {}).some((x) => effort(x) > 0);
+
+/** Cada siete días seguidos se gana uno libre, hasta tres. Más de dos días sin aparecer ya no los cubre nada. */
+const REST_EVERY = 7;
+const REST_MAX = 3;
+const GAP_MAX = 2;
+export interface Streak {
+  /** Días estudiados sin romper la racha. Los libres no suman. */
+  run: number;
+  longest: number;
+  /** Los que quedan por gastar. */
+  rest: number;
+  /** Días libres que se han gastado desde la última vez que se estudió, o para llegar a ella. */
+  used: number;
 }
+const dayNumber = (k: string) => { const [y, m, d] = k.split("-").map(Number) as [number, number, number]; return Math.round(Date.UTC(y, m - 1, d) / 864e5); };
+
+/** La racha, calculada desde el principio con lo que hay apuntado. Hoy todavía no cuenta en contra. */
+export function streakOf(days: AppState["days"], now = new Date()): Streak {
+  const today = dayNumber(dayKey(now));
+  const list = Object.keys(days).filter((k) => studiedOn(days, k)).map(dayNumber).filter((n) => n <= today).sort((a, b) => a - b);
+  let run = 0, longest = 0, rest = 0, used = 0;
+  let last: number | null = null;
+  /** Salta los días perdidos con los libres, o empieza de cero. */
+  const cross = (missed: number) => {
+    used = 0;
+    if (missed <= 0) return;
+    if (missed <= GAP_MAX && missed <= rest) { rest -= missed; used = missed; }
+    else { run = 0; rest = 0; }
+  };
+  for (const n of list) {
+    if (last !== null) cross(n - last - 1);
+    run++;
+    if (run % REST_EVERY === 0) rest = Math.min(REST_MAX, rest + 1);
+    longest = Math.max(longest, run);
+    last = n;
+  }
+  if (last !== null && last < today) cross(today - last - 1);
+  return { run, longest, rest, used };
+}
+export const streak = (days: AppState["days"], now = new Date()): number => streakOf(days, now).run;
 
 /** La otra cara de la misma palabra ya salió hoy: verla ahora sería hacer trampa. */
 export function buried(cards: AppState["cards"], id: string, now: Date): boolean {

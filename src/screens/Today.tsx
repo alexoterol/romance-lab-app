@@ -4,7 +4,7 @@ import { Linking, Platform, Pressable, View } from "react-native";
 import { bridgesOf, UNITS, WORDS } from "../content";
 import { squares } from "../core/decipher";
 import { tomorrow } from "../core/remind";
-import { dayKey, streak } from "../core/state";
+import { dayKey, streakOf } from "../core/state";
 import type { Lang } from "../core/types";
 import { Button, Icon, LinkRow, Screen, Tag, Txt, Unsaved, WordWall } from "../ui/kit";
 import { useShop } from "../ui/shop";
@@ -50,9 +50,9 @@ export default function Today() {
     return POOL[(Math.floor(Date.UTC(y, m - 1, d) / 864e5) * 17) % POOL.length]!;
   }, [today]);
   const bridge = bridgesOf(word.id).find((b) => b.kind === "sound")!;
-  const run = streak(state.days);
+  const { run, used } = streakOf(state.days);
   const fresh = !Object.keys(state.done).length && !state.half.length;
-  const { lesson, text, done, left, daily } = plan;
+  const { lesson, text, done, left, daily, aloud, said } = plan;
   const marks = state.decoded[today];
   const later = tomorrow(state);
 
@@ -75,7 +75,7 @@ export default function Today() {
         {plan.ready ? (
           <Txt soft style={{ marginTop: 4 }}>
             {later ? L(`Mañana ${later === 1 ? "vuelve una tarjeta" : `vuelven ${later} tarjetas`}.`, `${later} ${later === 1 ? "card comes" : "cards come"} back tomorrow.`) + " " : ""}
-            {run > 1 ? L(`Llevas ${run} días seguidos.`, `That's ${run} days in a row.`) : ""}
+            {run > 1 ? (used ? L(`Llevas ${run} días. El que faltaste corre de nuestra cuenta.`, `That's ${run} days. The one you missed is on us.`) : L(`Llevas ${run} días seguidos.`, `That's ${run} days in a row.`)) : ""}
           </Txt>
         ) : null}
         <View style={{ marginTop: 6 }}>
@@ -90,6 +90,10 @@ export default function Today() {
           ) : null}
           {text ? (
             <Item done={!left.extra} lang={plan.lang} title={T(text.title)} detail={text.kind === "Reading" ? L("Lectura", "Reading") : L("Diálogo", "Dialogue")} minutes={plan.minutes.extra} onPress={plan.goText} />
+          ) : null}
+          {aloud && (aloud.due || said) ? (
+            <Item done={!!said} lang={aloud.lang} title={L("En voz alta", "Out loud")} minutes={plan.minutes.aloud} onPress={() => nav.navigate("Aloud", { lang: aloud.lang })}
+              detail={said ? L(`${said} ${said === 1 ? "frase dicha" : "frases dichas"} hoy`, `${said} ${said === 1 ? "sentence" : "sentences"} said today`) : L(`${aloud.n} ${aloud.n === 1 ? "frase que ya conoces" : "frases que ya conoces"}`, `${aloud.n} ${aloud.n === 1 ? "sentence" : "sentences"} you already know`)} />
           ) : null}
           <Item done={!!marks} title={L("Descifra", "Decipher")} minutes={1} onPress={() => nav.navigate("Decipher")}
             detail={marks ? squares(marks) : L(`Una frase en ${LANG_NAME[daily.lang].es}, sin diccionario`, `One sentence in ${LANG_NAME[daily.lang].en}, no dictionary`)} />

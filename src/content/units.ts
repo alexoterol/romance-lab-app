@@ -5,6 +5,7 @@ import { B1 } from "./depth/b1";
 import { ES } from "./depth/es";
 import { TIPS } from "./depth/tips";
 import { TIPS_ES } from "./depth/tipsEs";
+import { ADVERBS, REFLEXIVES } from "./late/a2";
 import { LATE_B1 } from "./late/b1";
 import { LATE_B2A } from "./late/b2a";
 import { LATE_B2B } from "./late/b2b";
@@ -674,6 +675,8 @@ export const UNITS: Unit[] = [
     ]
   ),
 
+  // Antes del pasado, que ya cuenta con ellos: «mi sono lavato».
+  late(REFLEXIVES),
   unit(
     "preposiciones", "A2",
     t("A, en, por, para", "To, in, by, for"),
@@ -906,6 +909,8 @@ export const UNITS: Unit[] = [
     ]
   ),
 
+  // Después del pasado, por «ho già mangiato», y antes de «mejor» y «peor».
+  late(ADVERBS),
   unit(
     "comparar", "A2",
     t("Más que, menos que", "More than, less than"),

@@ -5,7 +5,8 @@ import { CAN, UNITS, wordsById } from "../content";
 import { formOf } from "../core/exercises";
 import { canDo } from "../core/level";
 import { isSolid, isStubborn, State } from "../core/srs";
-import { dayKey, startOf, streak } from "../core/state";
+import { milestones } from "../core/milestones";
+import { dayKey, effort, startOf, streakOf } from "../core/state";
 import type { Lang } from "../core/types";
 import { Disclosure } from "../ui/deep";
 import { Bar, Icon, IconButton, LinkRow, Screen, Tag, Txt } from "../ui/kit";
@@ -16,13 +17,15 @@ export default function Progress() {
   const nav = useNavigation();
   const { state, st, L, T } = useApp();
   const p = usePalette();
-  const run = streak(state.days);
+  const { run, rest, used } = streakOf(state.days);
+  const goals = milestones(state, UNITS);
+  const reached = goals.filter((x) => x.now >= x.goal).length;
   const days = Array.from({ length: 14 }, (_, i) => {
     const d = new Date();
     d.setDate(d.getDate() - 13 + i);
     return { d, log: state.days[dayKey(d)] ?? {} };
   });
-  const max = Math.max(10, ...days.map(({ log }) => st.learning.reduce((a, l) => a + (log[l]?.n ?? 0), 0)));
+  const max = Math.max(10, ...days.map(({ log }) => st.learning.reduce((a, l) => a + effort(log[l]), 0)));
   const any = days.some(({ log }) => Object.keys(log).length);
   const cards = Object.values(state.cards);
   /** Falladas cuatro veces o más después de aprendidas. */
@@ -37,10 +40,10 @@ export default function Progress() {
       {any ? (
         <View style={{ gap: 8 }}>
           <Txt k="head">{run > 0 ? L(`${run} ${run === 1 ? "día" : "días"} en marcha`, `${run} ${run === 1 ? "day" : "days"} going`) : L("Últimas dos semanas", "Last two weeks")}</Txt>
-          <View accessibilityLabel={L("Respuestas por día en las últimas dos semanas", "Answers per day over the last two weeks")} style={{ flexDirection: "row", gap: 4, height: 110, alignItems: "flex-end" }}>
+          <View accessibilityLabel={L("Respuestas y frases dichas por día en las últimas dos semanas", "Answers and sentences said per day over the last two weeks")} style={{ flexDirection: "row", gap: 4, height: 110, alignItems: "flex-end" }}>
             {days.map(({ d, log }) => (
               <View key={dayKey(d)} style={{ flex: 1, justifyContent: "flex-end", height: 110 }}>
-                {st.learning.map((l) => <View key={l} style={{ height: ((log[l]?.n ?? 0) / max) * 106, backgroundColor: LANG_COLOR[l].bg }} />)}
+                {st.learning.map((l) => <View key={l} style={{ height: (effort(log[l]) / max) * 106, backgroundColor: LANG_COLOR[l].bg }} />)}
                 <View style={{ height: 2, backgroundColor: p.line }} />
               </View>
             ))}
@@ -49,6 +52,12 @@ export default function Progress() {
             <Txt k="small" soft>{L("Hace dos semanas", "Two weeks ago")}</Txt>
             <Txt k="small" soft>{L("Hoy", "Today")}</Txt>
           </View>
+          {run > 1 && (rest || used) ? (
+            <Txt k="small" soft>{[
+              used ? L(`${used === 1 ? "Faltaste un día y la racha sigue" : "Faltaste dos días y la racha sigue"}.`, `You missed ${used === 1 ? "a day" : "two days"} and your streak lives on.`) : "",
+              rest ? L(`Te ${rest === 1 ? "queda un día libre" : `quedan ${rest} días libres`}: se gana uno por cada siete.`, `You have ${rest} ${rest === 1 ? "day" : "days"} off left: you earn one for every seven.`) : "",
+            ].filter(Boolean).join(" ")}</Txt>
+          ) : null}
         </View>
       ) : (
         <Txt soft>{L("Aquí verás qué recuerdas en cada lengua y cuáles se te cruzan. Haz la primera lección para empezar.", "This is where you'll see what you remember in each language and which ones get crossed. Do your first lesson to begin.")}</Txt>
@@ -59,6 +68,7 @@ export default function Progress() {
         const units = UNITS.filter((u) => state.done[u.id]?.includes(l)).length;
         const a = acc(l);
         const words = new Set(mine.filter((c) => c.kind === "word").map((c) => c.ref)).size;
+        const clear = Object.entries(state.spoken).filter(([id, x]) => x[0] === 2 && id.endsWith(`:${l}`)).length;
         const can = canDo(UNITS, state.done, l, CAN);
         const passes = [...(state.exams[l] ?? [])].sort((x, y) => (x.level < y.level ? -1 : 1));
         const from = startOf(state, UNITS, l);
@@ -83,6 +93,7 @@ export default function Progress() {
                 ? [
                     words ? L(`${words} ${words === 1 ? "palabra empezada" : "palabras empezadas"}`, `${words} ${words === 1 ? "word" : "words"} started`) : "",
                     solid ? L(`${solid} ${solid === 1 ? "tarjeta que aguanta" : "tarjetas que aguantan"} tres semanas`, `${solid} ${solid === 1 ? "card holds" : "cards hold"} for three weeks`) : "",
+                    clear ? L(`${clear} ${clear === 1 ? "frase dicha" : "frases dichas"} con claridad`, `${clear} ${clear === 1 ? "sentence" : "sentences"} said clearly`) : "",
                     a !== null ? L(`aciertas el ${a} %`, `${a}% right`) : "",
                   ].filter(Boolean).join(", ") + "."
                 : L("Sin empezar", "Not started")}
@@ -90,6 +101,17 @@ export default function Progress() {
           </View>
         );
       })}
+      <View>
+        <Disclosure label={L(`Hitos: ${reached} de ${goals.length}`, `Milestones: ${reached} of ${goals.length}`)}>
+          {goals.map((x) => (
+            <View key={x.id} style={{ flexDirection: "row", gap: 10, alignItems: "center" }}>
+              {x.now >= x.goal ? <Icon name="check" size={20} color={p.ok} /> : <View style={{ width: 20 }} />}
+              <Txt soft={x.now < x.goal} style={{ flex: 1 }}>{T(x.title)}</Txt>
+              {x.now < x.goal && x.goal > 1 ? <Txt k="small" soft>{L(`${x.now} de ${x.goal}`, `${x.now} of ${x.goal}`)}</Txt> : null}
+            </View>
+          ))}
+        </Disclosure>
+      </View>
       {mix.length ? (
         <View style={{ gap: 8, borderTopWidth: 1, borderTopColor: p.line, paddingTop: 16 }}>
           <Txt k="head">{L("Lo que se te cruza", "What gets crossed")}</Txt>

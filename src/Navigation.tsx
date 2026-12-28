@@ -13,6 +13,7 @@ import Bridges from "./screens/Bridges";
 import BridgeDetail from "./screens/BridgeDetail";
 import Dialogue from "./screens/Dialogue";
 import Dialogues from "./screens/Dialogues";
+import Aloud from "./screens/Aloud";
 import AnkiImport from "./screens/AnkiImport";
 import Deck from "./screens/Deck";
 import DeckEdit from "./screens/DeckEdit";
@@ -92,6 +93,8 @@ export type Routes = {
   /** Pruebas sin ayuda: por dónde empezar, y si un nivel ya está. */
   Check: { mode: "placement"; lang: Lang } | { mode: "exam"; lang: Lang; level: Level };
   Decipher: undefined;
+  /** Decir frases ya estudiadas. Con `unit`, solo las suyas. */
+  Aloud: { lang?: Lang; unit?: string } | undefined;
   Paywall: undefined;
   Settings: undefined;
 };
@@ -195,6 +198,7 @@ export default function Navigation() {
         <Stack.Screen name="Dictation" component={GDictation} />
         <Stack.Screen name="Check" component={GCheck} options={{ gestureEnabled: false }} />
         <Stack.Screen name="Decipher" component={Decipher} />
+        <Stack.Screen name="Aloud" component={Aloud} options={{ gestureEnabled: false }} />
         <Stack.Screen name="Paywall">{({ navigation }) => <Paywall onBack={navigation.goBack} />}</Stack.Screen>
         <Stack.Screen name="Settings" component={Settings} />
       </Stack.Navigator>

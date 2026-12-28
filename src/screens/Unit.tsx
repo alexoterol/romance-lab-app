@@ -6,7 +6,7 @@ import { formOf } from "../core/exercises";
 import { LANGS, type Lang } from "../core/types";
 import type { Props } from "../Navigation";
 import { Depth, Disclosure, Memo, pairFor, Recap, Rich } from "../ui/deep";
-import { Button, Icon, LangRow, Phrase, s, Screen, Tag, Txt } from "../ui/kit";
+import { Button, Icon, LangRow, LinkRow, Phrase, s, Screen, Tag, Txt } from "../ui/kit";
 import { Report } from "../ui/report";
 import { useShop } from "../ui/shop";
 import { useApp } from "../ui/store";
@@ -80,6 +80,7 @@ export default function Unit({ route, navigation }: Props<"Unit">) {
           <Txt k="head" style={{ marginTop: 16 }}>{L("Lo que te llevas", "What to take with you")}</Txt>
           <View style={{ marginTop: -8 }}><Recap items={u.recap} /></View>
           <Memo title={L("Reto fuera de la app", "Challenge outside the app")} text={u.mission} />
+          {was || half ? <LinkRow left={<Tag lang={target} />} title={L("Decir sus frases en voz alta", "Say its sentences out loud")} detail={L("Las que ya viste en la lección", "The ones you've seen in the lesson")} onPress={() => navigation.navigate("Aloud", { lang: target, unit: u.id })} /> : null}
         </>
       ) : (
         <View style={{ gap: 6, borderTopWidth: 1, borderTopColor: p.line, paddingTop: 16 }}>

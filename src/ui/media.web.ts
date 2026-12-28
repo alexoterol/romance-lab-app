@@ -44,5 +44,7 @@ export async function dropMedia(deck?: string): Promise<void> {
   await wait(deck ? s.delete(web.IDBKeyRange!.bound(`${deck}/`, `${deck}/\uffff`)) : s.clear());
 }
 
+/** En el navegador las tomas viven en la memoria de la página. */
+export const sweepTakes = () => undefined;
 /** Borra lo que uno se grabó para oírse. */
 export const dropTake = (uri: string) => URL.revokeObjectURL(uri);
