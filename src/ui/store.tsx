@@ -1,13 +1,21 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import React, { createContext, useContext, useEffect, useMemo, useReducer, useRef, useState } from "react";
-import { EMPTY, parseBackup, reduce, type Action, type AppState, type Settings } from "../core/state";
+import { dayKey, DEFAULTS, EMPTY, reduce, type Action, type AppState, type Settings } from "../core/state";
+import { diff, MAIN, open } from "../core/storage";
+import { AppState as Phone } from "react-native";
+import { loadPaused } from "./paused";
+import { planReminders } from "./remind";
+import { refreshVoices } from "./speech";
 import type { Text, UiLang } from "../core/types";
-
-const KEY = "romanica:v2";
 
 interface Ctx {
   state: AppState;
+  /** Lo último no cupo en el aparato: hay que avisar, o se perdería al cerrar. */
+  unsaved: boolean;
   dispatch: React.Dispatch<Action>;
+  /** No se pudo leer lo guardado. No se escribe nada hasta que se pueda. */
+  broken: boolean;
+  retry: () => void;
   /** Ajustes ya elegidos. Solo se usa tras la bienvenida. */
   st: Settings;
   ui: UiLang;
@@ -19,7 +27,7 @@ interface Ctx {
 
 const AppContext = createContext<Ctx | null>(null);
 
-const FALLBACK: Settings = { ui: "es", knows: ["es"], learning: ["pt"], staggered: true, dailyNew: 8, ptVariant: "BR", autoplay: true };
+const read = async (keys: string[]) => Object.fromEntries(await AsyncStorage.multiGet(keys));
 
 function deviceUi(): UiLang {
   try {
@@ -32,37 +40,93 @@ function deviceUi(): UiLang {
 export function AppProvider({ children }: { children: React.ReactNode }) {
   const [state, dispatch] = useReducer(reduce, EMPTY);
   const [ready, setReady] = useState(false);
+  const [broken, setBroken] = useState(false);
+  const [tries, setTries] = useState(0);
+  const [unsaved, setUnsaved] = useState(false);
+  /** Cambia al volver a la app: «hoy» puede ser otro día. */
+  const [tick, setTick] = useState(0);
   const [uiPick, setUiPick] = useState<UiLang>(deviceUi);
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  /** Lo último que llegó al disco, para escribir solo lo que cambia. */
+  const disk = useRef<AppState | null>(null);
 
   useEffect(() => {
     let alive = true;
-    AsyncStorage.getItem(KEY)
-      .then((raw) => {
-        const saved = raw ? parseBackup(raw) : null;
-        if (alive && saved) dispatch({ type: "load", state: saved });
+    Promise.all([open(read), loadPaused(dayKey())]).then(([got]) => got)
+      .then(async (got) => {
+        // Hay algo guardado y no se entiende: mejor parar que empezar de cero encima.
+        if (!got && (await AsyncStorage.getItem(MAIN))) throw new Error("ilegible");
+        if (!alive) return;
+        setBroken(false);
+        if (!got) return;
+        // Lo de la 0.3 se vuelve a escribir entero, ya repartido.
+        disk.current = got.old ? null : got.state;
+        dispatch({ type: "load", state: got.state });
       })
-      .catch(() => undefined)
+      .catch(() => alive && setBroken(true))
       .finally(() => alive && setReady(true));
     return () => {
       alive = false;
     };
-  }, []);
+  }, [tries]);
+
+  const latest = useRef(state);
+  latest.current = state;
+  /** Los guardados van en fila: dos a la vez podrían dar por escrito algo que falló. */
+  const queue = useRef(Promise.resolve());
+  const failed = useRef(false);
+  const save = useRef(() => {
+    clearTimeout(timer.current);
+    timer.current = undefined;
+    queue.current = queue.current.then(async () => {
+      const next = latest.current;
+      if (disk.current === next) return;
+      try {
+        const { set, remove } = diff(disk.current, next);
+        await AsyncStorage.multiSet(set);
+        if (remove.length) await AsyncStorage.multiRemove(remove);
+        disk.current = next;
+        failed.current = false;
+        setUnsaved(false);
+      } catch {
+        // La próxima vez se intenta desde lo que sí se guardó.
+        failed.current = true;
+        setUnsaved(true);
+      }
+    });
+  }).current;
 
   useEffect(() => {
-    if (!ready) return;
+    if (!ready || broken) return;
     clearTimeout(timer.current);
-    timer.current = setTimeout(() => {
-      AsyncStorage.setItem(KEY, JSON.stringify(state)).catch(() => undefined);
-    }, 150);
-  }, [state, ready]);
+    timer.current = setTimeout(save, 150);
+  }, [state, ready, broken, save]);
+
+  useEffect(() => {
+    const sub = Phone.addEventListener("change", (x) => {
+      if (x === "active") {
+        setTick((n) => n + 1);
+        refreshVoices();
+        if (failed.current) save();
+        return;
+      }
+      // En segundo plano los temporizadores se paran: lo que falte se guarda ya.
+      if (timer.current || failed.current) save();
+      // Se dejan puestos los avisos de la semana, con lo que quede por repasar.
+      if (x === "background" && latest.current.settings) planReminders(latest.current).catch(() => undefined);
+    });
+    return () => sub.remove();
+  }, [save]);
 
   const ui = state.settings?.ui ?? uiPick;
   const value = useMemo<Ctx>(
     () => ({
       state,
       dispatch,
-      st: state.settings ?? { ...FALLBACK, ui },
+      unsaved,
+      broken,
+      retry: () => setTries((n) => n + 1),
+      st: state.settings ?? { ...DEFAULTS, ui },
       ui,
       setUi: (u) => {
         setUiPick(u);
@@ -71,7 +135,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       L: (es, en) => (ui === "es" ? es : en),
       T: (t) => t[ui],
     }),
-    [state, ui]
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [state, ui, unsaved, broken, tick]
   );
   if (!ready) return null;
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;

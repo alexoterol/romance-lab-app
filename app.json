@@ -2,7 +2,7 @@
   "expo": {
     "name": "Romanica",
     "slug": "romanica",
-    "version": "0.2.0",
+    "version": "0.7.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -13,6 +13,12 @@
     },
     "android": {
       "package": "com.romanica.app",
+      "allowBackup": true,
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ],
       "adaptiveIcon": {
         "foregroundImage": "./assets/icon-android.png",
         "backgroundColor": "#FFFFFF"
@@ -23,8 +29,13 @@
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
-      ["expo-splash-screen", { "image": "./assets/splash.png", "imageWidth": 180, "backgroundColor": "#FFFFFF", "dark": { "image": "./assets/splash.png", "backgroundColor": "#1A1722" } }],
-      "expo-font"
+      ["expo-splash-screen", {"image": "./assets/splash.png", "imageWidth": 180, "backgroundColor": "#FFFFFF", "dark": {"image": "./assets/splash.png", "backgroundColor": "#1A1722"}}],
+      "expo-font",
+      ["expo-audio", {"microphonePermission": "Para grabarte y compararte con el modelo. La grabación no sale del teléfono.", "recordAudioAndroid": true, "enableBackgroundPlayback": false}],
+      ["expo-notifications", {"icon": "./assets/aviso.png", "color": "#2440B3", "enableRemoteNotifications": false}],
+      ["expo-iap", {"android": {"store": "play"}}],
+      "./plugins/anki",
+      "./plugins/micro"
     ]
   }
 }

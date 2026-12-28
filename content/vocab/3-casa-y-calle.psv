@@ -1,0 +1,294 @@
+[comida | n | A1]
+la comida | a comida | il cibo | la nourriture | food
+la cerveza | a cerveja | la birra | la bière | beer
+el té | o chá | il tè | le thé | tea
+el pollo | o frango | il pollo | le poulet | chicken
+la ensalada | a salada | l'insalata:f | la salade | salad
+la papa | a batata | la patata | la pomme de terre | potato
+el tomate | o tomate | il pomodoro | la tomate | tomato
+el chocolate | o chocolate | il cioccolato | le chocolat | chocolate
+la mantequilla | a manteiga | il burro | le beurre | butter
+el aceite | o óleo | l'olio:m | l'huile:f | oil
+el postre | a sobremesa | il dolce | le dessert | dessert
+la galleta | o biscoito | il biscotto | le biscuit | cookie | ptpt=a bolacha
+[comida | n | A2]
+la verdura | a verdura | la verdura | le légume | vegetable | ptpt=o legume
+la cebolla | a cebola | la cipolla | l'oignon:m | onion
+la zanahoria | a cenoura | la carota | la carotte | carrot
+el maíz | o milho | il mais | le maïs | corn
+la lechuga | a alface | la lattuga | la laitue | lettuce
+el pepino | o pepino | il cetriolo | le concombre | cucumber
+el champiñón | o cogumelo | il fungo | le champignon | mushroom
+los frijoles | o feijão | i fagioli | les haricots | beans
+la fresa | o morango | la fragola | la fraise | strawberry
+la uva | a uva | l'uva:f | le raisin | grape
+la pera | a pera | la pera | la poire | pear
+el durazno | o pêssego | la pesca | la pêche | peach
+la piña | o abacaxi | l'ananas:m | l'ananas:m | pineapple | ptpt=o ananás
+la banana | a banana | la banana | la banane | banana
+la sandía | a melancia | l'anguria:f | la pastèque | watermelon
+la cereza | a cereja | la ciliegia | la cerise | cherry
+la nuez | a noz | la noce | la noix | walnut
+el marisco | o marisco | i frutti di mare | les fruits de mer | seafood
+el camarón | o camarão | il gambero | la crevette | shrimp
+la carne de res | a carne de boi | il manzo | le bœuf | beef | ptpt=a carne de vaca
+el cerdo | a carne de porco | il maiale | le porc | pork
+la salchicha | a salsicha | la salsiccia | la saucisse | sausage
+el yogur | o iogurte | lo yogurt | le yaourt | yogurt
+la crema | o creme de leite | la panna | la crème | cream | ptpt=as natas
+la pimienta | a pimenta-do-reino | il pepe | le poivre | pepper | ptpt=a pimenta
+el vinagre | o vinagre | l'aceto:m | le vinaigre | vinegar
+la mermelada | a geleia | la marmellata | la confiture | jam | ptpt=a compota
+el pastel | o bolo | la torta | le gâteau | cake
+la bebida | a bebida | la bevanda | la boisson | drink
+el agua mineral:f | a água mineral | l'acqua minerale:f | l'eau minérale:f | mineral water
+[cocina | n | A2]
+el restaurante | o restaurante | il ristorante | le restaurant | restaurant
+el camarero | o garçom | il cameriere | le serveur | waiter | ptpt=o empregado de mesa
+el cocinero | o cozinheiro | il cuoco | le cuisinier | cook
+la cuenta | a conta | il conto | l'addition:f | bill, check
+el menú | o cardápio | il menù | le menu | menu | ptpt=a ementa
+la propina | a gorjeta | la mancia | le pourboire | tip
+la copa | a taça | il calice | le verre à vin | wine glass | ptpt=o copo de vinho
+la taza | a xícara | la tazza | la tasse | cup | ptpt=a chávena
+la botella | a garrafa | la bottiglia | la bouteille | bottle
+la servilleta | o guardanapo | il tovagliolo | la serviette | napkin
+la olla | a panela | la pentola | la casserole | pot
+la sartén | a frigideira | la padella | la poêle | frying pan
+la lata | a lata | la lattina | la canette | can
+el hielo | o gelo | il ghiaccio | la glace | ice
+la rebanada | a fatia | la fetta | la tranche | slice
+el trozo | o pedaço | il pezzo | le morceau | piece
+[cocina | adj | A2]
+rico | gostoso | buono | bon | tasty | id=rico-de-sabor
+salado | salgado | salato | salé | salty
+picante | picante | piccante | épicé | spicy
+amargo | amargo | amaro | amer | bitter
+crudo | cru | crudo | cru | raw
+fresco | fresco | fresco | frais | fresh
+[cocina | n | B1]
+la receta de cocina | a receita | la ricetta | la recette | recipe
+el ingrediente | o ingrediente | l'ingrediente:m | l'ingrédient:m | ingredient
+la salsa | o molho | la salsa | la sauce | sauce
+la masa | a massa | l'impasto:m | la pâte | dough
+la especia | o tempero | la spezia | l'épice:f | spice
+la parrilla | a churrasqueira | la griglia | le barbecue | grill | ptpt=o grelhador
+la bandeja | a bandeja | il vassoio | le plateau | tray | ptpt=o tabuleiro
+el corcho | a rolha | il tappo | le bouchon | cork
+las sobras | as sobras | gli avanzi | les restes | leftovers
+el apetito | o apetite | l'appetito:m | l'appétit:m | appetite
+la sed | a sede | la sete | la soif | thirst | id=sed
+[casa | n | A1]
+el apartamento | o apartamento | l'appartamento:m | l'appartement:m | apartment
+la sala | a sala | il soggiorno | le salon | living room
+el jardín | o jardim | il giardino | le jardin | garden
+la ducha | o chuveiro | la doccia | la douche | shower | ptpt=o duche
+[casa | n | A2]
+el piso | o chão | il pavimento | le sol | floor
+la pared | a parede | la parete | le mur | wall
+la escalera | a escada | la scala | l'escalier:m | stairs
+el ascensor | o elevador | l'ascensore:m | l'ascenseur:m | elevator
+el dormitorio | o quarto | la camera da letto | la chambre | bedroom
+el comedor | a sala de jantar | la sala da pranzo | la salle à manger | dining room
+el edificio | o prédio | l'edificio:m | l'immeuble:m | building
+la lámpara | a luminária | la lampada | la lampe | lamp | ptpt=o candeeiro
+la luz | a luz | la luce | la lumière | light
+el armario | o armário | l'armadio:m | l'armoire:f | closet
+el sofá | o sofá | il divano | le canapé | sofa
+la alfombra | o tapete | il tappeto | le tapis | rug
+la cortina | a cortina | la tenda | le rideau | curtain
+la almohada | o travesseiro | il cuscino | l'oreiller:m | pillow | ptpt=a almofada
+la sábana | o lençol | il lenzuolo | le drap | sheet
+la manta | o cobertor | la coperta | la couverture | blanket
+la toalla | a toalha | l'asciugamano:m | la serviette de toilette | towel
+el refrigerador | a geladeira | il frigorifero | le réfrigérateur | refrigerator | ptpt=o frigorífico
+la lavadora | a máquina de lavar | la lavatrice | la machine à laver | washing machine
+la basura | o lixo | la spazzatura | la poubelle | garbage
+el cajón | a gaveta | il cassetto | le tiroir | drawer
+el estante | a prateleira | lo scaffale | l'étagère:f | shelf
+el cepillo de dientes | a escova de dentes | lo spazzolino | la brosse à dents | toothbrush
+el peine | o pente | il pettine | le peigne | comb
+el alquiler | o aluguel | l'affitto:m | le loyer | rent | ptpt=o aluguer
+el propietario | o proprietário | il proprietario | le propriétaire | owner, landlord
+el inquilino | o inquilino | l'inquilino:m | le locataire | tenant
+los muebles | os móveis | i mobili | les meubles | furniture
+[casa | n | B1]
+el sótano | o porão | la cantina | la cave | basement, cellar | ptpt=a cave
+el techo de la casa | o telhado | il tetto | le toit | roof | id=tejado
+el balcón | a varanda | il balcone | le balcon | balcony
+el pasillo | o corredor | il corridoio | le couloir | hallway
+la chimenea | a lareira | il camino | la cheminée | fireplace
+la calefacción | o aquecimento | il riscaldamento | le chauffage | heating
+el aire acondicionado | o ar-condicionado | l'aria condizionata:f | la climatisation | air conditioning
+el enchufe | a tomada | la presa | la prise | socket
+el grifo | a torneira | il rubinetto | le robinet | faucet
+el lavabo | a pia | il lavandino | le lavabo | sink | ptpt=o lavatório
+la escoba | a vassoura | la scopa | le balai | broom
+la plancha | o ferro de passar | il ferro da stiro | le fer à repasser | iron
+el martillo | o martelo | il martello | le marteau | hammer
+el clavo | o prego | il chiodo | le clou | nail
+la herramienta | a ferramenta | l'attrezzo:m | l'outil:m | tool
+las tijeras | a tesoura | le forbici | les ciseaux | scissors
+la aguja | a agulha | l'ago:m | l'aiguille:f | needle
+la pila | a pilha | la pila | la pile | battery
+la bombilla | a lâmpada | la lampadina | l'ampoule:f | light bulb
+el polvo | a poeira | la polvere | la poussière | dust | ptpt=o pó
+la mudanza | a mudança | il trasloco | le déménagement | move (house)
+los quehaceres | as tarefas domésticas | le faccende domestiche | les tâches ménagères:f | chores
+[ciudad | n | A1]
+el pueblo | a cidadezinha | il paese | le village | town, village | ptpt=a aldeia
+el centro | o centro | il centro | le centre | center
+el hotel | o hotel | l'albergo:m | l'hôtel:m | hotel
+el banco | o banco | la banca | la banque | bank
+el parque | o parque | il parco | le parc | park
+el cine | o cinema | il cinema | le cinéma | movie theater
+el supermercado | o supermercado | il supermercato | le supermarché | supermarket
+la panadería | a padaria | il panificio | la boulangerie | bakery
+[ciudad | n | A2]
+el barrio | o bairro | il quartiere | le quartier | neighborhood
+la esquina | a esquina | l'angolo:m | le coin | corner
+la acera | a calçada | il marciapiede | le trottoir | sidewalk | ptpt=o passeio
+el semáforo | o semáforo | il semaforo | le feu | traffic light
+el museo | o museu | il museo | le musée | museum
+el teatro | o teatro | il teatro | le théâtre | theater
+la biblioteca | a biblioteca | la biblioteca | la bibliothèque | library
+la librería | a livraria | la libreria | la librairie | bookstore
+el correo | o correio | la posta | la poste | post office, mail | ptpt=os correios
+la comisaría | a delegacia | il commissariato | le commissariat | police station | ptpt=a esquadra
+el ayuntamiento | a prefeitura | il municipio | la mairie | town hall | ptpt=a câmara municipal
+la carnicería | o açougue | la macelleria | la boucherie | butcher's | ptpt=o talho
+la peluquería | o salão de beleza | il salone di parrucchiere | le salon de coiffure | hair salon | ptpt=o cabeleireiro
+el estadio | o estádio | lo stadio | le stade | stadium
+la torre | a torre | la torre | la tour | tower
+la fábrica | a fábrica | la fabbrica | l'usine:f | factory
+el lugar | o lugar | il posto | l'endroit:m | place
+[ciudad | n | B1]
+las afueras | a periferia | la periferia | la banlieue | outskirts, suburbs | ptpt=os arredores
+el rascacielos | o arranha-céu | il grattacielo | le gratte-ciel | skyscraper
+la fuente | a fonte | la fontana | la fontaine | fountain
+el cementerio | o cemitério | il cimitero | le cimetière | cemetery
+el estacionamiento | o estacionamento | il parcheggio | le parking | parking lot
+el atasco | o engarrafamento | l'ingorgo:m | l'embouteillage:m | traffic jam
+el ruido | o barulho | il rumore | le bruit | noise
+el habitante | o habitante | l'abitante:m | l'habitant:m | inhabitant
+[transporte | n | A1]
+el taxi | o táxi | il taxi | le taxi | taxi
+la bicicleta | a bicicleta | la bicicletta | le vélo | bicycle
+el barco | o barco | la barca | le bateau | boat
+el metro | o metrô | la metropolitana | le métro | subway | ptpt=o metro
+[transporte | n | A2]
+la moto | a moto | la moto | la moto | motorcycle | ptpt=a mota
+el camión | o caminhão | il camion | le camion | truck | ptpt=o camião
+el aeropuerto | o aeroporto | l'aeroporto:m | l'aéroport:m | airport
+la parada del autobús | o ponto de ônibus | la fermata dell'autobus | l'arrêt de bus:m | bus stop | ptpt=a paragem
+el camino | o caminho | il cammino | le chemin | way, path
+la carretera | a estrada | la strada | la route | road
+la autopista | a rodovia | l'autostrada:f | l'autoroute:f | highway | ptpt=a autoestrada
+el puerto | o porto | il porto | le port | port
+el conductor | o motorista | l'autista:m | le conducteur | driver | ptpt=o condutor
+el pasajero | o passageiro | il passeggero | le passager | passenger
+la gasolina | a gasolina | la benzina | l'essence:f | gasoline
+la licencia de conducir | a carteira de motorista | la patente | le permis de conduire | driver's license | ptpt=a carta de condução
+el mapa | o mapa | la mappa | la carte | map
+la izquierda | a esquerda | la sinistra | la gauche | left
+la derecha | a direita | la destra | la droite | right
+el norte | o norte | il nord | le nord | north
+el sur | o sul | il sud | le sud | south
+el este | o leste | l'est:m | l'est:m | east | id=el-este
+el oeste | o oeste | l'ovest:m | l'ouest:m | west
+[transporte | adv | A2]
+cerca | perto | vicino | près | near
+lejos | longe | lontano | loin | far
+delante | na frente | davanti | devant | in front | ptpt=à frente
+detrás | atrás | dietro | derrière | behind
+encima | em cima | sopra | dessus | on top
+debajo | embaixo | sotto | dessous | underneath | ptpt=em baixo
+al lado | ao lado | accanto | à côté | next to
+dentro | dentro | dentro | dedans | inside
+fuera | fora | fuori | dehors | outside
+arriba | em cima | su | en haut | up, upstairs | ptpt=lá em cima
+abajo | embaixo | giù | en bas | down, downstairs | ptpt=lá em baixo
+todo recto | sempre em frente | sempre dritto | tout droit | straight ahead
+[transporte | n | B1]
+el volante | o volante | il volante | le volant | steering wheel
+el freno | o freio | il freno | le frein | brake | ptpt=o travão
+la llanta | o pneu | la gomma | le pneu | tire
+el maletero | o porta-malas | il bagagliaio | le coffre | trunk | ptpt=a bagageira
+la multa | a multa | la multa | l'amende:f | fine, ticket
+el retraso | o atraso | il ritardo | le retard | delay
+el peatón | o pedestre | il pedone | le piéton | pedestrian | ptpt=o peão
+el casco | o capacete | il casco | le casque | helmet
+la avería | a pane | il guasto | la panne | breakdown | ptpt=a avaria
+el cinturón de seguridad | o cinto de segurança | la cintura di sicurezza | la ceinture de sécurité | seat belt
+el transporte público | o transporte público | i mezzi pubblici | les transports en commun | public transportation
+[viajes | n | A2]
+la maleta | a mala | la valigia | la valise | suitcase
+el pasaporte | o passaporte | il passaporto | le passeport | passport
+el equipaje | a bagagem | il bagaglio | les bagages | luggage
+el vuelo | o voo | il volo | le vol | flight
+la salida | a saída | l'uscita:f | la sortie | exit
+la entrada | a entrada | l'entrata:f | l'entrée:f | entrance
+la llegada | a chegada | l'arrivo:m | l'arrivée:f | arrival
+la reserva | a reserva | la prenotazione | la réservation | reservation
+la recepción | a recepção | la reception | la réception | front desk | ptpt=a receção
+la frontera | a fronteira | la frontiera | la frontière | border
+la aduana | a alfândega | la dogana | la douane | customs
+el recuerdo | a lembrança | il ricordo | le souvenir | memory, souvenir | ptpt=a recordação
+la foto | a foto | la foto | la photo | photo
+el horario | o horário | l'orario:m | l'horaire:m | schedule
+la mochila | a mochila | lo zaino | le sac à dos | backpack
+el guía | o guia | la guida | le guide | guide | id=guía
+[viajes | n | B1]
+el embarque | o embarque | l'imbarco:m | l'embarquement:m | boarding
+la estancia | a estadia | il soggiorno | le séjour | stay | ptpt=a estada
+el alojamiento | a hospedagem | l'alloggio:m | l'hébergement:m | accommodation | ptpt=o alojamento
+la pensión completa | a pensão completa | la pensione completa | la pension complète | full board
+el crucero | o cruzeiro | la crociera | la croisière | cruise
+la excursión | a excursão | la gita | l'excursion:f | excursion
+la tienda de campaña | a barraca | la tenda da campeggio | la tente | tent | ptpt=a tenda
+el puesto de control | o posto de controle | il posto di controllo | le poste de contrôle | checkpoint | ptpt=o posto de controlo
+[compras | n | A1]
+el precio | o preço | il prezzo | le prix | price
+el cliente | o cliente | il cliente | le client | customer
+[compras | n | A2]
+la caja | a caixa | la cassa | la caisse | box, checkout
+el recibo | o recibo | lo scontrino | le reçu | receipt
+la tarjeta | o cartão | la carta | la carte | card | id=tarjeta
+el efectivo | o dinheiro vivo | i contanti | les espèces:f | cash | ptpt=o numerário
+el cambio | o troco | il resto | la monnaie | change (money)
+el descuento | o desconto | lo sconto | la réduction | discount
+las rebajas | a liquidação | i saldi | les soldes | sale | ptpt=os saldos
+el paquete | o pacote | il pacco | le paquet | package
+la bolsa | a sacola | il sacchetto | le sac | bag | ptpt=o saco
+el billete | a nota | la banconota | le billet | banknote
+la fila | a fila | la fila | la queue | line
+el vendedor | o vendedor | il venditore | le vendeur | salesperson
+el centro comercial | o shopping | il centro commerciale | le centre commercial | mall | ptpt=o centro comercial
+la marca | a marca | la marca | la marque | brand
+[compras | adj | A2]
+barato | barato | economico | bon marché | cheap
+gratis | grátis | gratis | gratuit | free (no cost)
+[compras | n | B1]
+la factura | a fatura | la fattura | la facture | invoice, bill
+la deuda | a dívida | il debito | la dette | debt
+el préstamo | o empréstimo | il prestito | le prêt | loan
+el ahorro | a poupança | il risparmio | l'épargne:f | savings
+el gasto | o gasto | la spesa | la dépense | expense
+el impuesto | o imposto | la tassa | l'impôt:m | tax
+la cuenta bancaria | a conta bancária | il conto in banca | le compte bancaire | bank account
+el cajero automático | o caixa eletrônico | il bancomat | le distributeur | ATM | ptpt=o multibanco
+la garantía | a garantia | la garanzia | la garantie | warranty
+la devolución | a devolução | il reso | le retour | return (of goods)
+el reembolso | o reembolso | il rimborso | le remboursement | refund
+la oferta | a oferta | l'offerta:f | l'offre:f | offer
+el seguro | o seguro | l'assicurazione:f | l'assurance:f | insurance | id=el-seguro
+la firma | a assinatura | la firma | la signature | signature
+[compras | n | B2]
+la hipoteca | a hipoteca | il mutuo | l'hypothèque:f | mortgage
+la inversión | o investimento | l'investimento:m | l'investissement:m | investment
+los ingresos | a renda | il reddito | les revenus | income | ptpt=o rendimento
+el presupuesto | o orçamento | il budget | le budget | budget
+la acción de bolsa | a ação | l'azione in borsa:f | l'action en Bourse:f | share (stock)
+el consumidor | o consumidor | il consumatore | le consommateur | consumer
+el nivel de vida | o padrão de vida | il tenore di vita | le niveau de vie | standard of living | ptpt=o nível de vida
+la estafa | o golpe | la truffa | l'arnaque:f | scam | ptpt=a burla

@@ -1,0 +1,298 @@
+[adjetivos | adj | A1]
+malo | ruim | cattivo | mauvais | bad | ptpt=mau
+hermoso | lindo | bello | beau | beautiful
+feo | feio | brutto | laid | ugly
+gordo | gordo | grasso | gros | fat
+delgado | magro | magro | mince | thin
+amarillo | amarelo | giallo | jaune | yellow
+marrón | marrom | marrone | marron | brown | ptpt=castanho
+gris | cinza | grigio | gris | gray | ptpt=cinzento
+rosado | cor-de-rosa | rosa | rose | pink
+anaranjado | laranja | arancione | orange | orange | id=anaranjado
+rápido | rápido | veloce | rapide | fast
+lento | lento | lento | lent | slow
+limpio | limpo | pulito | propre | clean
+sucio | sujo | sporco | sale | dirty
+abierto | aberto | aperto | ouvert | open
+cerrado | fechado | chiuso | fermé | closed
+rubio | loiro | biondo | blond | blond
+ocupado | ocupado | occupato | occupé | busy
+[adjetivos | adj | A2]
+ancho | largo | largo | large | wide | id=ancho
+estrecho | estreito | stretto | étroit | narrow
+pesado | pesado | pesante | lourd | heavy
+ligero | leve | leggero | léger | light
+duro | duro | duro | dur | hard
+blando | mole | morbido | mou | soft
+vacío | vazio | vuoto | vide | empty
+seco | seco | secco | sec | dry
+mojado | molhado | bagnato | mouillé | wet
+oscuro | escuro | scuro | sombre | dark
+famoso | famoso | famoso | célèbre | famous
+claro | claro | chiaro | clair | light (color), clear | id=claro-adjetivo
+rico | rico | ricco | riche | rich | id=rico
+débil | fraco | debole | faible | weak
+igual | igual | uguale | pareil | same, equal
+distinto | distinto | diverso | différent | different | id=distinto
+próximo | próximo | prossimo | prochain | next
+antiguo | antigo | antico | ancien | ancient, old
+moderno | moderno | moderno | moderne | modern
+raro | estranho | strano | bizarre | strange
+peor | pior | peggiore | pire | worse
+listo | pronto | pronto | prêt | ready | id=listo-preparado
+solo | sozinho | solo | seul | alone | id=solo
+propio | próprio | proprio | propre | own | id=propio
+redondo | redondo | rotondo | rond | round
+cuadrado | quadrado | quadrato | carré | square
+silencioso | silencioso | silenzioso | calme | quiet (place) | id=silencioso
+ruidoso | barulhento | rumoroso | bruyant | noisy
+cómodo | confortável | comodo | confortable | comfortable
+útil | útil | utile | utile | useful
+inútil | inútil | inutile | inutile | useless
+perfecto | perfeito | perfetto | parfait | perfect
+verdadero | verdadeiro | vero | vrai | true
+falso | falso | falso | faux | false
+seguro | seguro | sicuro | sûr | safe, sure | id=seguro
+[adjetivos | adj | B1]
+suave | macio | soffice | doux | smooth, soft
+áspero | áspero | ruvido | rugueux | rough
+profundo | profundo | profondo | profond | deep
+enorme | enorme | enorme | énorme | huge
+diminuto | minúsculo | minuscolo | minuscule | tiny
+afilado | afiado | affilato | tranchant | sharp
+roto | quebrado | rotto | cassé | broken | ptpt=partido
+maravilloso | maravilhoso | meraviglioso | merveilleux | wonderful
+horrible | horrível | orribile | horrible | horrible
+increíble | incrível | incredibile | incroyable | incredible
+gracioso | engraçado | buffo | drôle | funny
+extraño | esquisito | insolito | étrange | odd | ptpt=estranho
+complicado | complicado | complicato | compliqué | complicated
+sencillo | simples | semplice | simple | simple
+suficiente | suficiente | sufficiente | suffisant | sufficient
+disponible | disponível | disponibile | disponible | available
+común | comum | comune | commun | common
+único | único | unico | unique | unique, only
+actual | atual | attuale | actuel | current
+reciente | recente | recente | récent | recent
+adecuado | adequado | adeguato | convenable | suitable
+obligatorio | obrigatório | obbligatorio | obligatoire | mandatory
+justo | justo | giusto | juste | fair
+culpable | culpado | colpevole | coupable | guilty
+[adjetivos | adj | B2]
+inesperado | inesperado | inatteso | inattendu | unexpected
+sorprendente | surpreendente | sorprendente | surprenant | surprising
+eficaz | eficaz | efficace | efficace | effective
+escaso | escasso | scarso | rare | scarce
+amplio | amplo | ampio | vaste | broad
+leve | leve | lieve | bénin | mild, slight | id=leve
+grave | grave | grave | grave | serious
+sutil | sutil | sottile | subtil | subtle | ptpt=subtil
+sólido | sólido | solido | solide | solid
+frágil | frágil | fragile | fragile | fragile
+relevante | relevante | rilevante | pertinent | relevant
+polémico | polêmico | controverso | controversé | controversial | ptpt=polémico
+imprescindible | imprescindível | indispensabile | indispensable | essential
+ajeno | alheio | altrui | d'autrui | someone else's
+dispuesto a | disposto a | disposto a | prêt à | willing to
+capaz | capaz | capace | capable | able
+[conectores | adv | A2]
+entonces | então | allora | alors | then, so
+por eso | por isso | per questo | c'est pourquoi | that's why
+sin embargo | no entanto | tuttavia | cependant | however
+además | além disso | inoltre | en plus | besides
+aunque | embora | anche se | bien que | although
+tampoco | também não | nemmeno | non plus | neither
+sobre todo | principalmente | soprattutto | surtout | above all | ptpt=sobretudo
+por ejemplo | por exemplo | per esempio | par exemple | for example
+ante todo | em primeiro lugar | innanzitutto | tout d'abord | first of all
+al final | no final | alla fine | à la fin | in the end | ptpt=no fim
+así | assim | così | ainsi | like this
+juntos | juntos | insieme | ensemble | together
+durante | durante | durante | pendant | during
+contra | contra | contro | contre | against
+según | segundo | secondo | selon | according to | id=según
+hacia | em direção a | verso | vers | toward
+excepto | exceto | tranne | sauf | except
+cuidado | cuidado | attenzione | attention | careful!
+[conectores | adv | B1]
+es decir | ou seja | cioè | c'est-à-dire | that is
+en cambio | já | invece | en revanche | on the other hand | ptpt=por outro lado
+de todas formas | de qualquer forma | comunque | de toute façon | anyway
+de hecho | na verdade | infatti | en fait | in fact | ptpt=de facto
+por lo menos | pelo menos | almeno | au moins | at least
+a pesar de | apesar de | nonostante | malgré | in spite of
+debido a | devido a | a causa di | à cause de | because of
+gracias a | graças a | grazie a | grâce à | thanks to
+en vez de | em vez de | invece di | au lieu de | instead of
+mientras tanto | enquanto isso | intanto | pendant ce temps | meanwhile | ptpt=entretanto
+en general | em geral | in generale | en général | in general
+por supuesto | é claro | naturalmente | évidemment | of course
+apenas | mal | a malapena | à peine | hardly, barely
+incluso | até mesmo | persino | même | even | id=incluso
+alrededor | ao redor | intorno | autour | around | ptpt=à volta
+a través de | através de | attraverso | à travers | through
+[conectores | adv | B2]
+por lo tanto | portanto | pertanto | par conséquent | therefore
+no obstante | não obstante | ciò nonostante | néanmoins | nevertheless
+en cuanto a | quanto a | quanto a | quant à | as for
+siempre que | desde que | a patto che | à condition que | provided that | id=siempre-que
+a menos que | a menos que | a meno che | à moins que | unless
+con tal de | contanto que | purché | pourvu que | as long as
+para que | para que | affinché | pour que | so that
+a medida que | à medida que | man mano che | au fur et à mesure que | as (gradually)
+en resumen | em resumo | insomma | bref | in short
+por un lado | por um lado | da un lato | d'un côté | on the one hand
+por otro lado | por outro lado | dall'altro lato | d'un autre côté | on the other hand
+dado que | dado que | dato che | étant donné que | given that
+tanto como | tanto quanto | tanto quanto | autant que | as much as
+más bien | na verdade | piuttosto | plutôt | rather | id=más-bien
+a largo plazo | a longo prazo | a lungo termine | à long terme | in the long run
+en el fondo | no fundo | in fondo | au fond | deep down
+[sociedad | n | A2]
+el gobierno | o governo | il governo | le gouvernement | government
+el pueblo | o povo | il popolo | le peuple | people (nation) | id=pueblo-gente
+la policía | a polícia | la polizia | la police | police | id=la-policía
+el ladrón | o ladrão | il ladro | le voleur | thief
+la bandera | a bandeira | la bandiera | le drapeau | flag
+la religión | a religião | la religione | la religion | religion
+Dios:m | Deus:m | Dio:m | Dieu:m | God
+[sociedad | n | B1]
+la política | a política | la politica | la politique | politics
+las elecciones | as eleições | le elezioni | les élections:f | elections
+el ciudadano | o cidadão | il cittadino | le citoyen | citizen
+el derecho | o direito | il diritto | le droit | right, law | id=el-derecho
+el deber | o dever | il dovere | le devoir | duty | id=el-deber
+la cárcel | a cadeia | il carcere | la prison | prison | ptpt=a prisão
+el crimen | o crime | il crimine | le crime | crime
+el juicio | o julgamento | il processo | le procès | trial
+el testigo | a testemunha | il testimone | le témoin | witness
+la igualdad | a igualdade | l'uguaglianza:f | l'égalité:f | equality
+la pobreza | a pobreza | la povertà | la pauvreté | poverty
+la riqueza | a riqueza | la ricchezza | la richesse | wealth
+el ejército | o exército | l'esercito:m | l'armée:f | army
+la costumbre | o costume | l'usanza:f | la coutume | custom
+la ayuda | a ajuda | l'aiuto:m | l'aide:f | help
+[sociedad | n | B2]
+la democracia | a democracia | la democrazia | la démocratie | democracy
+el poder | o poder | il potere | le pouvoir | power | id=el-poder
+el alcalde | o prefeito | il sindaco | le maire | mayor | ptpt=o presidente da câmara
+el partido político | o partido político | il partito politico | le parti politique | political party
+la manifestación | a manifestação | la manifestazione | la manifestation | demonstration
+la justicia | a justiça | la giustizia | la justice | justice
+el delito | o delito | il reato | le délit | offense
+la desigualdad | a desigualdade | la disuguaglianza | l'inégalité:f | inequality
+el racismo | o racismo | il razzismo | le racisme | racism
+el refugiado | o refugiado | il rifugiato | le réfugié | refugee
+la inmigración | a imigração | l'immigrazione:f | l'immigration:f | immigration
+la población | a população | la popolazione | la population | population
+la generación | a geração | la generazione | la génération | generation
+la crisis económica | a crise econômica | la crisi economica | la crise économique | economic crisis | ptpt=a crise económica
+el acuerdo | o acordo | l'accordo:m | l'accord:m | agreement
+el conflicto | o conflito | il conflitto | le conflit | conflict
+la seguridad | a segurança | la sicurezza | la sécurité | safety, security
+el prejuicio | o preconceito | il pregiudizio | le préjugé | prejudice
+el reto | o desafio | la sfida | le défi | challenge
+la medida | a medida | la misura | la mesure | measure
+[noticias | n | B1]
+el periódico | o jornal | il giornale | le journal | newspaper
+la noticia | a notícia | la notizia | la nouvelle | piece of news
+la revista | a revista | la rivista | le magazine | magazine
+el artículo | o artigo | l'articolo:m | l'article:m | article
+la publicidad | a propaganda | la pubblicità | la publicité | advertising | ptpt=a publicidade
+la encuesta | a pesquisa de opinião | il sondaggio | le sondage | survey | ptpt=a sondagem
+el hecho | o fato | il fatto | le fait | fact | ptpt=o facto
+la entrevista | a entrevista | l'intervista:f | l'interview:f | interview
+el rumor | o boato | la diceria | la rumeur | rumor
+el escándalo | o escândalo | lo scandalo | le scandale | scandal
+el acontecimiento | o acontecimento | l'avvenimento:m | l'événement:m | event
+el título | o título | il titolo | le titre | title
+[noticias | n | B2]
+el titular | a manchete | il titolo di giornale | le gros titre | headline
+la fuente de información | a fonte de informação | la fonte d'informazione | la source d'information | source of information
+la opinión pública | a opinião pública | l'opinione pubblica:f | l'opinion publique:f | public opinion
+el debate | o debate | il dibattito | le débat | debate
+la libertad de prensa | a liberdade de imprensa | la libertà di stampa | la liberté de la presse | freedom of the press
+la cifra | a cifra | la cifra | le chiffre | figure
+[ambiente | n | B1]
+el medio ambiente | o meio ambiente | l'ambiente:m | l'environnement:m | environment | ptpt=o ambiente
+la contaminación | a poluição | l'inquinamento:m | la pollution | pollution
+el reciclaje | a reciclagem | il riciclaggio | le recyclage | recycling
+la energía | a energia | l'energia:f | l'énergie:f | energy
+el incendio | o incêndio | l'incendio:m | l'incendie:m | fire (destructive)
+la sequía | a seca | la siccità | la sécheresse | drought
+la inundación | a inundação | l'alluvione:f | l'inondation:f | flood
+el plástico | o plástico | la plastica | le plastique | plastic
+el vidrio | o vidro | il vetro | le verre | glass (material)
+[ambiente | n | B2]
+el cambio climático | a mudança climática | il cambiamento climatico | le changement climatique | climate change | ptpt=as alterações climáticas
+el calentamiento global | o aquecimento global | il riscaldamento globale | le réchauffement climatique | global warming
+los residuos | os resíduos | i rifiuti | les déchets | waste
+la especie en peligro | a espécie ameaçada | la specie a rischio | l'espèce menacée:f | endangered species
+la energía renovable | a energia renovável | l'energia rinnovabile:f | l'énergie renouvelable:f | renewable energy
+el recurso | o recurso | la risorsa | la ressource | resource
+la huella de carbono | a pegada de carbono | l'impronta di carbonio:f | l'empreinte carbone:f | carbon footprint
+el combustible | o combustível | il carburante | le carburant | fuel
+el desarrollo sostenible | o desenvolvimento sustentável | lo sviluppo sostenibile | le développement durable | sustainable development
+la deforestación | o desmatamento | la deforestazione | la déforestation | deforestation | ptpt=a desflorestação
+[ideas | n | A2]
+la idea | a ideia | l'idea:f | l'idée:f | idea
+la razón | a razão | la ragione | la raison | reason
+la parte | a parte | la parte | la partie | part
+la manera | a maneira | il modo | la manière | way, manner
+la lista | a lista | la lista | la liste | list
+el secreto | o segredo | il segreto | le secret | secret
+la mentira | a mentira | la bugia | le mensonge | lie
+la opinión | a opinião | l'opinione:f | l'avis:m | opinion
+la forma | a forma | la forma | la forme | shape
+el grupo | o grupo | il gruppo | le groupe | group
+el tamaño | o tamanho | la dimensione | la taille | size | id=tamaño
+el nivel | o nível | il livello | le niveau | level
+[ideas | n | B1]
+el alma:f | a alma | l'anima:f | l'âme:f | soul
+la fuerza | a força | la forza | la force | strength
+el esfuerzo | o esforço | lo sforzo | l'effort:m | effort
+la prueba | a prova | la prova | la preuve | proof
+el acto | o ato | l'atto:m | l'acte:m | act
+el objetivo | o objetivo | l'obiettivo:m | le but | goal
+la oportunidad | a oportunidade | l'opportunità:f | l'occasion:f | opportunity
+el peligro | o perigo | il pericolo | le danger | danger
+el riesgo | o risco | il rischio | le risque | risk
+la ventaja | a vantagem | il vantaggio | l'avantage:m | advantage
+la desventaja | a desvantagem | lo svantaggio | l'inconvénient:m | disadvantage
+la causa | a causa | la causa | la cause | cause
+la consecuencia | a consequência | la conseguenza | la conséquence | consequence
+el resultado | o resultado | il risultato | le résultat | result
+la elección | a escolha | la scelta | le choix | choice
+el detalle | o detalhe | il dettaglio | le détail | detail
+el destino | o destino | il destino | le destin | destiny
+la belleza | a beleza | la bellezza | la beauté | beauty
+la mente | a mente | la mente | l'esprit:m | mind
+la mirada | o olhar | lo sguardo | le regard | look, gaze
+la promesa | a promessa | la promessa | la promesse | promise
+la falta | a falta | la mancanza | le manque | lack
+el silencio | o silêncio | il silenzio | le silence | silence
+la dirección | a direção | la direzione | la direction | direction
+el permiso | a permissão | il permesso | la permission | permission
+la queja | a reclamação | la lamentela | la plainte | complaint | ptpt=a queixa
+[ideas | n | B2]
+el punto de vista | o ponto de vista | il punto di vista | le point de vue | point of view
+el argumento | o argumento | l'argomentazione:f | l'argument:m | argument
+la creencia | a crença | la credenza | la croyance | belief
+el pensamiento | o pensamento | il pensiero | la pensée | thought
+la conciencia | a consciência | la coscienza | la conscience | conscience, awareness
+la voluntad | a vontade | la volontà | la volonté | will
+el propósito | o propósito | lo scopo | le but | purpose
+el comportamiento | o comportamento | il comportamento | le comportement | behavior
+la tendencia | a tendência | la tendenza | la tendance | trend
+el malentendido | o mal-entendido | il malinteso | le malentendu | misunderstanding
+el equilibrio | o equilíbrio | l'equilibrio:m | l'équilibre:m | balance
+la mayoría | a maioria | la maggioranza | la majorité | majority
+la escasez | a escassez | la scarsità | la pénurie | shortage
+el logro | a conquista | il traguardo | la réussite | achievement
+el alcance | o alcance | la portata | la portée | reach, scope
+la semejanza | a semelhança | la somiglianza | la ressemblance | similarity
+el matiz | o matiz | la sfumatura | la nuance | nuance
+la apariencia | a aparência | l'apparenza:f | l'apparence:f | appearance
+la incertidumbre | a incerteza | l'incertezza:f | l'incertitude:f | uncertainty
+el entorno | o entorno | il contesto | le milieu | surroundings
+el rasgo | o traço | il tratto | le trait | feature, trait

@@ -155,7 +155,7 @@ el tren | o trem | il treno | le train | train | n | ciudad | A1 | ptpt=o comboi
 el autobús | o ônibus | l'autobus:m | le bus | bus | n | ciudad | A1 | ptpt=o autocarro
 el avión | o avião | l'aereo:m | l'avion:m | plane | n | ciudad | A1 | nc=it
 el carro | o carro | la macchina | la voiture | car | n | ciudad | A1 | nc=es,pt,it,fr
-el boleto | o bilhete | il biglietto | le billet | ticket | n | ciudad | A1 |
+el boleto | a passagem | il biglietto | le billet | ticket | n | ciudad | A1 | ptpt=o bilhete
 la playa | a praia | la spiaggia | la plage | beach | n | naturaleza | A1 |
 el mar | o mar | il mare | la mer | sea | n | naturaleza | A1 | la=mare
 el río | o rio | il fiume | la rivière | river | n | naturaleza | A1 | la=rivum;nc=it,fr
@@ -235,14 +235,14 @@ largo | comprido | lungo | long | long | adj | adjetivos | A1 | nc=es,pt
 corto | curto | corto | court | short | adj | adjetivos | A1 | la=curtum
 alto | alto | alto | haut | high, tall | adj | adjetivos | A1 | la=altum
 bajo | baixo | basso | bas | low, short | adj | adjetivos | A1 | la=bassum
-dulce | doce | dolce | doux | sweet | adj | adjetivos | A2 | la=dulcem
+dulce | doce | dolce | sucré | sweet | adj | adjetivos | A2 |
 libre | livre | libero | libre | free | adj | adjetivos | A2 | la=liberum
 feliz | feliz | felice | heureux | happy | adj | adjetivos | A1 | la=felicem;nc=fr
 frío | frio | freddo | froid | cold | adj | adjetivos | A1 | la=frigidum
 caliente | quente | caldo | chaud | hot | adj | adjetivos | A1 |
 difícil | difícil | difficile | difficile | difficult | adj | adjetivos | A1 |
 fácil | fácil | facile | facile | easy | adj | adjetivos | A1 |
-bonito | bonito | bello | beau | beautiful | adj | adjetivos | A1 | nc=it,fr
+bonito | bonito | carino | joli | pretty | adj | adjetivos | A1 | nc=it,fr
 mejor | melhor | migliore | meilleur | better | adj | adjetivos | A2 | la=meliorem
 uno | um | uno | un | one | num | basicos | A1 | la=unum
 dos | dois | due | deux | two | num | basicos | A1 | la=duos

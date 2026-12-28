@@ -88,7 +88,7 @@ export default function Bridges() {
       </Pressable>
     ));
   return (
-    <Screen title={L("Puentes", "Bridges")} hero={<Tryout />}>
+    <Screen title={L("Puentes", "Bridges")} onBack={nav.goBack} hero={<Tryout />}>
       <Txt k="head" style={{ marginTop: 16 }}>{L("Cambios de sonido", "Sound changes")}</Txt>
       <Txt soft style={{ marginTop: -8 }}>{L("El latín se gastó de cuatro maneras, siempre las mismas.", "Latin wore down in four ways, always the same ones.")}</Txt>
       <View>{list("sound")}</View>

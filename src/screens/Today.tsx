@@ -1,56 +1,124 @@
 import { useNavigation } from "@react-navigation/native";
 import React, { useMemo } from "react";
-import { View } from "react-native";
+import { Linking, Platform, Pressable, View } from "react-native";
 import { bridgesOf, UNITS, WORDS } from "../content";
-import { countDue, dayKey, nextLesson, streak } from "../core/state";
-import { Button, Screen, Tag, Txt, WordWall } from "../ui/kit";
+import { squares } from "../core/decipher";
+import { tomorrow } from "../core/remind";
+import { dayKey, streak } from "../core/state";
+import type { Lang } from "../core/types";
+import { Button, Icon, LinkRow, Screen, Tag, Txt, Unsaved, WordWall } from "../ui/kit";
+import { useShop } from "../ui/shop";
+import { useVoices, voicesKnown } from "../ui/speech";
 import { useApp } from "../ui/store";
 import { LANG_NAME, usePalette } from "../ui/theme";
+import { usePlan } from "../ui/usePlan";
 
 /** La palabra del día sale de las que tienen un puente de sonido y étimo latino. */
 const POOL = WORDS.filter((w) => w.latin && !w.otherOrigin && bridgesOf(w.id).some((b) => b.kind === "sound"));
 
+/** Una línea del plan. Hecha, se marca y se apaga. */
+function Item({ done, title, detail, minutes, lang, onPress, locked }: { done: boolean; title: string; detail?: string; minutes?: number; lang?: Lang; onPress?: () => void; locked?: boolean }) {
+  const p = usePalette();
+  const { L } = useApp();
+  return (
+    <Pressable accessibilityRole="button" accessibilityState={{ checked: done }} accessibilityLabel={`${title}. ${detail ?? ""}`} disabled={!onPress} onPress={onPress}
+      style={({ pressed }) => ({ flexDirection: "row", gap: 14, alignItems: "center", minHeight: 64, paddingVertical: 10, borderBottomWidth: 1, borderBottomColor: p.line, opacity: pressed ? 0.6 : 1 })}>
+      <View style={{ width: 28, height: 28, borderRadius: 14, borderWidth: 2, borderColor: done ? p.ok : p.line, backgroundColor: done ? p.ok : "transparent", alignItems: "center", justifyContent: "center" }}>
+        {done ? <Icon name="check" size={18} color={p.bg} /> : null}
+      </View>
+      <View style={{ flex: 1 }}>
+        <View style={{ flexDirection: "row", gap: 8, alignItems: "center" }}>
+          {lang ? <Tag lang={lang} /> : null}
+          <Txt k="sub" soft={done} style={{ flexShrink: 1 }}>{title}</Txt>
+        </View>
+        {detail ? <Txt k="small" soft>{detail}</Txt> : null}
+      </View>
+      {locked ? <Icon name="lock" size={20} color={p.soft} /> : done || !minutes ? null : <Txt k="small" soft>{L(`${minutes} min`, `${minutes} min`)}</Txt>}
+    </Pressable>
+  );
+}
+
 export default function Today() {
   const nav = useNavigation();
   const { state, st, L, T, ui } = useApp();
-  const p = usePalette();
+  const { full } = useShop();
+  const plan = usePlan();
+  const voice = useVoices();
   const today = dayKey();
   const word = useMemo(() => {
     const [y, m, d] = today.split("-").map(Number) as [number, number, number];
     return POOL[(Math.floor(Date.UTC(y, m - 1, d) / 864e5) * 17) % POOL.length]!;
   }, [today]);
   const bridge = bridgesOf(word.id).find((b) => b.kind === "sound")!;
-  const due = countDue(state);
-  const cards = due.review + due.fresh;
-  const next = nextLesson(state, UNITS);
   const run = streak(state.days);
-  const done = Object.values(state.days[today] ?? {}).reduce((a, x) => a + (x?.n ?? 0), 0);
+  const fresh = !Object.keys(state.done).length && !state.half.length;
+  const { lesson, text, done, left, daily } = plan;
+  const marks = state.decoded[today];
+  const later = tomorrow(state);
 
-  const lesson = next ? (
-    <View style={{ gap: 10 }}>
-      <View style={{ flexDirection: "row", gap: 10, alignItems: "center" }}>
-        <Tag lang={next.lang} />
-        <Txt k="sub" style={{ flex: 1 }}>{T(next.unit.title)}</Txt>
-      </View>
-      <Button
-        quiet={cards > 0}
-        label={L(`Lección ${next.unit.n} de ${LANG_NAME[next.lang].es}`, `${LANG_NAME[next.lang].en}, lesson ${next.unit.n}`)}
-        onPress={() => nav.navigate("Session", { mode: "lesson", unit: next.unit.id, lang: next.lang })}
-      />
-    </View>
-  ) : (
-    <Txt soft>{L("Terminaste las catorce unidades. Los repasos mantienen lo aprendido, y los diálogos lo ponen a prueba.", "You've finished all fourteen units. Reviews keep it alive and the dialogues put it to the test.")}</Txt>
-  );
+  /** Lenguas sin empezar en las que quizá ya se sabe algo. */
+  const unplaced = st.learning.filter((l) => !state.placed[l] && !UNITS.some((u) => state.done[u.id]?.includes(l) || state.half.includes(`${u.id}:${l}`)));
+  const mute = voicesKnown() ? st.learning.filter((l) => !voice(l)) : [];
 
   return (
     <Screen
       hero={
-        <View style={{ marginBottom: 24 }}>
-          <WordWall word={word} bridge={bridge} size={46} />
-        </View>
+        <View style={{ marginBottom: 20 }}><WordWall word={word} bridge={bridge} size={30} slim /></View>
       }
     >
+      <Unsaved />
+      <View>
+        <View style={{ flexDirection: "row", alignItems: "baseline", justifyContent: "space-between", gap: 12 }}>
+          <Txt k="title">{plan.ready ? L("Listo por hoy", "Done for today") : L("Plan de hoy", "Today's plan")}</Txt>
+          {!plan.ready && plan.total ? <Txt soft>{L(`${plan.total} minutos`, `${plan.total} minutes`)}</Txt> : null}
+        </View>
+        {plan.ready ? (
+          <Txt soft style={{ marginTop: 4 }}>
+            {later ? L(`Mañana ${later === 1 ? "vuelve una tarjeta" : `vuelven ${later} tarjetas`}.`, `${later} ${later === 1 ? "card comes" : "cards come"} back tomorrow.`) + " " : ""}
+            {run > 1 ? L(`Llevas ${run} días seguidos.`, `That's ${run} days in a row.`) : ""}
+          </Txt>
+        ) : null}
+        <View style={{ marginTop: 6 }}>
+          {left.review || done.includes("review") ? (
+            <Item done={!left.review} title={left.review ? plan.label.review : L("Repaso hecho", "Review done")} detail={left.review ? L("Lo que estás a punto de olvidar", "What you're about to forget") : undefined} minutes={plan.minutes.review} onPress={left.review ? plan.goReview : undefined} />
+          ) : null}
+          {lesson ? (
+            <Item done={!left.lesson} lang={lesson.lang} title={T(lesson.unit.title)} minutes={plan.minutes.lesson} onPress={plan.goLesson}
+              detail={done.includes("lesson") && !plan.open ? L("Ya hiciste una hoy. Aquí está la siguiente", "You've done one today. Here's the next") : plan.open ? L("La dejaste a medias", "You left it halfway") : plan.behind ? L("Del A1, que sigue gratis", "From A1, which stays free") : lesson.part === 2 ? L("Lección, segunda parte", "Lesson, part two") : L("Lección, primera parte", "Lesson, part one")} />
+          ) : plan.locked ? (
+            <Item done={false} locked title={L("Terminaste el A1", "You've finished A1")} detail={L("Mira qué viene después", "See what comes next")} onPress={() => nav.navigate("Paywall")} />
+          ) : null}
+          {text ? (
+            <Item done={!left.extra} lang={plan.lang} title={T(text.title)} detail={text.kind === "Reading" ? L("Lectura", "Reading") : L("Diálogo", "Dialogue")} minutes={plan.minutes.extra} onPress={plan.goText} />
+          ) : null}
+          <Item done={!!marks} title={L("Descifra", "Decipher")} minutes={1} onPress={() => nav.navigate("Decipher")}
+            detail={marks ? squares(marks) : L(`Una frase en ${LANG_NAME[daily.lang].es}, sin diccionario`, `One sentence in ${LANG_NAME[daily.lang].en}, no dictionary`)} />
+        </View>
+      </View>
+      {plan.next ? <Button label={plan.ready || plan.open ? plan.next.label : L("Empezar", "Start")} onPress={plan.next.go} />
+        : !lesson && !plan.locked ? <Txt soft>{L(`Terminaste las ${UNITS.length} unidades. Los repasos mantienen lo aprendido, y las lecturas y los diálogos lo ponen a prueba.`, `You've finished all ${UNITS.length} units. Reviews keep it alive and the readings and dialogues put it to the test.`)}</Txt> : null}
+
+      {mute.length ? (
+        <View style={{ gap: 10 }}>
+          <Txt k="head">{L("Falta la voz", "The voice is missing")}</Txt>
+          <Txt>{L(`Tu teléfono no tiene instalada la voz de ${mute.map((l) => LANG_NAME[l].es).join(" ni de ")}. Es gratis y se baja una vez.`, `Your phone doesn't have a voice for ${mute.map((l) => LANG_NAME[l].en).join(" or ")}. It's free and downloads once.`)}</Txt>
+          {Platform.OS === "android" ? (
+            <Button quiet label={L("Instalar la voz", "Install the voice")} onPress={() => void Linking.sendIntent("com.android.settings.TTS_SETTINGS").catch(() => Linking.openSettings()).catch(() => undefined)} />
+          ) : (
+            <Txt k="small" soft>{L("Está en los ajustes del sistema, en Accesibilidad, Contenido leído, Voces.", "It's in the system settings, under Accessibility, Spoken Content, Voices.")}</Txt>
+          )}
+        </View>
+      ) : null}
+
+      {unplaced.length ? (
+        <View>
+          <Txt k="head">{L("¿Ya sabes algo?", "Already know some?")}</Txt>
+          {unplaced.map((l) => <LinkRow key={l} left={<Tag lang={l} />} title={L(`Encontrar mi nivel de ${LANG_NAME[l].es}`, `Find my ${LANG_NAME[l].en} level`)} detail={L("Dos minutos, para no empezar por lo que ya sabes", "Two minutes, so you don't start with what you know")} onPress={() => nav.navigate("Check", { mode: "placement", lang: l })} />)}
+        </View>
+      ) : null}
+
       <View style={{ gap: 6 }}>
+        <Txt k="head">{L("La palabra de hoy", "Today's word")}</Txt>
         <Txt>
           {L("Del latín", "From Latin")} <Txt style={{ fontStyle: "italic" }}>{word.latin}</Txt>. {T(bridge.text)}
         </Txt>
@@ -58,32 +126,7 @@ export default function Today() {
           {L("Más palabras con este puente", "More words on this bridge")}
         </Txt>
       </View>
-
-      <View style={{ height: 1, backgroundColor: p.line }} />
-
-      {cards > 0 ? (
-        <View style={{ gap: 10 }}>
-          <Txt k="head">{L("Te toca repasar", "Time to review")}</Txt>
-          <Txt soft>
-            {[
-              due.review ? L(`${due.review} de días anteriores`, `${due.review} from earlier days`) : "",
-              due.fresh ? L(`${due.fresh} ${due.fresh === 1 ? "nueva" : "nuevas"}`, `${due.fresh} new`) : "",
-            ].filter(Boolean).join(L(" y ", " and "))}
-          </Txt>
-          <Button label={L("Repasar", "Review")} onPress={() => nav.navigate("Session", { mode: "review" })} />
-        </View>
-      ) : null}
-      <View style={{ gap: 10 }}>
-        <Txt k="head">{next ? L("Siguiente lección", "Next lesson") : L("Ruta completa", "Path complete")}</Txt>
-        {lesson}
-      </View>
-      {run > 0 || done > 0 ? (
-        <Txt k="small" soft>
-          {done > 0 ? L(`Hoy llevas ${done} ${done === 1 ? "respuesta" : "respuestas"}. `, `${done} ${done === 1 ? "answer" : "answers"} today. `) : ""}
-          {run > 1 ? L(`${run} días seguidos.`, `${run} days in a row.`) : ""}
-        </Txt>
-      ) : null}
-      {st.learning.length > 1 && st.staggered && !Object.keys(state.done).length ? (
+      {st.learning.length > 1 && st.staggered && fresh ? (
         <Txt k="small" soft>
           {L(
             `Empiezas solo con ${LANG_NAME[st.learning[0]!][ui]}. ${LANG_NAME[st.learning[1]!].own} se suma cuando lleves dos lecciones.`,
@@ -91,6 +134,7 @@ export default function Today() {
           )}
         </Txt>
       ) : null}
+      {!full && !fresh && !plan.locked ? <LinkRow title={L("La versión completa", "The full version")} detail={L("De A2 a B2, con un solo pago", "A2 to B2, with one payment")} onPress={() => nav.navigate("Paywall")} /> : null}
     </Screen>
   );
 }

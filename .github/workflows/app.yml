@@ -19,6 +19,8 @@ jobs:
   apk:
     needs: check
     runs-on: ubuntu-latest
+    # Con todo abierto: fuera de Play no hay tienda donde comprar.
+    env: { EXPO_PUBLIC_FULL: "1" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

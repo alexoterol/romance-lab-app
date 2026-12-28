@@ -9,6 +9,7 @@ import { StatusBar } from "expo-status-bar";
 import React, { useEffect } from "react";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import Navigation from "./src/Navigation";
+import { ShopProvider } from "./src/ui/shop";
 import { AppProvider } from "./src/ui/store";
 
 void SplashScreen.preventAutoHideAsync().catch(() => undefined);
@@ -29,8 +30,10 @@ export default function App() {
   return (
     <SafeAreaProvider>
       <AppProvider>
-        <StatusBar style="auto" />
-        <Navigation />
+        <ShopProvider>
+          <StatusBar style="auto" />
+          <Navigation />
+        </ShopProvider>
       </AppProvider>
     </SafeAreaProvider>
   );

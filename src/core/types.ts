@@ -6,10 +6,16 @@ export type Lang = (typeof LANGS)[number];
 /** Idioma de la interfaz y de las explicaciones. */
 export type UiLang = "es" | "en";
 export type Text = Record<UiLang, string>;
+/**
+ * Texto con formas citadas: "{pt noite}" es portugués, "{la noctem}" latín,
+ * "{en night}" inglés y "{no a leite}" una forma incorrecta. La pantalla pinta
+ * cada una con el color de su lengua y deja oírla; las pruebas revisan su ortografía.
+ */
+export type Rich = Text;
 export type PerLang<T = string> = Record<Lang, T>;
 
 export type Gender = "m" | "f";
-export type Level = "A1" | "A2" | "B1";
+export type Level = "A1" | "A2" | "B1" | "B2";
 export type Pos = "n" | "v" | "adj" | "adv" | "num";
 
 export interface WordForm {
@@ -39,6 +45,18 @@ export interface Word {
   ending?: string;
 }
 
+/** Palabra muy usada en una lengua que no tiene pareja en las otras tres. */
+export interface OwnWord {
+  id: string;
+  lang: Lang;
+  level: Level;
+  w: string;
+  /** Solo cuando el artículo no lo deja ver. */
+  gender?: Gender;
+  gloss: Text;
+  example: { w: string; es: string; en: string };
+}
+
 export interface Bridge {
   id: string;
   kind: "sound" | "ending";
@@ -50,12 +68,20 @@ export interface Bridge {
   title: Text;
   text: Text;
   exception?: Text;
+  /** Por qué pasó y cómo sacarle partido. */
+  more: Rich[];
+  memo: Rich;
   /** Ids de palabras. En los puentes de terminación se rellena desde el léxico. */
   words: string[];
 }
 
 export interface Sentence extends PerLang {
   en: string;
+}
+
+export interface TableRow {
+  label: Text;
+  forms: PerLang;
 }
 
 export interface GrammarRow {
@@ -67,6 +93,23 @@ export interface GrammarRow {
   example: Sentence;
   /** Advertencia breve. */
   watch?: Text;
+  /** La explicación a fondo, por párrafos. */
+  more: Rich[];
+  table: TableRow[];
+  examples: Sentence[];
+  /** Truco para recordarlo. */
+  memo: Rich;
+  /** Trucos propios de una lengua, cuando `memo` no habla de ella. */
+  tips: Partial<PerLang<Rich>>;
+}
+
+/** Un acertijo antes de la lección: se resuelve deduciendo, no sabiendo. */
+export interface Riddle {
+  lang: Lang;
+  q: Rich;
+  options: Text[];
+  answer: number;
+  why: Rich;
 }
 
 export interface Cloze {
@@ -90,6 +133,12 @@ export interface Unit {
   drills: Cloze[];
   /** Palabras que se estrenan en la unidad. */
   words: string[];
+  /** Uno por lengua. */
+  riddles: Riddle[];
+  /** Lo que hay que llevarse. */
+  recap: Rich[];
+  /** Algo que hacer fuera de la app. */
+  mission: Rich;
 }
 
 export interface FalseFriend {
@@ -101,6 +150,34 @@ export interface FalseFriend {
   means: Text;
   /** Cómo se dice en esa lengua lo que parecía. */
   instead: string;
+  /** De dónde sale la confusión, o una imagen para no caer. */
+  memo: Rich;
+}
+
+/** Una palabra sin puente se cuelga de otra que ya conoces. */
+export interface Hook {
+  word: string;
+  langs: Lang[];
+  text: Rich;
+}
+
+export interface GuideSection {
+  title?: Text;
+  body: Rich[];
+  /** Letra o grupo, cómo suena y palabras para oírlo. */
+  sounds?: { spell: string; sound: Rich; say: string[] }[];
+}
+
+export interface Guide {
+  id: string;
+  group: "memory" | "sounds" | "story";
+  lang?: Lang;
+  title: Text;
+  lead: Text;
+  sections: GuideSection[];
+  /** Qué hacer ahora mismo. */
+  now?: Rich;
+  sources?: { label: string; url: string }[];
 }
 
 export interface Dialogue {
@@ -110,6 +187,33 @@ export interface Dialogue {
   place: Text;
   lines: { who: "A" | "B"; s: Sentence }[];
   questions: { q: Text; options: Text[]; answer: number }[];
+  /** En qué fijarse al releerlo. */
+  notes: Rich[];
+}
+
+/** Un texto para leer y oír, el mismo en las cuatro lenguas y alineado por frases. */
+export interface Reading {
+  id: string;
+  level: Level;
+  title: Text;
+  lead: Text;
+  paras: Sentence[][];
+  questions: { q: Text; options: Text[]; answer: number }[];
+  notes: Rich[];
+  /** Algo que escribir, y cómo podría quedar. */
+  task: Text;
+  model: Sentence[];
+  /** Lo que merece la pena quedarse del texto. */
+  keys: Sentence[];
+}
+
+/** La misma idea, dicha con cuatro imágenes. */
+export interface Idiom extends Sentence {
+  id: string;
+  group: string;
+  level: Level;
+  means: Text;
+  note: Rich;
 }
 
 export interface Exam {

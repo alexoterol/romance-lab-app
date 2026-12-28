@@ -1,7 +1,14 @@
 import type { Bridge, PerLang, Text } from "../core/types";
+import { BRIDGE_DEPTH } from "./bridgeDepth";
 
 const p = (es: string, pt: string, it: string, fr: string): PerLang => ({ es, pt, it, fr });
 const t = (es: string, en: string): Text => ({ es, en });
+
+const deep = (id: string) => {
+  const d = BRIDGE_DEPTH[id];
+  if (!d) throw new Error(`Falta la explicación a fondo del puente «${id}»`);
+  return d;
+};
 
 const sound = (
   id: string,
@@ -12,7 +19,7 @@ const sound = (
   text: Text,
   words: string,
   exception?: Text
-): Bridge => ({ id, kind: "sound", latin, seg, mark, title, text, words: words.split(" "), exception });
+): Bridge => ({ id, kind: "sound", latin, seg, mark, title, text, words: words.split(" "), exception, ...deep(id) });
 
 const ending = (id: string, seg: PerLang, title: Text, text: Text, exception?: Text): Bridge => ({
   id,
@@ -23,6 +30,7 @@ const ending = (id: string, seg: PerLang, title: Text, text: Text, exception?: T
   text,
   words: [],
   exception,
+  ...deep(id),
 });
 
 export const SOUND_BRIDGES: Bridge[] = [
@@ -185,7 +193,7 @@ export const ENDING_BRIDGES: Bridge[] = [
   ending("mente", p("-mente", "-mente", "-mente", "-ment"), t("Rápidamente", "Quickly"),
     t("Se añade al adjetivo en femenino. Del latín mente, «con la mente».", "Added to the feminine adjective. From Latin mente, “with the mind”."),
     t("En italiano, los adjetivos en -le pierden la e: facile, facilmente.", "Italian adjectives in -le drop the e: facile, facilmente.")),
-  ending("oso", p("-oso", "-oso", "-oso", "-eux"), t("Famoso, fameux", "Famous, fameux"),
+  ending("oso", p("-oso", "-oso", "-oso", "-eux"), t("Curioso, curieux", "Curious, curieux"),
     t("Solo el francés se sale de la fila. En femenino hace -euse.", "Only French steps out of line. Its feminine is -euse.")),
   ending("ico", p("-ico", "-ico", "-ico", "-ique"), t("Típico, typique", "Typical, typique"),
     t("En español y portugués llevan tilde en la antepenúltima sílaba; en italiano se pronuncian igual, pero sin tilde.", "Spanish and Portuguese write an accent on the third-to-last syllable; Italian stresses it the same way without writing it."),

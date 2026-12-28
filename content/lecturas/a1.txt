@@ -1,0 +1,233 @@
+# Lecturas de A1. Formato, en el README.
+=== panadero | A1
+T: El panadero de las cinco | The five o'clock baker
+L: La mañana de alguien que trabaja mientras todos duermen | The morning of someone who works while everyone sleeps
+Son las cuatro de la mañana. | São quatro horas da manhã. | Sono le quattro del mattino. | Il est quatre heures du matin. | It's four in the morning.
+La ciudad duerme, pero Marcos no. | A cidade dorme, mas Marcos não. | La città dorme, ma Marco no. | La ville dort, mais pas Marc. | The city is asleep, but Marcos isn't.
+Marcos es panadero. | Marcos é padeiro. | Marco è un panettiere. | Marc est boulanger. | Marcos is a baker.
+Se levanta, toma un café y sale de casa sin hacer ruido. | Ele se levanta, toma um café e sai de casa sem fazer barulho. | Si alza, beve un caffè ed esce di casa senza fare rumore. | Il se lève, boit un café et sort de chez lui sans faire de bruit. | He gets up, has a coffee and leaves the house without making a sound.
+¶
+La panadería está cerca, en la esquina. | A padaria fica perto, na esquina. | Il panificio è vicino, all'angolo. | La boulangerie est tout près, au coin de la rue. | The bakery is close by, on the corner.
+A las cinco, el horno ya está caliente. | Às cinco, o forno já está quente. | Alle cinque il forno è già caldo. | À cinq heures, le four est déjà chaud. | At five the oven is already hot.
+Marcos hace pan, galletas y una torta de naranja. | Marcos faz pão, biscoitos e um bolo de laranja. | Marco fa il pane, i biscotti e una torta all'arancia. | Marc fait du pain, des biscuits et un gâteau à l'orange. | Marcos makes bread, cookies and an orange cake.
+A las seis y media llega la primera clienta. | Às seis e meia chega a primeira cliente. | Alle sei e mezza arriva la prima cliente. | À six heures et demie, la première cliente arrive. | At half past six the first customer arrives.
+Es la señora Rosa, que tiene ochenta años y vive sola. | É a dona Rosa, que tem oitenta anos e mora sozinha. | È la signora Rosa, che ha ottant'anni e vive da sola. | C'est madame Rose, qui a quatre-vingts ans et vit seule. | It's Mrs. Rosa, who is eighty and lives alone.
+¶
+—Buenos días, Marcos. Un pan, por favor. | — Bom dia, Marcos. Um pão, por favor. | «Buongiorno, Marco. Un pane, per favore.» | — Bonjour, Marc. Un pain, s'il vous plaît. | “Good morning, Marcos. One loaf, please.”
+—Aquí tiene. Todavía está caliente. | — Aqui está. Ainda está quente. | «Ecco a Lei. È ancora caldo.» | — Voilà. Il est encore chaud. | “Here you are. It's still warm.”
+¶
+La señora Rosa no compra el pan porque tiene hambre. | Dona Rosa não compra o pão porque está com fome. | La signora Rosa non compra il pane perché ha fame. | Madame Rose n'achète pas le pain parce qu'elle a faim. | Mrs. Rosa doesn't buy the bread because she's hungry.
+Lo compra porque le gusta hablar con él. | Ela compra porque gosta de conversar com ele. | Lo compra perché le piace parlare con lui. | Elle l'achète parce qu'elle aime parler avec lui. | She buys it because she likes talking to him.
+?: ¿A qué hora se levanta Marcos? | What time does Marcos get up? | *A las cuatro = At four | A las cinco = At five | A las seis y media = At half past six
+?: ¿Dónde está la panadería? | Where is the bakery? | En el centro = Downtown | *Cerca de su casa = Near his home | Lejos, en otra ciudad = Far away, in another city
+?: ¿Por qué compra pan la señora Rosa? | Why does Mrs. Rosa buy bread? | Porque es barato = Because it's cheap | Porque tiene hambre = Because she's hungry | *Por hablar con Marcos = To talk to Marcos
+N: La hora es plural en tres lenguas, {es son las cuatro}, {pt são quatro horas}, {it sono le quattro}, y singular en francés: {fr il est quatre heures}. || Clock time is plural in three of the languages, {es son las cuatro}, {pt são quatro horas}, {it sono le quattro}, and singular in French: {fr il est quatre heures}.
+N: Los años se tienen en las cuatro: {pt tem oitenta anos}, {it ha ottant'anni}, {fr a quatre-vingts ans}. || All four languages have years: {pt tem oitenta anos}, {it ha ottant'anni}, {fr a quatre-vingts ans}.
+N: El hambre también se tiene, {it ha fame}, {fr a faim}, pero en Brasil se está con ella: {pt está com fome}. || Hunger is something you have too, {it ha fame}, {fr a faim}, but in Brazil you are with it: {pt está com fome}.
+W: Cuenta tu mañana en cinco frases, con dos horas distintas. || Describe your morning in five sentences, with two different times.
+M: Me levanto a las siete. | Eu me levanto às sete. | Mi alzo alle sette. | Je me lève à sept heures. | I get up at seven.
+M: Tomo un café con leche y como pan con queso. | Tomo um café com leite e como pão com queijo. | Bevo un caffellatte e mangio pane e formaggio. | Je bois un café au lait et je mange du pain avec du fromage. | I have a coffee with milk and eat bread with cheese.
+M: A las ocho salgo de casa. | Às oito saio de casa. | Alle otto esco di casa. | À huit heures, je sors de chez moi. | At eight I leave the house.
+M: Voy al trabajo en autobús. | Vou para o trabalho de ônibus. | Vado al lavoro in autobus. | Je vais au travail en bus. | I go to work by bus.
+M: Siempre llego tarde. | Sempre chego atrasado. | Arrivo sempre tardi. | J'arrive toujours en retard. | I'm always late.
+K: el panadero | o padeiro | il panettiere | le boulanger | baker
+K: levantarse | levantar-se | alzarsi | se lever | to get up
+K: hacer ruido | fazer barulho | fare rumore | faire du bruit | to make noise
+K: la esquina | a esquina | l'angolo | le coin | corner
+K: el horno | o forno | il forno | le four | oven
+K: solo, sola | sozinho, sozinha | da solo, da sola | seul, seule | alone
+K: todavía | ainda | ancora | encore | still
+
+=== calle | A1
+T: Mi calle | My street
+L: Un lugar pequeño donde todo el mundo se conoce | A small place where everybody knows each other
+Vivo en una calle pequeña y tranquila. | Moro numa rua pequena e tranquila. | Abito in una strada piccola e tranquilla. | J'habite dans une petite rue tranquille. | I live on a small, quiet street.
+Hay pocos carros y muchos gatos. | Há poucos carros e muitos gatos. | Ci sono poche macchine e molti gatti. | Il y a peu de voitures et beaucoup de chats. | There are few cars and a lot of cats.
+A la izquierda hay una farmacia y a la derecha, una librería. | À esquerda há uma farmácia e à direita, uma livraria. | A sinistra c'è una farmacia e a destra una libreria. | À gauche, il y a une pharmacie et à droite, une librairie. | On the left there's a pharmacy and on the right, a bookstore.
+Enfrente está el café de Lucía, con cuatro mesas verdes. | Em frente fica o café da Lúcia, com quatro mesas verdes. | Di fronte c'è il bar di Lucia, con quattro tavolini verdi. | En face, c'est le café de Lucie, avec quatre tables vertes. | Across the street is Lucía's café, with four green tables.
+¶
+Mi casa es la número doce. | Minha casa é o número doze. | La mia casa è al numero dodici. | Ma maison est au numéro douze. | My house is number twelve.
+Es blanca y tiene una puerta azul. | É branca e tem uma porta azul. | È bianca e ha una porta blu. | Elle est blanche et elle a une porte bleue. | It's white and has a blue door.
+En el primer piso viven mis abuelos y arriba vivimos nosotros: mis padres, mi hermana y yo. | No primeiro andar moram meus avós e em cima moramos nós: meus pais, minha irmã e eu. | Al primo piano abitano i miei nonni e sopra abitiamo noi: i miei genitori, mia sorella e io. | Au premier étage habitent mes grands-parents, et au-dessus il y a nous : mes parents, ma sœur et moi. | My grandparents live on the first floor, and upstairs it's us: my parents, my sister and me.
+Tenemos un perro viejo que se llama Rey. | Temos um cachorro velho que se chama Rei. | Abbiamo un cane vecchio che si chiama Re. | Nous avons un vieux chien qui s'appelle Roi. | We have an old dog called Rey.
+¶
+Por la tarde, los niños juegan en la calle y los abuelos hablan en la puerta. | À tarde, as crianças brincam na rua e os avós conversam na porta. | Nel pomeriggio i bambini giocano per strada e i nonni parlano davanti alla porta. | L'après-midi, les enfants jouent dans la rue et les grands-parents parlent devant la porte. | In the afternoon the children play in the street and the grandparents talk at the door.
+Mi calle no sale en ninguna guía. | Minha rua não aparece em nenhum guia. | La mia strada non è in nessuna guida. | Ma rue n'est dans aucun guide. | My street isn't in any guidebook.
+No tiene museos ni restaurantes famosos. | Não tem museus nem restaurantes famosos. | Non ha musei né ristoranti famosi. | Elle n'a ni musées ni restaurants célèbres. | It has no museums or famous restaurants.
+Pero cuando llueve, siempre hay alguien con un paraguas para ti. | Mas, quando chove, sempre tem alguém com um guarda-chuva para você. | Ma quando piove c'è sempre qualcuno con un ombrello per te. | Mais quand il pleut, il y a toujours quelqu'un avec un parapluie pour toi. | But when it rains, there's always someone with an umbrella for you.
+?: ¿Qué hay enfrente de la casa? | What's across from the house? | *Un café = A café | Una farmacia = A pharmacy | Una librería = A bookstore
+?: ¿Quién vive en el primer piso? | Who lives on the first floor? | Los padres = The parents | *Los abuelos = The grandparents | Lucía = Lucía
+?: ¿Qué le gusta de su calle a quien escribe? | What does the writer like about the street? | Los museos = The museums | Los restaurantes = The restaurants | *Que los vecinos se ayudan = That neighbors help each other
+N: «Hay» tiene plural en italiano, {it c'è una farmacia}, {it ci sono molti gatti}, y no lo tiene en francés, {fr il y a}, ni en portugués, {pt há}. || “There is” has a plural in Italian, {it c'è una farmacia}, {it ci sono molti gatti}, but not in French, {fr il y a}, or Portuguese, {pt há}.
+N: Una {it libreria}, una {pt livraria} y una {fr librairie} venden libros, igual que una {es librería}. Para pedirlos prestados: {it biblioteca}, {pt biblioteca}, {fr bibliothèque}. || An {it libreria}, a {pt livraria} and a {fr librairie} sell books, like a Spanish {es librería}. They aren't libraries: those are {it biblioteca}, {pt biblioteca}, {fr bibliothèque}.
+N: Los niños de Brasil no {pt jogam} en la calle: {pt brincam}. {pt Jogar} es para deportes y juegos con reglas. || Brazilian children don't {pt jogam} in the street: they {pt brincam}. {pt Jogar} is for sports and games with rules.
+W: Describe tu calle: qué hay, quién vive allí y qué te gusta. || Describe your street: what's there, who lives there and what you like.
+M: Mi calle es larga y ruidosa. | Minha rua é comprida e barulhenta. | La mia strada è lunga e rumorosa. | Ma rue est longue et bruyante. | My street is long and noisy.
+M: Hay dos bares y una escuela. | Há dois bares e uma escola. | Ci sono due bar e una scuola. | Il y a deux bars et une école. | There are two bars and a school.
+M: Mis vecinos son simpáticos. | Meus vizinhos são simpáticos. | I miei vicini sono simpatici. | Mes voisins sont sympathiques. | My neighbors are friendly.
+M: Me gusta el parque que está al final de la calle. | Gosto do parque que fica no final da rua. | Mi piace il parco in fondo alla strada. | J'aime le parc qui est au bout de la rue. | I like the park at the end of the street.
+K: tranquilo | tranquilo | tranquillo | tranquille | quiet
+K: enfrente | em frente | di fronte | en face | across the street
+K: arriba | em cima | sopra | au-dessus | upstairs
+K: los abuelos | os avós | i nonni | les grands-parents | grandparents
+K: el paraguas | o guarda-chuva | l'ombrello | le parapluie | umbrella
+K: alguien | alguém | qualcuno | quelqu'un | someone
+
+=== postal | A1
+T: Una postal para la abuela | A postcard for Grandma
+L: Lo que cabe en un cartón pequeño | What fits on a small piece of card
+Querida abuela: | Querida vovó: | Cara nonna, | Chère mamie, | Dear Grandma,
+¶
+¿Cómo estás? | Como você está? | Come stai? | Comment vas-tu ? | How are you?
+Nosotros estamos muy bien. | Nós estamos muito bem. | Noi stiamo benissimo. | Nous, nous allons très bien. | We're very well.
+El hotel es pequeño, pero está al lado del mar. | O hotel é pequeno, mas fica ao lado do mar. | L'albergo è piccolo, ma è vicino al mare. | L'hôtel est petit, mais il est au bord de la mer. | The hotel is small, but it's right by the sea.
+Desde la ventana vemos los barcos. | Da janela vemos os barcos. | Dalla finestra vediamo le barche. | De la fenêtre, nous voyons les bateaux. | We can see the boats from the window.
+¶
+Hace mucho calor y el agua está fría. | Faz muito calor e a água está fria. | Fa molto caldo e l'acqua è fredda. | Il fait très chaud et l'eau est froide. | It's very hot and the water is cold.
+Papá lee todo el día debajo de la sombrilla. | O papai lê o dia inteiro debaixo do guarda-sol. | Papà legge tutto il giorno sotto l'ombrellone. | Papa lit toute la journée sous le parasol. | Dad reads all day under the beach umbrella.
+Mamá nada muy lejos y yo tengo un poco de miedo. | A mamãe nada para muito longe e eu fico com um pouco de medo. | La mamma nuota molto lontano e io ho un po' paura. | Maman nage très loin et moi, j'ai un peu peur. | Mom swims a long way out and I get a little scared.
+Tomás tiene la nariz roja. | O Tomás está com o nariz vermelho. | Tommaso ha il naso rosso. | Thomas a le nez rouge. | Tomás has a red nose.
+¶
+Por la noche comemos pescado en el puerto. | À noite comemos peixe no porto. | La sera mangiamo il pesce al porto. | Le soir, nous mangeons du poisson au port. | In the evening we eat fish at the harbor.
+Es rico, pero no como el tuyo. | É gostoso, mas não como o seu. | È buono, ma non come il tuo. | C'est bon, mais pas comme le tien. | It's good, but not like yours.
+Mañana vamos a una isla en barco. | Amanhã vamos de barco a uma ilha. | Domani andiamo su un'isola in barca. | Demain, nous allons sur une île en bateau. | Tomorrow we're going to an island by boat.
+Volvemos el domingo. | Voltamos no domingo. | Torniamo domenica. | Nous rentrons dimanche. | We're coming back on Sunday.
+¶
+Un beso grande, | Um beijo grande, | Un bacione, | Gros bisous, | Lots of love,
+¶
+Elena | Helena | Elena | Hélène | Elena
+¶
+P. D.: Tengo una piedra muy bonita para ti. | P.S.: Tenho uma pedra muito bonita para você. | P.S. Ho un sasso bellissimo per te. | P.-S. : J'ai un très beau caillou pour toi. | P.S. I've got a very pretty stone for you.
+?: ¿Dónde está el hotel? | Where is the hotel? | En una isla = On an island | *Junto al mar = By the sea | En el puerto = At the harbor
+?: ¿Por qué tiene miedo Elena? | Why is Elena scared? | *Su madre nada lejos = Her mother swims far out | El agua está fría = The water is cold | Mañana va en barco = She's going by boat tomorrow
+?: ¿Qué pasa el domingo? | What happens on Sunday? | Van a la isla = They go to the island | Comen pescado = They eat fish | *Vuelven a casa = They go home
+N: El calor lo {es hace}, lo {pt faz}, lo {it fa} y lo {fr il fait}: el verbo «hacer» da el tiempo en las cuatro. || The weather “makes” heat in all four: {es hace calor}, {pt faz calor}, {it fa caldo}, {fr il fait chaud}.
+N: «El domingo» de una vez es {pt no domingo}, {it domenica}, {fr dimanche}. Con artículo, {it la domenica} y {fr le dimanche} serían todos los domingos. || A single Sunday is {pt no domingo}, {it domenica}, {fr dimanche}. With the article, {it la domenica} and {fr le dimanche} would mean every Sunday.
+N: Los besos de despedida crecen en italiano, {it un bacione}, y se multiplican en francés, {fr gros bisous}. || Goodbye kisses get bigger in Italian, {it un bacione}, and multiply in French, {fr gros bisous}.
+W: Escribe una postal desde un lugar que te guste: qué tiempo hace, qué comes y cuándo vuelves. || Write a postcard from a place you like: the weather, what you eat and when you're coming back.
+M: Hola, Pablo: | Oi, Paulo! | Ciao Paolo, | Salut Paul, | Hi Pablo,
+M: Estoy en la montaña y hace frío. | Estou na montanha e faz frio. | sono in montagna e fa freddo. | Je suis à la montagne et il fait froid. | I'm in the mountains and it's cold.
+M: Camino mucho y como muy bien. | Caminho muito e como muito bem. | Cammino molto e mangio benissimo. | Je marche beaucoup et je mange très bien. | I walk a lot and eat very well.
+M: Vuelvo el viernes. | Volto na sexta. | Torno venerdì. | Je rentre vendredi. | I'm back on Friday.
+M: Un abrazo, Ana | Um abraço, Ana | Un abbraccio, Anna | Je t'embrasse, Anne | Big hug, Ana
+K: el barco | o barco | la barca | le bateau | boat
+K: la ventana | a janela | la finestra | la fenêtre | window
+K: tener miedo | ter medo | avere paura | avoir peur | to be scared
+K: el puerto | o porto | il porto | le port | harbor
+K: la isla | a ilha | l'isola | l'île | island
+K: volver | voltar | tornare | rentrer | to come back
+
+=== gato | A1
+T: Se busca gato | Missing cat
+L: Un cartel en un árbol, y tres respuestas | A poster on a tree, and three replies
+SE BUSCA | PROCURA-SE | SMARRITO | AVIS DE RECHERCHE | MISSING
+¶
+Mi gato se llama Limón. | Meu gato se chama Limão. | Il mio gatto si chiama Limone. | Mon chat s'appelle Citron. | My cat is called Limón.
+Es grande y gordo, de color naranja, con los ojos verdes. | É grande e gordo, laranja, com os olhos verdes. | È grande e grasso, arancione, con gli occhi verdi. | Il est grand et gros, roux, avec les yeux verts. | He's big and fat, orange, with green eyes.
+Tiene una oreja rota y lleva un collar rojo. | Tem uma orelha machucada e usa uma coleira vermelha. | Ha un orecchio rovinato e porta un collare rosso. | Il a une oreille abîmée et porte un collier rouge. | He has a torn ear and wears a red collar.
+Tiene siete años y no le gustan los perros. | Tem sete anos e não gosta de cachorros. | Ha sette anni e non gli piacciono i cani. | Il a sept ans et il n'aime pas les chiens. | He's seven and doesn't like dogs.
+Si lo ves, llámame, por favor: soy Clara, del número ocho. | Se você o vir, me ligue, por favor: sou a Clara, do número oito. | Se lo vedi, chiamami, per favore: sono Chiara, del numero otto. | Si vous le voyez, appelez-moi, s'il vous plaît : je suis Claire, du numéro huit. | If you see him, please call me: I'm Clara, from number eight.
+¶
+Lunes. «Hola, Clara. Hay un gato naranja en mi jardín, pero es pequeño y tiene los ojos azules. ¿Es Limón?» | Segunda. «Oi, Clara. Tem um gato laranja no meu jardim, mas é pequeno e tem os olhos azuis. É o Limão?» | Lunedì. «Ciao Chiara. C'è un gatto arancione nel mio giardino, ma è piccolo e ha gli occhi azzurri. È Limone?» | Lundi. « Bonjour Claire. Il y a un chat roux dans mon jardin, mais il est petit et il a les yeux bleus. C'est Citron ? » | Monday. “Hi, Clara. There's an orange cat in my garden, but he's small and has blue eyes. Is it Limón?”
+¶
+Martes. «Buenas tardes. No tengo su gato, pero tengo cuatro gatitos. ¿Quiere uno?» | Terça. «Boa tarde. Não estou com o seu gato, mas tenho quatro gatinhos. Quer um?» | Martedì. «Buonasera. Non ho il Suo gatto, ma ho quattro gattini. Ne vuole uno?» | Mardi. « Bonsoir. Je n'ai pas votre chat, mais j'ai quatre chatons. Vous en voulez un ? » | Tuesday. “Good afternoon. I don't have your cat, but I have four kittens. Would you like one?”
+¶
+Miércoles. «Clara, soy Hugo, del número diez. | Quarta. «Clara, é o Hugo, do número dez. | Mercoledì. «Chiara, sono Ugo, del numero dieci. | Mercredi. « Claire, c'est Hugo, du numéro dix. | Wednesday. “Clara, it's Hugo, from number ten.
+Tu gato está en mi cama. | Seu gato está na minha cama. | Il tuo gatto è sul mio letto. | Ton chat est sur mon lit. | Your cat is on my bed.
+Come mi pescado y duerme todo el día con mi perro. | Come o meu peixe e dorme o dia inteiro com o meu cachorro. | Mangia il mio pesce e dorme tutto il giorno con il mio cane. | Il mange mon poisson et dort toute la journée avec mon chien. | He eats my fish and sleeps all day with my dog.
+Creo que sí le gustan los perros.» | Acho que ele gosta de cachorros, sim.» | Secondo me, i cani gli piacciono.» | Je crois qu'il aime bien les chiens, finalement. » | I think he does like dogs.”
+?: ¿Cómo es Limón? | What does Limón look like? | Pequeño, de ojos azules = Small, with blue eyes | *Grande, de ojos verdes = Big, with green eyes | Negro, con collar = Black, with a collar
+?: ¿Qué ofrece la persona del martes? | What does Tuesday's person offer? | *Un gatito = A kitten | Un perro = A dog | Dinero = Money
+?: ¿En qué se equivoca Clara? | What is Clara wrong about? | En la edad del gato = The cat's age | En el color del collar = The color of the collar | *En que no le gustan los perros = That he doesn't like dogs
+N: Un gato naranja es {pt laranja} en portugués, como la fruta, y {it arancione} en italiano. En francés no es {fr orange}, es {fr roux}, la palabra del pelo pelirrojo. || An orange cat is {pt laranja} in Portuguese, like the fruit, and {it arancione} in Italian. In French it isn't {fr orange} but {fr roux}, the word for red hair.
+N: El verbo de «gustar» se pone de acuerdo con los perros en español y en italiano: {es no le gustan los perros}, {it non gli piacciono i cani}. En francés y en portugués manda el gato: {fr il n'aime pas}, {pt não gosta de}. || The verb “to like” agrees with the dogs in Spanish and Italian: {es no le gustan los perros}, {it non gli piacciono i cani}. In French and Portuguese the cat is in charge: {fr il n'aime pas}, {pt não gosta de}.
+N: «¿Quiere uno?» necesita una palabrita más en italiano y en francés: {it ne vuole uno?}, {fr vous en voulez un ?} || “Would you like one?” needs one more little word in Italian and French: {it ne vuole uno?}, {fr vous en voulez un ?}
+W: Escribe un cartel para encontrar algo tuyo: cómo es, de qué color, dónde vives. || Write a poster to find something of yours: what it's like, its color, where you live.
+M: Busco mi bicicleta. | Procuro minha bicicleta. | Cerco la mia bicicletta. | Je cherche mon vélo. | I'm looking for my bicycle.
+M: Es vieja y verde, y tiene una cesta. | É velha e verde, e tem uma cesta. | È vecchia e verde, e ha un cestino. | Il est vieux et vert, et il a un panier. | It's old and green, and has a basket.
+M: No es bonita, pero es mía. | Não é bonita, mas é minha. | Non è bella, ma è mia. | Il n'est pas beau, mais il est à moi. | It isn't pretty, but it's mine.
+M: Vivo en el número veinte. | Moro no número vinte. | Abito al numero venti. | J'habite au numéro vingt. | I live at number twenty.
+K: gordo | gordo | grasso | gros | fat
+K: la oreja | a orelha | l'orecchio | l'oreille | ear
+K: el collar (de un animal) | a coleira | il collare | le collier | collar
+K: el jardín | o jardim | il giardino | le jardin | garden
+K: el gatito | o gatinho | il gattino | le chaton | kitten
+K: la cama | a cama | il letto | le lit | bed
+
+=== clase | A1
+T: La clase de los martes | The Tuesday class
+L: Seis personas, cinco países y una pizarra | Six people, five countries and one blackboard
+Los martes a las siete tenemos clase. | Às terças, às sete, temos aula. | Il martedì alle sette abbiamo lezione. | Le mardi à sept heures, nous avons cours. | On Tuesdays at seven we have class.
+Somos seis alumnos y la profesora se llama Inés. | Somos seis alunos e a professora se chama Inês. | Siamo sei studenti e l'insegnante si chiama Ines. | Nous sommes six élèves et la professeure s'appelle Inès. | There are six of us and the teacher is called Inés.
+Yuki es japonesa y trabaja en un banco. | Yuki é japonesa e trabalha num banco. | Yuki è giapponese e lavora in banca. | Yuki est japonaise et travaille dans une banque. | Yuki is Japanese and works in a bank.
+Habla poco, pero escribe muy bien. | Fala pouco, mas escreve muito bem. | Parla poco, ma scrive molto bene. | Elle parle peu, mais elle écrit très bien. | She doesn't say much, but she writes very well.
+Peter es alemán, tiene sesenta años y siempre llega antes que todos. | Peter é alemão, tem sessenta anos e sempre chega antes de todos. | Peter è tedesco, ha sessant'anni e arriva sempre prima di tutti. | Peter est allemand, il a soixante ans et il arrive toujours avant tout le monde. | Peter is German, he's sixty and he always gets there before everyone else.
+Estudia porque su hija vive aquí. | Estuda porque a filha mora aqui. | Studia perché sua figlia vive qui. | Il étudie parce que sa fille vit ici. | He's studying because his daughter lives here.
+¶
+Amina y Karim son hermanos. | Amina e Karim são irmãos. | Amina e Karim sono fratello e sorella. | Amina et Karim sont frère et sœur. | Amina and Karim are brother and sister.
+Son de Marruecos y hablan cuatro lenguas. | São do Marrocos e falam quatro línguas. | Vengono dal Marocco e parlano quattro lingue. | Ils viennent du Maroc et parlent quatre langues. | They're from Morocco and speak four languages.
+Para ellos todo es fácil, y por eso Peter los mira con envidia. | Para eles tudo é fácil, e por isso Peter olha para eles com inveja. | Per loro è tutto facile, e per questo Peter li guarda con invidia. | Pour eux, tout est facile, et c'est pour ça que Peter les regarde avec envie. | It's all easy for them, and so Peter looks at them with envy.
+Emma es inglesa. No le gusta la gramática, pero le gusta cantar. | Emma é inglesa. Não gosta de gramática, mas gosta de cantar. | Emma è inglese. Non le piace la grammatica, ma le piace cantare. | Emma est anglaise. Elle n'aime pas la grammaire, mais elle aime chanter. | Emma is English. She doesn't like grammar, but she likes singing.
+¶
+¿Y yo? Yo vengo de Suecia y no entiendo casi nada. | E eu? Eu venho da Suécia e não entendo quase nada. | E io? Io vengo dalla Svezia e non capisco quasi niente. | Et moi ? Je viens de Suède et je ne comprends presque rien. | And me? I come from Sweden and I understand almost nothing.
+Pero después de clase vamos todos a tomar algo. | Mas depois da aula vamos todos tomar alguma coisa. | Ma dopo la lezione andiamo tutti a bere qualcosa. | Mais après le cours, nous allons tous boire un verre. | But after class we all go for a drink.
+En el bar nadie tiene un libro, y todos hablamos. | No bar ninguém tem livro, e todos nós falamos. | Al bar nessuno ha un libro, e parliamo tutti. | Au bar, personne n'a de livre, et tout le monde parle. | At the bar nobody has a book, and everybody talks.
+Con errores, con las manos, con la risa. | Com erros, com as mãos, com o riso. | Con gli errori, con le mani, con le risate. | Avec des fautes, avec les mains, avec des rires. | With mistakes, with our hands, with laughter.
+Esa es la segunda clase, y es la mejor. | Essa é a segunda aula, e é a melhor. | Quella è la seconda lezione, ed è la migliore. | C'est le deuxième cours, et c'est le meilleur. | That's the second class, and it's the better one.
+?: ¿Por qué estudia Peter? | Why is Peter studying? | Por su trabajo = For work | *Su hija vive aquí = His daughter lives here | Le gusta cantar = He likes singing
+?: ¿De dónde son Amina y Karim? | Where are Amina and Karim from? | *De Marruecos = Morocco | De Suecia = Sweden | De Alemania = Germany
+?: ¿Cuál es «la segunda clase»? | What is “the second class”? | La del jueves = Thursday's | *Hablar en el bar = Talking at the bar | La de gramática = The grammar one
+N: «Los martes» en general lleva artículo en italiano y en francés, {it il martedì}, {fr le mardi}, siempre en singular; en Brasil, {pt às terças}. || “On Tuesdays” takes a singular article in Italian and French, {it il martedì}, {fr le mardi}; in Brazil it's {pt às terças}.
+N: {es Hermanos} puede ser un hermano y una hermana en español y en portugués. En italiano y en francés se dicen los dos: {it fratello e sorella}, {fr frère et sœur}. || {es Hermanos} can be a brother and a sister in Spanish and Portuguese. Italian and French name both: {it fratello e sorella}, {fr frère et sœur}.
+N: Una clase es {pt uma aula}, {it una lezione} o {fr un cours}. En italiano y en francés, {it classe} y {fr classe} son el grupo o la sala. || A class is {pt uma aula}, {it una lezione} or {fr un cours}. In Italian and French, {it classe} and {fr classe} are the group or the room.
+W: Presenta a tres personas que conoces: de dónde son, qué hacen y algo que les gusta. || Introduce three people you know: where they're from, what they do and something they like.
+M: Mi amiga Laura es colombiana y es enfermera. | Minha amiga Laura é colombiana e é enfermeira. | La mia amica Laura è colombiana e fa l'infermiera. | Mon amie Laura est colombienne et elle est infirmière. | My friend Laura is Colombian and she's a nurse.
+M: Le gusta el café y odia el ruido. | Ela gosta de café e odeia barulho. | Le piace il caffè e odia il rumore. | Elle aime le café et déteste le bruit. | She likes coffee and hates noise.
+M: Mi primo Leo tiene quince años y vive en Lima. | Meu primo Léo tem quinze anos e mora em Lima. | Mio cugino Leo ha quindici anni e vive a Lima. | Mon cousin Léo a quinze ans et il vit à Lima. | My cousin Leo is fifteen and lives in Lima.
+M: Habla poco y come mucho. | Fala pouco e come muito. | Parla poco e mangia molto. | Il parle peu et mange beaucoup. | He says little and eats a lot.
+K: la clase (que se da) | a aula | la lezione | le cours | class, lesson
+K: siempre | sempre | sempre | toujours | always
+K: por eso | por isso | per questo | c'est pour ça que | that's why
+K: casi nada | quase nada | quasi niente | presque rien | almost nothing
+K: nadie | ninguém | nessuno | personne | nobody
+K: el error | o erro | l'errore | la faute | mistake
+
+=== cumple | A1
+T: Fiesta sorpresa | Surprise party
+L: Un grupo de mensajes que se complica | A group chat that gets out of hand
+MARTA: ¡Hola a todos! El sábado es el cumpleaños de Diego. | MARTA: Oi, gente! Sábado é o aniversário do Diego. | MARTA: Ciao a tutti! Sabato è il compleanno di Diego. | MARTA : Salut tout le monde ! Samedi, c'est l'anniversaire de Diego. | MARTA: Hi everyone! Saturday is Diego's birthday.
+¿Hacemos una fiesta en mi casa? Es una sorpresa. | Vamos fazer uma festa na minha casa? É surpresa. | Facciamo una festa a casa mia? È una sorpresa. | On fait une fête chez moi ? C'est une surprise. | Shall we have a party at my place? It's a surprise.
+¶
+IVÁN: ¡Qué buena idea! ¿A qué hora? | IVAN: Que boa ideia! A que horas? | IVAN: Che bella idea! A che ora? | IVAN : Bonne idée ! À quelle heure ? | IVÁN: Great idea! What time?
+MARTA: A las ocho. Diego llega a las nueve. | MARTA: Às oito. O Diego chega às nove. | MARTA: Alle otto. Diego arriva alle nove. | MARTA : À huit heures. Diego arrive à neuf heures. | MARTA: At eight. Diego gets there at nine.
+SOFÍA: Yo llevo la torta. ¿De chocolate o de limón? | SOFIA: Eu levo o bolo. De chocolate ou de limão? | SOFIA: Io porto la torta. Al cioccolato o al limone? | SOFIA : J'apporte le gâteau. Au chocolat ou au citron ? | SOFÍA: I'll bring the cake. Chocolate or lemon?
+IVÁN: De chocolate, por favor. No me gusta el limón. | IVAN: De chocolate, por favor. Não gosto de limão. | IVAN: Al cioccolato, per favore. Non mi piace il limone. | IVAN : Au chocolat, s'il te plaît. Je n'aime pas le citron. | IVÁN: Chocolate, please. I don't like lemon.
+SOFÍA: No es tu cumpleaños, Iván. | SOFIA: Não é o seu aniversário, Ivan. | SOFIA: Non è il tuo compleanno, Ivan. | SOFIA : Ce n'est pas ton anniversaire, Ivan. | SOFÍA: It isn't your birthday, Iván.
+¶
+MARTA: Iván, ¿puedes comprar las bebidas? | MARTA: Ivan, você pode comprar as bebidas? | MARTA: Ivan, puoi comprare le bibite? | MARTA : Ivan, tu peux acheter les boissons ? | MARTA: Iván, can you buy the drinks?
+IVÁN: Sí. ¿Cuántos somos? | IVAN: Posso. Quantos somos? | IVAN: Sì. Quanti siamo? | IVAN : Oui. On est combien ? | IVÁN: Yes. How many of us are there?
+MARTA: Doce. | MARTA: Doze. | MARTA: Dodici. | MARTA : Douze. | MARTA: Twelve.
+DIEGO: Trece, conmigo. | DIEGO: Treze, comigo. | DIEGO: Tredici, con me. | DIEGO : Treize, avec moi. | DIEGO: Thirteen, with me.
+¶
+SOFÍA: Marta… ¿Diego está en este grupo? | SOFIA: Marta… o Diego está neste grupo? | SOFIA: Marta… Diego è in questo gruppo? | SOFIA : Marta… Diego est dans ce groupe ? | SOFÍA: Marta… is Diego in this group?
+MARTA: No. Sí. ¡Ay, no! | MARTA: Não. Está. Ai, não! | MARTA: No. Sì. Oh, no! | MARTA : Non. Si. Oh non ! | MARTA: No. Yes. Oh no!
+DIEGO: Me gusta el limón. | DIEGO: Eu gosto de limão. | DIEGO: A me piace il limone. | DIEGO : Moi, j'aime le citron. | DIEGO: I like lemon.
+Y el sábado voy a hacer cara de sorpresa, lo prometo. | E no sábado vou fazer cara de surpresa, prometo. | E sabato farò la faccia sorpresa, lo prometto. | Et samedi, je vais prendre un air surpris, c'est promis. | And on Saturday I'll look surprised, I promise.
+?: ¿A qué hora llegan los invitados? | What time do the guests arrive? | *A las ocho = At eight | A las nueve = At nine | A las doce = At twelve
+?: ¿Quién lleva la torta? | Who's bringing the cake? | Iván = Iván | *Sofía = Sofía | Marta = Marta
+?: ¿Cuál es el problema? | What's the problem? | No hay bebidas = There are no drinks | Son demasiados = There are too many people | *Diego lo lee todo = Diego is reading everything
+N: Para proponer algo se usa el presente en tres lenguas: {es ¿hacemos una fiesta?}, {it facciamo una festa?}, {fr on fait une fête ?} En Brasil suena mejor {pt vamos fazer uma festa?} || Three of the languages use the present to suggest something: {es ¿hacemos una fiesta?}, {it facciamo una festa?}, {fr on fait une fête ?} In Brazil {pt vamos fazer uma festa?} sounds better.
+N: El «sí» que contradice es distinto en francés: Marta dice que no y se corrige con {fr si}, no con {fr oui}. || The “yes” that contradicts is different in French: Marta says no, then corrects herself with {fr si}, not {fr oui}.
+N: En Brasil se contesta con el verbo: a {pt você pode?} se responde {pt posso}. || Brazilians answer with the verb: the reply to {pt você pode?} is {pt posso}.
+N: La casa de uno: {pt na minha casa}, {it a casa mia}, {fr chez moi}. El francés tiene una palabra para eso, {fr chez}, y no necesita decir casa. || Your own place: {pt na minha casa}, {it a casa mia}, {fr chez moi}. French has a word just for it, {fr chez}, and doesn't need to mention a house.
+W: Invita a un amigo por mensaje: qué, cuándo, dónde y qué tiene que llevar. || Invite a friend by text: what, when, where and what to bring.
+M: ¡Hola, Nico! El viernes hacemos una cena en mi casa. | Oi, Nico! Sexta vamos fazer um jantar na minha casa. | Ciao Nico! Venerdì facciamo una cena a casa mia. | Salut Nico ! Vendredi, on fait un dîner chez moi. | Hi Nico! We're having dinner at my place on Friday.
+M: ¿Quieres venir? | Quer vir? | Vuoi venire? | Tu veux venir ? | Do you want to come?
+M: Empezamos a las ocho y media. | Começamos às oito e meia. | Iniziamo alle otto e mezza. | On commence à huit heures et demie. | We start at half past eight.
+M: ¿Puedes traer el pan? | Você pode trazer o pão? | Puoi portare il pane? | Tu peux apporter le pain ? | Can you bring the bread?
+K: el cumpleaños | o aniversário | il compleanno | l'anniversaire | birthday
+K: la fiesta | a festa | la festa | la fête | party
+K: llevar algo | levar alguma coisa | portare qualcosa | apporter quelque chose | to bring something
+K: la bebida | a bebida | la bibita | la boisson | drink
+K: ¿cuántos somos? | quantos somos? | quanti siamo? | on est combien ? | how many of us are there?
+K: lo prometo | prometo | lo prometto | c'est promis | I promise

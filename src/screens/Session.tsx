@@ -2,26 +2,30 @@ import * as Haptics from "expo-haptics";
 import React, { useEffect, useRef, useState } from "react";
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, Text, TextInput, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { bridgesById, bridgesOf, FALSE_FRIENDS, library, unitsById, WORDS, wordsById } from "../content";
-import { bridgeGame, formOf, friendGame, isRight, lesson, ratingFor, review, whichGame, type Step } from "../core/exercises";
-import { lessonCards } from "../core/state";
-import { check, type Verdict } from "../core/text";
-import { LANGS, type Lang, type Word } from "../core/types";
+import { bridgesById, bridgesOf, examplesOf, FALSE_FRIENDS, guidesById, hooksOf, isVague, library, unitsById, WORDS, wordsById } from "../content";
+import { adviceFor } from "../core/advice";
+import { bridgeGame, formOf, friendGame, isRight, lesson, ratingFor, review, swapArticle, tilesOf, whichGame, type Step } from "../core/exercises";
+import { tomorrow } from "../core/remind";
+import { dayKey, lessonCards } from "../core/state";
+import { concerns } from "../core/rich";
+import { check, dictation, type Verdict } from "../core/text";
+import { LANGS, type Lang, type Rich as RichText, type Unit, type Word } from "../core/types";
 import type { Props } from "../Navigation";
-import { Band, Bar, Button, cutForm, Icon, IconButton, Phrase, s, Screen, Tag, Txt, WordWall } from "../ui/kit";
+import { Accents, Ask, Compared, Options } from "../ui/answer";
+import { Depth, Disclosure, Memo, pairFor, Recap, Rich } from "../ui/deep";
+import { Echo } from "../ui/echo";
+import { Band, Bar, Button, cutForm, Icon, IconButton, KEYBOARD, LinkRow, Phrase, s, Screen, Tag, Txt, Unsaved, WordWall } from "../ui/kit";
+import { pause, pausedAt, unpause } from "../ui/paused";
+import { RemindCard } from "../ui/RemindCard";
+import { Report } from "../ui/report";
 import { hush, say, useVoices } from "../ui/speech";
 import { useApp } from "../ui/store";
+import { usePlan, type Next } from "../ui/usePlan";
 import { F, LANG_COLOR, LANG_NAME, usePalette } from "../ui/theme";
-
-const KEYS: Record<Lang, string[]> = {
-  es: ["á", "é", "í", "ó", "ú", "ñ"],
-  pt: ["ã", "õ", "ç", "á", "â", "é", "ê", "í", "ó", "ô", "ú"],
-  it: ["à", "è", "é", "ì", "ò", "ù"],
-  fr: ["é", "è", "ê", "à", "â", "ç", "î", "ô", "û", "œ"],
-};
 
 interface Result { right: boolean; verdict: Verdict; answer: string; said: string }
 interface Miss { step: Step; answer: string }
+const NO_TRACE = { sister: 0, article: 0, words: 0, bridgeless: 0, total: 0 };
 
 export default function Session({ route, navigation }: Props<"Session">) {
   const { state, st, dispatch, L } = useApp();
@@ -30,34 +34,58 @@ export default function Session({ route, navigation }: Props<"Session">) {
   const voice = useVoices();
   const params = route.params;
 
+  const plan = usePlan();
+  const part = params.mode === "lesson" ? params.part ?? 1 : 1;
+  const key = params.mode === "lesson" ? `${params.unit}:${params.lang}:${part}` : null;
+  const [back] = useState(() => (key ? pausedAt(key, dayKey()) : null));
+
   const [steps, setSteps] = useState<Step[]>(() => {
+    if (back) return back.steps;
     switch (params.mode) {
-      case "lesson": return lesson(unitsById.get(params.unit)!, params.lang, wordsById, WORDS, st);
+      case "lesson": return lesson(unitsById.get(params.unit)!, params.lang, wordsById, WORDS, st, Math.random, part);
       case "review": return review(state, library);
       case "which": return whichGame(WORDS, st);
       case "friends": return friendGame(FALSE_FRIENDS, st);
       case "bridge": return bridgeGame(bridgesById.get(params.id)!, wordsById, st);
     }
   });
-  const [i, setI] = useState(0);
+  const [i, setI] = useState(back?.i ?? 0);
   const [result, setResult] = useState<Result | null>(null);
   const [text, setText] = useState("");
-  const [score, setScore] = useState({ right: 0, total: 0 });
-  const [misses, setMisses] = useState<Miss[]>([]);
-  const repeated = useRef(new Set<string>());
+  /** Fichas puestas, por su sitio en la bandeja. */
+  const [built, setBuilt] = useState<number[]>([]);
+  const [score, setScore] = useState(back?.score ?? { right: 0, total: 0 });
+  const [misses, setMisses] = useState<Miss[]>(back?.misses ?? []);
+  const [trace, setTrace] = useState(NO_TRACE);
+  const repeated = useRef(new Set<string>(back?.repeated));
   const step = steps[i];
 
   // Las tarjetas de la lección existen antes de la primera respuesta, para poder ponerles nota.
   useEffect(() => {
-    if (params.mode === "lesson") dispatch({ type: "addCards", cards: lessonCards(unitsById.get(params.unit)!, params.lang, wordsById) });
+    if (params.mode === "lesson") {
+      // La primera mitad estrena solo lo suyo; la segunda, también las palabras que no salen en ninguna.
+      const mine = new Set(steps.flatMap((x) => ("cardId" in x && x.cardId ? [x.cardId] : [])));
+      dispatch({ type: "addCards", cards: lessonCards(unitsById.get(params.unit)!, params.lang, wordsById).filter((c) => part === 2 || mine.has(c.id)) });
+    }
     return () => void hush();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   useEffect(() => {
-    if (!step && params.mode === "lesson") dispatch({ type: "finishLesson", unit: params.unit, lang: params.lang });
+    if (step || !steps.length) return;
+    if (params.mode === "lesson") dispatch({ type: "finishLesson", unit: params.unit, lang: params.lang, part });
+    if (params.mode === "review") dispatch({ type: "tick", item: "review" });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [step]);
-  const spoken = step?.kind === "choose" && step.listen && voice(step.lang) ? step.answer : null;
+  // Salir a medias no obliga a empezar otra vez.
+  useEffect(() => {
+    if (!key) return;
+    // Lo ya contestado no se vuelve a preguntar: contaría dos veces.
+    const at = result ? i + 1 : i;
+    if (step && at > 0) pause({ key, day: dayKey(), steps, i: at, score, misses, repeated: [...repeated.current] });
+    else if (!step) unpause(key);
+  }, [key, step, steps, i, result, score, misses]);
+  const byEar = step?.kind === "order" && !!step.ear && voice(step.lang);
+  const spoken = step?.kind === "choose" && step.listen && voice(step.lang) ? step.answer : step?.kind === "order" && byEar ? step.sentence[step.lang] : null;
   useEffect(() => {
     if (spoken && step) say(spoken, step.lang, st);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -66,10 +94,23 @@ export default function Session({ route, navigation }: Props<"Session">) {
   function settle(said: string, answer: string, verdict: Verdict) {
     if (!step || result) return;
     const right = isRight(verdict);
+    // El acertijo va antes de aprender nada: ni suma, ni resta, ni vuelve.
+    if (step.kind === "riddle") {
+      setResult({ right, verdict, answer, said });
+      return;
+    }
     const first = !repeated.current.has(step.id);
     if (Platform.OS !== "web") void Haptics.notificationAsync(right ? Haptics.NotificationFeedbackType.Success : Haptics.NotificationFeedbackType.Error).catch(() => undefined);
     if (first) {
       setScore((x) => ({ right: x.right + (right ? 1 : 0), total: x.total + 1 }));
+      const word = !right && "word" in step ? step.word : null;
+      setTrace((x) => ({
+        sister: x.sister + (verdict.kind === "sister" ? 1 : 0),
+        article: x.article + (verdict.kind === "article" || verdict.kind === "gender" ? 1 : 0),
+        words: x.words + (word ? 1 : 0),
+        bridgeless: x.bridgeless + (word && (word.otherOrigin?.includes(step.lang) || !bridgesOf(word.id).length) ? 1 : 0),
+        total: x.total + 1,
+      }));
       dispatch({
         type: "answer", lang: step.lang, ok: right,
         ...("cardId" in step && step.cardId ? { cardId: step.cardId, rating: ratingFor(verdict) } : {}),
@@ -86,15 +127,33 @@ export default function Session({ route, navigation }: Props<"Session">) {
       }
     }
     setResult({ right, verdict, answer, said });
-    const loud = step.kind === "choose" || step.kind === "type" || step.kind === "bridge" ? answer : step.kind === "cloze" ? step.drill.sentence.replace("___", answer) : null;
+    const loud = step.kind === "choose" || step.kind === "type" || step.kind === "bridge" ? answer : step.kind === "cloze" ? step.drill.sentence.replace("___", answer) : step.kind === "order" ? step.sentence[step.lang] : null;
     if (loud && st.autoplay) say(loud, step.lang, st);
   }
 
   function advance() {
     setResult(null);
     setText("");
+    setBuilt([]);
     setI((n) => n + 1);
   }
+
+  const typed = step?.kind === "type" || byEar;
+  const canCheck = typed ? !!text.trim() : built.length > 0;
+  function submit() {
+    if (!step || result || !canCheck) return;
+    if (step.kind === "type") settle(text, formOf(step.word, step.lang, st).full, check(text, step.lang, formsOf(step.word, st), altForms(step.word, step.lang)));
+    if (step.kind !== "order") return;
+    const want = step.sentence[step.lang];
+    if (byEar) {
+      const d = dictation(want, text);
+      settle(text, want, { kind: d.words.every((x) => x.mark === "ok") ? "exact" : d.right === d.total && d.words.length === d.total ? "accent" : d.right / d.total >= 0.7 ? "typo" : "wrong" });
+      return;
+    }
+    const got = built.map((n) => step.tiles[n]).join(" ");
+    settle(got, want, { kind: got === tilesOf(want).join(" ") ? "exact" : "wrong" });
+  }
+  const skip = () => step && settle("", step.kind === "type" ? formOf(step.word, step.lang, st).full : step.kind === "order" ? step.sentence[step.lang] : "", { kind: "wrong" });
 
   if (!steps.length)
     return (
@@ -102,38 +161,57 @@ export default function Session({ route, navigation }: Props<"Session">) {
         <Txt soft>{L("Haz una lección para estrenar palabras, o guarda alguna desde el diccionario.", "Do a lesson to pick up new words, or add some from the dictionary.")}</Txt>
       </Screen>
     );
-  if (!step) return <Summary score={score} misses={misses} onDone={navigation.goBack} mode={params.mode} />;
+  if (!step) {
+    // Lo siguiente se abre en lugar de esta pantalla, para que «atrás» lleve siempre a la portada.
+    const again: Next | null =
+      params.mode === "lesson" && part === 1 ? { label: L("Seguir con la segunda parte", "Go on to part two"), go: () => navigation.replace("Session", { ...params, part: 2 }) }
+      : params.mode === "lesson" || params.mode === "review" ? plan.next && { ...plan.next, go: () => { navigation.popToTop(); plan.next!.go(); } }
+      : null;
+    return <Summary score={score} misses={misses} onDone={navigation.goBack} next={again} mode={params.mode} unit={params.mode === "lesson" && part === 2 ? unitsById.get(params.unit) : undefined} lang={params.mode === "lesson" ? params.lang : undefined} advice={adviceFor(trace)} onGuide={(id) => navigation.replace("Guide", { id })} />;
+  }
 
-  const passive = step.kind === "row" || step.kind === "meet";
-  const kb = Platform.OS === "ios" ? "padding" : undefined;
+  const passive = step.kind === "row" || step.kind === "meet" || step.kind === "speak";
 
   return (
-    <KeyboardAvoidingView behavior={kb} style={{ flex: 1, backgroundColor: p.bg, paddingTop: inset.top }}>
+    <KeyboardAvoidingView behavior={KEYBOARD} style={{ flex: 1, backgroundColor: p.bg, paddingTop: inset.top }}>
       <View style={[s.column, { flexDirection: "row", alignItems: "center", gap: 8, height: 56, paddingLeft: 8 }]}>
         <IconButton name="close" label={L("Salir", "Leave")} onPress={navigation.goBack} />
         <Bar value={i / steps.length} />
       </View>
       <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingBottom: 24, flexGrow: 1 }}>
-        <Body step={step} result={result} text={text} setText={setText} settle={settle} />
+        <Body key={step.id} step={step} result={result} text={text} setText={setText} built={built} setBuilt={setBuilt} byEar={byEar} settle={settle} onSubmit={submit} />
       </ScrollView>
-      <Footer step={step} result={result} text={text} passive={passive} onNext={advance} settle={settle} bottom={Math.max(inset.bottom, 12)} />
+      <Footer step={step} result={result} passive={passive} byEar={byEar} onNext={advance} canCheck={canCheck} onCheck={submit} onSkip={skip} bottom={Math.max(inset.bottom, 12)} />
     </KeyboardAvoidingView>
   );
 }
 
 type Settle = (said: string, answer: string, v: Verdict) => void;
-interface BodyProps { step: Step; result: Result | null; text: string; setText: (t: string) => void; settle: Settle }
+interface BodyProps {
+  step: Step; result: Result | null; text: string; setText: (t: string) => void; built: number[]; setBuilt: (n: number[]) => void;
+  byEar: boolean; settle: Settle; onSubmit: () => void;
+}
 
 const formsOf = (w: Word, st: ReturnType<typeof useApp>["st"]) => ({ es: w.forms.es, pt: formOf(w, "pt", st), it: w.forms.it, fr: w.forms.fr });
 const inLang = (lang: Lang, L: (a: string, b: string) => string) => L(`en ${LANG_NAME[lang].es}`, `in ${LANG_NAME[lang].en}`);
 
-function Body({ step, result, text, setText, settle }: BodyProps) {
+function Body({ step, result, text, setText, built, setBuilt, byEar, settle, onSubmit }: BodyProps) {
   const { st, L, T, ui } = useApp();
   const p = usePalette();
   const voice = useVoices();
   const from = st.knows[0];
 
   switch (step.kind) {
+    case "riddle": {
+      const right = T(step.answer);
+      return (
+        <View style={[s.column, { gap: 20 }]}>
+          <Ask lang={step.lang} label={L("Antes de empezar, una apuesta. No cuenta para la nota.", "Before we start, take a guess. It doesn't count.")} />
+          <Rich text={step.riddle.q} style={{ fontSize: 24, lineHeight: 34 }} />
+          <Options items={step.options.map(T)} answer={right} result={result} onPick={(o) => settle(o, right, { kind: o === right ? "exact" : "wrong" })} />
+        </View>
+      );
+    }
     case "row": {
       const r = step.row;
       const others = LANGS.filter((l) => l !== step.lang);
@@ -141,7 +219,7 @@ function Body({ step, result, text, setText, settle }: BodyProps) {
         <View>
           <View style={[s.column, { gap: 12, paddingBottom: 20 }]}>
             <Txt k="title">{T(r.title)}</Txt>
-            <Txt>{T(r.text)}</Txt>
+            <Rich text={r.text} />
           </View>
           <Band lang={step.lang} text={r.forms[step.lang]} size={30} speak={r.forms[step.lang].replace(/[()/…]/g, ", ")} />
           <View style={[s.column, { gap: 8, paddingVertical: 16 }]}>
@@ -158,6 +236,10 @@ function Body({ step, result, text, setText, settle }: BodyProps) {
               {from ? <Phrase lang={from} text={r.example[from]} /> : <Txt k="small" soft>{ui === "en" ? r.example.en : r.example.es}</Txt>}
             </View>
             {r.watch ? <View style={{ backgroundColor: p.warnBg, borderRadius: 8, padding: 12 }}><Txt k="small">{T(r.watch)}</Txt></View> : null}
+            <Disclosure key={r.id} label={L("El truco y la explicación completa", "The trick and the full explanation")}>
+              <Memo text={r.tips[step.lang] ?? r.memo} />
+              <Depth row={r} langs={pairFor(from, step.lang)} />
+            </Disclosure>
           </View>
         </View>
       );
@@ -173,7 +255,10 @@ function Body({ step, result, text, setText, settle }: BodyProps) {
               <Txt soft>{ui === "en" ? w.en : T({ es: `La aprendes ${inLang(step.lang, L)}`, en: "" })}</Txt>
             </View>
             <WordWall word={w} bridge={b} size={34} />
-            {b ? <View style={[s.column, { paddingTop: 16 }]}><Txt>{T(b.text)}</Txt></View> : null}
+            <View style={[s.column, { paddingTop: 16, gap: 14 }]}>
+              {b ? <Txt>{T(b.text)}</Txt> : null}
+              <Hooks word={w} lang={step.lang} />
+            </View>
           </View>
         );
       }
@@ -181,7 +266,9 @@ function Body({ step, result, text, setText, settle }: BodyProps) {
         <View>
           <View style={[s.column, { paddingBottom: 16, gap: 4 }]}>
             <Txt k="title">{L("Palabras nuevas", "New words")}</Txt>
-            {voice(step.lang) ? <Txt soft>{L("Tócalas para oírlas.", "Tap to hear them.")}</Txt> : null}
+            <Txt soft>
+              {[voice(step.lang) ? L("Tócalas para oírlas.", "Tap to hear them.") : "", step.words.some((w) => bridgesOf(w.id).length && !w.otherOrigin?.includes(step.lang)) ? L("Lo resaltado es lo que cambia siempre igual entre las cuatro.", "The highlighted part changes the same way across all four.") : ""].filter(Boolean).join(" ")}
+            </Txt>
           </View>
           {step.words.map((w) => {
             const f = formOf(w, step.lang, st);
@@ -190,6 +277,7 @@ function Body({ step, result, text, setText, settle }: BodyProps) {
             return (
               <View key={w.id} style={{ borderBottomWidth: 2, borderBottomColor: p.bg }}>
                 <Band lang={step.lang} text={f.full} size={30} note={gloss} cut={b && !w.otherOrigin?.includes(step.lang) ? cutForm(f, b.mark[step.lang]) : undefined} />
+                {hooksOf(w.id, [step.lang]).length ? <View style={[s.column, { paddingVertical: 10 }]}>{hooksOf(w.id, [step.lang]).map((h, i) => <Rich key={i} k="small" text={h.text} />)}</View> : null}
               </View>
             );
           })}
@@ -210,7 +298,10 @@ function Body({ step, result, text, setText, settle }: BodyProps) {
               <Icon name="sound" size={44} color={LANG_COLOR[step.lang].fg} />
             </Pressable>
           ) : (
-            <Txt k="title" style={{ fontSize: 44, lineHeight: 48 }}>{prompt}</Txt>
+            <View style={{ gap: 6 }}>
+              <Txt k="title" style={{ fontSize: 44, lineHeight: 48 }}>{prompt}</Txt>
+              <Context word={w} from={from} />
+            </View>
           )}
           <Options items={step.options} answer={step.answer} result={result} onPick={pick} />
         </View>
@@ -254,7 +345,10 @@ function Body({ step, result, text, setText, settle }: BodyProps) {
       return (
         <View style={[s.column, { gap: 20 }]}>
           <Ask lang={step.lang} label={L(`Escríbelo ${inLang(step.lang, L)}${w.pos === "n" ? ", con su artículo" : ""}`, `Write it ${inLang(step.lang, L)}${w.pos === "n" ? ", with its article" : ""}`)} />
-          <Txt k="title" style={{ fontSize: 44, lineHeight: 48 }}>{prompt}</Txt>
+          <View style={{ gap: 6 }}>
+            <Txt k="title" style={{ fontSize: 44, lineHeight: 48 }}>{prompt}</Txt>
+            <Context word={w} from={from} />
+          </View>
           <TextInput
             key={step.id}
             value={text}
@@ -265,21 +359,54 @@ function Body({ step, result, text, setText, settle }: BodyProps) {
             autoCorrect={false}
             spellCheck={false}
             accessibilityLabel={L("Tu respuesta", "Your answer")}
-            onSubmitEditing={() => { if (text.trim() && !result) settle(text, formOf(w, step.lang, st).full, check(text, step.lang, formsOf(w, st), altForms(w, step.lang))); }}
+            onSubmitEditing={onSubmit}
             style={{ borderWidth: 2, borderColor: result ? (result.right ? p.ok : p.bad) : p.ink, borderRadius: 10, paddingHorizontal: 16, paddingVertical: 14, fontFamily: F.semi, fontSize: 22, color: p.ink }}
           />
-          {!result ? (
-            <View style={s.wrap}>
-              {KEYS[step.lang].map((k) => (
-                <Pressable key={k} accessibilityRole="button" accessibilityLabel={k} onPress={() => setText(text + k)} style={{ width: 44, height: 44, borderRadius: 8, backgroundColor: p.sunk, alignItems: "center", justifyContent: "center" }}>
-                  <Txt k="sub">{k}</Txt>
-                </Pressable>
-              ))}
-            </View>
-          ) : null}
+          {!result ? <Accents lang={step.lang} onKey={(k) => setText(text + k)} /> : null}
         </View>
       );
     }
+    case "order": {
+      const x = step.sentence;
+      const known = from ? x[from] : ui === "en" ? x.en : x.es;
+      if (byEar)
+        return (
+          <View style={[s.column, { gap: 20 }]}>
+            <Ask lang={step.lang} label={L("Escribe lo que oyes", "Write what you hear")} />
+            <View style={{ flexDirection: "row", gap: 10 }}>
+              <Pressable accessibilityRole="button" accessibilityLabel={L("Oír otra vez", "Hear it again")} onPress={() => say(x[step.lang], step.lang, st)} style={{ backgroundColor: LANG_COLOR[step.lang].bg, borderRadius: 10, padding: 20 }}>
+                <Icon name="sound" size={36} color={LANG_COLOR[step.lang].fg} />
+              </Pressable>
+              <Button quiet label={L("Despacio", "Slowly")} onPress={() => say(x[step.lang], step.lang, st, undefined, true)} />
+            </View>
+            {result ? (
+              <View style={{ gap: 8 }}><Compared words={dictation(x[step.lang], text).words} /><Txt soft>{known}</Txt></View>
+            ) : (
+              <>
+                <TextInput value={text} onChangeText={setText} multiline autoCapitalize="none" autoCorrect={false} spellCheck={false} accessibilityLabel={L("Lo que oyes", "What you hear")}
+                  style={{ borderWidth: 2, borderColor: p.ink, borderRadius: 10, paddingHorizontal: 16, paddingVertical: 14, minHeight: 84, textAlignVertical: "top", fontFamily: F.semi, fontSize: 20, lineHeight: 28, color: p.ink }} />
+                <Accents lang={step.lang} onKey={(k) => setText(text + k)} />
+              </>
+            )}
+          </View>
+        );
+      const tile = (n: number, on: boolean) => (
+        <Pressable key={n} accessibilityRole="button" disabled={!!result} onPress={() => setBuilt(on ? built.filter((y) => y !== n) : [...built, n])}
+          style={({ pressed }) => ({ minHeight: 48, justifyContent: "center", borderRadius: 8, borderWidth: 2, paddingHorizontal: 14, borderColor: p.line, backgroundColor: on ? LANG_COLOR[step.lang].bg : p.bg, opacity: pressed ? 0.7 : 1, ...(on ? { borderColor: LANG_COLOR[step.lang].bg } : {}) })}>
+          <Txt k="sub" color={on ? LANG_COLOR[step.lang].fg : p.ink} style={{ fontSize: 19 }}>{step.tiles[n]}</Txt>
+        </Pressable>
+      );
+      return (
+        <View style={[s.column, { gap: 20 }]}>
+          <Ask lang={step.lang} label={L(`Monta la frase ${inLang(step.lang, L)}. Sobra una ficha.`, `Build the sentence ${inLang(step.lang, L)}. One tile doesn't belong.`)} />
+          <Txt k="title" style={{ fontSize: 30, lineHeight: 36 }}>{known}</Txt>
+          <View style={[s.wrap, { minHeight: 112, alignContent: "flex-start", borderBottomWidth: 2, borderBottomColor: p.line, paddingBottom: 10 }]}>{built.map((n) => tile(n, true))}</View>
+          {result ? null : <View style={s.wrap}>{step.tiles.map((_, n) => (built.includes(n) ? null : tile(n, false)))}</View>}
+        </View>
+      );
+    }
+    case "speak":
+      return <Speak step={step} />;
     case "which": {
       const right = step.lang;
       return (
@@ -318,21 +445,55 @@ function Body({ step, result, text, setText, settle }: BodyProps) {
   }
 }
 
+/** Primero se intenta de memoria, después se mira y al final se compara. */
+function Speak({ step }: { step: Extract<Step, { kind: "speak" }> }) {
+  const { st, L, ui } = useApp();
+  const [shown, setShown] = useState(false);
+  const from = st.knows[0];
+  const x = step.sentence;
+  return (
+    <View style={[s.column, { gap: 20 }]}>
+      <Ask lang={step.lang} label={L(`Dilo en voz alta ${inLang(step.lang, L)}. No lleva nota.`, `Say it out loud ${inLang(step.lang, L)}. It isn't graded.`)} />
+      <Txt k="title" style={{ fontSize: 34, lineHeight: 40 }}>{from ? x[from] : ui === "en" ? x.en : x.es}</Txt>
+      {shown ? (
+        <>
+          <Phrase lang={step.lang} text={x[step.lang]} big />
+          <Echo text={x[step.lang]} lang={step.lang} />
+        </>
+      ) : (
+        <Button quiet label={L("Ya lo dije: ver cómo es", "I've said it: show me")} onPress={() => { setShown(true); if (st.autoplay) say(x[step.lang], step.lang, st); }} />
+      )}
+    </View>
+  );
+}
+
+/** Si la palabra de la pregunta tiene dos sentidos, una frase aclara cuál se pide. */
+function Context({ word, from }: { word: Word; from?: Lang }) {
+  const e = from && isVague(word, from) ? examplesOf(word.id)[0] : undefined;
+  return e && from ? <Txt soft>{e[from]}</Txt> : null;
+}
+
+/** Lo que ayuda a retener una palabra: el gancho propio, si lo hay, y los de la app. */
+function Hooks({ word, lang }: { word: Word; lang: Lang }) {
+  const { state, L } = useApp();
+  const own = state.notes[word.id];
+  return (
+    <>
+      {own ? <Memo title={L("Tu gancho", "Your hook")} text={{ es: own, en: own }} /> : null}
+      {hooksOf(word.id, [lang]).map((h, i) => <Memo key={i} text={h.text} />)}
+    </>
+  );
+}
+
 const altForms = (w: Word, lang: Lang) => (lang === "pt" && w.ptPT ? [w.ptPT.full, w.forms.pt.full] : []);
 function sisterOf(o: string, lang: Lang, w: Word, st: ReturnType<typeof useApp>["st"]): Verdict {
   const f = formsOf(w, st);
+  if (swapArticle(f[lang], lang) === o) return { kind: "gender" };
   // Si dos hermanas comparten la forma, culpa a la que está aprendiendo.
   const order = [...st.learning, ...LANGS];
   const hit = order.find((l) => l !== lang && (f[l].full === o || f[l].bare === o));
   return hit ? { kind: "sister", lang: hit } : { kind: "wrong" };
 }
-
-const Ask = ({ lang, label }: { lang: Lang; label: string }) => (
-  <View style={{ flexDirection: "row", gap: 10, alignItems: "center", paddingTop: 8 }}>
-    <Tag lang={lang} />
-    <Txt soft style={{ flex: 1 }}>{label}</Txt>
-  </View>
-);
 
 export function SegBox({ lang, text, size = 24 }: { lang: Lang; text: string; size?: number }) {
   const c = LANG_COLOR[lang];
@@ -343,43 +504,21 @@ export function SegBox({ lang, text, size = 24 }: { lang: Lang; text: string; si
   );
 }
 
-function Options({ items, answer, result, onPick }: { items: string[]; answer: string; result: Result | null; onPick: (o: string) => void }) {
-  const p = usePalette();
-  return (
-    <View style={{ gap: 10 }}>
-      {items.map((o) => {
-        const good = result && o === answer;
-        const bad = result && !result.right && o === result.said;
-        return (
-          <Pressable key={o} accessibilityRole="button" accessibilityState={{ disabled: !!result, selected: !!result && o === result.said }} disabled={!!result} onPress={() => onPick(o)}
-            style={({ pressed }) => ({
-              minHeight: 56, borderRadius: 10, borderWidth: 2, justifyContent: "center", paddingHorizontal: 16, paddingVertical: 10,
-              borderColor: good ? p.ok : bad ? p.bad : pressed ? p.ink : p.line,
-              backgroundColor: good ? p.okBg : bad ? p.badBg : p.bg,
-              opacity: result && !good && !bad ? 0.5 : 1,
-            })}>
-            <Txt k="sub" style={{ fontSize: 19 }}>{o}</Txt>
-          </Pressable>
-        );
-      })}
-    </View>
-  );
-}
-
-function Footer({ step, result, text, passive, onNext, settle, bottom }: { step: Step; result: Result | null; text: string; passive: boolean; onNext: () => void; settle: Settle; bottom: number }) {
-  const { st, L, T, ui } = useApp();
+function Footer({ step, result, passive, byEar, onNext, canCheck, onCheck, onSkip, bottom }: {
+  step: Step; result: Result | null; passive: boolean; byEar: boolean; onNext: () => void; canCheck: boolean; onCheck: () => void; onSkip: () => void; bottom: number;
+}) {
+  const { state, st, L, T, ui } = useApp();
   const p = usePalette();
   const pad = { paddingTop: 14, paddingBottom: bottom };
   if (passive)
     return <View style={[pad, { borderTopWidth: 1, borderTopColor: p.line }]}><View style={s.column}><Button label={L("Seguir", "Continue")} onPress={onNext} /></View></View>;
   if (!result) {
-    if (step.kind !== "type") return null;
-    const w = step.word;
+    if (step.kind !== "type" && step.kind !== "order") return null;
     return (
       <View style={[pad, { borderTopWidth: 1, borderTopColor: p.line }]}>
         <View style={[s.column, { flexDirection: "row", gap: 8 }]}>
-          <Button quiet label={L("No lo sé", "I don't know")} style={{ flex: 1 }} onPress={() => settle("", formOf(w, step.lang, st).full, { kind: "wrong" })} />
-          <Button label={L("Comprobar", "Check")} style={{ flex: 1 }} disabled={!text.trim()} onPress={() => settle(text, formOf(w, step.lang, st).full, check(text, step.lang, formsOf(w, st), altForms(w, step.lang)))} />
+          <Button quiet label={L("No lo sé", "I don't know")} style={{ flex: 1 }} onPress={onSkip} />
+          <Button label={L("Comprobar", "Check")} style={{ flex: 1 }} disabled={!canCheck} onPress={onCheck} />
         </View>
       </View>
     );
@@ -387,36 +526,56 @@ function Footer({ step, result, text, passive, onNext, settle, bottom }: { step:
   const v = result.verdict;
   const own = LANG_NAME[step.lang][ui];
   const head =
-    v.kind === "exact" ? L("Correcto", "Correct")
+    step.kind === "riddle" ? (result.right ? L("Lo dedujiste", "You worked it out") : L(`Era ${result.answer}`, `It was ${result.answer}`))
+    : v.kind === "exact" ? L("Correcto", "Correct")
+    : step.kind === "order" && !byEar ? L("Se dice así:", "It goes like this:")
+    : byEar ? (v.kind === "accent" ? L("Bien, salvo alguna tilde", "Right, bar an accent") : v.kind === "typo" ? L("Casi entera", "Nearly all of it") : L("Compárala con lo que escribiste", "Compare it with what you wrote"))
+    : v.kind === "gender" ? L(`La palabra sí, el artículo no: ${result.answer}`, `Right word, wrong article: ${result.answer}`)
     : v.kind === "accent" ? L(`Bien. Con su tilde: ${result.answer}`, `Right. With its accent: ${result.answer}`)
     : v.kind === "article" ? L(`La palabra es esa. Completa: ${result.answer}`, `That's the word. In full: ${result.answer}`)
     : v.kind === "typo" ? L(`Casi: ${result.answer}`, `Almost: ${result.answer}`)
     : v.kind === "sister" ? L(`Eso es ${LANG_NAME[v.lang].es}. En ${own}: ${result.answer}`, `That's ${LANG_NAME[v.lang].en}. In ${own}: ${result.answer}`)
     : L(`Es ${result.answer}`, `It's ${result.answer}`);
   let why = "";
+  // Lo largo va aparte: lleva formas de otras lenguas en color.
+  const deep: RichText[] = [];
+  if (step.kind === "riddle") deep.push(step.riddle.why);
+  if (step.kind === "friend") deep.push(step.friend.memo);
+  if (!result.right && "word" in step && step.kind !== "which") {
+    const own = state.notes[step.word.id];
+    if (own) deep.push({ es: own, en: own });
+    deep.push(...hooksOf(step.word.id, [step.lang]).map((h) => h.text));
+  }
   if (step.kind === "cloze") why = T(step.drill.why);
+  else if (step.kind === "order") why = byEar || result.right ? "" : result.answer;
+  else if (step.kind === "choose" && step.listen) why = st.knows[0] ? step.word.forms[st.knows[0]].full : ui === "en" ? step.word.en : step.word.forms.es.full;
   else if (step.kind === "friend")
     why = L(`Para decir «${step.friend.looksLike.es}» usa ${step.friend.instead}.`, `For “${step.friend.looksLike.en}”, say ${step.friend.instead}.`);
   else if (step.kind === "choose" || step.kind === "type" || step.kind === "which" || step.kind === "bridge") {
     const w = step.word;
     const b = step.kind === "bridge" ? undefined : bridgesOf(w.id).find((x) => x.kind === "sound");
     if (step.kind === "which") why = ui === "en" ? w.en : w.forms.es.full;
-    else if (b && !w.otherOrigin?.includes(step.lang)) why = LANGS.map((l) => formOf(w, l, st).bare).join(", ");
-    else if (w.otherOrigin?.includes(step.lang)) why = L("Aquí no hay puente: viene de otra palabra.", "No bridge here: it comes from a different word.");
+    // Cada forma sale con el color de su lengua y suena al tocarla.
+    else if (b && !w.otherOrigin?.includes(step.lang)) { const row = LANGS.map((l) => `{${l} ${formOf(w, l, st).bare}}`).join(", "); deep.unshift({ es: row, en: row }); }
+    else if (w.otherOrigin?.includes(step.lang) && !deep.length) why = L("Aquí no hay puente: viene de otra palabra.", "No bridge here: it comes from a different word.");
   }
   return (
-    <View accessibilityLiveRegion="polite" style={[pad, { backgroundColor: result.right ? p.okBg : p.badBg }]}>
+    <View accessibilityLiveRegion="polite" style={[pad, { backgroundColor: result.right ? p.okBg : step.kind === "riddle" ? p.sunk : p.badBg }]}>
       <View style={[s.column, { gap: 10 }]}>
-        <Txt k="sub" color={result.right ? p.ok : p.bad} style={{ fontSize: 19, lineHeight: 25 }}>{head}</Txt>
+        <Txt k="sub" color={result.right ? p.ok : step.kind === "riddle" ? p.ink : p.bad} style={{ fontSize: 19, lineHeight: 25 }}>{head}</Txt>
         {why ? <Txt k="small">{why}</Txt> : null}
+        {deep.map((x, i) => <Rich key={i} k="small" text={x} />)}
+        {step.kind === "cloze" || step.kind === "order" ? <Report lang={step.lang} text={step.kind === "cloze" ? step.drill.sentence.replace("___", step.drill.answer) : step.sentence[step.lang]} where={step.kind === "cloze" ? step.drill.id : "frase"} /> : null}
         <Button label={L("Seguir", "Continue")} onPress={onNext} />
       </View>
     </View>
   );
 }
 
-function Summary({ score, misses, onDone, mode }: { score: { right: number; total: number }; misses: Miss[]; onDone: () => void; mode: string }) {
-  const { L, st, ui, T } = useApp();
+function Summary({ score, misses, onDone, next, mode, unit, lang, advice, onGuide }: { score: { right: number; total: number }; misses: Miss[]; onDone: () => void; next: Next | null; mode: string; unit?: Unit; lang?: Lang; advice: string | null; onGuide: (id: string) => void }) {
+  const { L, ui, T, state } = useApp();
+  const later = tomorrow(state);
+  const guide = advice ? guidesById.get(advice) : undefined;
   const p = usePalette();
   const label = (m: Miss) =>
     m.step.kind === "cloze" ? m.step.drill.sentence.replace("___", m.answer)
@@ -426,8 +585,9 @@ function Summary({ score, misses, onDone, mode }: { score: { right: number; tota
   return (
     <Screen
       title={mode === "lesson" ? L("Lección terminada", "Lesson complete") : L("Sesión terminada", "Session complete")}
-      footer={<Button label={L("Listo", "Done")} onPress={onDone} />}
+      footer={next ? <View style={{ gap: 8 }}><Button label={next.label} onPress={next.go} /><Button quiet label={L("Dejarlo por hoy", "That's it for today")} onPress={onDone} /></View> : <Button label={L("Listo", "Done")} onPress={onDone} />}
     >
+      <Unsaved />
       <Txt>
         {score.total
           ? L(`Acertaste ${score.right} de ${score.total} a la primera.`, `You got ${score.right} of ${score.total} right first time.`)
@@ -435,13 +595,29 @@ function Summary({ score, misses, onDone, mode }: { score: { right: number; tota
       </Txt>
       {misses.length ? (
         <View style={{ gap: 8 }}>
-          <Txt k="head">{L("Para fijarte", "Worth another look")}</Txt>
+          <Txt k="head">{L("Para repasar", "Worth another look")}</Txt>
           {misses.map((m) => <Phrase key={m.step.id} lang={m.step.lang} text={label(m)} />)}
         </View>
       ) : null}
-      {mode === "lesson" ? (
-        <Txt soft>{L(`Las palabras nuevas irán apareciendo en Repasar, hasta ${st.dailyNew} al día.`, `The new words will show up in Review, up to ${st.dailyNew} a day.`)}</Txt>
+      {guide ? (
+        <View>
+          <Txt k="head">{L("Por lo que fallaste, te conviene", "Given what you missed, try")}</Txt>
+          <LinkRow title={T(guide.title)} detail={T(guide.lead)} onPress={() => onGuide(guide.id)} />
+        </View>
       ) : null}
+      {unit ? (
+        <>
+          <View>
+            <Txt k="head" style={{ marginBottom: 4 }}>{L("Lo que te llevas", "What to take with you")}</Txt>
+            <Recap items={lang ? unit.recap.filter((x) => concerns(x.es, lang)) : unit.recap} />
+          </View>
+          <Memo title={L("Reto fuera de la app", "Challenge outside the app")} text={unit.mission} />
+        </>
+      ) : null}
+      {(mode === "lesson" || mode === "review") && later ? (
+        <Txt soft>{L(`Mañana ${later === 1 ? "vuelve una tarjeta" : `vuelven ${later} tarjetas`}, justo antes de que se te ${later === 1 ? "olvide" : "olviden"}.`, `${later} ${later === 1 ? "card comes" : "cards come"} back tomorrow, just before you'd forget ${later === 1 ? "it" : "them"}.`)}</Txt>
+      ) : null}
+      {mode === "lesson" ? <RemindCard /> : null}
       <View style={{ height: 1, backgroundColor: p.bg }} />
     </Screen>
   );

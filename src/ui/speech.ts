@@ -20,8 +20,12 @@ async function load(tries = 5): Promise<void> {
   listeners.forEach((f) => f());
 }
 void load();
+/** Al volver a la app: quizá se acaba de instalar una voz. */
+export const refreshVoices = () => void load(0);
 
 const base = (code: string) => code.toLowerCase().replace("_", "-").split("-")[0];
+/** Ya se sabe qué voces hay. Antes de eso, no conviene decir que falta ninguna. */
+export const voicesKnown = () => voices !== null;
 export const hasVoice = (lang: Lang) => !!voices?.some((v) => base(v.language) === lang);
 
 export function useVoices(): (lang: Lang) => boolean {
@@ -36,7 +40,7 @@ export function useVoices(): (lang: Lang) => boolean {
   return hasVoice;
 }
 
-export function say(text: string, lang: Lang, st: Pick<Settings, "ptVariant">, onDone?: () => void) {
+export function say(text: string, lang: Lang, st: Pick<Settings, "ptVariant">, onDone?: () => void, slow = false) {
   if (!hasVoice(lang)) {
     onDone?.();
     return;
@@ -44,6 +48,7 @@ export function say(text: string, lang: Lang, st: Pick<Settings, "ptVariant">, o
   const language = lang === "pt" && st.ptVariant === "PT" ? "pt-PT" : LOCALE[lang];
   const pick = voices?.find((v) => v.language.replace("_", "-") === language) ?? voices?.find((v) => base(v.language) === lang);
   Speech.stop();
-  Speech.speak(text, { language: pick?.language ?? language, voice: pick?.identifier, rate: 0.92, onDone, onError: onDone, onStopped: undefined });
+  // «el collar (de un animal)»: la aclaración se lee, no se dice.
+  Speech.speak(text.replace(/\s*\([^)]*\)/g, "").trim() || text, { language: pick?.language ?? language, voice: pick?.identifier, rate: slow ? 0.6 : 0.92, onDone, onError: onDone, onStopped: undefined });
 }
 export const hush = () => Speech.stop();

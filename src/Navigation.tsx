@@ -4,50 +4,95 @@ import { createNativeStackNavigator, type NativeStackScreenProps } from "@react-
 import React from "react";
 import { useColorScheme } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import type { Lang } from "./core/types";
+import type { Lang, Level } from "./core/types";
+import { READINGS, DIALOGUES, unitsById, VERBS } from "./content";
+import { deckIsFree } from "./content/decks";
+import { FREE_VERBS, freeLevel, freeUnit } from "./core/access";
+import type { AppState } from "./core/state";
 import Bridges from "./screens/Bridges";
 import BridgeDetail from "./screens/BridgeDetail";
 import Dialogue from "./screens/Dialogue";
 import Dialogues from "./screens/Dialogues";
+import AnkiImport from "./screens/AnkiImport";
+import Deck from "./screens/Deck";
+import DeckEdit from "./screens/DeckEdit";
+import Check from "./screens/Check";
+import Decipher from "./screens/Decipher";
+import Decks from "./screens/Decks";
+import Dictation from "./screens/Dictation";
 import Dictionary from "./screens/Dictionary";
 import Exams from "./screens/Exams";
 import Explore from "./screens/Explore";
+import Expressions from "./screens/Expressions";
 import FalseFriends from "./screens/FalseFriends";
+import Guide from "./screens/Guide";
+import Guides from "./screens/Guides";
 import Path from "./screens/Path";
+import Paywall from "./screens/Paywall";
 import Progress from "./screens/Progress";
+import Reading from "./screens/Reading";
+import Readings from "./screens/Readings";
 import Session from "./screens/Session";
 import Settings from "./screens/Settings";
+import Study from "./screens/Study";
 import Today from "./screens/Today";
 import Unit from "./screens/Unit";
 import Verb from "./screens/Verb";
 import Verbs from "./screens/Verbs";
 import Welcome from "./screens/Welcome";
 import Word from "./screens/Word";
-import { Icon, type IconName } from "./ui/kit";
+import { Button, Icon, Screen, Txt, type IconName } from "./ui/kit";
+import { useShop } from "./ui/shop";
 import { useApp } from "./ui/store";
 import { F, usePalette } from "./ui/theme";
 
 export type SessionParams =
-  | { mode: "lesson"; unit: string; lang: Lang }
+  /** `part`: qué mitad. Sin decirlo, la primera. */
+  | { mode: "lesson"; unit: string; lang: Lang; part?: 1 | 2 }
   | { mode: "review" }
   | { mode: "which" }
   | { mode: "friends" }
   | { mode: "bridge"; id: string };
 
-export type Tabs = { Today: undefined; Path: undefined; Bridges: undefined; Explore: undefined; Progress: undefined };
+export type Tabs = {
+  Today: undefined;
+  Path: undefined;
+  /** `mine`: abre en los mazos propios de esa lengua, recién traídos. */
+  Decks: { mine: Lang } | undefined;
+  Explore: undefined;
+  Progress: undefined;
+};
 export type Routes = {
   Tabs: NavigatorScreenParams<Tabs> | undefined;
   Unit: { id: string };
   Session: SessionParams;
+  /** «due» reúne lo pendiente de todos los mazos. */
+  Study: { deck: "due" } | { deck: string; lang: Lang };
+  Deck: { id: string; lang: Lang };
+  /** Con `text`, un archivo de texto que viene de «Traer de Anki». */
+  DeckEdit: { lang: Lang; id?: string; name?: string; text?: string };
+  AnkiImport: { lang: Lang };
+  Bridges: undefined;
   BridgeDetail: { id: string };
   Dictionary: { saved?: boolean } | undefined;
   Word: { id: string };
   Verbs: undefined;
   Verb: { id: string };
   Dialogues: undefined;
-  Dialogue: { id: string };
+  Dialogue: { id: string; lang?: Lang };
+  Readings: undefined;
+  Reading: { id: string; lang?: Lang };
+  /** Escribir de oído frases de una lectura. */
+  Dictation: { id: string; lang: Lang };
+  Expressions: undefined;
   FalseFriends: undefined;
   Exams: undefined;
+  Guides: { group: "memory" | "sounds" };
+  Guide: { id: string };
+  /** Pruebas sin ayuda: por dónde empezar, y si un nivel ya está. */
+  Check: { mode: "placement"; lang: Lang } | { mode: "exam"; lang: Lang; level: Level };
+  Decipher: undefined;
+  Paywall: undefined;
   Settings: undefined;
 };
 export type Props<K extends keyof Routes> = NativeStackScreenProps<Routes, K>;
@@ -58,6 +103,26 @@ declare global {
     interface RootParamList extends Routes {}
   }
 }
+
+/** Enseña la pantalla de compra en lugar de una cerrada. Al comprar, se abre sola. */
+function gate<K extends keyof Routes>(Inside: React.ComponentType<Props<K>>, closed: (params: Routes[K], s: AppState) => boolean) {
+  return function Gated(props: Props<K>) {
+    const { state } = useApp();
+    const { full } = useShop();
+    // Lo que se abrió sigue abierto hasta salir, aunque cambie algo por debajo.
+    const [shut] = React.useState(() => closed(props.route.params as Routes[K], state));
+    return !full && shut ? <Paywall onBack={props.navigation.goBack} /> : <Inside {...props} />;
+  };
+}
+const levelOf = (list: { id: string; level: Level }[], id: string) => list.find((x) => x.id === id)?.level ?? "A1";
+const GSession = gate<"Session">(Session, (x, s) => x.mode === "lesson" && !freeUnit(unitsById.get(x.unit)!, x.lang, s));
+const GStudy = gate<"Study">(Study, (x, s) => !deckIsFree(x.deck, s.mine));
+const GReading = gate<"Reading">(Reading, (x) => !freeLevel(levelOf(READINGS, x.id)));
+const GDictation = gate<"Dictation">(Dictation, (x) => !freeLevel(levelOf(READINGS, x.id)));
+const GDialogue = gate<"Dialogue">(Dialogue, (x) => !freeLevel(levelOf(DIALOGUES, x.id)));
+const GVerb = gate<"Verb">(Verb, (x) => VERBS.findIndex((v) => v.id === x.id) >= FREE_VERBS);
+const GCheck = gate<"Check">(Check, (x) => x.mode === "exam" && !freeLevel(x.level));
+const GAnki = gate<"AnkiImport">(AnkiImport, () => true);
 
 const Tab = createBottomTabNavigator<Tabs>();
 const Stack = createNativeStackNavigator<Routes>();
@@ -83,7 +148,7 @@ function TabBar() {
     >
       <Tab.Screen name="Today" component={Today} options={tab("today", L("Hoy", "Today"))} />
       <Tab.Screen name="Path" component={Path} options={tab("path", L("Ruta", "Path"))} />
-      <Tab.Screen name="Bridges" component={Bridges} options={tab("bridge", L("Puentes", "Bridges"))} />
+      <Tab.Screen name="Decks" component={Decks} options={tab("cards", L("Mazos", "Decks"))} />
       <Tab.Screen name="Explore" component={Explore} options={tab("explore", L("Explorar", "Explore"))} />
       <Tab.Screen name="Progress" component={Progress} options={tab("progress", L("Progreso", "Progress"))} />
     </Tab.Navigator>
@@ -91,9 +156,15 @@ function TabBar() {
 }
 
 export default function Navigation() {
-  const { state } = useApp();
+  const { state, broken, retry, L } = useApp();
   const p = usePalette();
   const dark = useColorScheme() === "dark";
+  if (broken)
+    return (
+      <Screen title={L("No se pudo abrir tu progreso", "Couldn't open your progress")} footer={<Button label={L("Reintentar", "Try again")} onPress={retry} />}>
+        <Txt>{L("Sigue guardado en el teléfono y no se ha tocado nada. Suele pasar cuando falta espacio: cierra otras apps o libera un poco, y vuelve a probar.", "It's still stored on your phone and nothing has been changed. This usually happens when space runs low: close other apps or free some up, then try again.")}</Txt>
+      </Screen>
+    );
   if (!state.settings) return <Welcome />;
   const theme = dark ? DarkTheme : DefaultTheme;
   return (
@@ -101,16 +172,30 @@ export default function Navigation() {
       <Stack.Navigator screenOptions={{ headerShown: false }}>
         <Stack.Screen name="Tabs" component={TabBar} />
         <Stack.Screen name="Unit" component={Unit} />
-        <Stack.Screen name="Session" component={Session} options={{ gestureEnabled: false }} />
+        <Stack.Screen name="Session" component={GSession} options={{ gestureEnabled: false }} />
+        <Stack.Screen name="Study" component={GStudy} options={{ gestureEnabled: false }} />
+        <Stack.Screen name="Deck" component={Deck} />
+        <Stack.Screen name="DeckEdit" component={DeckEdit} />
+        <Stack.Screen name="AnkiImport" component={GAnki} />
+        <Stack.Screen name="Bridges" component={Bridges} />
         <Stack.Screen name="BridgeDetail" component={BridgeDetail} />
         <Stack.Screen name="Dictionary" component={Dictionary} />
         <Stack.Screen name="Word" component={Word} />
         <Stack.Screen name="Verbs" component={Verbs} />
-        <Stack.Screen name="Verb" component={Verb} />
+        <Stack.Screen name="Verb" component={GVerb} />
         <Stack.Screen name="Dialogues" component={Dialogues} />
-        <Stack.Screen name="Dialogue" component={Dialogue} />
+        <Stack.Screen name="Dialogue" component={GDialogue} />
+        <Stack.Screen name="Readings" component={Readings} />
+        <Stack.Screen name="Reading" component={GReading} />
+        <Stack.Screen name="Expressions" component={Expressions} />
         <Stack.Screen name="FalseFriends" component={FalseFriends} />
         <Stack.Screen name="Exams" component={Exams} />
+        <Stack.Screen name="Guides" component={Guides} />
+        <Stack.Screen name="Guide" component={Guide} />
+        <Stack.Screen name="Dictation" component={GDictation} />
+        <Stack.Screen name="Check" component={GCheck} options={{ gestureEnabled: false }} />
+        <Stack.Screen name="Decipher" component={Decipher} />
+        <Stack.Screen name="Paywall">{({ navigation }) => <Paywall onBack={navigation.goBack} />}</Stack.Screen>
         <Stack.Screen name="Settings" component={Settings} />
       </Stack.Navigator>
     </NavigationContainer>

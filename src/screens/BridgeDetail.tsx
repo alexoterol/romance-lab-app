@@ -5,6 +5,7 @@ import { reliability } from "../core/predict";
 import { split } from "../core/text";
 import { LANGS } from "../core/types";
 import type { Props } from "../Navigation";
+import { Memo, Rich } from "../ui/deep";
 import { Button, IconButton, Screen, Txt } from "../ui/kit";
 import { useApp } from "../ui/store";
 import { COLUMN, F, GUTTER, LANG_NAME, usePalette } from "../ui/theme";
@@ -27,7 +28,9 @@ export default function BridgeDetail({ route, navigation }: Props<"BridgeDetail"
     >
       <Segs b={b} size={26} />
       <Txt>{T(b.text)}</Txt>
+      {b.more.map((x, i) => <Rich key={i} text={x} />)}
       {b.exception ? <View style={{ backgroundColor: p.warnBg, borderRadius: 8, padding: 12 }}><Txt k="small">{T(b.exception)}</Txt></View> : null}
+      <Memo text={b.memo} />
       <View>
         <View style={{ flexDirection: "row", gap: 8, paddingVertical: 8, borderBottomWidth: 2, borderBottomColor: p.ink }}>
           {LANGS.map((l) => <Txt key={l} k="small" numberOfLines={1} color={p.text[l]} style={{ flex: 1, fontFamily: F.semi, fontSize: cell < 70 ? 13 : 15 }}>{LANG_NAME[l].own}</Txt>)}

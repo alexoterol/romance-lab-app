@@ -1,9 +1,10 @@
 import React from "react";
 import { View } from "react-native";
-import { bridgesOf, examplesOf, VERBS, wordsById } from "../content";
+import { bridgesOf, examplesOf, hooksOf, VERBS, wordsById } from "../content";
 import { cardId, isSolid, newCard, State } from "../core/srs";
 import { LANGS } from "../core/types";
 import type { Props } from "../Navigation";
+import { OwnHook, Rich } from "../ui/deep";
 import { Button, IconButton, LinkRow, Phrase, Screen, Tag, Txt, WordWall } from "../ui/kit";
 import { useApp } from "../ui/store";
 import { usePalette } from "../ui/theme";
@@ -17,6 +18,7 @@ export default function Word({ route, navigation }: Props<"Word">) {
   const verb = VERBS.find((v) => v.id === w.id);
   const key = `word:${w.id}`;
   const saved = state.saved.includes(key);
+  const hooks = hooksOf(w.id, LANGS);
   const missing = st.learning.filter((l) => !state.cards[cardId("word", w.id, l)]);
   return (
     <Screen
@@ -42,6 +44,13 @@ export default function Word({ route, navigation }: Props<"Word">) {
           })}
         </View>
       ) : null}
+
+      <View style={{ borderWidth: 1.5, borderColor: p.ink, borderRadius: 8, paddingHorizontal: 14, paddingVertical: 12, gap: 10 }}>
+        <Txt k="sub">{L("Para recordarla", "To remember it")}</Txt>
+        {hooks.map((h, i) => <Rich key={i} text={h.text} />)}
+        {!hooks.length ? <Txt soft>{bs.length ? L("Esta palabra se recuerda por su puente: míralo abajo.", "This word is remembered by its bridge: see below.") : L("Se parecen lo bastante para que baste con compararlas.", "They're close enough that comparing them does the job.")}</Txt> : null}
+        <OwnHook word={w.id} />
+      </View>
 
       {bs.length || verb ? (
         <View>

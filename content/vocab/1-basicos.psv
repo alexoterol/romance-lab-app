@@ -1,0 +1,152 @@
+# es | pt (Brasil) | it | fr | en | extras.  Encabezado: [mazo | clase | nivel]
+# extras: ptpt=forma de Portugal, id=identificador propio, la=étimo latino, nc=lenguas con otro origen, nota=aclaración
+[basicos | adv | A1]
+yo | eu | io | je | I
+tú | você | tu | tu | you (informal) | ptpt=tu
+él | ele | lui | il | he
+ella | ela | lei | elle | she
+nosotros | nós | noi | nous | we
+ustedes | vocês | voi | vous | you (plural)
+ellos | eles | loro | ils | they
+quién | quem | chi | qui | who
+qué | o que | che cosa | quoi | what | id=que-interrogativo
+dónde | onde | dove | où | where
+cuándo | quando | quando | quand | when
+cómo | como | come | comment | how
+cuánto | quanto | quanto | combien | how much
+cuál | qual | quale | quel | which
+por qué | por que | perché | pourquoi | why
+porque | porque | perché | parce que | because
+y | e | e | et | and
+o | ou | o | ou | or
+pero | mas | ma | mais | but
+si | se | se | si | if
+de | de | di | de | of, from
+a | a | a | à | to
+en | em | in | dans | in
+por | por | per | par | by, through
+para | para | per | pour | for, in order to
+sobre | sobre | su | sur | on, about
+hasta | até | fino a | jusqu'à | until, as far as
+desde | desde | da | depuis | since, from
+muy | muito | molto | très | very
+tan | tão | così | si | so (that much) | id=tan
+menos | menos | meno | moins | less
+bastante | bastante | abbastanza | assez | enough, quite
+demasiado | demais | troppo | trop | too much | ptpt=demasiado
+solo | só | solo | seulement | only | id=solo-adverbio
+casi | quase | quasi | presque | almost
+algo | algo | qualcosa | quelque chose | something
+nada | nada | niente | rien | nothing
+alguien | alguém | qualcuno | quelqu'un | someone
+nadie | ninguém | nessuno | personne | no one
+todo | tudo | tutto | tout | everything
+todos | todos | tutti | tous | everyone, all
+alguno | algum | qualche | quelque | some
+ninguno | nenhum | nessuno | aucun | none, no
+cada | cada | ogni | chaque | each, every
+mismo | mesmo | stesso | même | same
+este | este | questo | ce | this
+allí | ali | lì | là | there
+hola | oi | ciao | salut | hi | ptpt=olá
+adiós | tchau | arrivederci | au revoir | goodbye | ptpt=adeus
+por favor | por favor | per favore | s'il te plaît | please
+perdón | desculpe | scusa | pardon | sorry
+de nada | de nada | prego | de rien | you're welcome
+buenos días | bom dia | buongiorno | bonjour | good morning
+buenas noches | boa noite | buonanotte | bonne nuit | good night
+quizás | talvez | forse | peut-être | maybe
+claro | claro | certo | bien sûr | of course | id=claro-que-sí
+[numeros | num | A1]
+cero | zero | zero | zéro | zero
+once | onze | undici | onze | eleven
+doce | doze | dodici | douze | twelve
+trece | treze | tredici | treize | thirteen
+catorce | catorze | quattordici | quatorze | fourteen
+quince | quinze | quindici | quinze | fifteen
+dieciséis | dezesseis | sedici | seize | sixteen | ptpt=dezasseis
+diecisiete | dezessete | diciassette | dix-sept | seventeen | ptpt=dezassete
+dieciocho | dezoito | diciotto | dix-huit | eighteen
+diecinueve | dezenove | diciannove | dix-neuf | nineteen | ptpt=dezanove
+veinte | vinte | venti | vingt | twenty
+treinta | trinta | trenta | trente | thirty
+cuarenta | quarenta | quaranta | quarante | forty
+cincuenta | cinquenta | cinquanta | cinquante | fifty
+sesenta | sessenta | sessanta | soixante | sixty
+setenta | setenta | settanta | soixante-dix | seventy
+ochenta | oitenta | ottanta | quatre-vingts | eighty
+noventa | noventa | novanta | quatre-vingt-dix | ninety
+doscientos | duzentos | duecento | deux cents | two hundred
+quinientos | quinhentos | cinquecento | cinq cents | five hundred
+[numeros | num | A2]
+primero | primeiro | primo | premier | first
+segundo | segundo | secondo | deuxième | second
+tercero | terceiro | terzo | troisième | third
+cuarto | quarto | quarto | quatrième | fourth
+quinto | quinto | quinto | cinquième | fifth
+último | último | ultimo | dernier | last
+medio | meio | mezzo | demi | half | id=medio
+[numeros | n | A2]
+el número | o número | il numero | le numéro | number
+la mitad | a metade | la metà | la moitié | half
+un millón:m | um milhão:m | un milione:m | un million:m | a million | id=millón
+la docena | a dúzia | la dozzina | la douzaine | dozen
+el par | o par | il paio | la paire | pair
+la vez | a vez | la volta | la fois | time (occasion)
+[tiempo | n | A1]
+el lunes | a segunda-feira | il lunedì | le lundi | Monday
+el martes | a terça-feira | il martedì | le mardi | Tuesday
+el miércoles | a quarta-feira | il mercoledì | le mercredi | Wednesday
+el jueves | a quinta-feira | il giovedì | le jeudi | Thursday
+el viernes | a sexta-feira | il venerdì | le vendredi | Friday
+el sábado | o sábado | il sabato | le samedi | Saturday
+el domingo | o domingo | la domenica | le dimanche | Sunday
+la mañana | a manhã | la mattina | le matin | morning | id=la-mañana
+la tarde | a tarde | il pomeriggio | l'après-midi:m | afternoon | id=la-tarde
+el minuto | o minuto | il minuto | la minute | minute
+el momento | o momento | il momento | le moment | moment
+el fin de semana | o fim de semana | il fine settimana | le week-end | weekend
+[tiempo | adv | A1]
+enero | janeiro | gennaio | janvier | January
+febrero | fevereiro | febbraio | février | February
+marzo | março | marzo | mars | March
+abril | abril | aprile | avril | April
+mayo | maio | maggio | mai | May
+junio | junho | giugno | juin | June
+julio | julho | luglio | juillet | July
+septiembre | setembro | settembre | septembre | September
+octubre | outubro | ottobre | octobre | October
+noviembre | novembro | novembre | novembre | November
+diciembre | dezembro | dicembre | décembre | December
+tarde | tarde | tardi | tard | late
+temprano | cedo | presto | tôt | early
+antes | antes | prima | avant | before
+después | depois | dopo | après | after
+ya | já | già | déjà | already
+todavía | ainda | ancora | encore | still, yet
+[tiempo | adv | A2]
+anoche | ontem à noite | ieri sera | hier soir | last night
+anteayer | anteontem | l'altro ieri | avant-hier | the day before yesterday
+pasado mañana | depois de amanhã | dopodomani | après-demain | the day after tomorrow
+esta noche | hoje à noite | stasera | ce soir | tonight
+pronto | logo | presto | bientôt | soon | id=pronto
+enseguida | em seguida | subito | tout de suite | right away
+a veces | às vezes | a volte | parfois | sometimes
+a menudo | muitas vezes | spesso | souvent | often
+de repente | de repente | all'improvviso | soudain | suddenly
+hace poco | há pouco tempo | poco fa | il y a peu | a short while ago
+mientras | enquanto | mentre | pendant que | while
+[tiempo | n | A2]
+la fecha | a data | la data | la date | date
+el siglo | o século | il secolo | le siècle | century
+el cumpleaños | o aniversário | il compleanno | l'anniversaire:m | birthday
+las vacaciones | as férias | le vacanze | les vacances:f | vacation
+la Navidad | o Natal | il Natale | Noël:m | Christmas
+el pasado | o passado | il passato | le passé | the past
+el futuro | o futuro | il futuro | le futur | the future
+el principio | o começo | l'inizio:m | le début | beginning
+el fin | o fim | la fine | la fin | end
+el reloj | o relógio | l'orologio:m | la montre | watch
+la medianoche | a meia-noite | la mezzanotte | minuit:m | midnight
+el mediodía | o meio-dia | il mezzogiorno | midi:m | noon
+el amanecer | o amanhecer | l'alba:f | l'aube:f | dawn

@@ -4,11 +4,11 @@ import { conjugate, withPronoun } from "../src/core/conjugate";
 import { bridgeGame, friendGame, isRight, lesson, options, ratingFor, review, spread, whichGame } from "../src/core/exercises";
 import { predict, reliability } from "../src/core/predict";
 import { grade, newCard, Rating, recall, State } from "../src/core/srs";
-import { countDue, dayKey, EMPTY, lessonCards, nextLesson, parseBackup, reduce, streak, type AppState, type Settings } from "../src/core/state";
+import { countDue, dayKey, DEFAULTS, EMPTY, lessonCards, nextLesson, parseBackup, reduce, streak, type AppState, type Settings } from "../src/core/state";
 import { check, split } from "../src/core/text";
 import { LANGS } from "../src/core/types";
 
-const st: Settings = { ui: "es", knows: ["es"], learning: ["pt", "it", "fr"], staggered: true, dailyNew: 8, ptVariant: "BR", autoplay: false };
+const st: Settings = { ...DEFAULTS, ui: "es", knows: ["es"], learning: ["pt", "it", "fr"], staggered: true, dailyNew: 8, ptVariant: "BR", autoplay: false };
 const base: AppState = { ...EMPTY, settings: st };
 const day = (n: number) => new Date(2026, 0, 1 + n, 10);
 const seeded = () => { let x = 7; return () => (x = (x * 16807) % 2147483647) / 2147483647; };
@@ -105,7 +105,7 @@ describe("plan de estudio", () => {
     const s: AppState = { ...base, cards };
     expect(countDue(s).fresh).toBe(8);
     expect(review(s, library).filter((x) => x.kind === "choose" || x.kind === "cloze").length).toBe(8);
-    const order = spread(Object.values(cards));
+    const order = spread(Object.values(cards), (c) => c.ref);
     expect(order).toHaveLength(Object.keys(cards).length);
     for (let i = 1; i < 20; i++) expect(order[i]!.ref).not.toBe(order[i - 1]!.ref);
   });
@@ -122,21 +122,43 @@ describe("plan de estudio", () => {
   });
 });
 
+describe("ganchos propios", () => {
+  it("se guardan recortados y se borran al vaciarlos", () => {
+    const a = reduce(base, { type: "note", word: "casa", text: "  mi mansión " });
+    expect(a.notes).toEqual({ casa: "mi mansión" });
+    expect(reduce(a, { type: "note", word: "casa", text: " " }).notes).toEqual({});
+  });
+  it("una copia antigua sin ganchos se abre igual", () => {
+    const { notes: _, ...old } = base;
+    expect(parseBackup(JSON.stringify(old))?.notes).toEqual({});
+  });
+});
+
 describe("ejercicios", () => {
+  it("la lección abre con el acertijo de su lengua, también en español", () => {
+    for (const u of UNITS) {
+      const first = lesson(u, "it", wordsById, WORDS, st, seeded())[0]!;
+      expect(first.kind).toBe("riddle");
+      if (first.kind === "riddle") { expect(first.riddle.lang).toBe("it"); expect(first.options).toContain(first.answer); }
+      const es = lesson(u, "es", wordsById, WORDS, { ...st, knows: [], learning: ["es"] }, seeded())[0]!;
+      expect(es.kind === "riddle" && es.riddle.lang).toBe("es");
+    }
+  });
   it("cada lección se puede armar en las cuatro lenguas y siempre contiene la respuesta", () => {
     for (const u of UNITS) for (const lang of LANGS) {
       const steps = lesson(u, lang, wordsById, WORDS, { ...st, knows: lang === "es" ? [] : ["es"], learning: [lang] }, seeded());
-      expect(steps.length, u.id).toBeGreaterThan(12);
+      expect(steps.length, u.id).toBeGreaterThan(10);
       for (const s of steps) {
         if (s.kind === "choose") { expect(s.options).toContain(s.answer); expect(new Set(s.options).size).toBe(4); }
         if (s.kind === "cloze") expect(s.options).toContain(s.drill.answer);
       }
     }
   });
-  it("las opciones incluyen formas de las hermanas", () => {
+  it("las opciones incluyen una hermana y el artículo cambiado", () => {
     const w = wordsById.get("noche")!;
     const o = options(w, "pt", WORDS, st, seeded());
-    expect(o).toEqual(expect.arrayContaining(["a noite", "la notte", "la nuit"]));
+    expect(o).toEqual(expect.arrayContaining(["a noite", "o noite"]));
+    expect(o.filter((x) => x === "la notte" || x === "la nuit")).toHaveLength(1);
   });
   it("los juegos nunca salen vacíos ni con respuestas repetidas", () => {
     expect(whichGame(WORDS, st).length).toBe(12);

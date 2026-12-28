@@ -1,0 +1,276 @@
+# Lo que faltaba al medir la cobertura con subtítulos de películas y series.
+[gente | n | A1]
+la mamá | a mamãe | la mamma | maman:f | mom | ptpt=a mamã
+el papá | o papai | il papà | papa:m | dad | ptpt=o papá
+[conectores | adv | A1]
+cuando | quando | quando | quand | when (not a question) | id=cuando-conector
+luego | logo depois | poi | ensuite | then, next
+ahí | aí | là | là | there (near you)
+allá | lá | laggiù | là-bas | over there
+[conectores | adv | A2]
+adelante | adiante | avanti | en avant | forward, go ahead
+atrás | para trás | indietro | en arrière | back, backward
+realmente | realmente | veramente | vraiment | really
+simplemente | simplesmente | semplicemente | simplement | simply
+completamente | completamente | completamente | complètement | completely
+en serio | sério | sul serio | sérieusement | seriously
+por cierto | aliás | a proposito | au fait | by the way
+ojalá | tomara | magari | pourvu que | hopefully | ptpt=oxalá
+de nuevo | de novo | di nuovo | à nouveau | again
+otra vez | outra vez | un'altra volta | encore une fois | once more
+de pie | em pé | in piedi | debout | standing | ptpt=de pé
+de acuerdo | de acordo | d'accordo | d'accord | agreed, OK
+[conectores | adv | B1]
+salvo | salvo | salvo | excepté | save, except
+seguramente | com certeza | sicuramente | sûrement | surely, probably
+por desgracia | infelizmente | purtroppo | malheureusement | unfortunately
+por suerte | por sorte | per fortuna | heureusement | luckily
+al parecer | pelo visto | a quanto pare | apparemment | apparently
+a propósito | de propósito | apposta | exprès | on purpose
+poco a poco | aos poucos | a poco a poco | petit à petit | little by little | ptpt=pouco a pouco
+últimamente | ultimamente | ultimamente | dernièrement | lately
+actualmente | atualmente | attualmente | actuellement | currently
+en ninguna parte | em lugar nenhum | da nessuna parte | nulle part | nowhere | ptpt=em lado nenhum
+en todas partes | em toda parte | dappertutto | partout | everywhere | ptpt=em todo o lado
+[verbos | v | A2]
+acabar | acabar | terminare | terminer | to finish, to end
+importar | importar | importare | importer | to matter
+conseguir | conseguir | ottenere | obtenir | to get
+sacar | tirar | tirare fuori | sortir | to take out
+encantar | adorar | adorare | adorer | to love (something)
+comenzar | começar | cominciare | commencer | to start
+preparar | preparar | preparare | préparer | to prepare
+continuar | continuar | continuare | continuer | to continue
+descubrir | descobrir | scoprire | découvrir | to discover
+durar | durar | durare | durer | to last
+oler | cheirar | annusare | sentir | to smell
+cenar | jantar | cenare | dîner | to have dinner
+desayunar | tomar café da manhã | fare colazione | prendre le petit-déjeuner | to have breakfast | ptpt=tomar o pequeno-almoço
+almorzar | almoçar | pranzare | déjeuner | to have lunch
+bañarse | tomar banho | farsi il bagno | se baigner | to take a bath
+afeitarse | barbear-se | radersi | se raser | to shave
+peinarse | pentear-se | pettinarsi | se coiffer | to comb one's hair
+mudarse | mudar-se | traslocare | déménager | to move (house)
+devolver | devolver | restituire | rendre | to give back
+acompañar | acompanhar | accompagnare | accompagner | to accompany
+reservar | reservar | prenotare | réserver | to book
+practicar | praticar | praticare | pratiquer | to practice
+celebrar | comemorar | festeggiare | fêter | to celebrate | ptpt=celebrar
+compartir | compartilhar | condividere | partager | to share | ptpt=partilhar
+disfrutar | aproveitar | godersi | profiter de | to enjoy
+servir | servir | servire | servir | to serve
+interesar | interessar | interessare | intéresser | to interest
+molestar | incomodar | disturbare | déranger | to bother
+acordarse de | lembrar-se de | ricordarsi di | se rappeler | to recall
+[acciones | v | B1]
+mover | mover | muovere | bouger | to move
+meter | enfiar | infilare | mettre dedans | to put in
+echar | despejar | versare | verser | to pour | ptpt=deitar
+sonar | tocar | suonare | sonner | to ring | id=sonar
+detener | deter | arrestare | arrêter | to arrest, to stop
+crear | criar | creare | créer | to create
+unir | unir | unire | unir | to join
+destruir | destruir | distruggere | détruire | to destroy
+ofrecer | oferecer | offrire | offrir | to offer
+luchar | lutar | lottare | lutter | to fight, to struggle
+pelear | brigar | azzuffarsi | se battre | to fight, to quarrel
+abandonar | abandonar | abbandonare | abandonner | to abandon
+recuperar | recuperar | recuperare | récupérer | to recover, to get back
+entregar | entregar | consegnare | livrer | to deliver, to hand over
+revisar | verificar | controllare | vérifier | to check
+separar | separar | separare | séparer | to separate
+agarrar | agarrar | afferrare | saisir | to grab
+partir | partir | partire | partir | to leave, to depart
+cubrir | cobrir | coprire | couvrir | to cover
+vigilar | vigiar | sorvegliare | surveiller | to watch over
+investigar | investigar | indagare | enquêter | to investigate
+pegar | colar | incollare | coller | to stick, to glue
+apretar | apertar | stringere | serrer | to squeeze, to press
+sostener | segurar | reggere | tenir | to hold (up)
+doblar | dobrar | piegare | plier | to fold
+tropezar | tropeçar | inciampare | trébucher | to trip
+resbalar | escorregar | scivolare | glisser | to slip
+estacionar | estacionar | parcheggiare | se garer | to park
+aterrizar | aterrissar | atterrare | atterrir | to land | ptpt=aterrar
+despegar | decolar | decollare | décoller | to take off | ptpt=descolar
+cancelar | cancelar | annullare | annuler | to cancel
+confirmar | confirmar | confermare | confirmer | to confirm
+organizar | organizar | organizzare | organiser | to organize
+entrenar | treinar | allenarsi | s'entraîner | to train
+tragar | engolir | ingoiare | avaler | to swallow
+masticar | mastigar | masticare | mâcher | to chew
+pelar | descascar | sbucciare | éplucher | to peel
+regar | regar | annaffiare | arroser | to water
+alimentar | alimentar | nutrire | nourrir | to feed
+apoyar | apoiar | appoggiare | soutenir | to support
+defender | defender | difendere | défendre | to defend
+eliminar | eliminar | eliminare | éliminer | to eliminate
+reducir | reduzir | ridurre | réduire | to reduce
+ordenar | arrumar | riordinare | mettre en ordre | to tidy up
+[mente | v | B1]
+tratar de | procurar | cercare di | tâcher de | to try to
+comprender | compreender | comprendere | comprendre | to understand
+considerar | considerar | considerare | considérer | to consider
+reconocer | reconhecer | riconoscere | reconnaître | to recognize
+enterarse | ficar sabendo | venire a sapere | apprendre | to find out | ptpt=ficar a saber
+merecer | merecer | meritare | mériter | to deserve
+jurar | jurar | giurare | jurer | to swear
+soler | costumar | essere solito | avoir l'habitude de | to usually do
+relajarse | relaxar | rilassarsi | se détendre | to relax
+alegrarse | alegrar-se | rallegrarsi | se réjouir | to be glad
+sufrir | sofrer | soffrire | souffrir | to suffer
+planear | planejar | pianificare | planifier | to plan | ptpt=planear
+mencionar | mencionar | menzionare | mentionner | to mention
+informar | informar | informare | informer | to inform
+respetar | respeitar | rispettare | respecter | to respect
+felicitar | parabenizar | congratularsi con | féliciter | to congratulate | ptpt=felicitar
+rendirse | render-se | arrendersi | se rendre | to give in
+notar | notar | notare | remarquer | to notice
+[mente | v | B2]
+referirse a | referir-se a | riferirsi a | se référer à | to refer to
+cometer | cometer | commettere | commettre | to commit
+arriesgarse | arriscar-se | rischiare | prendre un risque | to take a risk
+garantizar | garantir | garantire | garantir | to guarantee
+insistir | insistir | insistere | insister | to insist
+analizar | analisar | analizzare | analyser | to analyze
+señalar | apontar | indicare | signaler | to point out
+[ideas | n | A2]
+el lado | o lado | il lato | le côté | side
+el paso | o passo | il passo | le pas | step
+el orden | a ordem | l'ordine:m | l'ordre:m | order
+el caso | o caso | il caso | le cas | case
+la línea | a linha | la linea | la ligne | line (drawn) | id=línea
+el espacio | o espaço | lo spazio | l'espace:m | space
+el asiento | o assento | il sedile | le siège | seat
+la conversación | a conversa | la conversazione | la conversation | conversation
+la visita | a visita | la visita | la visite | visit
+la compra | a compra | l'acquisto:m | l'achat:m | purchase
+el arte | a arte | l'arte:f | l'art:m | art
+la máquina | a máquina | la macchina | la machine | machine
+la radio | o rádio | la radio | la radio | radio | ptpt=a rádio
+el video | o vídeo | il video | la vidéo | video
+el dueño | o dono | il padrone | le patron | owner, master
+las ganas | a vontade | la voglia | l'envie:f | desire (to do something) | id=ganas
+la prisa | a pressa | la fretta | la hâte | hurry
+[ideas | n | B1]
+el sentido | o sentido | il senso | le sens | sense, direction
+el asunto | o assunto | la faccenda | l'affaire:f | matter
+el resto | o resto | il resto | le reste | rest | id=resto
+la relación | a relação | la relazione | la relation | relationship
+el daño | o dano | il danno | les dégâts:m | damage
+la pena | a pena | la pena | la peine | sorrow, penalty
+el servicio | o serviço | il servizio | le service | service
+el montón | o monte | il mucchio | le tas | pile, heap
+la muestra | a amostra | il campione | l'échantillon:m | sample
+el contacto | o contato | il contatto | le contact | contact | ptpt=o contacto
+la opción | a opção | l'opzione:f | l'option:f | option
+el golpe | a pancada | il colpo | le coup | blow, hit
+la zona | a zona | la zona | la zone | zone
+la base | a base | la base | la base | base
+el motivo | o motivo | il motivo | le motif | motive, reason
+el movimiento | o movimento | il movimento | le mouvement | movement
+el respeto | o respeito | il rispetto | le respect | respect
+el espíritu | o espírito | lo spirito | l'esprit:m | spirit
+la unidad | a unidade | l'unità:f | l'unité:f | unit, unity
+el efecto | o efeito | l'effetto:m | l'effet:m | effect
+la presión | a pressão | la pressione | la pression | pressure
+el turno | a vez | il turno | le tour | turn | id=turno
+el código | o código | il codice | le code | code
+la condición | a condição | la condizione | la condition | condition
+el interés | o interesse | l'interesse:m | l'intérêt:m | interest
+la intención | a intenção | l'intenzione:f | l'intention:f | intention
+el milagro | o milagre | il miracolo | le miracle | miracle
+el lío | a confusão | il pasticcio | le pétrin | mess
+la altura | a altura | l'altezza:f | la hauteur | height
+el borde | a borda | il bordo | le bord | edge
+el círculo | o círculo | il cerchio | le cercle | circle
+el honor | a honra | l'onore:m | l'honneur:m | honor
+el fantasma | o fantasma | il fantasma | le fantôme | ghost
+el diablo | o diabo | il diavolo | le diable | devil
+el ángel | o anjo | l'angelo:m | l'ange:m | angel
+la trampa | a armadilha | la trappola | le piège | trap
+la calma | a calma | la calma | le calme | calm
+el código postal | o CEP | il codice postale | le code postal | postal code | ptpt=o código postal
+la dirección | o endereço | l'indirizzo:m | l'adresse:f | address | ptpt=a morada | id=domicilio
+[sociedad | n | B1]
+el arma:f | a arma | l'arma:f | l'arme:f | weapon
+el enemigo | o inimigo | il nemico | l'ennemi:m | enemy
+el ataque | o ataque | l'attacco:m | l'attaque:f | attack
+la droga | a droga | la droga | la drogue | drug
+el héroe | o herói | l'eroe:m | le héros | hero
+la batalla | a batalha | la battaglia | la bataille | battle
+la víctima | a vítima | la vittima | la victime | victim
+el asesinato | o assassinato | l'omicidio:m | le meurtre | murder | ptpt=o assassínio
+la reina | a rainha | la regina | la reine | queen
+el miembro | o membro | il membro | le membre | member
+la lucha | a luta | la lotta | la lutte | struggle
+el informe | o relatório | il rapporto | le rapport | report
+el laboratorio | o laboratório | il laboratorio | le laboratoire | laboratory
+la carga | a carga | il carico | la charge | load
+[adjetivos | adj | A2]
+vivo | vivo | vivo | vivant | alive
+muerto | morto | morto | mort | dead
+agradable | agradável | piacevole | agréable | pleasant
+perdido | perdido | perso | perdu | lost
+completo | completo | completo | complet | complete
+exacto | exato | esatto | exact | exact
+favorito | favorito | preferito | préféré | favorite
+genial | genial | geniale | génial | great
+entero | inteiro | intero | entier | whole
+privado | particular | privato | privé | private
+correcto | correto | corretto | correct | correct
+equivocado | errado | sbagliato | erroné | wrong
+[adjetivos | adj | B1]
+preparado | preparado | preparato | préparé | prepared
+inocente | inocente | innocente | innocent | innocent
+sospechoso | suspeito | sospetto | suspect | suspicious
+borracho | bêbado | ubriaco | ivre | drunk
+principal | principal | principale | principal | main
+brillante | brilhante | brillante | brillant | bright, brilliant
+ridículo | ridículo | ridicolo | ridicule | ridiculous
+estúpido | estúpido | stupido | stupide | stupid
+doble | duplo | doppio | double | double
+salvaje | selvagem | selvaggio | sauvage | wild
+ácido | azedo | acido | acide | sour
+liso | liso | liscio | lisse | smooth, straight (hair)
+rizado | cacheado | riccio | frisé | curly | ptpt=encaracolado
+zurdo | canhoto | mancino | gaucher | left-handed
+sordo | surdo | sordo | sourd | deaf
+ciego | cego | cieco | aveugle | blind
+[sociedad | adj | B2]
+social | social | sociale | social | social
+legal | legal | legale | légal | legal
+mundial | mundial | mondiale | mondial | worldwide
+económico | econômico | economico | économique | economic | ptpt=económico
+cultural | cultural | culturale | culturel | cultural
+científico | científico | scientifico | scientifique | scientific | id=científico-adjetivo
+religioso | religioso | religioso | religieux | religious
+vigente | vigente | vigente | en vigueur | in force
+[paises | n | A1]
+España:f | a Espanha | la Spagna | l'Espagne:f | Spain
+Francia:f | a França | la Francia | la France | France
+Italia:f | a Itália | l'Italia:f | l'Italie:f | Italy
+Portugal:m | Portugal:m | il Portogallo | le Portugal | Portugal
+Brasil:m | o Brasil | il Brasile | le Brésil | Brazil
+México:m | o México | il Messico | le Mexique | Mexico
+los Estados Unidos | os Estados Unidos | gli Stati Uniti | les États-Unis | the United States
+Alemania:f | a Alemanha | la Germania | l'Allemagne:f | Germany
+Inglaterra:f | a Inglaterra | l'Inghilterra:f | l'Angleterre:f | England
+Japón:m | o Japão | il Giappone | le Japon | Japan
+China:f | a China | la Cina | la Chine | China
+Europa:f | a Europa | l'Europa:f | l'Europe:f | Europe
+América:f | a América | l'America:f | l'Amérique:f | America
+África:f | a África | l'Africa:f | l'Afrique:f | Africa
+[paises | adj | A1]
+español | espanhol | spagnolo | espagnol | Spanish
+francés | francês | francese | français | French
+portugués | português | portoghese | portugais | Portuguese
+brasileño | brasileiro | brasiliano | brésilien | Brazilian
+mexicano | mexicano | messicano | mexicain | Mexican
+inglés | inglês | inglese | anglais | English
+alemán | alemão | tedesco | allemand | German
+chino | chinês | cinese | chinois | Chinese
+japonés | japonês | giapponese | japonais | Japanese
+europeo | europeu | europeo | européen | European
+latinoamericano | latino-americano | latinoamericano | latino-américain | Latin American
+ruso | russo | russo | russe | Russian

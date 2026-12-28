@@ -34,6 +34,8 @@ export type Verdict =
   | { kind: "accent" }
   /** La palabra está, falta el artículo o es otro. */
   | { kind: "article" }
+  /** Al elegir: la palabra sí, el artículo del otro género. */
+  | { kind: "gender" }
   /** Una letra fuera de sitio. */
   | { kind: "typo" }
   /** Es la palabra correcta en otra de las cuatro lenguas. */
@@ -73,4 +75,50 @@ export function split(word: string, pattern: string): [string, string, string] {
   const m = new RegExp(pattern, "i").exec(word);
   if (!m || !m[0]) return [word, "", ""];
   return [word.slice(0, m.index), m[0], word.slice(m.index + m[0].length)];
+}
+
+/** Una palabra del dictado, ya comparada con la que se oyó. */
+export interface Heard {
+  /** La palabra tal como es, con su puntuación. Vacía si sobra. */
+  want: string;
+  /** Lo que se escribió. Vacío si falta. */
+  got: string;
+  mark: "ok" | "accent" | "wrong" | "missing" | "extra";
+}
+
+/**
+ * Corrige un dictado palabra por palabra. Alinea lo escrito con lo dicho por el
+ * camino que menos cambios pide, para que una palabra olvidada al principio no
+ * haga fallar todas las demás.
+ */
+export function dictation(want: string, got: string): { words: Heard[]; right: number; total: number } {
+  const cut = (s: string) => s.replace(/([’'])(?=\p{L})/gu, "$1 ").split(/\s+/).filter((x) => /[\p{L}\d]/u.test(x));
+  const a = cut(want);
+  const b = cut(got);
+  // «L'» y «l» son lo mismo para quien escribe sin apóstrofo.
+  const key = (x: string) => tidy(x).replace(/'$/, "");
+  const ka = a.map(key);
+  const kb = b.map(key);
+  const cost = (i: number, j: number) => {
+    if (ka[i] === kb[j]) return 0;
+    if (stripAccents(ka[i]!) === stripAccents(kb[j]!)) return 0.25;
+    // Dos palabras que se parecen son la misma mal escrita; si no, una falta y otra sobra.
+    return distance(stripAccents(ka[i]!), stripAccents(kb[j]!)) <= Math.max(1, Math.floor(ka[i]!.length / 2)) ? 1 : 1.9;
+  };
+  const d = Array.from({ length: a.length + 1 }, (_, i) => Array.from({ length: b.length + 1 }, (_, j) => (i === 0 ? j : j === 0 ? i : 0)));
+  for (let i = 1; i <= a.length; i++)
+    for (let j = 1; j <= b.length; j++) d[i]![j] = Math.min(d[i - 1]![j]! + 1, d[i]![j - 1]! + 1, d[i - 1]![j - 1]! + cost(i - 1, j - 1));
+  const words: Heard[] = [];
+  let i = a.length;
+  let j = b.length;
+  while (i || j) {
+    const c = i && j ? cost(i - 1, j - 1) : Infinity;
+    if (i && j && Math.abs(d[i]![j]! - d[i - 1]![j - 1]! - c) < 1e-9) {
+      words.push({ want: a[i - 1]!, got: b[j - 1]!, mark: c === 0 ? "ok" : c < 1 ? "accent" : "wrong" });
+      i--; j--;
+    } else if (i && Math.abs(d[i]![j]! - d[i - 1]![j]! - 1) < 1e-9) words.push({ want: a[--i]!, got: "", mark: "missing" });
+    else words.push({ want: "", got: b[--j]!, mark: "extra" });
+  }
+  words.reverse();
+  return { words, right: words.filter((x) => x.mark === "ok" || x.mark === "accent").length, total: a.length };
 }

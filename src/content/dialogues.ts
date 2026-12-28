@@ -1,4 +1,5 @@
 import type { Dialogue, Sentence, Text } from "../core/types";
+import { DIALOGUES_B } from "./dialoguesB";
 
 const t = (es: string, en: string): Text => ({ es, en });
 const A = (es: string, pt: string, it: string, fr: string, en: string): { who: "A"; s: Sentence } => ({ who: "A", s: { es, pt, it, fr, en } });
@@ -21,6 +22,14 @@ export const DIALOGUES: Dialogue[] = [
       { q: t("¿Qué pide para beber además del café?", "What does the customer order to drink besides coffee?"), options: [t("Jugo de naranja", "Orange juice"), t("Agua", "Water"), t("Vino", "Wine")], answer: 0 },
       { q: t("¿Cuánto paga?", "How much is it?"), options: [t("Siete euros", "Seven euros"), t("Ocho euros", "Eight euros"), t("Diez euros", "Ten euros")], answer: 1 },
     ],
+    notes: [
+      t("En Italia, {it un caffè} a secas es un expreso. Y si pides {it un latte}, te servirán un vaso de leche: el café con leche es {it un caffellatte}.",
+        "In Italy, plain {it un caffè} is an espresso. And if you order {it un latte}, you'll get a glass of milk: coffee with milk is {it un caffellatte}."),
+      t("Para el precio hay una frase corta en cada lengua: {pt quanto é?}, {it quant'è?}, {fr ça fait combien ?} Apréndelas como si fueran una sola palabra.",
+        "Each language has a short phrase for the price: {pt quanto é?}, {it quant'è?}, {fr ça fait combien ?} Learn each as if it were one word."),
+      t("{it Ecco} y {fr voilà} acompañan el gesto de entregar algo. Quien da las gracias dice {pt obrigado} si es hombre y {pt obrigada} si es mujer.",
+        "{it Ecco} and {fr voilà} go with the gesture of handing something over. To say thanks, a man says {pt obrigado} and a woman says {pt obrigada}."),
+    ],
   },
   {
     id: "estacion", level: "A1",
@@ -30,13 +39,21 @@ export const DIALOGUES: Dialogue[] = [
       A("Perdón, ¿a qué hora sale el tren para Roma?", "Desculpe, a que horas sai o trem para Roma?", "Scusi, a che ora parte il treno per Roma?", "Pardon, à quelle heure part le train pour Rome ?", "Excuse me, what time does the train to Rome leave?"),
       B("Sale a las nueve, pero hoy llega tarde.", "Sai às nove, mas hoje está atrasado.", "Parte alle nove, ma oggi è in ritardo.", "Il part à neuf heures, mais il a du retard aujourd'hui.", "It leaves at nine, but it's running late today."),
       A("¿Muy tarde?", "Muito atrasado?", "Molto in ritardo?", "Beaucoup de retard ?", "Very late?"),
-      B("Veinte minutos. ¿Quiere un boleto de ida y vuelta?", "Vinte minutos. Quer um bilhete de ida e volta?", "Venti minuti. Vuole un biglietto di andata e ritorno?", "Vingt minutes. Vous voulez un billet aller-retour ?", "Twenty minutes. Would you like a return ticket?"),
+      B("Veinte minutos. ¿Quiere un boleto de ida y vuelta?", "Vinte minutos. Quer uma passagem de ida e volta?", "Venti minuti. Vuole un biglietto di andata e ritorno?", "Vingt minutes. Vous voulez un billet aller-retour ?", "Twenty minutes. Would you like a return ticket?"),
       A("No, solo de ida.", "Não, só de ida.", "No, solo andata.", "Non, un aller simple.", "No, just one way."),
       B("Muy bien. Es la segunda puerta a la derecha.", "Muito bem. É a segunda porta à direita.", "Benissimo. È la seconda porta a destra.", "Très bien. C'est la deuxième porte à droite.", "Very well. It's the second door on the right."),
     ],
     questions: [
       { q: t("¿Qué pasa con el tren?", "What's going on with the train?"), options: [t("No sale hoy", "It isn't running today"), t("Llega con retraso", "It's running late"), t("Ya salió", "It has already left")], answer: 1 },
       { q: t("¿Qué boleto compra?", "Which ticket does the traveler buy?"), options: [t("Solo ida", "One way"), t("Ida y vuelta", "Return")], answer: 0 },
+    ],
+    notes: [
+      t("Tres maneras de interrumpir con respeto: {pt desculpe}, {it scusi}, {fr pardon}. Úsalas antes de cualquier pregunta a un desconocido.",
+        "Three polite ways to interrupt: {pt desculpe}, {it scusi}, {fr pardon}. Use one before asking a stranger anything."),
+      t("El tren {pt sai} en portugués, como en español. En italiano y francés {it parte}, {fr part}: ellos parten.",
+        "The train {pt sai} in Portuguese, as in Spanish. In Italian and French it {it parte}, {fr part}: it departs."),
+      t("{it In ritardo} y {fr en retard} llevan dentro {es tardar}. El boleto se cuenta con el verbo ir: {fr un aller simple}, {it solo andata}.",
+        "{it In ritardo} and {fr en retard} share a root with {en retarding}, holding back. Tickets are named after “going”: {fr un aller simple}, {it solo andata}."),
     ],
   },
   {
@@ -55,6 +72,14 @@ export const DIALOGUES: Dialogue[] = [
       { q: t("¿Dónde trabajaba el abuelo?", "Where did the grandfather work?"), options: [t("En un molino", "In a mill"), t("En una escuela", "In a school"), t("En el mar", "At sea")], answer: 0 },
       { q: t("¿Qué hace todavía la tía?", "What does the aunt still do?"), options: [t("Cocina", "She cooks"), t("Canta", "She sings"), t("Trabaja", "She works")], answer: 1 },
     ],
+    notes: [
+      t("La familia italiana va sin artículo, {it mio nonno}, {it mia madre}, {it mia zia}. Los ojos no son familia: {it i tuoi occhi}.",
+        "Italian family members take no article, {it mio nonno}, {it mia madre}, {it mia zia}. Eyes aren't family: {it i tuoi occhi}."),
+      t("Todo lo que describe la foto va en imperfecto: {it era giovane}, {it lavorava}; {fr il était jeune}, {fr il travaillait}. No pasa nada, solo se mira.",
+        "Everything that describes the photo is in the imperfect: {it era giovane}, {it lavorava}; {fr il était jeune}, {fr il travaillait}. Nothing happens; you're just looking."),
+      t("La tía cumple {fr quatre-vingts ans}, cuatro veintes. En italiano, {it ottanta} pierde la vocal para no chocar con {it anni}: {it ottant'anni}.",
+        "The aunt is {fr quatre-vingts ans}, four twenties. In Italian, {it ottanta} drops its vowel so it won't bump into {it anni}: {it ottant'anni}."),
+    ],
   },
   {
     id: "lluvia", level: "A2",
@@ -71,6 +96,14 @@ export const DIALOGUES: Dialogue[] = [
     questions: [
       { q: t("¿Qué van a hacer?", "What are they going to do?"), options: [t("Ir a la playa", "Go to the beach"), t("Ver una película", "Watch a film"), t("Salir a cenar", "Go out for dinner")], answer: 1 },
       { q: t("¿Qué lleva el invitado al final?", "What does the guest end up bringing?"), options: [t("La cena", "Dinner"), t("Sopa", "Soup"), t("Helado", "Ice cream")], answer: 2 },
+    ],
+    notes: [
+      t("Cuatro futuros para la misma lluvia: {es va a llover}, {pt vai chover}, {it pioverà}, {fr il va pleuvoir}. Solo el italiano lo dice con una palabra.",
+        "Four futures for the same rain: {es va a llover}, {pt vai chover}, {it pioverà}, {fr il va pleuvoir}. Only Italian does it in one word."),
+      t("Para proponer sin imponer, el condicional: {it potremmo}, {fr on pourrait}. El portugués hablado prefiere el imperfecto, {pt podíamos}.",
+        "To suggest without imposing, the conditional: {it potremmo}, {fr on pourrait}. Spoken Portuguese prefers the imperfect, {pt podíamos}."),
+      t("{fr Il y en a pour deux}: ahí está la {fr en} que recoge la sopa ya nombrada. El español la calla, {es hay para dos}.",
+        "{fr Il y en a pour deux}: there's the {fr en} that picks up the soup already mentioned. English leaves it out: there's enough for two."),
     ],
   },
   {
@@ -89,6 +122,14 @@ export const DIALOGUES: Dialogue[] = [
       { q: t("¿Dónde estaban las llaves?", "Where were the keys?"), options: [t("En la tienda", "In the shop"), t("En el autobús", "On the bus"), t("En la chaqueta", "In the jacket")], answer: 2 },
       { q: t("¿Con qué pagó el autobús?", "How was the bus paid for?"), options: [t("Con tarjeta", "By card"), t("Con monedas", "With coins")], answer: 1 },
     ],
+    notes: [
+      t("Sigue el rastro de las llaves: {es las viste}, {pt as viu}, {it le hai viste}, {fr les as-tu vues}. En las dos últimas, el participio está en femenino plural porque habla de ellas.",
+        "Follow the trail of the keys: {es las viste}, {pt as viu}, {it le hai viste}, {fr les as-tu vues}. In the last two, the participle is feminine plural because it's about them."),
+      t("{it Eccole!} y {fr les voilà !}: ¡aquí están! Al italiano se le pega el pronombre detrás y al francés, delante.",
+        "{it Eccole!} and {fr les voilà !}: here they are! Italian sticks the pronoun on the end and French puts it in front."),
+      t("{it Meno male} es «menos mal», palabra por palabra. El portugués dice {pt ainda bem}, y el francés, {fr heureusement}.",
+        "{it Meno male} is literally “less bad”: thank goodness. Portuguese says {pt ainda bem}, and French, {fr heureusement}."),
+    ],
   },
   {
     id: "entrevista", level: "B1",
@@ -106,5 +147,14 @@ export const DIALOGUES: Dialogue[] = [
       { q: t("¿Cómo evita confundir las lenguas?", "How does the candidate avoid mixing the languages up?"), options: [t("Estudia todas el mismo día", "Studying them all on the same day"), t("Espera a que una sea fuerte", "Waiting until one is strong"), t("No escribe nunca", "Never writing")], answer: 1 },
       { q: t("¿Cuándo podría empezar?", "When could the candidate start?"), options: [t("Mañana", "Tomorrow"), t("Al terminar el mes", "At the end of the month"), t("En un año", "In a year")], answer: 1 },
     ],
+    notes: [
+      t("Es una entrevista, y se nota en los pronombres: {it Le} con mayúscula, {fr vous}. En Brasil, {pt você} vale para una empresa y para un amigo.",
+        "It's an interview, and the pronouns show it: {it Le} with a capital, {fr vous}. In Brazil, {pt você} works for a company and for a friend."),
+      t("{pt Se lhe oferecêssemos}, {it se Le offrissimo}, {fr si nous vous proposions}: la condición imaginada. La oferta todavía no existe.",
+        "{pt Se lhe oferecêssemos}, {it se Le offrissimo}, {fr si nous vous proposions}: the imagined condition. The offer doesn't exist yet."),
+      t("{es En cuanto termine} lleva subjuntivo en español, y futuro de subjuntivo en portugués, {pt assim que terminar}. El francés esquiva el problema con un nombre: {fr dès la fin du mois}.",
+        "{es En cuanto termine} takes the subjunctive in Spanish and the future subjunctive in Portuguese, {pt assim que terminar}. French dodges the problem with a noun: {fr dès la fin du mois}."),
+    ],
   },
+  ...DIALOGUES_B,
 ];

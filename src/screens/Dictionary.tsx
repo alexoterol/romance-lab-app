@@ -2,6 +2,7 @@ import React, { useMemo, useState } from "react";
 import { FlatList, Pressable, ScrollView, TextInput, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { bridgesById, WORDS } from "../content";
+import { THEMES } from "../content/deckList";
 import { formOf } from "../core/exercises";
 import { stripAccents, tidy } from "../core/text";
 import { LANGS } from "../core/types";
@@ -10,11 +11,6 @@ import { Chip, IconButton, LinkRow, s, Txt } from "../ui/kit";
 import { useApp } from "../ui/store";
 import { F, usePalette } from "../ui/theme";
 
-const THEMES: [string, string, string][] = [
-  ["gente", "Gente", "People"], ["casa", "Casa", "Home"], ["comida", "Comida", "Food"], ["cuerpo", "Cuerpo", "Body"],
-  ["ciudad", "Ciudad", "City"], ["naturaleza", "Naturaleza", "Nature"], ["tiempo", "Tiempo", "Time"], ["trabajo", "Estudio y trabajo", "Study and work"],
-  ["verbos", "Verbos", "Verbs"], ["adjetivos", "Adjetivos", "Adjectives"], ["abstracto", "Ideas", "Ideas"], ["basicos", "Básicas", "Basics"], ["cultas", "Cognados", "Cognates"],
-];
 const flat = (x: string) => stripAccents(tidy(x));
 
 export default function Dictionary({ route, navigation }: Props<"Dictionary">) {
@@ -58,7 +54,7 @@ export default function Dictionary({ route, navigation }: Props<"Dictionary">) {
             </View>
             {!only ? (
               <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingHorizontal: 20 }}>
-                {THEMES.map(([id, es, en]) => <Chip key={id} label={L(es, en)} on={theme === id} onPress={() => setTheme(theme === id ? null : id)} />)}
+                {THEMES.map(({ id, title }) => <Chip key={id} label={T(title)} on={theme === id} onPress={() => setTheme(theme === id ? null : id)} />)}
               </ScrollView>
             ) : null}
           </View>

@@ -1,7 +1,10 @@
-import React, { useState } from "react";
-import { Pressable, Text, View } from "react-native";
+import React, { useEffect, useState } from "react";
+import { BackHandler, Pressable, Text, View } from "react-native";
+import { bridgesById, wordsById } from "../content";
 import { LANGS, type Lang } from "../core/types";
-import { Button, Chip, Icon, s, Screen, Txt } from "../ui/kit";
+import { Options, type Picked } from "../ui/answer";
+import { Button, Chip, Choice, Icon, s, Screen, Txt, WordWall } from "../ui/kit";
+import { say } from "../ui/speech";
 import { useApp } from "../ui/store";
 import { F, LANG_COLOR, LANG_NAME, usePalette } from "../ui/theme";
 
@@ -26,27 +29,67 @@ function Pick({ lang, mark, on, onPress }: { lang: Lang; mark?: number; on: bool
   );
 }
 
+/** Noche, y la apuesta de después: la misma regla en otra palabra. */
+const NIGHT = wordsById.get("noche")!;
+const RULE = bridgesById.get("ct")!;
+
 export default function Welcome() {
-  const { dispatch, L, ui, setUi } = useApp();
+  const { dispatch, L, T, ui, st, setUi } = useApp();
   const p = usePalette();
   const [step, setStep] = useState(0);
+  const [bet, setBet] = useState<Picked | null>(null);
   const [knows, setKnows] = useState<Lang[]>(ui === "es" ? ["es"] : []);
   const [learning, setLearning] = useState<Lang[]>([]);
   const [daily, setDaily] = useState(8);
   const toggle = (list: Lang[], set: (l: Lang[]) => void, l: Lang) => set(list.includes(l) ? list.filter((x) => x !== l) : [...list, l]);
   const open = LANGS.filter((l) => !knows.includes(l));
 
+  // El botón «atrás» de Android vuelve al paso anterior en vez de cerrar la app.
+  useEffect(() => {
+    if (!step) return;
+    const sub = BackHandler.addEventListener("hardwareBackPress", () => { setStep(step - 1); return true; });
+    return () => sub.remove();
+  }, [step]);
+
   if (step === 0)
     return (
       <Screen
-        title={L("¿Cuáles ya hablas?", "Which do you already speak?")}
         right={<Chip label={ui === "es" ? "English" : "Español"} onPress={() => setUi(ui === "es" ? "en" : "es")} />}
+        hero={
+          <>
+            <View style={[s.column, { gap: 8, paddingBottom: 20 }]}>
+              <Txt k="title">{L("No son cuatro palabras. Es una regla.", "They aren't four words. They're one rule.")}</Txt>
+              <Txt soft>{L("Romanica te enseña las lenguas romances por lo que ya sabes.", "Romanica teaches you the Romance languages as one system.")}</Txt>
+            </View>
+            <WordWall word={NIGHT} bridge={RULE} size={34} slim />
+          </>
+        }
+        footer={<Button label={bet ? L("Elegir mis lenguas", "Pick my languages") : L("Saltar la apuesta", "Skip the guess")} onPress={() => setStep(1)} />}
+      >
+        <View style={{ gap: 12, marginTop: 20 }}>
+          <Txt k="sub" style={{ fontSize: 19, lineHeight: 26 }}>{L("Si noche es notte, ¿cómo será ocho en italiano?", "If Spanish noche is Italian notte, what's Spanish ocho in Italian?")}</Txt>
+          <Options row items={["octo", "otto", "oche"]} answer="otto" result={bet} onPick={(o) => { setBet({ right: o === "otto", said: o }); say("otto", "it", st); }} />
+          {bet ? (
+            <Txt accessibilityLiveRegion="polite">
+              {bet.right ? L("Acabas de decir una palabra en italiano sin haberla estudiado. ", "You just produced an Italian word you'd never studied. ") : L("Es otto: la ch de noche pasa a tt. ", "It's otto: the ch in noche turns into tt. ")}
+              {T(RULE.text)}
+            </Txt>
+          ) : null}
+        </View>
+      </Screen>
+    );
+
+  if (step === 1)
+    return (
+      <Screen
+        title={L("¿Cuáles ya hablas?", "Which do you already speak?")}
+        onBack={() => setStep(0)}
         hero={<>{LANGS.map((l) => <Pick key={l} lang={l} on={knows.includes(l)} onPress={() => toggle(knows, setKnows, l)} />)}</>}
         footer={
           <Button
             label={knows.length ? L("Continuar", "Continue") : L("Ninguna, continuar", "None, continue")}
             disabled={knows.length === 4}
-            onPress={() => { setLearning((x) => x.filter((l) => !knows.includes(l))); setStep(1); }}
+            onPress={() => { setLearning((x) => x.filter((l) => !knows.includes(l))); setStep(2); }}
           />
         }
       >
@@ -58,27 +101,26 @@ export default function Welcome() {
       </Screen>
     );
 
-  if (step === 1)
+  if (step === 2)
     return (
       <Screen
         title={L("¿Cuáles quieres aprender?", "Which do you want to learn?")}
-        onBack={() => setStep(0)}
-        hero={<>{open.map((l) => <Pick key={l} lang={l} on={learning.includes(l)} mark={learning.indexOf(l) + 1} onPress={() => toggle(learning, setLearning, l)} />)}</>}
-        footer={<Button label={L("Continuar", "Continue")} disabled={!learning.length} onPress={() => setStep(2)} />}
+        onBack={() => setStep(1)}
+        hero={<>{open.map((l) => <Pick key={l} lang={l} on={learning.includes(l)} mark={learning.indexOf(l) + 1} onPress={() => { if (!learning.includes(l)) say(HELLO[l], l, st); toggle(learning, setLearning, l); }} />)}</>}
+        footer={<Button label={L("Continuar", "Continue")} disabled={!learning.length} onPress={() => setStep(3)} />}
       >
         <Txt soft style={{ marginTop: 16 }}>
-          {L(
-            "Tócalas en el orden en que más te importan. La primera va por delante y las demás la siguen dos lecciones por detrás, para que no se te mezclen.",
-            "Tap them in order of importance. The first one leads and the others follow two lessons behind, so they don't blur together."
-          )}
+          {learning.length > 1
+            ? L("La primera va por delante y las demás se suman poco a poco, para que no se te mezclen.", "The first one leads and the others join in gradually, so they don't blur together.")
+            : L("Una o varias. Tócalas en el orden en que más te importan.", "One or several. Tap them in order of importance.")}
         </Txt>
       </Screen>
     );
 
   return (
     <Screen
-      title={L("¿Cuánto al día?", "How much a day?")}
-      onBack={() => setStep(1)}
+      title={L("¿Cuánto tiempo al día?", "How much time a day?")}
+      onBack={() => setStep(2)}
       footer={
         <Button
           label={L("Empezar", "Start")}
@@ -86,19 +128,15 @@ export default function Welcome() {
         />
       }
     >
-      {([
-        [5, L("5 palabras nuevas", "5 new words"), L("Unos minutos, incluso en días malos", "A few minutes, even on bad days")],
-        [8, L("8 palabras nuevas", "8 new words"), L("Un buen ritmo para la mayoría", "A good pace for most people")],
-        [15, L("15 palabras nuevas", "15 new words"), L("Los repasos crecen rápido", "Reviews pile up quickly")],
-      ] as const).map(([n, a, b]) => (
-        <Pressable key={n} accessibilityRole="radio" accessibilityState={{ checked: daily === n }} onPress={() => setDaily(n)}
-          style={{ borderWidth: 2, borderColor: daily === n ? p.ink : p.line, borderRadius: 10, padding: 16 }}>
-          <Txt k="sub">{a}</Txt>
-          <Txt k="small" soft>{b}</Txt>
-        </Pressable>
-      ))}
-      <Txt k="small" soft>{L("Lo puedes cambiar cuando quieras en Ajustes.", "You can change this any time in Settings.")}</Txt>
+      <View accessibilityRole="radiogroup" style={{ gap: 12 }}>
+        <Choice on={daily === 5} onPress={() => setDaily(5)} title={L("Unos 8 minutos", "About 8 minutes")} detail={L("5 palabras nuevas. Cabe hasta en un mal día", "5 new words. Fits even on a bad day")} />
+        <Choice on={daily === 8} onPress={() => setDaily(8)} title={L("Unos 12 minutos", "About 12 minutes")} detail={L("8 palabras nuevas. Un buen ritmo para casi todo el mundo", "8 new words. A good pace for most people")} />
+        <Choice on={daily === 15} onPress={() => setDaily(15)} title={L("20 minutos o más", "20 minutes or more")} detail={L("15 palabras nuevas. Los repasos crecen rápido", "15 new words. Reviews pile up quickly")} />
+      </View>
+      <Txt k="small" soft>{L("Lo cambias cuando quieras en Ajustes.", "You can change this any time in Settings.")}</Txt>
+      <View style={{ borderTopWidth: 1, borderTopColor: p.line, paddingTop: 14 }}>
+        <Txt k="small" soft>{L("Sin cuenta, sin anuncios y sin conexión. Lo que estudias no sale de tu teléfono.", "No account, no ads, no connection needed. What you study stays on your phone.")}</Txt>
+      </View>
     </Screen>
   );
 }
-
