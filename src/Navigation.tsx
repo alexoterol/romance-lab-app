@@ -43,11 +43,13 @@ import Verbs from "./screens/Verbs";
 import Welcome from "./screens/Welcome";
 import Word from "./screens/Word";
 import { Button, Icon, Screen, Txt, type IconName } from "./ui/kit";
+import { PaidArea } from "./ui/adBreak";
+import { CopyPicker } from "./ui/CopyPicker";
 import { useShop } from "./ui/shop";
 import { useApp } from "./ui/store";
 import { F, usePalette } from "./ui/theme";
 
-export type SessionParams =
+type SessionParams =
   /** `part`: qué mitad. Sin decirlo, la primera. */
   | { mode: "lesson"; unit: string; lang: Lang; part?: 1 | 2 }
   | { mode: "review" }
@@ -63,7 +65,7 @@ export type Tabs = {
   Explore: undefined;
   Progress: undefined;
 };
-export type Routes = {
+type Routes = {
   Tabs: NavigatorScreenParams<Tabs> | undefined;
   Unit: { id: string };
   Session: SessionParams;
@@ -107,14 +109,14 @@ declare global {
   }
 }
 
-/** Enseña la pantalla de compra en lugar de una cerrada. Al comprar, se abre sola. */
+/** Enseña cómo seguir en lugar de una pantalla cerrada. Al elegir, se abre sola. */
 function gate<K extends keyof Routes>(Inside: React.ComponentType<Props<K>>, closed: (params: Routes[K], s: AppState) => boolean) {
   return function Gated(props: Props<K>) {
     const { state } = useApp();
     const { full } = useShop();
     // Lo que se abrió sigue abierto hasta salir, aunque cambie algo por debajo.
     const [shut] = React.useState(() => closed(props.route.params as Routes[K], state));
-    return !full && shut ? <Paywall onBack={props.navigation.goBack} /> : <Inside {...props} />;
+    return !full && shut ? <Paywall onBack={props.navigation.goBack} /> : <PaidArea value={shut}><Inside {...props} /></PaidArea>;
   };
 }
 const levelOf = (list: { id: string; level: Level }[], id: string) => list.find((x) => x.id === id)?.level ?? "A1";
@@ -159,13 +161,14 @@ function TabBar() {
 }
 
 export default function Navigation() {
-  const { state, broken, retry, L } = useApp();
+  const { state, broken, retry, recover, L } = useApp();
   const p = usePalette();
   const dark = useColorScheme() === "dark";
   if (broken)
     return (
       <Screen title={L("No se pudo abrir tu progreso", "Couldn't open your progress")} footer={<Button label={L("Reintentar", "Try again")} onPress={retry} />}>
-        <Txt>{L("Sigue guardado en el teléfono y no se ha tocado nada. Suele pasar cuando falta espacio: cierra otras apps o libera un poco, y vuelve a probar.", "It's still stored on your phone and nothing has been changed. This usually happens when space runs low: close other apps or free some up, then try again.")}</Txt>
+        <Txt>{L("Sigue guardado en el teléfono y no se ha tocado nada. Suele pasar cuando falta espacio: cierra otras apps o libera un poco, y vuelve a probar. Si no se arregla, sigue desde una copia.", "It's still stored on your phone and nothing has been changed. This usually happens when space runs low: close other apps or free some up, then try again. If that doesn't fix it, carry on from a copy.")}</Txt>
+        <CopyPicker quiet onPick={recover} />
       </Screen>
     );
   if (!state.settings) return <Welcome />;
@@ -199,7 +202,7 @@ export default function Navigation() {
         <Stack.Screen name="Check" component={GCheck} options={{ gestureEnabled: false }} />
         <Stack.Screen name="Decipher" component={Decipher} />
         <Stack.Screen name="Aloud" component={Aloud} options={{ gestureEnabled: false }} />
-        <Stack.Screen name="Paywall">{({ navigation }) => <Paywall onBack={navigation.goBack} />}</Stack.Screen>
+        <Stack.Screen name="Paywall">{({ navigation }) => <Paywall onBack={navigation.goBack} onChosen={navigation.goBack} />}</Stack.Screen>
         <Stack.Screen name="Settings" component={Settings} />
       </Stack.Navigator>
     </NavigationContainer>

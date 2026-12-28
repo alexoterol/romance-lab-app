@@ -19,7 +19,7 @@ export interface PhoneVoice {
 
 const flat = (x: string) => x.toLowerCase().replace(/_/g, "-");
 export const baseOf = (x: string) => flat(x).split("-")[0]!;
-export const regionOf = (x: string) => (flat(x).split("-").slice(1).find((y) => /^(?:[a-z]{2}|\d{3})$/.test(y)) ?? "").toUpperCase();
+const regionOf = (x: string) => (flat(x).split("-").slice(1).find((y) => /^(?:[a-z]{2}|\d{3})$/.test(y)) ?? "").toUpperCase();
 
 /**
  * Las variedades que se prefieren, de más a menos. «*» son todas las que no se

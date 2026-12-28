@@ -3,6 +3,7 @@ import React, { createContext, useContext, useEffect, useMemo, useReducer, useRe
 import { dayKey, DEFAULTS, EMPTY, reduce, type Action, type AppState, type Settings } from "../core/state";
 import { diff, MAIN, open } from "../core/storage";
 import { AppState as Phone } from "react-native";
+import { keepCopy } from "./copies";
 import { loadTurn } from "./launch";
 import { loadPaused } from "./paused";
 import { planReminders } from "./remind";
@@ -17,6 +18,8 @@ interface Ctx {
   /** No se pudo leer lo guardado. No se escribe nada hasta que se pueda. */
   broken: boolean;
   retry: () => void;
+  /** Sigue desde una copia cuando lo guardado no se puede leer. */
+  recover: (s: AppState) => void;
   /** Ajustes ya elegidos. Solo se usa tras la bienvenida. */
   st: Settings;
   ui: UiLang;
@@ -53,16 +56,17 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     let alive = true;
-    Promise.all([open(read), loadPaused(dayKey()), tries ? undefined : loadTurn(dayKey())]).then(([got]) => got)
-      .then(async (got) => {
+    Promise.all([open(read), loadPaused(dayKey()), tries ? undefined : loadTurn(dayKey())])
+      .then(async ([got]) => {
         // Hay algo guardado y no se entiende: mejor parar que empezar de cero encima.
         if (!got && (await AsyncStorage.getItem(MAIN))) throw new Error("ilegible");
         if (!alive) return;
         setBroken(false);
         if (!got) return;
-        // Lo de la 0.3 se vuelve a escribir entero, ya repartido.
-        disk.current = got.old ? null : got.state;
-        dispatch({ type: "load", state: got.state });
+        disk.current = got;
+        dispatch({ type: "load", state: got });
+        // Con calma: al abrir, lo primero es la portada.
+        setTimeout(() => void keepCopy(got).catch(() => undefined), 3000);
       })
       .catch(() => alive && setBroken(true))
       .finally(() => alive && setReady(true));
@@ -109,6 +113,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         setTick((n) => n + 1);
         refreshVoices();
         if (failed.current) save();
+        void keepCopy(latest.current).catch(() => undefined);
         return;
       }
       // En segundo plano los temporizadores se paran: lo que falte se guarda ya.
@@ -127,6 +132,12 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       unsaved,
       broken,
       retry: () => setTries((n) => n + 1),
+      recover: (s) => {
+        // Se escribe todo otra vez, sin fiarse de lo que hubiera.
+        disk.current = null;
+        setBroken(false);
+        dispatch({ type: "load", state: s });
+      },
       st: state.settings ?? { ...DEFAULTS, ui },
       ui,
       setUi: (u) => {

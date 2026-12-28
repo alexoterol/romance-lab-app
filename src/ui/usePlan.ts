@@ -15,7 +15,7 @@ import { LANG_NAME } from "./theme";
 const RANK: Record<Level, number> = { A1: 0, A2: 1, B1: 2, B2: 3 };
 /** Segundos por tarjeta, y minutos de lo demás. */
 const PER_CARD = 9;
-export const LESSON_MIN = 6;
+const LESSON_MIN = 6;
 const READ_MIN = 4;
 const ALOUD_MIN = 2;
 /** Con menos frases estudiadas, todavía no merece la pena ofrecerlo. */
@@ -86,4 +86,3 @@ export function usePlan() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state, st, full, day, ui, nav, useIsFocused()]);
 }
-export type Plan = ReturnType<typeof usePlan>;

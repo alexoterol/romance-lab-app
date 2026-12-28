@@ -1,7 +1,7 @@
 import React, { useRef } from "react";
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, View, type StyleProp, type TextProps, type TextStyle, type ViewStyle } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import Svg, { Circle, Path } from "react-native-svg";
+import Svg, { Path } from "react-native-svg";
 import { formOf } from "../core/exercises";
 import { split } from "../core/text";
 import { LANGS, type Bridge, type Lang, type Word, type WordForm } from "../core/types";
@@ -205,7 +205,7 @@ export function LinkRow({ title, detail, onPress, left, right, locked }: { title
 
 // ── Las placas ─────────────────────────────────────────────────────────────
 /** Palabra con el segmento del puente invertido, como una letra vuelta a pintar. */
-export function Marked({ word, cut, lang, size = 30, color }: { word: string; cut?: [string, string, string]; lang: Lang; size?: number; color?: string }) {
+function Marked({ word, cut, lang, size = 30, color }: { word: string; cut?: [string, string, string]; lang: Lang; size?: number; color?: string }) {
   const c = LANG_COLOR[lang];
   const [a, b, z] = cut ?? [word, "", ""];
   const base: TextStyle = { fontFamily: F.sign, fontSize: size, lineHeight: size * 1.18, color: color ?? c.fg };
@@ -345,10 +345,6 @@ export function Bar({ value, color }: { value: number; color?: string }) {
     </View>
   );
 }
-
-export const Dot = ({ color, size = 10 }: { color: string; size?: number }) => (
-  <Svg width={size} height={size} viewBox="0 0 10 10"><Circle cx={5} cy={5} r={5} fill={color} /></Svg>
-);
 
 export const s = StyleSheet.create({
   column: { width: "100%", maxWidth: COLUMN, alignSelf: "center", paddingHorizontal: GUTTER },

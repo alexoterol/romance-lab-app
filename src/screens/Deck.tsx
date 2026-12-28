@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { FlatList, Pressable, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { fileName } from "../core/files";
 import { toAnki } from "../core/anki";
 import { deckIsFree } from "../content/decks";
 import { countDeck, dirsOf, SITTING, type DeckItem } from "../core/decks";
@@ -8,7 +9,7 @@ import { cardId, isSolid, State } from "../core/srs";
 import type { Props } from "../Navigation";
 import { Disclosure } from "../ui/deep";
 import { Bar, Button, Chip, Icon, IconButton, s, Screen, Tag, Txt } from "../ui/kit";
-import { fileName, saveText } from "../ui/files";
+import { saveText } from "../ui/files";
 import { dropMedia } from "../ui/media";
 import { hear, quiet } from "../ui/sound";
 import { useVoices } from "../ui/speech";
@@ -42,7 +43,7 @@ export default function Deck({ route, navigation }: Props<"Deck">) {
   const fresh = n.due < SITTING ? Math.min(n.fresh, st.deckNew) : 0;
   const set = (patch: Partial<typeof st>) => dispatch({ type: "settings", patch });
   const share = () => {
-    const name = `Romanica ${LANG_NAME[lang][ui]}: ${T(deck.title)}`;
+    const name = `RomanicaLang ${LANG_NAME[lang][ui]}: ${T(deck.title)}`;
     const text = toAnki(name, deck.items.map((x) => ({ front: x.target, back: x.hint ? `${x.gloss} (${x.hint})` : x.gloss, ...(x.example ? { example: [x.example.target, x.example.gloss].filter(Boolean).join("\n") } : {}) })), `romanica ${lang}`);
     saveText(fileName(name, "txt"), text)
       .then((ok) => setNote(ok ? L("En Anki: Archivo, Importar, y elige ese archivo.", "In Anki: File, Import, and choose that file.") : L("Este aparato no deja compartir archivos.", "This device can't share files.")))
@@ -125,7 +126,7 @@ export default function Deck({ route, navigation }: Props<"Deck">) {
       <View style={[s.column, s.header]}><IconButton name="back" label={L("Volver", "Back")} onPress={navigation.goBack} /></View>
       <FlatList
         data={shut ? deck.items.slice(0, PEEK) : deck.items}
-        ListFooterComponent={shut ? <View style={[s.column, { paddingTop: 14 }]}><Txt soft>{L(`Y ${deck.items.length - PEEK} más en la versión completa.`, `And ${deck.items.length - PEEK} more in the full version.`)}</Txt></View> : undefined}
+        ListFooterComponent={shut ? <View style={[s.column, { paddingTop: 14 }]}><Txt soft>{L(`Y ${deck.items.length - PEEK} más.`, `And ${deck.items.length - PEEK} more.`)}</Txt></View> : undefined}
         keyExtractor={(x) => `${x.kind}:${x.ref}`}
         initialNumToRender={12}
         ListHeaderComponent={head}

@@ -19,7 +19,7 @@ export const riddle = (lang: Lang, q: Rich, options: string, why: Rich): Riddle 
   why,
 });
 
-export interface RowDepth {
+interface RowDepth {
   more: Rich[];
   table: TableRow[];
   examples: Sentence[];

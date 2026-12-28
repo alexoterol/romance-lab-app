@@ -12,7 +12,7 @@ export type Question =
 export const LEVEL_ORDER: Level[] = ["A1", "A2", "B1", "B2"];
 /** Aciertos con los que un tramo de cuatro se da por sabido. Con tres opciones, acertar tres al azar pasa una vez de cada nueve. */
 const ENOUGH = 3;
-export const PER_LEVEL = 4;
+const PER_LEVEL = 4;
 
 /** Cuatro huecos por nivel, repartidos entre sus unidades de la más fácil a la más difícil. */
 export function placementAt(units: Unit[], level: Level, lang: Lang, rnd: Random = Math.random): Question[] {

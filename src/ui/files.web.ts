@@ -1,8 +1,6 @@
 import { getDocumentAsync } from "expo-document-picker";
 import type { Picked } from "./files";
 
-export const fileName = (s: string, ext: string) => `${s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^\w]+/g, "-").replace(/^-|-$/g, "") || "romanica"}.${ext}`;
-
 /** En el navegador, una descarga normal. */
 export async function saveText(name: string, text: string, mimeType = "text/plain"): Promise<boolean> {
   const doc = (globalThis as { document?: { createElement: (t: string) => { href: string; download: string; click: () => void } } }).document;

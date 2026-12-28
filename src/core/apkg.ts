@@ -16,7 +16,7 @@ import type { Lang } from "./types";
 import { listZip, readEntry, type Entry, type Source } from "./zip";
 
 export interface NoteType { id: number; name: string; cloze: boolean; fields: string[]; templates: { q: string; a: string }[] }
-export interface AnkiCard { ord: number; deck: number; type: number; queue: number; due: number; ivl: number; ease: number; reps: number; lapses: number; memory?: { s: number; d: number } }
+interface AnkiCard { ord: number; deck: number; type: number; queue: number; due: number; ivl: number; ease: number; reps: number; lapses: number; memory?: { s: number; d: number } }
 export interface AnkiNote { guid: string; type: number; fields: string[]; cards: AnkiCard[] }
 export interface Package {
   decks: Map<number, string[]>;
@@ -242,7 +242,7 @@ export function guessRoles(type: NoteType, notes: AnkiNote[], lang: Lang, guess:
 // ── La conversión ──────────────────────────────────────────────────────────
 
 /** Resumen corto y estable de un texto: el mismo archivo vuelve a caer en el mismo sitio al actualizar. */
-export function hash(t: string): string {
+function hash(t: string): string {
   let a = 0xdeadbeef;
   let b = 0x41c6ce57;
   for (let i = 0; i < t.length; i++) {
@@ -301,7 +301,7 @@ export interface Imported {
 /** El mazo de aquí que corresponde a uno de Anki. Siempre el mismo, para poder actualizarlo. */
 export const deckIdOf = (o: Pick<ImportOptions, "split" | "name">, did: number) => (o.split ? `a${did.toString(36)}` : `a${hash(o.name)}`);
 /** Título de un submazo: el camino completo, para que «Unidad 1» no se confunda con otra. */
-export const deckTitle = (path: string[]) => path.join(" / ");
+const deckTitle = (path: string[]) => path.join(" / ");
 
 /**
  * Dos paquetes distintos pueden llamarse igual, y el mazo «Default» de Anki

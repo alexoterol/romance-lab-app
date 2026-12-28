@@ -8,6 +8,7 @@ import { tomorrow } from "../core/remind";
 import { grade, isStubborn, Rating, type Grade } from "../core/srs";
 import { deckDue, type AppState } from "../core/state";
 import type { Props } from "../Navigation";
+import { AfterAd } from "../ui/adBreak";
 import { Memo, OwnHook, Rich } from "../ui/deep";
 import { Echo } from "../ui/echo";
 import { Button, Icon, IconButton, Phrase, s, Screen, Tag, Txt, Unsaved } from "../ui/kit";
@@ -111,7 +112,10 @@ export default function Study({ route, navigation }: Props<"Study">) {
   useEffect(() => { if (!head && fromPlan && tally.done) dispatch({ type: "tick", item: "review" }); /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, [!head]);
   const after: Next | null = fromPlan && plan.next ? { ...plan.next, go: () => { navigation.popToTop(); plan.next!.go(); } } : null;
 
-  if (!head) return <Done tally={tally} next={after} more={make().length} onMore={again} onUndo={past.length ? undo : undefined} onDone={navigation.goBack} onWord={(id) => navigation.navigate("Word", { id })} />;
+  if (!head) {
+    const end = <Done tally={tally} next={after} more={make().length} onMore={again} onUndo={past.length ? undo : undefined} onDone={navigation.goBack} onWord={(id) => navigation.navigate("Word", { id })} />;
+    return tally.done ? <AfterAd>{end}</AfterAd> : end;
+  }
 
   const x = head.item;
   const c = LANG_COLOR[x.lang];

@@ -33,7 +33,7 @@ const ending = (id: string, seg: PerLang, title: Text, text: Text, exception?: T
   ...deep(id),
 });
 
-export const SOUND_BRIDGES: Bridge[] = [
+const SOUND_BRIDGES: Bridge[] = [
   sound(
     "ct", "-CT-", p("ch", "it", "tt", "it"), p("ch", "it", "tt", "i?t"),
     t("La noche y la leche", "Night and milk"),
@@ -180,7 +180,7 @@ export const SOUND_BRIDGES: Bridge[] = [
   ),
 ];
 
-export const ENDING_BRIDGES: Bridge[] = [
+const ENDING_BRIDGES: Bridge[] = [
   ending("cion", p("-ción", "-ção", "-zione", "-tion"), t("Nación, nação", "Nation, nação"),
     t("Miles de palabras, y todas femeninas en las cuatro lenguas.", "Thousands of words, and all of them feminine in the four languages."),
     t("La canción es canzone y chanson: palabras de uso diario que se gastaron más.", "Canción is canzone and chanson: everyday words that wore down further.")),

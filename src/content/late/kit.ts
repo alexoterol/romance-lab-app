@@ -4,7 +4,7 @@ export { r, riddle, s, t } from "../depth/kit";
 export const p = (es: string, pt: string, it: string, fr: string): PerLang => ({ es, pt, it, fr });
 
 /** Un patrón entero en un solo sitio: lo breve, la explicación a fondo y los trucos por lengua. */
-export interface LateRow {
+interface LateRow {
   title: Text;
   forms: PerLang;
   text: Text;

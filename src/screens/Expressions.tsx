@@ -48,7 +48,7 @@ export default function Expressions({ navigation }: Props<"Expressions">) {
           );
         })}
       </View>
-      {free ? null : <Txt soft>{L(`Hay ${all.length - list.length} más de este grupo en la versión completa.`, `There are ${all.length - list.length} more in this group in the full version.`)}</Txt>}
+      {free ? null : <Txt soft>{L(`Hay ${all.length - list.length} más en este grupo.`, `There are ${all.length - list.length} more in this group.`)}</Txt>}
     </Screen>
   );
 }

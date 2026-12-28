@@ -29,7 +29,7 @@ export async function planReminders(s: AppState): Promise<void> {
   const ui = s.settings?.ui ?? "es";
   for (const n of notices(s))
     await lib.scheduleNotificationAsync({
-      content: { title: "Romanica", body: n.text[ui] },
+      content: { title: "RomanicaLang", body: n.text[ui] },
       trigger: { type: lib.SchedulableTriggerInputTypes.DATE, date: n.at, channelId: CHANNEL },
     });
 }

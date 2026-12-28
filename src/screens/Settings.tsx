@@ -1,6 +1,6 @@
 import * as Clipboard from "expo-clipboard";
 import pkg from "../../package.json";
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { TextInput, View } from "react-native";
 import { RETENTION } from "../core/srs";
 import { dayKey, EMPTY, parseBackup, type AppState } from "../core/state";
@@ -8,7 +8,11 @@ import { backup } from "../core/storage";
 import { LANGS, type Lang } from "../core/types";
 import { placeOf } from "../core/voices";
 import type { Props } from "../Navigation";
-import { openText, saveText } from "../ui/files";
+import { canChangeConsent, changeConsent } from "../ui/ads";
+import { CopyPicker } from "../ui/CopyPicker";
+import { keepCopy } from "../ui/copies";
+import { dayName } from "../ui/dayName";
+import { saveText } from "../ui/files";
 import { dropMedia } from "../ui/media";
 import { Disclosure } from "../ui/deep";
 import { Button, Chip, IconButton, s, Screen, Tag, Txt } from "../ui/kit";
@@ -60,7 +64,7 @@ const VERSION = pkg.version;
 
 export default function Settings({ navigation }: Props<"Settings">) {
   const { state, st, dispatch, L, setUi, ui } = useApp();
-  const { full } = useShop();
+  const { mode } = useShop();
   const p = usePalette();
   const voice = useVoices();
   const [paste, setPaste] = useState("");
@@ -68,20 +72,23 @@ export default function Settings({ navigation }: Props<"Settings">) {
   const [sure, setSure] = useState(false);
   /** Una copia ya leída, a la espera de un sí: sustituye a todo lo que hay. */
   const [pending, setPending] = useState<AppState | null>(null);
+  const [consent, setConsent] = useState(false);
+  useEffect(() => { if (mode === "ads") canChangeConsent().then(setConsent).catch(() => undefined); }, [mode]);
   const set = (patch: Partial<typeof st>) => dispatch({ type: "settings", patch });
   const mute = st.learning.filter((l) => !voice(l));
   const toggle = (l: Lang) => {
     if (st.learning.includes(l)) { if (st.learning.length > 1) set({ learning: st.learning.filter((x) => x !== l) }); }
     else set({ learning: [...st.learning, l], knows: st.knows.filter((x) => x !== l) });
   };
+  const pick = (x: AppState) => { setPending(x); setNote(""); };
   const restore = (raw: string) => {
     const ok = parseBackup(raw.trim());
-    if (ok) { setPending(ok); setNote(""); }
-    else setNote(L("Eso no es una copia de Romanica, o está incompleta. Tu progreso sigue como estaba.", "That isn't a Romanica backup, or it's incomplete. Your progress is unchanged."));
+    if (ok) pick(ok);
+    else setNote(L("Eso no es una copia de RomanicaLang, o está incompleta. Tu progreso sigue como estaba.", "That isn't a RomanicaLang backup, or it's incomplete. Your progress is unchanged."));
   };
   return (
     <Screen title={L("Ajustes", "Settings")} onBack={navigation.goBack}>
-      {full ? null : <Button quiet label={L("Desbloquear de A2 a B2", "Unlock A2 to B2")} onPress={() => navigation.navigate("Paywall")} />}
+      {mode === "paid" ? null : <Button quiet label={mode === "ads" ? L("Quitar los anuncios", "Remove the ads") : L("Abrir de A2 a B2", "Open A2 to B2")} onPress={() => navigation.navigate("Paywall")} />}
       {canRemind ? (
         <View style={{ gap: 10 }}>
           <Txt k="sub">{L("Recordatorio diario", "Daily reminder")}</Txt>
@@ -119,46 +126,45 @@ export default function Settings({ navigation }: Props<"Settings">) {
       </Group>
 
       <Disclosure label={L("Avanzado", "Advanced")}>
-      {st.learning.length > 1 ? (
-        <Group title={L("Cómo combinarlas", "How to combine them")} help={L("Escalonadas, cada lengua va dos lecciones por detrás de la anterior. Aprender a la vez dos palabras casi iguales hace que se estorben.", "Staggered, each language runs two lessons behind the one before. Learning two near-identical words at once makes them get in each other's way.")}>
-          <Chip label={L("Escalonadas", "Staggered")} on={st.staggered} onPress={() => set({ staggered: true })} />
-          <Chip label={L("Todas a la vez", "All at once")} on={!st.staggered} onPress={() => set({ staggered: false })} />
+        {st.learning.length > 1 ? (
+          <Group title={L("Cómo combinarlas", "How to combine them")} help={L("Escalonadas, cada lengua va dos lecciones por detrás de la anterior. Aprender a la vez dos palabras casi iguales hace que se estorben.", "Staggered, each language runs two lessons behind the one before. Learning two near-identical words at once makes them get in each other's way.")}>
+            <Chip label={L("Escalonadas", "Staggered")} on={st.staggered} onPress={() => set({ staggered: true })} />
+            <Chip label={L("Todas a la vez", "All at once")} on={!st.staggered} onPress={() => set({ staggered: false })} />
+          </Group>
+        ) : null}
+        <Group title={L("Cuánto quieres recordar", "How much you want to remember")} help={L("Es la probabilidad de acertar cuando una tarjeta vuelve. Subir de 90 a 95 % trae muchos más repasos para ganar poco.", "The chance of getting a card right when it comes back. Going from 90 to 95% brings many more reviews for a small gain.")}>
+          {RETENTION.map((n) => <Chip key={n} label={`${Math.round(n * 100)} %`} on={st.retention === n} onPress={() => set({ retention: n })} />)}
         </Group>
-      ) : null}
-      <Group title={L("Cuánto quieres recordar", "How much you want to remember")} help={L("Es la probabilidad de acertar cuando una tarjeta vuelve. Subir de 90 a 95 % trae muchos más repasos para ganar poco.", "The chance of getting a card right when it comes back. Going from 90 to 95% brings many more reviews for a small gain.")}>
-        {RETENTION.map((n) => <Chip key={n} label={`${Math.round(n * 100)} %`} on={st.retention === n} onPress={() => set({ retention: n })} />)}
-      </Group>
       </Disclosure>
 
       <View style={{ gap: 12, borderTopWidth: 1, borderTopColor: p.line, paddingTop: 16 }}>
         <Txt k="sub">{L("Copia de seguridad", "Backup")}</Txt>
-        <Txt k="small" soft>{L("Todo se guarda en este aparato. Saca una copia de vez en cuando, y ábrela en otro para seguir allí.", "Everything is stored on this device. Make a backup now and then, and open it on another one to carry on there.")}{state.mine.some((d) => d.cards.some((c) => c.audio || c.exampleAudio || c.image)) ? L(" Lleva tus mazos de Anki, pero no sus audios ni sus imágenes: en el otro aparato, vuelve a traer el archivo.", " It includes your Anki decks but not their audio or images: on the other device, bring the file in again.") : ""}</Txt>
+        <Txt k="small" soft>{L("Tu progreso se guarda automáticamente en este teléfono, y la app aparta además una copia al día. Por si lo pierdes o lo cambias, ten también una fuera: guárdala en Drive o envíatela.", "Your progress is saved automatically on this phone, and the app also sets a copy aside every day. In case you lose or switch phones, keep one elsewhere too: save it to Drive or send it to yourself.")}{state.mine.some((d) => d.cards.some((c) => c.audio || c.exampleAudio || c.image)) ? L(" Lleva tus mazos de Anki, pero no sus audios ni sus imágenes: en el otro aparato, vuelve a traer el archivo.", " It includes your Anki decks but not their audio or images: on the other device, bring the file in again.") : ""}</Txt>
         <Button quiet label={L("Guardar una copia en un archivo", "Save a backup file")} onPress={() => {
-          saveText(`romanica-${dayKey()}.json`, backup(state), "application/json")
-            .then((ok) => setNote(ok ? L("Si la guardaste o la enviaste, ya está a salvo. Si cerraste el menú sin elegir, no se guardó nada.", "If you saved or sent it, you're covered. If you closed the menu without choosing, nothing was saved.") : L("Este aparato no deja compartir archivos.", "This device can't share files.")))
+          saveText(`romanicalang-${dayKey()}.json`, backup(state), "application/json")
+            .then((ok) => { if (ok) set({ copied: dayKey() }); setNote(ok ? L("Si la guardaste o la enviaste, ya está a salvo. Si cerraste el menú sin elegir, no se guardó nada.", "If you saved or sent it, you're covered. If you closed the menu without choosing, nothing was saved.") : L("Este aparato no deja compartir archivos.", "This device can't share files.")); })
             .catch(() => setNote(L("No se pudo crear la copia.", "Couldn't create the backup.")));
         }} />
-        <Button quiet label={L("Abrir una copia", "Open a backup file")} onPress={() => {
-          openText()
-            .then((f) => { if (f) restore(f.text); })
-            .catch(() => setNote(L("No se pudo leer ese archivo.", "Couldn't read that file.")));
-        }} />
-        <Button quiet label={L("Copiar mi progreso como texto", "Copy my progress as text")} onPress={() => {
-          Clipboard.setStringAsync(backup(state))
-            .then(() => setNote(L("Copiado. Pégalo en una nota o envíatelo.", "Copied. Paste it into a note or send it to yourself.")))
-            .catch(() => setNote(L("No se pudo copiar en este aparato.", "Couldn't copy on this device.")));
-        }} />
-        <TextInput value={paste} onChangeText={setPaste} multiline placeholder={L("Pega aquí una copia", "Paste a backup here")} placeholderTextColor={p.soft} accessibilityLabel={L("Copia de seguridad", "Backup")}
-          style={{ borderWidth: 1.5, borderColor: p.line, borderRadius: 10, padding: 12, minHeight: 64, maxHeight: 120, fontFamily: F.body, fontSize: 16, color: p.ink }} />
-        {paste.trim() && !pending ? (
-          <Button quiet label={L("Recuperar esta copia", "Restore this backup")} onPress={() => restore(paste)} />
-        ) : null}
+        <Txt k="small" soft>{st.copied ? L(`La última la guardaste el ${dayName(st.copied, ui)}.`, `You last saved one on ${dayName(st.copied, ui)}.`) : L("Todavía no has guardado ninguna.", "You haven't saved one yet.")}</Txt>
+        <CopyPicker quiet onPick={pick} />
+        <Disclosure label={L("Como texto, sin archivo", "As text, without a file")}>
+          <Button quiet label={L("Copiar mi progreso como texto", "Copy my progress as text")} onPress={() => {
+            Clipboard.setStringAsync(backup(state))
+              .then(() => setNote(L("Copiado. Pégalo en una nota o envíatelo.", "Copied. Paste it into a note or send it to yourself.")))
+              .catch(() => setNote(L("No se pudo copiar en este aparato.", "Couldn't copy on this device.")));
+          }} />
+          <TextInput value={paste} onChangeText={setPaste} multiline placeholder={L("Pega aquí una copia", "Paste a backup here")} placeholderTextColor={p.soft} accessibilityLabel={L("Copia de seguridad", "Backup")}
+            style={{ borderWidth: 1.5, borderColor: p.line, borderRadius: 10, padding: 12, minHeight: 64, maxHeight: 120, fontFamily: F.body, fontSize: 16, color: p.ink }} />
+          {paste.trim() && !pending ? (
+            <Button quiet label={L("Recuperar esta copia", "Restore this backup")} onPress={() => restore(paste)} />
+          ) : null}
+        </Disclosure>
         {pending ? (
           <View style={{ gap: 10 }}>
             <Txt>{L(`Tarjetas en esa copia: ${Object.keys(pending.cards).length}. Días de estudio: ${Object.keys(pending.days).length}. Sustituye a lo que tienes ahora aquí.`, `Cards in that backup: ${Object.keys(pending.cards).length}. Days of study: ${Object.keys(pending.days).length}. It replaces what you have here now.`)}</Txt>
             <View style={{ flexDirection: "row", gap: 8 }}>
               <Button quiet style={{ flex: 1 }} label={L("Cancelar", "Cancel")} onPress={() => setPending(null)} />
-              <Button style={{ flex: 1 }} label={L("Sustituir", "Replace")} onPress={() => { dispatch({ type: "load", state: pending }); forgetPaused(); setPending(null); setPaste(""); setNote(L("Progreso recuperado.", "Progress restored.")); }} />
+              <Button style={{ flex: 1 }} label={L("Sustituir", "Replace")} onPress={() => { void keepCopy(state, true).catch(() => undefined); dispatch({ type: "load", state: pending }); forgetPaused(); setPending(null); setPaste(""); setNote(L("Progreso recuperado.", "Progress restored.")); }} />
             </View>
           </View>
         ) : null}
@@ -168,10 +174,10 @@ export default function Settings({ navigation }: Props<"Settings">) {
       <View style={{ gap: 12, borderTopWidth: 1, borderTopColor: p.line, paddingTop: 16 }}>
         {sure ? (
           <>
-            <Txt>{L("Se borran tus tarjetas, tu racha y lo guardado. No se puede deshacer.", "This deletes your cards, your streak and everything saved. It can't be undone.")}</Txt>
+            <Txt>{L("Se borran tus tarjetas, tu racha y lo guardado. Durante unos días puedes volver atrás con la copia automática de hoy, aquí mismo.", "This deletes your cards, your streak and everything saved. For a few days you can go back with today's automatic copy, right here.")}</Txt>
             <View style={{ flexDirection: "row", gap: 8 }}>
               <Button quiet style={{ flex: 1 }} label={L("Cancelar", "Cancel")} onPress={() => setSure(false)} />
-              <Button style={{ flex: 1 }} label={L("Borrar todo", "Delete everything")} onPress={() => { dispatch({ type: "reset" }); forgetPaused(); planReminders(EMPTY).catch(() => undefined); dropMedia().catch(() => undefined); }} />
+              <Button style={{ flex: 1 }} label={L("Borrar todo", "Delete everything")} onPress={() => { void keepCopy(state, true).catch(() => undefined); dispatch({ type: "reset" }); forgetPaused(); planReminders(EMPTY).catch(() => undefined); dropMedia().catch(() => undefined); }} />
             </View>
           </>
         ) : (
@@ -181,10 +187,11 @@ export default function Settings({ navigation }: Props<"Settings">) {
 
       <View style={{ gap: 8, borderTopWidth: 1, borderTopColor: p.line, paddingTop: 16 }}>
         <Txt k="sub">{L("Privacidad", "Privacy")}</Txt>
-        <Txt k="small" soft>{L("Sin cuentas, sin anuncios y sin seguimiento. Romanica no envía a ningún sitio lo que estudias, y lo que te grabas se comprueba dentro del teléfono y se borra al salir de la pantalla. La compra la gestiona la tienda de tu teléfono. Si tienes activada la copia de seguridad de Android, Google guarda una en tu propia cuenta.", "No accounts, no ads, no tracking. Romanica doesn't send what you study anywhere, and recordings you make of yourself are checked on the phone and deleted when you leave the screen. Purchases are handled by your phone's store. If Android backup is on, Google keeps a copy in your own account.")}</Txt>
+        <Txt k="small" soft>{L("RomanicaLang no tiene cuentas ni envía a ningún sitio lo que estudias. Lo que te grabas se comprueba dentro del teléfono y se borra al salir de la pantalla. La compra la gestiona la tienda de tu teléfono. Si eliges seguir gratis con anuncios, los pone Google, que recibe datos del teléfono como la dirección IP y un identificador; si no, no se activan. Si tienes activada la copia de seguridad del sistema, se guarda una en tu propia cuenta.", "RomanicaLang has no accounts and doesn't send what you study anywhere. Recordings you make of yourself are checked on the phone and deleted when you leave the screen. Purchases are handled by your phone's store. If you choose to go on for free with ads, they come from Google, which receives phone data such as the IP address and an identifier; otherwise they're never turned on. If your system backup is on, a copy is kept in your own account.")}</Txt>
+        {consent ? <Button quiet label={L("Opciones de privacidad de los anuncios", "Ad privacy options")} onPress={() => void changeConsent().catch(() => undefined)} /> : null}
         <Txt k="sub" style={{ marginTop: 8 }}>{L("Con ayuda de", "With help from")}</Txt>
         <Txt k="small" soft>{L("El calendario de repasos es FSRS, de Open Spaced Repetition (licencia MIT). La letra es Sofia Sans, de Lettersoup (SIL OFL 1.1). La voz es la de tu aparato. Los mazos siguen el método que popularizó Anki, pero la app no tiene relación con Anki.", "The review schedule is FSRS, by Open Spaced Repetition (MIT license). The typeface is Sofia Sans, by Lettersoup (SIL OFL 1.1). The voice is your device's. Decks follow the method Anki made popular, but the app isn't affiliated with Anki.")}</Txt>
-        <Txt k="small" soft>Romanica {VERSION}{full ? L(", completa", ", full version") : ""}</Txt>
+        <Txt k="small" soft>RomanicaLang {VERSION}{mode === "paid" ? L(", completa", ", full version") : mode === "ads" ? L(", con anuncios", ", with ads") : ""}</Txt>
       </View>
     </Screen>
   );

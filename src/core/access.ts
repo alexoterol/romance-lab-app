@@ -1,10 +1,11 @@
 /**
- * Qué es gratis y qué se compra. Todo lo que decide está aquí.
+ * Qué está abierto desde el principio y qué se elige. Todo lo que decide está aquí.
  *
- * Gratis va el nivel A1 entero, en las cuatro lenguas, y lo que hace distinta a
- * la app: los puentes, «Descifra», la pronunciación, el diccionario. Se compra
- * seguir hasta B2. Nunca se cierra lo que ya es de quien estudia: sus repasos,
- * sus mazos y su copia de seguridad.
+ * Abierto y sin anuncios va el nivel A1 entero, en las cuatro lenguas, y lo que
+ * hace distinta a la app: los puentes, «Descifra», la pronunciación, el
+ * diccionario. Para seguir hasta B2 se elige: un solo pago, o gratis con
+ * anuncios. Nunca se cierra lo que ya es de quien estudia: sus repasos, sus
+ * mazos y su copia de seguridad.
  */
 import type { AppState } from "./state";
 import type { Lang, Level, Unit } from "./types";
@@ -19,3 +20,7 @@ export const freeUnit = (u: Pick<Unit, "id" | "level">, lang: Lang, s: Pick<AppS
 export const FREE_VERBS = 12;
 /** Grupo de expresiones abierto. */
 export const FREE_IDIOMS = "animales";
+
+/** Descanso mínimo entre dos anuncios. */
+const AD_GAP = 3 * 60_000;
+export const adDue = (last: number, now: number): boolean => now - last >= AD_GAP;

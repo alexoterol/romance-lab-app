@@ -56,7 +56,7 @@ export function Memo({ text, title }: { text: RichText; title?: string }) {
 }
 
 /** Dos lenguas en columnas; cuatro, en columnas si caben y si no en cuadrícula. */
-export function CompareTable({ rows, langs }: { rows: TableRow[]; langs: readonly Lang[] }) {
+function CompareTable({ rows, langs }: { rows: TableRow[]; langs: readonly Lang[] }) {
   const { T, st } = useApp();
   const p = usePalette();
   const voice = useVoices();

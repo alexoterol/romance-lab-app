@@ -29,7 +29,7 @@ export const refreshVoices = () => void load(0);
 
 /** Ya se sabe qué voces hay. Antes de eso, no conviene decir que falta ninguna. */
 export const voicesKnown = () => voices !== null;
-export const hasVoice = (lang: Lang) => !!voices?.some((v) => baseOf(v.language) === lang);
+const hasVoice = (lang: Lang) => !!voices?.some((v) => baseOf(v.language) === lang);
 
 export function useVoices(): (lang: Lang) => boolean {
   const [, bump] = useState(0);

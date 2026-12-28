@@ -8,7 +8,7 @@
 import { packCard, unpackCard, type Card, type PackedCard } from "./srs";
 import { parseBackup, type AppState, type MyCard, type MyDeck } from "./state";
 
-/** La misma clave que usaba la 0.3, para que nadie pierda su progreso al actualizar. */
+/** Cambiarla dejaría a todo el mundo sin progreso al actualizar. */
 export const MAIN = "romanica:v2";
 const SHARDS = 32;
 const shardKey = (n: number) => `${MAIN}:c${n}`;
@@ -16,7 +16,7 @@ const deckKey = (id: string) => `${MAIN}:d:${id}`;
 /** Un mazo de Anki puede ser enorme: se corta para que ninguna fila pase de 2 MB, ni con acentos. */
 const PART = 700_000;
 const partKey = (id: string, n: number) => `${deckKey(id)}:${n}`;
-type Stored = Omit<MyDeck, "cards"> & { cards?: MyCard[]; parts?: number };
+type Stored = Omit<MyDeck, "cards"> & { parts: number };
 
 function split(d: MyDeck): [string, string][] {
   const parts: string[] = [];
@@ -69,22 +69,17 @@ export function diff(prev: AppState | null, next: AppState): { set: [string, str
   }
   for (const d of prev?.mine ?? []) if (!next.mine.some((x) => x.id === d.id)) remove.push(deckKey(d.id), ...partsOf(d));
   const { cards: _c, mine, ...rest } = next;
-  set.push([MAIN, JSON.stringify({ ...rest, split: true, decks: mine.map((d) => d.id) })]);
+  set.push([MAIN, JSON.stringify({ ...rest, decks: mine.map((d) => d.id) })]);
   return { set, remove };
 }
 
 type Read = (keys: string[]) => Promise<Record<string, string | null>>;
 
-/** Abre lo guardado por esta versión o por la 0.3, que lo tenía todo en una clave. */
-export async function open(read: Read): Promise<{ state: AppState; old: boolean } | null> {
+/** Null: no hay nada guardado, o no se entiende. */
+export async function open(read: Read): Promise<AppState | null> {
   const main = (await read([MAIN]))[MAIN];
   if (!main) return null;
-  const head = JSON.parse(main) as { split?: boolean; decks?: string[] } & Record<string, unknown>;
-  if (!head.split) {
-    const state = parseBackup(main);
-    return state && { state, old: true };
-  }
-  const { split: _s, decks = [], ...rest } = head;
+  const { decks = [], ...rest } = JSON.parse(main) as { decks?: string[] } & Record<string, unknown>;
   const keys = [...Array.from({ length: SHARDS }, (_, i) => shardKey(i)), ...decks.map(deckKey)];
   let got = await read(keys);
   const cards: Record<string, Card> = {};
@@ -96,12 +91,10 @@ export async function open(read: Read): Promise<{ state: AppState; old: boolean 
       if (c) cards[id] = c;
     }
   const heads = decks.map((id) => json(deckKey(id)) as Stored | null).filter((d) => !!d);
-  const parts = heads.flatMap((d) => Array.from({ length: d.parts ?? 0 }, (_, i) => partKey(d.id, i)));
+  const parts = heads.flatMap((d) => Array.from({ length: d.parts }, (_, i) => partKey(d.id, i)));
   if (parts.length) got = { ...got, ...(await read(parts)) };
-  // La 0.4 guardaba cada mazo en una sola fila, con las tarjetas dentro.
-  const mine = heads.map(({ parts: k, ...d }): MyDeck => ({ ...d, cards: k === undefined ? d.cards ?? [] : Array.from({ length: k }, (_, i) => (json(partKey(d.id, i)) as MyCard[] | null) ?? []).flat() }));
-  const state = parseBackup(JSON.stringify({ ...rest, cards, mine }));
-  return state && { state, old: false };
+  const mine = heads.map(({ parts: k, ...d }): MyDeck => ({ ...d, cards: Array.from({ length: k }, (_, i) => (json(partKey(d.id, i)) as MyCard[] | null) ?? []).flat() }));
+  return parseBackup(JSON.stringify({ ...rest, cards, mine }));
 }
 
 /** La copia para llevarse a otro aparato, con las tarjetas compactas. */

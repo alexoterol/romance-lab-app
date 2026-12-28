@@ -15,10 +15,10 @@ export function Report({ text, lang, where }: { text: string; lang: Lang; /** D�
   const { L, ui } = useApp();
   const send = () => {
     const body = L(
-      `Esta frase me suena mal en ${LANG_NAME[lang].es}:\n\n${text}\n\nYo diría: \n\n(Romanica ${pkg.version}, ${where})`,
-      `This sentence sounds off to me in ${LANG_NAME[lang].en}:\n\n${text}\n\nI'd say: \n\n(Romanica ${pkg.version}, ${where})`
+      `Esta frase me suena mal en ${LANG_NAME[lang].es}:\n\n${text}\n\nYo diría: \n\n(RomanicaLang ${pkg.version}, ${where})`,
+      `This sentence sounds off to me in ${LANG_NAME[lang].en}:\n\n${text}\n\nI'd say: \n\n(RomanicaLang ${pkg.version}, ${where})`
     );
-    const subject = `Romanica: ${LANG_NAME[lang][ui]}`;
+    const subject = `RomanicaLang: ${LANG_NAME[lang][ui]}`;
     void (CONTACT ? Linking.openURL(`mailto:${CONTACT}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`) : Share.share({ message: body, title: subject })).catch(() => undefined);
   };
   return (

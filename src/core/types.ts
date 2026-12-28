@@ -161,7 +161,7 @@ export interface Hook {
   text: Rich;
 }
 
-export interface GuideSection {
+interface GuideSection {
   title?: Text;
   body: Rich[];
   /** Letra o grupo, cómo suena y palabras para oírlo. */

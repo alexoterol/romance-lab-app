@@ -1,11 +1,11 @@
 # Ficha de Play Store
 
-Límites de Play: título 30 caracteres, descripción breve 80, descripción completa 4000. `npx tsx scripts/check-store.ts` los comprueba y compara las cifras con el contenido.
+Límites de Play: título 30 caracteres, descripción breve 80, descripción completa 4000. `npm run store` los comprueba, compara las cifras con el contenido y dice qué falta por rellenar.
 
 ## es-419
 
 ### Título
-Romanica: 4 lenguas, 1 sistema
+RomanicaLang: 4 lenguas en 1
 
 ### Descripción breve
 Portugués, italiano y francés por lo que ya sabes de español. Sin suscripción
@@ -13,7 +13,7 @@ Portugués, italiano y francés por lo que ya sabes de español. Sin suscripció
 ### Descripción completa
 Noche, noite, notte, nuit. No son cuatro palabras: es una regla. Y la misma regla te da ocho, oito, otto, huit.
 
-Portugués, italiano, francés y español son hermanas. Si ya hablas una, conoces media historia de las otras tres. Romanica te enseña la otra media: qué cambia, por qué, y dónde te vas a equivocar.
+Portugués, italiano, francés y español son hermanas. Si ya hablas una, conoces media historia de las otras tres. RomanicaLang te enseña la otra media: qué cambia, por qué, y dónde te vas a equivocar.
 
 UN PLAN DE DIEZ MINUTOS
 Abre la app y toca Empezar. Primero repasas lo que estás a punto de olvidar, después media lección, y al final algo que leer u oír. Eliges, escuchas, montas frases, escribes al dictado y lees en voz alta las frases que ya sabes: tu teléfono te dice qué palabras entendió.
@@ -24,7 +24,7 @@ Si te piden noite y escribes notte, no te dice «mal»: te dice que eso es itali
 DESCIFRA
 Una frase al día en una lengua que quizá no has estudiado nunca. Te sorprenderá cuánto entiendes.
 
-GRATIS
+GRATIS Y SIN ANUNCIOS
 • Las 9 unidades de A1, en las cuatro lenguas
 • Más de 500 tarjetas por lengua, con repetición espaciada
 • Todos los puentes entre lenguas y las guías de pronunciación
@@ -32,7 +32,7 @@ GRATIS
 • Lecturas y diálogos de A1, y la prueba del nivel
 • Descifra, todos los días
 
-CON UN SOLO PAGO, DE A2 A B2
+DE A2 A B2, TÚ ELIGES: UN SOLO PAGO, O GRATIS CON ANUNCIOS
 • El resto de las 37 unidades de gramática comparada
 • Unas 2500 tarjetas más por lengua: trabajo, salud, noticias, trámites
 • Las 24 lecturas y los 24 diálogos completos
@@ -41,10 +41,10 @@ CON UN SOLO PAGO, DE A2 A B2
 • Las pruebas de A2, B1 y B2
 • Tus mazos de Anki (.apkg), con sus audios, imágenes y progreso
 
-El pago se hace una vez, dentro de la app. No hay suscripción.
+El pago se hace una vez, dentro de la app, y quita los anuncios. No hay suscripción. Si prefieres no pagar, se abre lo mismo con un anuncio de vez en cuando, al terminar una actividad de A2 a B2. Nunca a mitad de un ejercicio, ni en el A1, ni en los repasos.
 
 SIN TRAMPAS
-Sin anuncios, sin cuentas y sin seguimiento. Tu progreso se queda en tu teléfono y puedes sacar una copia cuando quieras. Funciona sin conexión.
+Sin cuentas. Tu progreso se guarda en tu teléfono, con una copia automática al día, y puedes sacar otra cuando quieras para llevártelo. Lo que estudias no se envía a nadie. Funciona sin conexión.
 
 BUENO ES SABERLO
 La voz es la de texto a voz de tu teléfono: si falta la de alguna lengua, la app te lleva a instalarla. El portugués es el de Brasil, con las palabras que cambian en Portugal. De A1 a B2 se refiere a la gramática, las palabras y la comprensión que se practican aquí; hablar con soltura pide además hablar con gente. Que el teléfono te diga qué entendió depende del modelo; donde no pueda, te grabas y te comparas.
@@ -52,7 +52,7 @@ La voz es la de texto a voz de tu teléfono: si falta la de alguna lengua, la ap
 ## en-US
 
 ### Título
-Romanica: 4 languages as one
+RomanicaLang: 4 languages in 1
 
 ### Descripción breve
 Learn Spanish, Portuguese, Italian and French as one system. No subscription
@@ -60,7 +60,7 @@ Learn Spanish, Portuguese, Italian and French as one system. No subscription
 ### Descripción completa
 Noche, noite, notte, nuit. That isn't four words: it's one rule. And the same rule gives you ocho, oito, otto, huit.
 
-Spanish, Portuguese, Italian and French are sisters. If you already speak one, you know half the story of the other three. Romanica teaches you the other half: what changes, why, and where you'll slip.
+Spanish, Portuguese, Italian and French are sisters. If you already speak one, you know half the story of the other three. RomanicaLang teaches you the other half: what changes, why, and where you'll slip.
 
 A TEN-MINUTE PLAN
 Open the app and tap Start. First you review what you're about to forget, then half a lesson, then something to read or hear. You choose, listen, build sentences, take dictation and read the sentences you know out loud: your phone tells you which words it understood.
@@ -71,7 +71,7 @@ Asked for noite, you write notte? It doesn't just say “wrong”: it tells you 
 DECIPHER
 One sentence a day in a language you may never have studied. You'll be surprised how much you understand.
 
-FREE
+FREE, WITH NO ADS
 • All 9 units of A1, in all four languages
 • Over 500 cards per language, with spaced repetition
 • Every bridge between the languages, and the pronunciation guides
@@ -79,7 +79,7 @@ FREE
 • The A1 readings and dialogues, and the level test
 • Decipher, every day
 
-WITH ONE PAYMENT, A2 TO B2
+A2 TO B2, YOUR CHOICE: ONE PAYMENT, OR FREE WITH ADS
 • The rest of the 37 units of comparative grammar
 • About 2500 more cards per language: work, health, news, paperwork
 • All 24 original readings and 24 dialogues
@@ -88,10 +88,10 @@ WITH ONE PAYMENT, A2 TO B2
 • The A2, B1 and B2 tests
 • Your Anki decks (.apkg), with audio, images and progress
 
-You pay once, inside the app. There is no subscription.
+You pay once, inside the app, and it removes the ads. There is no subscription. If you'd rather not pay, the same things open with an ad now and then, after you finish an activity from A2 to B2. Never in the middle of an exercise, in A1 or in reviews.
 
 NO TRICKS
-No ads, no accounts, no tracking. Your progress stays on your phone and you can take a backup whenever you like. Works offline.
+No accounts. Your progress is saved on your phone, with an automatic copy every day, and you can take another whenever you like to carry it with you. What you study isn't sent to anyone. Works offline.
 
 GOOD TO KNOW
 The voice is your phone's text-to-speech: if a language is missing, the app takes you to install it. Portuguese is Brazilian, with the words that differ in Portugal. A1 to B2 refers to the grammar, vocabulary and comprehension practiced here; speaking fluently also takes speaking with people. Whether your phone can tell you what it understood depends on the model; where it can't, you record yourself and compare.

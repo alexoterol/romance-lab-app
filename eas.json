@@ -2,6 +2,7 @@
   "cli": { "appVersionSource": "remote" },
   "build": {
     "preview": { "distribution": "internal", "android": { "buildType": "apk" }, "env": { "EXPO_PUBLIC_FULL": "1" } },
+    "anuncios": { "distribution": "internal", "android": { "buildType": "apk" } },
     "production": { "autoIncrement": true }
   },
   "submit": { "production": {} }

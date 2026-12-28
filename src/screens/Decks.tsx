@@ -49,7 +49,7 @@ export default function Decks() {
         <View style={{ gap: 12 }}>
           <Txt soft>{L("Trae tus mazos de Anki con sus audios, o haz uno con lo que te encuentres por ahí.", "Bring your Anki decks with their audio, or build one from what you come across.")}</Txt>
           {full ? <Button label={L("Traer un mazo de Anki", "Bring a deck from Anki")} onPress={() => nav.navigate("AnkiImport", { lang })} />
-            : <LinkRow locked title={L("Traer un mazo de Anki", "Bring a deck from Anki")} detail={L("Con sus audios, sus imágenes y tu progreso. En la versión completa", "With its audio, images and your progress. In the full version")} onPress={() => nav.navigate("Paywall")} />}
+            : <LinkRow locked title={L("Traer un mazo de Anki", "Bring a deck from Anki")} detail={L("Con sus audios, sus imágenes y tu progreso", "With its audio, images and your progress")} onPress={() => nav.navigate("Paywall")} />}
           <Button quiet={full} label={L("Crear un mazo", "Create a deck")} onPress={() => nav.navigate("DeckEdit", { lang })} />
         </View>
       ) : null}

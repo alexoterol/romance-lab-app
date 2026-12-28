@@ -5,6 +5,7 @@ import { exam, EXAM_PASS, LEVEL_ORDER, placementAt, placementNext, type Question
 import { dayKey, startOf } from "../core/state";
 import type { Level, Sentence } from "../core/types";
 import type { Props } from "../Navigation";
+import { AfterAd } from "../ui/adBreak";
 import { Ask, Options } from "../ui/answer";
 import { Bar, Button, Icon, IconButton, LinkRow, Phrase, s, Screen, Tag, Txt } from "../ui/kit";
 import { useShop } from "../ui/shop";
@@ -66,7 +67,7 @@ export default function Check({ route, navigation }: Props<"Check">) {
             : first ? L("Con lo que hay en común, las primeras unidades se hacen rápido.", "With so much in common, the first units go quickly.")
             : L("Las unidades de antes siguen abiertas en la Ruta, por si alguna te suena menos de lo que creías.", "Earlier units stay open in the Path, in case one turns out shakier than you thought.")}
         </Txt>
-        {!full && unit.level !== "A1" ? <Txt soft>{L("Esta unidad va gratis, para que veas cómo es tu nivel. Las siguientes son de la versión completa.", "This unit is free, so you can see what your level looks like. The ones after it are in the full version.")}</Txt> : null}
+        {!full && unit.level !== "A1" ? <Txt soft>{L("Esta unidad va gratis, para que veas cómo es tu nivel. Para las siguientes eliges tú: un solo pago, o gratis con anuncios.", "This unit is free, so you can see what your level looks like. For the ones after it, you choose: one payment, or free with ads.")}</Txt> : null}
       </Screen>
     );
   }
@@ -81,33 +82,35 @@ export default function Check({ route, navigation }: Props<"Check">) {
     const at = UNITS.findIndex((u, n) => n >= startOf(state, UNITS, lang) && !state.done[u.id]?.includes(lang));
     const jump = passed && goal > -1 && at > -1 && at < goal;
     return (
-      <Screen
-        title={passed ? L(`${params.level} de ${LANG_NAME[lang].es}, superado`, `${LANG_NAME[lang].en} ${params.level}, passed`) : right / list.length >= 0.6 ? L(`${right} de ${list.length}. Casi.`, `${right} out of ${list.length}. Nearly.`) : L(`${right} de ${list.length}. Todavía no.`, `${right} out of ${list.length}. Not yet.`)}
-        footer={
-          <View style={{ gap: 8 }}>
-            {jump ? <Button label={L(`Seguir por ${up}`, `Go on to ${up}`)} onPress={() => { dispatch({ type: "place", lang, unit: UNITS[goal]!.id }); navigation.popToTop(); }} /> : null}
-            <Button quiet={jump} label={L("Listo", "Done")} onPress={navigation.goBack} />
-          </View>
-        }
-      >
-        <Txt>{passed ? L(`${right} de ${list.length}. Con esto demuestras que ya puedes:`, `${right} out of ${list.length}. That shows you can now:`) : L(`Se pasa con ${Math.ceil(EXAM_PASS * list.length)}. Repasa lo de abajo y vuelve cuando quieras: las preguntas cambian.`, `You pass with ${Math.ceil(EXAM_PASS * list.length)}. Go over what's below and come back whenever you like: the questions change.`)}</Txt>
-        {passed ? (
-          <View style={{ gap: 10 }}>{units.map((u) => <View key={u.id} style={{ flexDirection: "row", gap: 12 }}><Icon name="check" size={20} color={p.ok} /><Txt style={{ flex: 1 }}>{T(CAN[u.id]!)}</Txt></View>)}</View>
-        ) : null}
-        {weak.length ? (
-          <View>
-            <Txt k="head">{L("Unidades que repasar", "Units to go over")}</Txt>
-            {weak.map((u) => <LinkRow key={u.id} title={T(u.title)} onPress={() => navigation.navigate("Unit", { id: u.id })} />)}
-          </View>
-        ) : null}
-        {missed.length ? (
-          <View style={{ gap: 8 }}>
-            <Txt k="head">{L("Lo que fallaste, bien dicho", "What you missed, said right")}</Txt>
-            {missed.map((x, i) => <Phrase key={i} lang={lang} text={x.kind === "cloze" ? x.drill.sentence.replace("___", x.answer) : x.kind === "word" ? x.answer : x.sentence[lang]} />)}
-          </View>
-        ) : null}
-        <Txt k="small" soft>{L("Es una prueba de esta app sobre gramática, palabras y oído. No equivale a un título oficial.", "This is the app's own test of grammar, words and listening. It isn't an official certificate.")}</Txt>
-      </Screen>
+      <AfterAd>
+        <Screen
+          title={passed ? L(`${params.level} de ${LANG_NAME[lang].es}, superado`, `${LANG_NAME[lang].en} ${params.level}, passed`) : right / list.length >= 0.6 ? L(`${right} de ${list.length}. Casi.`, `${right} out of ${list.length}. Nearly.`) : L(`${right} de ${list.length}. Todavía no.`, `${right} out of ${list.length}. Not yet.`)}
+          footer={
+            <View style={{ gap: 8 }}>
+              {jump ? <Button label={L(`Seguir por ${up}`, `Go on to ${up}`)} onPress={() => { dispatch({ type: "place", lang, unit: UNITS[goal]!.id }); navigation.popToTop(); }} /> : null}
+              <Button quiet={jump} label={L("Listo", "Done")} onPress={navigation.goBack} />
+            </View>
+          }
+        >
+          <Txt>{passed ? L(`${right} de ${list.length}. Con esto demuestras que ya puedes:`, `${right} out of ${list.length}. That shows you can now:`) : L(`Se pasa con ${Math.ceil(EXAM_PASS * list.length)}. Repasa lo de abajo y vuelve cuando quieras: las preguntas cambian.`, `You pass with ${Math.ceil(EXAM_PASS * list.length)}. Go over what's below and come back whenever you like: the questions change.`)}</Txt>
+          {passed ? (
+            <View style={{ gap: 10 }}>{units.map((u) => <View key={u.id} style={{ flexDirection: "row", gap: 12 }}><Icon name="check" size={20} color={p.ok} /><Txt style={{ flex: 1 }}>{T(CAN[u.id]!)}</Txt></View>)}</View>
+          ) : null}
+          {weak.length ? (
+            <View>
+              <Txt k="head">{L("Unidades que repasar", "Units to go over")}</Txt>
+              {weak.map((u) => <LinkRow key={u.id} title={T(u.title)} onPress={() => navigation.navigate("Unit", { id: u.id })} />)}
+            </View>
+          ) : null}
+          {missed.length ? (
+            <View style={{ gap: 8 }}>
+              <Txt k="head">{L("Lo que fallaste, bien dicho", "What you missed, said right")}</Txt>
+              {missed.map((x, i) => <Phrase key={i} lang={lang} text={x.kind === "cloze" ? x.drill.sentence.replace("___", x.answer) : x.kind === "word" ? x.answer : x.sentence[lang]} />)}
+            </View>
+          ) : null}
+          <Txt k="small" soft>{L("Es una prueba de esta app sobre gramática, palabras y oído. No equivale a un título oficial.", "This is the app's own test of grammar, words and listening. It isn't an official certificate.")}</Txt>
+        </Screen>
+      </AfterAd>
     );
   }
   if (!q) return null;

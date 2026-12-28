@@ -43,7 +43,7 @@ function Item({ done, title, detail, minutes, lang, onPress, locked }: { done: b
 export default function Today() {
   const nav = useNavigation();
   const { state, st, L, T, ui } = useApp();
-  const { full } = useShop();
+  const { mode } = useShop();
   const plan = usePlan();
   const voice = useVoices();
   const today = dayKey();
@@ -137,7 +137,8 @@ export default function Today() {
           )}
         </Txt>
       ) : null}
-      {!full && !fresh && !plan.locked ? <LinkRow title={L("La versión completa", "The full version")} detail={L("De A2 a B2, con un solo pago", "A2 to B2, with one payment")} onPress={() => nav.navigate("Paywall")} /> : null}
+      {mode === "ads" ? <LinkRow title={L("Quitar los anuncios", "Remove the ads")} detail={L("Con un solo pago", "With one payment")} onPress={() => nav.navigate("Paywall")} />
+        : mode === "free" && !fresh && !plan.locked ? <LinkRow title={L("Seguir de A2 a B2", "Go on from A2 to B2")} detail={L("Con un solo pago, o gratis con anuncios", "With one payment, or free with ads")} onPress={() => nav.navigate("Paywall")} /> : null}
     </Screen>
   );
 }

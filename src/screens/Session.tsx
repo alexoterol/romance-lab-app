@@ -11,6 +11,7 @@ import { concerns } from "../core/rich";
 import { check, dictation, type Verdict } from "../core/text";
 import { LANGS, type Lang, type Rich as RichText, type Unit, type Word } from "../core/types";
 import type { Props } from "../Navigation";
+import { AfterAd } from "../ui/adBreak";
 import { Accents, Ask, Compared, Options } from "../ui/answer";
 import { Depth, Disclosure, Memo, pairFor, Recap, Rich } from "../ui/deep";
 import { Echo } from "../ui/echo";
@@ -167,8 +168,8 @@ export default function Session({ route, navigation }: Props<"Session">) {
       params.mode === "lesson" && part === 1 ? { label: L("Seguir con la segunda parte", "Go on to part two"), go: () => navigation.replace("Session", { ...params, part: 2 }) }
       : params.mode === "lesson" || params.mode === "review" ? plan.next && { ...plan.next, go: () => { navigation.popToTop(); plan.next!.go(); } }
       : null;
-    return <Summary score={score} misses={misses} onDone={navigation.goBack} next={again} mode={params.mode} unit={params.mode === "lesson" && part === 2 ? unitsById.get(params.unit) : undefined} lang={params.mode === "lesson" ? params.lang : undefined} advice={adviceFor(trace)} onGuide={(id) => navigation.replace("Guide", { id })}
-      onAloud={params.mode === "lesson" ? () => navigation.replace("Aloud", { lang: params.lang, unit: params.unit }) : undefined} />;
+    return <AfterAd><Summary score={score} misses={misses} onDone={navigation.goBack} next={again} mode={params.mode} unit={params.mode === "lesson" && part === 2 ? unitsById.get(params.unit) : undefined} lang={params.mode === "lesson" ? params.lang : undefined} advice={adviceFor(trace)} onGuide={(id) => navigation.replace("Guide", { id })}
+      onAloud={params.mode === "lesson" ? () => navigation.replace("Aloud", { lang: params.lang, unit: params.unit }) : undefined} /></AfterAd>;
   }
 
   const passive = step.kind === "row" || step.kind === "meet" || step.kind === "speak";
@@ -496,7 +497,7 @@ function sisterOf(o: string, lang: Lang, w: Word, st: ReturnType<typeof useApp>[
   return hit ? { kind: "sister", lang: hit } : { kind: "wrong" };
 }
 
-export function SegBox({ lang, text, size = 24 }: { lang: Lang; text: string; size?: number }) {
+function SegBox({ lang, text, size = 24 }: { lang: Lang; text: string; size?: number }) {
   const c = LANG_COLOR[lang];
   return (
     <View style={{ backgroundColor: c.bg, borderRadius: 6, paddingHorizontal: 12, paddingVertical: 6 }}>

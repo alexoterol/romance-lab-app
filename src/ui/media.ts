@@ -3,9 +3,10 @@
  *
  * Van fuera de la base de datos y de la copia de seguridad de Android, que
  * admite 25 MB en total: con los audios dentro se perdería también el progreso.
- * El complemento plugins/anki.js excluye esta carpeta.
+ * El complemento plugins/datos.js excluye esta carpeta.
  */
 import { Directory, File, Paths } from "expo-file-system";
+import { TAKE } from "../core/files";
 
 const root = () => new Directory(Paths.document, "anki");
 const folder = (deck: string) => new Directory(root(), deck);
@@ -36,7 +37,7 @@ export function sweepTakes() {
       const dir = new Directory(Paths.cache, name);
       if (dir.exists) for (const x of dir.list()) if (x instanceof File) x.delete();
     }
-    const last = new File(Paths.cache, "romanica-toma.wav");
+    const last = new File(Paths.cache, TAKE);
     if (last.exists) last.delete();
   } catch { /* El sistema vacía la caché cuando le parece. */ }
 }

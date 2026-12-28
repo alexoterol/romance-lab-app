@@ -6,7 +6,7 @@ import { formOf } from "../core/exercises";
 import { canDo } from "../core/level";
 import { isSolid, isStubborn, State } from "../core/srs";
 import { milestones } from "../core/milestones";
-import { dayKey, effort, startOf, streakOf } from "../core/state";
+import { copyDue, dayKey, effort, startOf, streakOf } from "../core/state";
 import type { Lang } from "../core/types";
 import { Disclosure } from "../ui/deep";
 import { Bar, Icon, IconButton, LinkRow, Screen, Tag, Txt } from "../ui/kit";
@@ -37,6 +37,7 @@ export default function Progress() {
   };
   return (
     <Screen title={L("Progreso", "Progress")} right={<IconButton name="gear" label={L("Ajustes", "Settings")} onPress={() => nav.navigate("Settings")} />}>
+      {copyDue(state) ? <LinkRow title={L("Guarda una copia de tu progreso", "Save a copy of your progress")} detail={L("Por si pierdes el teléfono o lo cambias", "In case you lose your phone or switch")} onPress={() => nav.navigate("Settings")} /> : null}
       {any ? (
         <View style={{ gap: 8 }}>
           <Txt k="head">{run > 0 ? L(`${run} ${run === 1 ? "día" : "días"} en marcha`, `${run} ${run === 1 ? "day" : "days"} going`) : L("Últimas dos semanas", "Last two weeks")}</Txt>

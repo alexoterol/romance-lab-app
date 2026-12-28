@@ -6,13 +6,13 @@ import type { Lang } from "../core/types";
 import { useApp } from "./store";
 
 /** Las tarjetas de fábrica de una lengua. */
-export function useItems(lang: Lang): DeckItem[] {
+function useItems(lang: Lang): DeckItem[] {
   const { st, ui } = useApp();
   return useMemo(() => itemsFor(lang, { knows: st.knows, ptVariant: st.ptVariant }, ui), [lang, st.knows, st.ptVariant, ui]);
 }
 
 /** Mientras se estudia, las pantallas de debajo no recalculan: lo hacen al volver a ellas. */
-export function useCards(): Cards {
+function useCards(): Cards {
   const { state } = useApp();
   const seen = useRef(state.cards);
   if (useIsFocused()) seen.current = state.cards;

@@ -13,10 +13,10 @@ export interface Puzzle { s: number; words: string[] }
 /** Las que se saben sin mirar no tienen gracia. */
 const DULL = new Set("y o el la no sí muy más a de en con por para que qué también tú yo él ella nosotros ustedes ellos este ese aquí allí todo cada pero ya hoy bien mal así solo dos tres cuatro cinco".split(" "));
 /** Palabras sueltas, con el apóstrofo de «l'acqua» aparte. */
-export const tokens = (x: string): string[] => tidy(x).replace(/(\p{L}')(?=\p{L})/gu, "$1 ").split(" ").filter(Boolean);
+const tokens = (x: string): string[] => tidy(x).replace(/(\p{L}')(?=\p{L})/gu, "$1 ").split(" ").filter(Boolean);
 
 /** La palabra tal como sale en la frase, aunque vaya en plural o en femenino. */
-export function shownIn(w: Word, lang: Lang, cut: string[]): string | undefined {
+function shownIn(w: Word, lang: Lang, cut: string[]): string | undefined {
   const k = tidy(w.forms[lang].bare);
   if (cut.includes(k)) return k;
   if ((w.pos !== "n" && w.pos !== "adj") || k.length < 5 || k.includes(" ")) return undefined;
@@ -54,7 +54,7 @@ const days = (day: string) => { const [y, m, d] = day.split("-").map(Number) as 
 const FIRST = days("2026-12-27");
 
 /** Las palabras de una frase que hay que deducir: las que se escriben igual en la lengua de uno no tienen misterio. */
-export function riddles(p: Puzzle, lang: Lang, from: Lang | null, words: Map<string, Word>): Word[] {
+function riddles(p: Puzzle, lang: Lang, from: Lang | null, words: Map<string, Word>): Word[] {
   const flat = (w: Word, l: Lang) => stripAccents(w.forms[l].bare.toLowerCase());
   return p.words.map((id) => words.get(id)).filter((w): w is Word => !!w && (!from || flat(w, lang) !== flat(w, from))).slice(0, 5);
 }
@@ -103,6 +103,6 @@ export function askAbout(p: Puzzle, lang: Lang, from: Lang | null, words: Map<st
   return asks.sort((a, b) => a.at - b.at);
 }
 
-export const SQUARE: Record<string, string> = { "2": "🟩", "1": "🟨", "0": "🟥" };
+const SQUARE: Record<string, string> = { "2": "🟩", "1": "🟨", "0": "🟥" };
 /** Lo que se comparte: el resultado, sin la frase, para no estropeársela a nadie. */
 export const squares = (marks: string): string => [...marks].map((x) => SQUARE[x] ?? "").join("");

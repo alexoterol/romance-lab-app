@@ -3,9 +3,6 @@ import { File, FileMode, Paths } from "expo-file-system";
 import { isAvailableAsync, shareAsync } from "expo-sharing";
 import type { Source } from "../core/zip";
 
-/** Nombre que aceptan Android y Windows. */
-export const fileName = (s: string, ext: string) => `${s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^\w]+/g, "-").replace(/^-|-$/g, "") || "romanica"}.${ext}`;
-
 /** Ofrece el archivo a otra app: Archivos, Drive, AnkiDroid o el correo. */
 export async function saveText(name: string, text: string, mimeType = "text/plain"): Promise<boolean> {
   if (!(await isAvailableAsync())) return false;

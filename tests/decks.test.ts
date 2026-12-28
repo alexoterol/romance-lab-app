@@ -199,7 +199,7 @@ describe("intercambio con Anki", () => {
   it("lo que sale vuelve a entrar igual", () => {
     const notes = [{ front: 'dire "ciao"', back: "a = b\nen dos líneas", example: "Uno, due; tre." }, { front: "l'uomo", back: "el hombre" }];
     // En Anki el ejemplo va debajo del significado: la nota básica solo tiene dos campos.
-    expect(parseAnki(toAnki("Prueba", notes, "romanica it")).notes).toEqual(notes.map(({ example, ...n }) => ({ ...n, back: example ? `${n.back}\n${example}` : n.back })));
+    expect(parseAnki(toAnki("Prueba", notes, "romanicalang it")).notes).toEqual(notes.map(({ example, ...n }) => ({ ...n, back: example ? `${n.back}\n${example}` : n.back })));
     expect(parseAnki(toLines(notes)).notes).toEqual(notes);
     for (const l of LANGS) {
       const all = itemsFor(l, st, "es").map((x) => ({ front: x.target, back: x.gloss }));
@@ -221,7 +221,7 @@ describe("guardado", () => {
     const d = disk();
     let s = full();
     d.write(diff(null, s));
-    expect((await open(d.read))!.state).toEqual(round(s));
+    expect((await open(d.read))!).toEqual(round(s));
     const id = Object.keys(s.cards).find((k) => k.startsWith("r:"))!;
     const n = reduce(s, { type: "answer", lang: "pt", ok: true, cardId: id, rating: Rating.Good, now: day(5) });
     const step = diff(s, n);
@@ -229,7 +229,7 @@ describe("guardado", () => {
     d.write(step);
     s = reduce(n, { type: "dropDeck", id: "m1" });
     d.write(diff(n, s));
-    expect((await open(d.read))!.state).toEqual(round(s));
+    expect((await open(d.read))!).toEqual(round(s));
     expect([...d.m.keys()].some((k) => k.includes(":d:"))).toBe(false);
   });
   it("un mazo enorme se reparte, se vuelve a juntar y no deja restos al encoger", async () => {
@@ -240,30 +240,18 @@ describe("guardado", () => {
     const rows = () => [...d.m].filter(([k]) => k.includes(":d:a1"));
     expect(rows().length).toBeGreaterThan(3);
     for (const [, v] of rows()) expect(Buffer.byteLength(v)).toBeLessThan(1_500_000);
-    expect((await open(d.read))!.state.mine).toEqual([big]);
+    expect((await open(d.read))!.mine).toEqual([big]);
     const less = reduce(s, { type: "deck", deck: { ...big, cards: big.cards.slice(0, 5) } });
     d.write(diff(s, less));
     expect(rows()).toHaveLength(2);
-    expect((await open(d.read))!.state.mine[0]!.cards).toHaveLength(5);
-    // Así lo guardaba la 0.4.
-    d.m.set("romanica:v2:d:a1", JSON.stringify({ ...big, cards: big.cards.slice(0, 2) }));
-    expect((await open(d.read))!.state.mine[0]!.cards).toHaveLength(2);
-  });
-  it("abre lo que guardó la 0.3 en una sola clave", async () => {
-    const { mine: _m, ...rest } = reduce(base, { type: "addCards", cards: lessonCards(UNITS[0]!, "pt", wordsById, day(0)) });
-    const { deckNew: _a, deckDir: _b, deckEar: _c, retention: _d, ...settings } = rest.settings!;
-    const old = { ...rest, settings };
-    const got = await open(async () => ({ "romanica:v2": JSON.stringify(old) }));
-    expect(got!.old).toBe(true);
-    expect(got!.state.cards).toEqual(old.cards);
-    expect(got!.state.settings).toMatchObject({ deckNew: 10, retention: 0.9 });
+    expect((await open(d.read))!.mine[0]!.cards).toHaveLength(5);
   });
   it("un cajón roto no tira los demás", async () => {
     const d = disk();
     const s = full();
     d.write(diff(null, s));
     d.m.set("romanica:v2:c3", "{roto");
-    const got = (await open(d.read))!.state;
+    const got = (await open(d.read))!;
     expect(Object.keys(got.cards).length).toBeGreaterThan(Object.keys(s.cards).length * 0.9);
   });
   it("con todas las tarjetas posibles, ninguna fila se acerca al límite de Android", () => {

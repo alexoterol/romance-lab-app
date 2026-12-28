@@ -25,7 +25,7 @@ export const nextReading = (lang: Lang, level: Level, heard: Record<string, Lang
 
 export const wordsById: Map<string, Word> = new Map(WORDS.map((w) => [w.id, w]));
 export const unitsById: Map<string, Unit> = new Map(UNITS.map((u) => [u.id, u]));
-export const drillsById: Map<string, Cloze> = new Map(UNITS.flatMap((u) => u.drills.map((d) => [d.id, d] as const)));
+const drillsById: Map<string, Cloze> = new Map(UNITS.flatMap((u) => u.drills.map((d) => [d.id, d] as const)));
 
 /** Los puentes de terminación reciben sus palabras del léxico. */
 export const bridges: Bridge[] = BRIDGES.map((b) =>

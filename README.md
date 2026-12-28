@@ -1,8 +1,8 @@
-# Romanica
+# RomanicaLang
 
 App para aprender portugués, italiano, francés y español como un solo sistema. Lo que ya hablas es el punto de partida: *noche, noite, notte, nuit* no son cuatro palabras, son una regla.
 
-Expo SDK 58, React Native, TypeScript. Funciona sin conexión y sin cuenta. El A1 es gratis; un solo pago dentro de la app abre de A2 a B2.
+Expo SDK 58, React Native, TypeScript. Funciona sin conexión y sin cuenta. El A1 es gratis y sin anuncios; de A2 a B2 se elige entre un solo pago o seguir gratis con anuncios.
 
 ## Arrancar
 
@@ -11,7 +11,7 @@ npm install
 npx expo start      # escanea el código con Expo Go
 ```
 
-En Expo Go no hay tienda, los avisos pueden no funcionar y al grabarse solo se puede comparar de oído: para probar la compra, los avisos y que el teléfono diga qué entendió hace falta compilar.
+En Expo Go no hay tienda ni anuncios, los avisos pueden no funcionar y al grabarse solo se puede comparar de oído. Para probar eso hace falta compilar.
 
 | Comando | Qué hace |
 |---|---|
@@ -19,10 +19,11 @@ En Expo Go no hay tienda, los avisos pueden no funcionar y al grabarse solo se p
 | `npm run typecheck` | Tipos de toda la app |
 | `npm run content` | Recompila `content/*.psv` a `src/content/generated.ts` |
 | `npm run check` | Lista las excepciones de cada puente |
-| `npm run store` | Comprueba los límites y las cifras de la ficha de Play |
+| `npm run store` | Comprueba la ficha de Play y dice qué falta por rellenar antes de publicar |
 | `npx eas-cli build -p android --profile preview` | APK para instalar, con todo abierto (pide cuenta de Expo) |
+| `npx eas-cli build -p android --profile anuncios` | APK como el de la tienda, con anuncios de prueba |
 
-Al subirlo a GitHub, `.github/workflows/app.yml` pasa las pruebas y deja un APK de prueba en la pestaña Actions. Ese flujo todavía no se ha ejecutado nunca.
+Al subirlo a GitHub, `.github/workflows/app.yml` pasa las pruebas y deja un APK de prueba en la pestaña Actions.
 
 ## Qué hay
 
@@ -42,17 +43,36 @@ Al subirlo a GitHub, `.github/workflows/app.yml` pasa las pruebas y deja un APK 
 - **Guías:** 17 técnicas de memoria con sus fuentes, la pronunciación de cada lengua con palabras para oír, y de dónde vienen las cuatro.
 - **Diccionario:** 2.528 palabras en las cuatro lenguas, 2.452 de ellas con frase de ejemplo. Aparte, 197 palabras muy usadas que solo tiene una lengua (*jeito*, *magari*, *truc*).
 - **338 frases, 78 verbos en seis tiempos, 24 diálogos, 113 falsos amigos,** también para quien aprende español. Fichas de nueve exámenes oficiales con su fuente.
-- Interfaz en español e inglés, modo oscuro, voz del propio teléfono (se puede elegir cuál lee cada lengua), portugués de Brasil o de Portugal, copia de seguridad en archivo.
+- Interfaz en español e inglés, modo oscuro, voz del propio teléfono (se puede elegir cuál lee cada lengua), portugués de Brasil o de Portugal, copias de seguridad.
 
-## Qué es gratis y qué se paga
+## Qué está abierto y qué se elige
 
-Todo se decide en `src/core/access.ts`, y el identificador del producto está en `src/config.ts`.
+Todo se decide en `src/core/access.ts`. El producto, los bloques de anuncios y el correo están en `src/config.ts`.
 
-- **Gratis:** las 9 unidades de A1 en las cuatro lenguas, su prueba, el mazo de A1 y otros cuyas tarjetas son todas de A1, las lecturas y los diálogos de ese nivel, las expresiones con animales, los 12 primeros verbos, los puentes, Descifra, el diccionario, los juegos y las guías. Quien empieza más arriba tiene de muestra la unidad en la que lo sitúa la prueba.
-- **De pago:** lo demás, de A2 a B2, y traer mazos de Anki.
-- **No se cierra nunca** lo que es de quien estudia: los repasos de lo ya visto, los mazos propios, la copia de seguridad y los ajustes.
+- **Abierto y sin anuncios:** las 9 unidades de A1 en las cuatro lenguas, su prueba, el mazo de A1 y otros cuyas tarjetas son todas de A1, las lecturas y los diálogos de ese nivel, las expresiones con animales, los 12 primeros verbos, los puentes, Descifra, el diccionario, los juegos y las guías. Quien empieza más arriba tiene de muestra la unidad en la que lo sitúa la prueba.
+- **De A2 a B2, y traer mazos de Anki:** un solo pago, o gratis con anuncios.
+- **No se cierra nunca** lo que es de quien estudia: los repasos de lo ya visto, los mazos propios, las copias y los ajustes.
 
-La compra va por la tienda del teléfono con `expo-iap`, sin servidor propio. Se guarda aparte del progreso, así que una copia de seguridad no la lleva. Con `EXPO_PUBLIC_FULL=1` la app sale con todo abierto y sin pantalla de compra: así compila el perfil `preview`, y así se haría si se prefiere venderla de pago en la descarga.
+**La compra** va por la tienda del teléfono con `expo-iap`, sin servidor propio.
+
+**Los anuncios** (`src/ui/ads.ts`, `adBreak.tsx`) son de AdMob, a pantalla completa y sin personalizar. Salen justo antes de los resultados de una lección, un mazo, un dictado o una prueba de A2 a B2, con tres minutos de descanso como mínimo. Nunca a mitad de un ejercicio, en el A1 ni en los repasos. Si no hay conexión o no hay anuncio, se sigue sin esperar. La librería no se carga hasta que se elige esa opción, y donde la ley lo exige pide antes el consentimiento.
+
+Las dos cosas se guardan aparte del progreso, así que una copia de seguridad no las lleva. Con `EXPO_PUBLIC_FULL=1` la app sale con todo abierto, sin compra ni anuncios: así compila el perfil `preview`.
+
+## Cómo se guarda el progreso
+
+No hay servidor ni cuentas: todo vive en el teléfono, en la base de datos de AsyncStorage (`src/ui/store.tsx`, `src/core/storage.ts`).
+
+- **Al momento:** cada respuesta se escribe a las 150 milésimas, y lo pendiente se escribe al salir de la app. Si falla, la app avisa y lo vuelve a intentar.
+- **En 32 cajones compactos,** porque Android no lee filas de más de 2 MB. Cada respuesta reescribe solo el suyo, y un cajón estropeado no tira los demás.
+- **Una copia automática al día** (`src/ui/copies.ts`), en un archivo aparte. Quedan las tres últimas. Antes de borrar o sustituir el progreso se hace otra.
+- **Si no se puede leer,** no se escribe nada encima: se ofrece reintentar o seguir desde una copia.
+- **La copia del sistema:** Android guarda la app en la cuenta de Google de cada cual, y iOS, en iCloud, si están activadas. `plugins/datos.js` deja fuera los audios de Anki y las copias automáticas, porque Android cancela la copia entera si pasa de 25 MB.
+- **Una copia en archivo,** desde Ajustes, para llevarla a otro teléfono. Se abre desde ahí o desde la bienvenida. Con una semana de estudio, Progreso recuerda hacerla, y después una vez al mes.
+
+Una copia guarda las tarjetas y el progreso, pero no los audios ni las imágenes traídos de Anki. Se recuperan volviendo a traer el mazo.
+
+No se puede cambiar la clave `romanica:v2` ni el paquete de la app: quien actualizara se quedaría sin progreso.
 
 ## Cómo funcionan los mazos
 
@@ -82,9 +102,7 @@ En Mazos, Míos, «Traer un mazo de Anki» abre `.apkg` y `.colpkg`, además de 
 
 «Llevar a Anki» hace el camino contrario con un archivo de texto, sin audios.
 
-El lector de zip, de SQLite y de los paquetes es TypeScript sin código nativo (`src/core/zip.ts`, `sqlite.ts`, `apkg.ts`) y lee el archivo por partes, así que un mazo de cientos de megas no se carga entero en memoria. Los paquetes de prueba de `tests/anki` salieron de la librería oficial de Anki, y uno (`generado.apkg`) de `genanki`. `plugins/anki.js` amplía en Android la base de datos de los textos y deja los audios fuera de la copia de seguridad, que se cancelaría al pasar de 25 MB. En Expo Go esos dos ajustes no se aplican: ahí un mazo de muchos miles de notas puede no caber, y la app avisa.
-
-El progreso se guarda en 32 cajones compactos en lugar de uno solo, porque Android no lee filas de más de 2 MB. Lo guardado por la 0.3 se convierte solo al abrir.
+El lector de zip, de SQLite y de los paquetes es TypeScript sin código nativo (`src/core/zip.ts`, `sqlite.ts`, `apkg.ts`) y lee el archivo por partes, así que un mazo de cientos de megas no se carga entero en memoria. Los paquetes de prueba de `tests/anki` salieron de la librería oficial de Anki, y uno (`generado.apkg`) de `genanki`. `plugins/datos.js` amplía en Android la base de datos. En Expo Go no se aplica: ahí un mazo de muchos miles de notas puede no caber, y la app avisa.
 
 ## Cómo funciona «En voz alta»
 
@@ -104,56 +122,28 @@ Con voces sintéticas y un reconocedor pequeño sin conexión, las nativas sacar
 
 Un metaanálisis de 15 estudios encontró un efecto medio al practicar la pronunciación con reconocimiento de voz (g = 0,69), mayor en los sonidos sueltos que en la entonación, y mayor cuando se corrige que cuando solo se transcribe. Eran estudiantes de inglés.
 
-## Cuatro decisiones que conviene conocer
+## Tres decisiones que conviene conocer
 
-**Una tarjeta por lengua.** La versión 0.1 ponía las cuatro formas en una sola tarjeta. Era un error: fallar una obligaba a repasar las cuatro, y la curva de memoria no describía ninguna.
+**Una tarjeta por lengua.** Con las cuatro formas en una sola tarjeta, fallar una obligaría a repasar las cuatro, y la curva de memoria no describiría ninguna.
 
-**Lenguas escalonadas.** Cada lengua espera a que la anterior haya hecho dos lecciones más. En un estudio del Instituto Max Planck, aprender palabras en español empeoró el acceso a las mismas palabras en inglés que los participantes ya sabían. Otro, con una lengua artificial parecida al inglés y al español, encontró que el parecido estorba al principio y ayuda después. No conozco un estudio que compare este escalonado concreto con aprenderlas a la vez, así que es una apuesta razonada y se puede desactivar en Ajustes. El README anterior decía que la investigación demostraba que aprenderlas juntas es más rápido; no lo demuestra.
-
-**Una sola app.** La 0.8 reúne lo que tenía Romance Lab, otra app del mismo autor: la práctica en voz alta, los reflexivos, los adverbios y la racha que perdona. Lo demás ya estaba en Romanica, o no encajaba con ella, como los puntos y los niveles.
+**Lenguas escalonadas.** Cada lengua espera a que la anterior haya hecho dos lecciones más. En un estudio del Instituto Max Planck, aprender palabras en español empeoró el acceso a las mismas palabras en inglés que los participantes ya sabían. Otro, con una lengua artificial parecida al inglés y al español, encontró que el parecido estorba al principio y ayuda después. No conozco un estudio que compare este escalonado concreto con aprenderlas a la vez, así que es una apuesta razonada y se puede desactivar en Ajustes.
 
 **La app reconoce a las hermanas.** Si preguntas por *noite* y escribes *notte*, no lo trata como errata: te dice que es italiano y lleva la cuenta de qué lengua se te cuela en cuál.
 
 ## Cómo se comprobó el contenido
 
-El contenido es original. Se contrastó con herramientas independientes:
+El contenido es original y lo escribió un modelo de lenguaje. Se contrastó con herramientas independientes:
 
-- **Ortografía:** todas las palabras y frases, contra los diccionarios Hunspell de cada lengua.
-- **Conjugación:** 4.428 formas contra `verbecc`. Salió un error propio (*faca* por *faça*), corregido. Las demás diferencias son variantes antiguas o fallos de la herramienta.
-- **Género:** 1.040 sustantivos contra los modelos de spaCy. Las ocho discrepancias eran errores del modelo.
+- **Ortografía:** todo, contra los diccionarios Hunspell de cada lengua.
+- **Conjugación:** 9.795 formas contra `verbecc`. Las 63 diferencias son fallos de la herramienta o variantes admitidas.
+- **Género y concordancia:** los sustantivos, contra los diccionarios de Apertium y los modelos de spaCy. Los avisos se leyeron uno por uno.
+- **Traducción:** 2.338 palabras, contra Apertium y Open Multilingual WordNet. Las 425 con alguna forma sin confirmar se leyeron a mano. Las lecturas, las expresiones y las últimas 190 palabras no pasaron por esto.
+- **Ejemplos:** que cada palabra aparezca de verdad en su frase, y que horas, edades y cantidades sean las mismas en las cinco columnas.
+- **Hechos:** los estudios que citan las guías y lo que cuentan las lecturas de historia se buscaron en fuentes externas. De las etimologías de los ganchos solo se contrastaron cuatro de las más dudosas.
+- **Naturalidad:** otro modelo de lenguaje leyó el portugués, el italiano y el francés, e hizo 202 observaciones, casi todas corregidas. El español y las dos unidades de A2 sobre reflexivos y adverbios no pasaron por esa lectura.
+- **Lo que cubre:** contando las formas de cada palabra, alrededor del 91 % de lo que se dice en subtítulos en español y portugués, el 86 % en italiano y el 90 % en francés. Es una medida aproximada.
 
-Lo añadido en la 0.3 (explicaciones, seis unidades, trucos, ganchos y guías) pasó por:
-
-- **Ortografía:** cada forma citada lleva la marca de su lengua, así que se pudo revisar con el Hunspell que le toca.
-- **Género:** todas las parejas de artículo y nombre, contra el diccionario de la app.
-- **Persona:** las terminaciones que siguen a un pronombre en las cuatro lenguas.
-- **Estudios:** los que citan las técnicas de memoria se buscaron antes de escribir. Las técnicas sin estudio lo dicen.
-
-De las etimologías de los ganchos se buscaron cuatro de las más dudosas (*ontem*, *prosciutto*, *melocotón*, *loja*) y las cuatro se sostienen; el resto no se ha contrastado una por una con un diccionario etimológico. Las que son solo una imagen avisan de que no son el origen.
-
-Lo añadido en la 0.4 (B2, 1.923 palabras, frases, verbos, diálogos) pasó por:
-
-- **Traducción:** las 2.338 palabras de entonces, contra los diccionarios de Apertium y Open Multilingual WordNet. En 425 había al menos una forma que ninguno de los dos confirmaba, casi siempre por ser expresiones de varias palabras; se leyeron a mano.
-- **Género:** 5.329 formas de sustantivos contra los diccionarios morfológicos de Apertium. 4.927 confirmadas; las 26 discrepancias eran ruido del diccionario; el resto se leyó.
-- **Conjugación:** 9.795 formas contra `verbecc`, con 63 diferencias, todas fallos de la herramienta o variantes admitidas.
-- **Ejemplos:** que cada palabra aparezca de verdad en su frase, en las cuatro lenguas.
-- **Ortografía:** unas 216.000 palabras de texto, contra Hunspell.
-- **Lo que cubre:** se compararon las palabras con listas de frecuencia de subtítulos (FrequencyWords, OpenSubtitles). Contando las formas de cada palabra y las gramaticales, lo que se enseña cubre alrededor del 91 % de lo que se dice en español, el 91 % en portugués, el 86 % en italiano y el 90 % en francés. Es una medida aproximada: cuenta como sabida cualquier forma de una palabra enseñada. Las listas sirvieron para buscar huecos y no van en la app.
-
-Lo añadido en la 0.6 (lecturas, expresiones, diálogos, falsos amigos y 190 palabras) pasó por:
-
-- **Ortografía:** todo, contra Hunspell en su lengua.
-- **Concordancia:** artículos y adjetivos con su nombre en 894 frases por lengua, con los modelos de spaCy. Los avisos se leyeron uno por uno y eran errores del modelo.
-- **Cifras:** que las horas, edades y cantidades de cada frase sean las mismas en las cinco columnas.
-- **Hechos:** lo que cuentan las tres lecturas de historia (Fibonacci; *azúcar*, *algodón* y *tomate*; el latín, su lista de errores y el concilio de Tours) se buscó en fuentes externas. Las personas y los lugares de las demás son inventados.
-
-Las traducciones nuevas no se compararon con Apertium, como sí se hizo en la 0.4, y nadie ha confirmado que cada expresión siga en uso.
-
-En la 0.7, otro modelo de lenguaje leyó todo el contenido en portugués, italiano y francés, como lo haría un lector nativo exigente. Hizo 202 observaciones: 42 huecos en los que una opción «mala» también valía o podía valer, calcos del español en frases sueltas y unas veinticinco palabras del diccionario poco naturales (*fameux* por *célèbre*, *ordenado* por *salário*). Se revisaron una por una y se corrigieron casi todas. Las lecturas y los diálogos fueron lo que mejor salió. El español no pasó por esa lectura.
-
-Lo añadido en la 0.8 (dos unidades de A2, 25 huecos y 8 patrones) pasó por Hunspell y por las reglas de las pruebas. No lo ha leído ningún otro modelo ni ningún hablante nativo.
-
-Nada de eso sustituye a un hablante nativo. Las frases y las explicaciones las escribió un modelo de lenguaje, y una frase puede ser correcta y sonar rara. Antes de cobrar por la app, alguien debería leerlas en cada lengua.
+Nada de eso sustituye a un hablante nativo: una frase puede ser correcta y sonar rara. Antes de publicar, alguien debería leerlas en cada lengua.
 
 ## Estructura
 
@@ -163,11 +153,11 @@ scripts/        compilan y revisan el contenido
 src/core/       motor sin dependencias de React Native: corrección, repaso, plan, conjugador, predicción
 src/content/    unidades, puentes, ganchos, verbos, diálogos, exámenes
   depth/        la explicación larga de cada unidad, por niveles, y los trucos por lengua
-  late/         las unidades de B1 y B2 añadidas en la 0.4, y las dos de A2 de la 0.8
+  late/         más unidades de A2, B1 y B2, cada una con su explicación
   guides/       memoria, pronunciación e historia
-src/ui/         tema, componentes, almacenamiento, voz, grabación, reconocimiento, avisos y compra
+src/ui/         tema, componentes, almacenamiento, copias, voz, grabación, avisos, compra y anuncios
 src/screens/    pantallas
-plugins/        ajustes de Android: mazos de Anki y micrófono opcional
+plugins/        ajustes de Android: tamaño y copia de los datos, y micrófono opcional
 store/          textos, imágenes, privacidad y pasos para Play Store
 tests/
 ```
@@ -205,14 +195,12 @@ Los textos largos marcan las formas que citan, y la app las pinta con el color d
 
 ## Lo que falta
 
-- Probarla en teléfonos reales: hasta ahora se ha ejecutado en navegador y se ha empaquetado el código para Android e iOS, pero no se ha compilado un APK. La compra, los avisos, la grabación y el reconocimiento de voz no se han probado nunca en un teléfono; la compra ni siquiera se puede probar hasta que la app esté en Play Console.
-- Decidir el nombre: hubo un juego del Ministerio de Cultura francés que se llamaba igual. Está explicado en `store/LANZAMIENTO.md`.
+- Rellenar los datos de quien publica: `npm run store` dice cuáles.
+- Probarla en teléfonos reales: hasta ahora se ha ejecutado en navegador y se ha empaquetado el código para Android e iOS. La compra, los anuncios, los avisos, la grabación y el reconocimiento de voz no se han probado nunca en un teléfono.
 - Revisión por hablantes nativos.
-- Voces grabadas: hoy la voz es la del teléfono, y su calidad depende del aparato.
-  Al tocar `src/core/voices.ts`: a Android se le pide la lengua sin región («es», no «es-MX»). Con ella, `expo-speech` 58 falla por dentro y pone el idioma del teléfono, y el español podía sonar a inglés.
-- La copia de seguridad guarda las tarjetas y el progreso, pero no los audios ni las imágenes traídos de Anki. Se recuperan volviendo a traer el mazo.
+- Voces grabadas: hoy la voz es la del teléfono, y su calidad depende del aparato. Al tocar `src/core/voices.ts`: a Android se le pide la lengua sin región («es», no «es-MX»). Con ella, `expo-speech` 58 falla por dentro y pone el idioma del teléfono, y el español suena a inglés.
 - Probar el importador con mazos reales de AnkiWeb: hasta ahora solo ha leído paquetes creados para las pruebas.
-- Cuentas y sincronización, si se quieren; hoy el progreso vive en el teléfono.
+- Sincronizar entre teléfonos, si se quiere.
 
 El camino hasta la tienda está en `store/LANZAMIENTO.md`.
 

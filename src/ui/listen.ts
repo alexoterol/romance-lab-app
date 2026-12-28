@@ -17,6 +17,7 @@ import { Platform } from "react-native";
 import type { Settings } from "../core/state";
 import type { Lang } from "../core/types";
 import { dropTake } from "./media";
+import { TAKE } from "../core/files";
 import { localeOf } from "./speech";
 
 type Module = typeof import("expo-speech-recognition")["ExpoSpeechRecognitionModule"];
@@ -82,8 +83,6 @@ export interface Ears {
 }
 export interface Listening { stop: () => void; cancel: () => void }
 
-/** La grabación va siempre al mismo archivo. */
-export const TAKE = "romanica-toma.wav";
 export const LONGEST = 15_000;
 /** Lo que se espera la respuesta después de parar. */
 export const GRACE = 5_000;

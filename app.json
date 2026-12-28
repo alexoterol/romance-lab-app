@@ -1,18 +1,19 @@
 {
   "expo": {
-    "name": "Romanica",
-    "slug": "romanica",
-    "version": "0.8.1",
+    "name": "RomanicaLang",
+    "slug": "romanicalang",
+    "version": "0.9.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
-    "scheme": "romanica",
+    "scheme": "romanicalang",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.romanica.app"
+      "bundleIdentifier": "com.romanicalang.app",
+      "infoPlist": { "RCTAsyncStorageExcludeFromBackup": false }
     },
     "android": {
-      "package": "com.romanica.app",
+      "package": "com.romanicalang.app",
       "allowBackup": true,
       "blockedPermissions": [
         "android.permission.READ_EXTERNAL_STORAGE",
@@ -34,8 +35,9 @@
       ["expo-audio", {"microphonePermission": "Para grabarte y compararte con el modelo. La grabación no sale del teléfono.", "recordAudioAndroid": true, "enableBackgroundPlayback": false}],
       ["expo-speech-recognition", {"microphonePermission": "Para grabarte y compararte con el modelo. La grabación no sale del teléfono.", "speechRecognitionPermission": "Para decirte qué palabras se entienden cuando lees en voz alta. Se hace dentro del teléfono."}],
       ["expo-notifications", {"icon": "./assets/aviso.png", "color": "#2440B3", "enableRemoteNotifications": false}],
+      ["react-native-google-mobile-ads", {"androidAppId": "ca-app-pub-3940256099942544~3347511713", "iosAppId": "ca-app-pub-3940256099942544~1458002511", "delayAppMeasurementInit": true}],
       ["expo-iap", {"android": {"store": "play"}}],
-      "./plugins/anki",
+      "./plugins/datos",
       "./plugins/micro"
     ]
   }

@@ -29,7 +29,7 @@ export function RemindCard({ settings }: { settings?: boolean }) {
         {HOURS.map((h) => <Chip key={h} label={show(h)} on={st.remind === h * 60} onPress={() => void set(h)} />)}
         {settings || st.remind !== null ? <Chip label={L("Nunca", "Never")} on={st.remind === null} onPress={() => void set(null)} /> : null}
       </View>
-      {denied ? <Notice quiet text={L("El teléfono no deja a Romanica enviar avisos. Se cambia en los ajustes del teléfono, en Notificaciones.", "Your phone doesn't let Romanica send notifications. You can change that in the phone's settings, under Notifications.")} /> : null}
+      {denied ? <Notice quiet text={L("El teléfono no deja a RomanicaLang enviar avisos. Se cambia en los ajustes del teléfono, en Notificaciones.", "Your phone doesn't let RomanicaLang send notifications. You can change that in the phone's settings, under Notifications.")} /> : null}
       <Txt k="small" soft>{L("Uno al día con lo que te toca, y ninguno si ya estudiaste. Si faltas una semana, para.", "One a day with what's due, and none if you've already studied. If you're away for a week, it stops.")}</Txt>
     </>
   );

@@ -3,6 +3,8 @@ import { BackHandler, Pressable, Text, View } from "react-native";
 import { bridgesById, wordsById } from "../content";
 import { LANGS, type Lang } from "../core/types";
 import { Options, type Picked } from "../ui/answer";
+import { CopyPicker } from "../ui/CopyPicker";
+import { Disclosure } from "../ui/deep";
 import { Button, Chip, Choice, Icon, s, Screen, Txt, WordWall } from "../ui/kit";
 import { say } from "../ui/speech";
 import { useApp } from "../ui/store";
@@ -59,7 +61,7 @@ export default function Welcome() {
           <>
             <View style={[s.column, { gap: 8, paddingBottom: 20 }]}>
               <Txt k="title">{L("No son cuatro palabras. Es una regla.", "They aren't four words. They're one rule.")}</Txt>
-              <Txt soft>{L("Romanica te enseña las lenguas romances por lo que ya sabes.", "Romanica teaches you the Romance languages as one system.")}</Txt>
+              <Txt soft>{L("RomanicaLang te enseña las lenguas romances por lo que ya sabes.", "RomanicaLang teaches you the Romance languages as one system.")}</Txt>
             </View>
             <WordWall word={NIGHT} bridge={RULE} size={34} slim />
           </>
@@ -76,6 +78,9 @@ export default function Welcome() {
             </Txt>
           ) : null}
         </View>
+        <Disclosure label={L("Ya la usaba en otro teléfono", "I used it on another phone")}>
+          <CopyPicker quiet onPick={(x) => dispatch({ type: "load", state: x })} />
+        </Disclosure>
       </Screen>
     );
 
@@ -135,7 +140,7 @@ export default function Welcome() {
       </View>
       <Txt k="small" soft>{L("Lo cambias cuando quieras en Ajustes.", "You can change this any time in Settings.")}</Txt>
       <View style={{ borderTopWidth: 1, borderTopColor: p.line, paddingTop: 14 }}>
-        <Txt k="small" soft>{L("Sin cuenta, sin anuncios y sin conexión. Lo que estudias no sale de tu teléfono.", "No account, no ads, no connection needed. What you study stays on your phone.")}</Txt>
+        <Txt k="small" soft>{L("Sin cuenta y sin conexión. Tu progreso se guarda automáticamente en tu teléfono.", "No account and no connection needed. Your progress is saved automatically, on your phone.")}</Txt>
       </View>
     </Screen>
   );

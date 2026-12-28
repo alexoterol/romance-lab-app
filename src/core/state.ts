@@ -1,5 +1,5 @@
 import type { Grade } from "ts-fsrs";
-import { grade, isExercise, newCard, Rating, RETENTION, State, unpackCard, type Card, type PackedCard } from "./srs";
+import { grade, isExercise, newCard, RETENTION, State, unpackCard, type Card, type PackedCard } from "./srs";
 import { nextSpoken, type Spoken } from "./aloud";
 import type { Clarity } from "./spoken";
 import { LANGS, type Lang, type Level, type UiLang, type Unit, type Word } from "./types";
@@ -15,6 +15,8 @@ export interface Settings {
   /** Tarjetas nuevas al día. */
   dailyNew: number;
   ptVariant: "BR" | "PT";
+  /** Día en que se guardó la última copia fuera de la app. */
+  copied: string | null;
   /** Voz del aparato elegida a mano para una lengua. Sin ella, la mejor que haya. */
   voices: Partial<Record<Lang, string>>;
   autoplay: boolean;
@@ -33,9 +35,9 @@ export interface Settings {
 }
 
 /** Una prueba de nivel aprobada. */
-export interface Pass { level: Level; day: string; score: number; total: number }
+interface Pass { level: Level; day: string; score: number; total: number }
 /** Las tres cosas del plan de un día. */
-export type PlanItem = "review" | "lesson" | "extra";
+type PlanItem = "review" | "lesson" | "extra";
 
 /** Mazo creado o importado por quien estudia. */
 export interface MyDeck {
@@ -149,7 +151,7 @@ export type Action =
   | { type: "note"; word: string; text: string }
   | { type: "reset" };
 
-export const DEFAULTS: Settings = { ui: "es", knows: ["es"], learning: ["pt", "it", "fr"], staggered: true, dailyNew: 8, ptVariant: "BR", voices: {}, autoplay: true, marks: true, deckNew: 10, retention: 0.9, deckDir: "read", deckEar: false, remind: null };
+export const DEFAULTS: Settings = { ui: "es", knows: ["es"], learning: ["pt", "it", "fr"], staggered: true, dailyNew: 8, ptVariant: "BR", copied: null, voices: {}, autoplay: true, marks: true, deckNew: 10, retention: 0.9, deckDir: "read", deckEar: false, remind: null };
 
 export const halfKey = (unit: string, lang: Lang) => `${unit}:${lang}`;
 
@@ -261,7 +263,7 @@ export function parseBackup(raw: string): AppState | null {
     if (x?.v !== 2 || typeof x.cards !== "object" || !x.cards) return null;
     const okLang = (l: unknown) => LANGS.includes(l as Lang);
     const cards: AppState["cards"] = {};
-    // Las copias hasta la 0.3 traen las tarjetas enteras; desde la 0.4, compactas.
+    // Las copias antiguas traen las tarjetas enteras; las de ahora, compactas.
     for (const [id, y] of Object.entries(x.cards)) {
       const c = Array.isArray(y) ? unpackCard(id, y) : y;
       if (!c || typeof c.id !== "string" || !okLang(c.lang) || Number.isNaN(Date.parse(c.due))) return null;
@@ -330,6 +332,13 @@ export function streakOf(days: AppState["days"], now = new Date()): Streak {
   return { run, longest, rest, used };
 }
 export const streak = (days: AppState["days"], now = new Date()): number => streakOf(days, now).run;
+
+/** Con una semana de estudio ya hay algo que perder: toca copia si no hay ninguna, o si la última tiene más de un mes. */
+export function copyDue(s: AppState, now = new Date()): boolean {
+  if (Object.keys(s.days).length < 7) return false;
+  const last = s.settings?.copied;
+  return !last || dayNumber(dayKey(now)) - dayNumber(last) > 30;
+}
 
 /** La otra cara de la misma palabra ya salió hoy: verla ahora sería hacer trampa. */
 export function buried(cards: AppState["cards"], id: string, now: Date): boolean {
@@ -412,4 +421,3 @@ export function lessonCards(unit: Unit, lang: Lang, words: Map<string, Word>, no
   ];
 }
 
-export { Rating };

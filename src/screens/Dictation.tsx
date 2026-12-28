@@ -4,6 +4,7 @@ import { readingsById } from "../content";
 import { shuffle } from "../core/exercises";
 import { dictation } from "../core/text";
 import type { Props } from "../Navigation";
+import { AfterAd } from "../ui/adBreak";
 import { Accents, Ask, Compared } from "../ui/answer";
 import { Button, Icon, Screen, Txt } from "../ui/kit";
 import { hush, say, useVoices } from "../ui/speech";
@@ -35,10 +36,12 @@ export default function Dictation({ route, navigation }: Props<"Dictation">) {
 
   if (!x)
     return (
-      <Screen title={L("Dictado terminado", "Dictation complete")} onBack={navigation.goBack} footer={<Button label={L("Listo", "Done")} onPress={navigation.goBack} />}>
-        <Txt>{L(`Cazaste ${score.right} de ${score.total} palabras de oído.`, `You caught ${score.right} of ${score.total} words by ear.`)}</Txt>
-        <Txt soft>{L("Vuelve a oír el texto entero ahora: lo que antes era un río empieza a tener palabras.", "Play the whole text again now: what used to be a blur starts to have words in it.")}</Txt>
-      </Screen>
+      <AfterAd>
+        <Screen title={L("Dictado terminado", "Dictation complete")} onBack={navigation.goBack} footer={<Button label={L("Listo", "Done")} onPress={navigation.goBack} />}>
+          <Txt>{L(`Cazaste ${score.right} de ${score.total} palabras de oído.`, `You caught ${score.right} of ${score.total} words by ear.`)}</Txt>
+          <Txt soft>{L("Vuelve a oír el texto entero ahora: lo que antes era un río empieza a tener palabras.", "Play the whole text again now: what used to be a blur starts to have words in it.")}</Txt>
+        </Screen>
+      </AfterAd>
     );
   if (!voice(lang))
     return <Screen title={L("Hace falta la voz", "This needs the voice")} onBack={navigation.goBack}><Txt>{L("Tu teléfono no tiene voz para esta lengua. Se instala en Ajustes.", "Your phone has no voice for this language. You can install one from Settings.")}</Txt></Screen>;

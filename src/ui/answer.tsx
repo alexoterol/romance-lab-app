@@ -7,7 +7,7 @@ import { useApp } from "./store";
 import { F, usePalette } from "./theme";
 
 /** Los signos que faltan en muchos teclados. */
-export const KEYS: Record<Lang, string[]> = {
+const KEYS: Record<Lang, string[]> = {
   es: ["á", "é", "í", "ó", "ú", "ñ"],
   pt: ["ã", "õ", "ç", "á", "â", "é", "ê", "í", "ó", "ô", "ú"],
   it: ["à", "è", "é", "ì", "ò", "ù"],
