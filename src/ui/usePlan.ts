@@ -76,8 +76,8 @@ export function usePlan() {
     const goLesson = () => lesson && nav.navigate("Session", { mode: "lesson", unit: lesson.unit.id, lang: lesson.lang, part: lesson.part });
     const goText = () => { if (text) { if (text.kind === "Reading") nav.navigate("Reading", { id: text.id, lang }); else nav.navigate("Dialogue", { id: text.id, lang }); } };
     const label = {
-      review: L(`Repasar ${due} ${due === 1 ? "tarjeta" : "tarjetas"}`, `Review ${due} ${due === 1 ? "card" : "cards"}`),
-      lesson: open ? L("Seguir la lección", "Go on with the lesson") : lesson ? L(`Lección de ${LANG_NAME[lesson.lang].es}`, `${LANG_NAME[lesson.lang].en} lesson`) : "",
+      review: L(`Repasar ${due} ${due === 1 ? "tarjeta" : "tarjetas"}`, `Review ${due} ${due === 1 ? "card" : "cards"}`, { pt: `Revisar ${due} ${due === 1 ? "cartão" : "cartões"}`, it: `Ripassa ${due} ${due === 1 ? "scheda" : "schede"}`, fr: `Réviser ${due} ${due === 1 ? "carte" : "cartes"}` }),
+      lesson: open ? L("Seguir la lección", "Go on with the lesson") : lesson ? L(`Lección de ${LANG_NAME[lesson.lang].es}`, `${LANG_NAME[lesson.lang].en} lesson`, { pt: `Lição de ${LANG_NAME[lesson.lang].pt}`, it: `Lezione di ${LANG_NAME[lesson.lang].it}`, fr: `Leçon en ${LANG_NAME[lesson.lang].fr}` }) : "",
       extra: text?.kind === "Reading" ? L("Leer un texto", "Read a text") : L("Oír un diálogo", "Hear a dialogue"),
     };
     /** El siguiente paso del plan, para encadenarlos sin volver a la portada. */

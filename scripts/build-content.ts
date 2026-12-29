@@ -5,6 +5,7 @@
  */
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { findPuzzles } from "../src/core/decipher";
+import { hash } from "../src/core/text";
 import { DIALOGUES } from "../src/content/dialogues";
 import { UNITS } from "../src/content/units";
 import { VERBS } from "../src/content/verbs";
@@ -232,6 +233,22 @@ writeFileSync(
 writeFileSync(
   "src/content/readings.ts",
   `// Generado por scripts/build-content.ts a partir de content/lecturas y content/expresiones.psv. No editar a mano.\nimport type { Dialogue, Idiom, Reading } from "../core/types";\n\nexport const READINGS = JSON.parse(${data(readings)}) as Reading[];\n\nexport const IDIOMS = JSON.parse(${data(idioms)}) as Idiom[];\n\nexport const MORE_DIALOGUES = JSON.parse(${data(dialogues)}) as Dialogue[];\n`
+);
+
+/** es¦pt¦it¦fr, sin recortar espacios: algunos textos empiezan o acaban en uno. */
+const translations: Record<string, [string, string, string]> = {};
+for (const file of readdirSync("content/traducciones").sort())
+  for (const l of readFileSync(`content/traducciones/${file}`, "utf8").split("\n")) {
+    if (!l || l.startsWith("#")) continue;
+    const [es, ...rest] = l.split("¦");
+    if (rest.length !== 3 || rest.some((x) => !x.trim())) throw new Error(`Traducción incompleta en ${file}: ${es}`);
+    const was = translations[hash(es!)];
+    if (was && was.join() !== rest.join()) throw new Error(`Dos traducciones distintas en ${file}: ${es}`);
+    translations[hash(es!)] = rest as [string, string, string];
+  }
+writeFileSync(
+  "src/content/translations.ts",
+  `// Generado por scripts/build-content.ts a partir de content/traducciones. No editar a mano.\n\n/** Resumen del texto en español → portugués, italiano y francés. */\nexport const TRANSLATIONS = JSON.parse(${data(translations)}) as Record<string, [string, string, string]>;\n`
 );
 const none = words.filter((w) => !examples[w.id] && w.theme !== "cultas").map((w) => w.id);
 console.log(`${words.length} palabras, ${sentences.length} frases, ${Object.keys(examples).length} palabras con ejemplo, ${phrases.length} frases de mazo, ${own.length} palabras propias, ${readings.length} lecturas, ${idioms.length} expresiones, ${DIALOGUES.length + dialogues.length} diálogos, ${puzzles.length} descifras`);

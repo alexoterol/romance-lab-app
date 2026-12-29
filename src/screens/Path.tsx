@@ -51,7 +51,7 @@ export default function Path() {
               <View style={{ flex: 1 }}>
                 <Txt k="head">{T(lv.title)}</Txt>
                 <Txt k="small" soft>{T(lv.can)}</Txt>
-                <Txt k="small" soft>{done.some(([, n]) => n) ? L("Hechas: ", "Done: ") + done.filter(([, n]) => n).map(([l, n]) => L(`${LANG_NAME[l].es}, ${n} de ${units.length}`, `${LANG_NAME[l].en}, ${n} of ${units.length}`)).join("; ") : L(`${units.length} unidades`, `${units.length} units`)}</Txt>
+                <Txt k="small" soft>{done.some(([, n]) => n) ? L("Hechas: ", "Done: ") + done.filter(([, n]) => n).map(([l, n]) => L(`${LANG_NAME[l].es}, ${n} de ${units.length}`, `${LANG_NAME[l].en}, ${n} of ${units.length}`, { pt: `${LANG_NAME[l].pt}, ${n} de ${units.length}`, it: `${LANG_NAME[l].it}, ${n} su ${units.length}`, fr: `${LANG_NAME[l].fr}, ${n} sur ${units.length}` })).join("; ") : L(`${units.length} unidades`, `${units.length} units`, { pt: `${units.length} unidades`, it: `${units.length} unità`, fr: `${units.length} unités` })}</Txt>
               </View>
               {!full && lv.level !== "A1" ? <Icon name="lock" size={20} color={p.soft} /> : null}
               {lv.level === here ? null : <View style={{ transform: [{ rotate: on ? "-90deg" : "90deg" }] }}><Icon name="next" size={20} color={p.soft} /></View>}
@@ -68,16 +68,16 @@ export default function Path() {
                       <Txt k="head" color={now ? p.ink : p.soft} style={{ width: 30, fontFamily: F.sign }}>{u.n}</Txt>
                       <View style={{ flex: 1 }}>
                         <Txt k="sub">{T(u.title)}</Txt>
-                        {now ? <Txt k="small" soft>{L("Aquí sigues", "You're here")}</Txt> : starts.length ? <Txt k="small" soft>{L(`Empiezas aquí en ${starts.map((l) => LANG_NAME[l].es).join(" y ")}`, `You start here in ${starts.map((l) => LANG_NAME[l].en).join(" and ")}`)}</Txt> : null}
+                        {now ? <Txt k="small" soft>{L("Aquí sigues", "You're here")}</Txt> : starts.length ? <Txt k="small" soft>{L(`Empiezas aquí en ${starts.map((l) => LANG_NAME[l].es).join(" y ")}`, `You start here in ${starts.map((l) => LANG_NAME[l].en).join(" and ")}`, { pt: `Você começa aqui em ${starts.map((l) => LANG_NAME[l].pt).join(" e ")}`, it: `Cominci qui in ${starts.map((l) => LANG_NAME[l].it).join(" e ")}`, fr: `Tu commences ici en ${starts.map((l) => LANG_NAME[l].fr).join(" et ")}` })}</Txt> : null}
                       </View>
                       {shut ? <Icon name="lock" size={18} color={p.soft} /> : <View style={{ flexDirection: "row", gap: 4 }}>{st.learning.map((l) => <Mark key={l} lang={l} fill={fill(u, l)} />)}</View>}
                     </Pressable>
                   );
                 })}
                 <View style={{ gap: 8, paddingVertical: 14 }}>
-                  <Txt k="sub">{L(`Prueba de ${lv.level}`, `${lv.level} test`)}</Txt>
+                  <Txt k="sub">{L(`Prueba de ${lv.level}`, `${lv.level} test`, { pt: `Prova de ${lv.level}`, it: `Prova di ${lv.level}`, fr: `Test de ${lv.level}` })}</Txt>
                   <Txt k="small" soft>{L("Veinte preguntas para comprobar que dominas el nivel, o para saltártelo si ya lo sabes.", "Twenty questions to check you've got the level down, or to skip it if you already know it.")}</Txt>
-                  <View style={s.wrap}>{st.learning.map((l) => <Chip key={l} lang={l} on={passed(l, lv.level)} label={passed(l, lv.level) ? L(`${LANG_NAME[l].own}, superada`, `${LANG_NAME[l].own}, passed`) : LANG_NAME[l].own} onPress={() => nav.navigate("Check", { mode: "exam", lang: l, level: lv.level })} />)}</View>
+                  <View style={s.wrap}>{st.learning.map((l) => <Chip key={l} lang={l} on={passed(l, lv.level)} label={passed(l, lv.level) ? L(`${LANG_NAME[l].own}, superada`, `${LANG_NAME[l].own}, passed`, { pt: `${LANG_NAME[l].own}, aprovado`, it: `${LANG_NAME[l].own}, superata`, fr: `${LANG_NAME[l].own}, réussi` }) : LANG_NAME[l].own} onPress={() => nav.navigate("Check", { mode: "exam", lang: l, level: lv.level })} />)}</View>
                 </View>
               </>
             ) : null}

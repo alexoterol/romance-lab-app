@@ -1,0 +1,799 @@
+La leche está fría.¦O leite está frio.¦Il latte è freddo.¦Le lait est froid.
+Leite es masculino en portugués.¦Leite é masculino em português.¦Leite è maschile in portoghese.¦Leite est masculin en portugais.
+Me gusta el color azul.¦Eu gosto da cor azul.¦Mi piace il colore blu.¦J'aime la couleur bleue.
+Cor es femenina: de + a = da.¦Cor é feminina: de + a = da.¦Cor è femminile: de + a = da.¦Cor est féminin : de + a = da.
+El árbol es viejo.¦A árvore é velha.¦L'albero è vecchio.¦L'arbre est vieux.
+El portugués conserva el femenino del latín arborem.¦O português conserva o feminino do latim arborem.¦Il portoghese conserva il femminile del latino arborem.¦Le portugais garde le féminin du latin arborem.
+El puente es nuevo.¦A ponte é nova.¦Il ponte è nuovo.¦Le pont est neuf.
+Ponte es femenina en portugués, y masculina en las otras tres.¦Ponte é feminina em português, e masculina nas outras três.¦Ponte è femminile in portoghese, e maschile nelle altre tre.¦Ponte est féminin en portugais, et masculin dans les trois autres.
+Latte es masculino.¦Latte é masculino.¦Latte è maschile.¦Latte est masculin.
+El problema es difícil.¦O problema é difícil.¦Il problema è difficile.¦Le problème est difficile.
+Los nombres griegos en -ma son masculinos.¦Os nomes gregos em -ma são masculinos.¦I nomi greci in -ma sono maschili.¦Les noms grecs en -ma sont masculins.
+La flor es roja.¦A flor é vermelha.¦Il fiore è rosso.¦La fleur est rouge.
+Fiore es masculino en italiano, y femenina en las otras tres.¦Fiore é masculino em italiano, e feminino nas outras três.¦Fiore è maschile in italiano, e femminile nelle altre tre.¦Fiore est masculin en italien, et féminin dans les trois autres.
+Los abstractos en -eur son femeninos en francés.¦Os abstratos em -eur são femininos em francês.¦Gli astratti in -eur sono femminili in francese.¦Les abstraits en -eur sont féminins en français.
+El mar está frío.¦O mar está frio.¦Il mare è freddo.¦La mer est froide.
+Mer es femenina en francés.¦Mer é feminina em francês.¦Mer è femminile in francese.¦Mer est féminin en français.
+El problema es sencillo.¦O problema é simples.¦Il problema è semplice.¦Le problème est simple.
+Problème es masculino, como en las otras tres.¦Problème é masculino, como nas outras três.¦Problème è maschile, come nelle altre tre.¦Problème est masculin, comme dans les trois autres.
+El español es la única de las cuatro en la que leche es femenina.¦O espanhol é a única das quatro em que leche é feminina.¦Lo spagnolo è l'unica delle quattro in cui leche è femminile.¦L'espagnol est la seule des quatre où leche est féminin.
+El problema es el dinero.¦O problema é o dinheiro.¦Il problema sono i soldi.¦Le problème, c'est l'argent.
+Las griegas en -ma son masculinas.¦As gregas em -ma são masculinas.¦Quelle greche in -ma sono maschili.¦Les mots grecs en -ma sont masculins.
+Tengo la mano fría.¦Estou com a mão fria.¦Ho la mano fredda.¦J'ai la main froide.
+Mano acaba en -o y es femenina.¦Mano termina em -o e é feminina.¦Mano finisce in -o ed è femminile.¦Mano finit en -o et est féminin.
+El libro está en la mesa.¦O livro está na mesa.¦Il libro è sul tavolo.¦Le livre est sur la table.
+La puerta de la escuela es azul.¦A porta da escola é azul.¦La porta della scuola è blu.¦La porte de l'école est bleue.
+Vivo en Río de Janeiro.¦Moro no Rio de Janeiro.¦Vivo a Rio de Janeiro.¦J'habite à Rio de Janeiro.
+O Rio lleva artículo: em + o = no.¦O Rio leva artigo: em + o = no.¦O Rio vuole l'articolo: em + o = no.¦O Rio prend l'article : em + o = no.
+El estudiante lee.¦O estudante lê.¦Lo studente legge.¦L'étudiant lit.
+Ante s + consonante se usa lo.¦Antes de s + consoante se usa lo.¦Davanti a s + consonante si usa lo.¦Devant s + consonne, on utilise lo.
+Estamos en la ciudad vieja.¦Estamos na cidade velha.¦Siamo nella città vecchia.¦Nous sommes dans la vieille ville.
+Los amigos llegan hoy.¦Os amigos chegam hoje.¦Gli amici arrivano oggi.¦Les amis arrivent aujourd'hui.
+Ante vocal, el plural masculino es gli.¦Antes de vogal, o plural masculino é gli.¦Davanti a vocale, il plurale maschile è gli.¦Devant une voyelle, le pluriel masculin est gli.
+Quiero pan.¦Quero pão.¦Voglio del pane.¦Je veux du pain.
+Cantidad sin precisar: de + le = du.¦Quantidade indefinida: de + le = du.¦Quantità non precisata: de + le = du.¦Quantité non précisée : de + le = du.
+Ante vocal, de l' no se contrae.¦Antes de vogal, de l' não se contrai.¦Davanti a vocale, de l' non si contrae.¦Devant une voyelle, de l' ne se contracte pas.
+Bebes agua.¦Você bebe água.¦Bevi acqua.¦Tu bois de l'eau.
+Eau es femenina y empieza por vocal.¦Eau é feminina e começa por vogal.¦Eau è femminile e comincia per vocale.¦Eau est féminin et commence par une voyelle.
+Vengo del mercado.¦Venho do mercado.¦Vengo dal mercato.¦Je viens du marché.
+De + el = del. Es una de las dos contracciones del español.¦De + el = del. É uma das duas contrações do espanhol.¦De + el = del. È una delle due contrazioni dello spagnolo.¦De + el = del. C'est l'une des deux contractions de l'espagnol.
+Voy al cine esta noche.¦Vou ao cinema esta noite.¦Vado al cinema stasera.¦Je vais au cinéma ce soir.
+El agua está muy fría.¦A água está muito fria.¦L'acqua è molto fredda.¦L'eau est très froide.
+Ante a tónica, el, aunque sea femenina.¦Antes de a tônico, el, mesmo sendo feminina.¦Davanti ad a tonica, el, anche se è femminile.¦Devant un a accentué, el, même au féminin.
+Los leones son grandes.¦Os leões são grandes.¦I leoni sono grandi.¦Les lions sont grands.
+Leones, leões: -ones corresponde a -ões.¦Leones, leões: -ones corresponde a -ões.¦Leones, leões: -ones corrisponde a -ões.¦Leones, leões : -ones correspond à -ões.
+Me lavo las manos.¦Lavo as mãos.¦Mi lavo le mani.¦Je me lave les mains.
+Manos, mãos. Mães son madres.¦Manos, mãos. Mães são madres.¦Manos, mãos. Mães sono le madri.¦Manos, mãos. Mães, ce sont les mères.
+Los animales duermen.¦Os animais dormem.¦Gli animali dormono.¦Les animaux dorment.
+-al hace el plural en -ais.¦-al faz o plural em -ais.¦-al fa il plurale in -ais.¦-al fait son pluriel en -ais.
+Dos cafés, por favor.¦Dois cafés, por favor.¦Due caffè, per favore.¦Deux cafés, s'il vous plaît.
+Las palabras con acento final no cambian.¦As palavras com acento final não mudam.¦Le parole con l'accento finale non cambiano.¦Les mots accentués à la fin ne changent pas.
+Las puertas están cerradas.¦As portas estão fechadas.¦Le porte sono chiuse.¦Les portes sont fermées.
+-a pasa a -e.¦-a passa a -e.¦-a diventa -e.¦-a devient -e.
+Compro seis huevos.¦Compro seis ovos.¦Compro sei uova.¦J'achète six œufs.
+L'uovo es masculino; le uova, femenino plural.¦L'uovo é masculino; le uova, feminino plural.¦L'uovo è maschile; le uova, femminile plurale.¦L'uovo est masculin ; le uova, féminin pluriel.
+Tengo dos caballos.¦Tenho dois cavalos.¦Ho due cavalli.¦J'ai deux chevaux.
+-al pasa a -aux.¦-al passa a -aux.¦-al diventa -aux.¦-al devient -aux.
+Tienes unos ojos bonitos.¦Você tem uns olhos bonitos.¦Hai dei begli occhi.¦Tu as de beaux yeux.
+Los gatos duermen.¦Os gatos dormem.¦I gatti dormono.¦Les chats dorment.
+La s de chats no suena: el plural se oye en les.¦O s de chats não soa: o plural se ouve em les.¦La s di chats non suona: il plurale si sente in les.¦Le s de chats ne s'entend pas : le pluriel s'entend dans les.
+Los leones rugen.¦Os leões rugem.¦I leoni ruggiscono.¦Les lions rugissent.
+Tras consonante se añade -es, y la tilde desaparece.¦Depois de consoante se acrescenta -es, e o acento desaparece.¦Dopo consonante si aggiunge -es, e l'accento sparisce.¦Après une consonne, on ajoute -es, et l'accent disparaît.
+Hay tres luces en el cielo.¦Há três luzes no céu.¦Ci sono tre luci nel cielo.¦Il y a trois lumières dans le ciel.
+Z ante e se escribe c.¦Z antes de e se escreve c.¦Z davanti a e si scrive c.¦Z devant e s'écrit c.
+Cierran los lunes.¦Fecham às segundas.¦Chiudono il lunedì.¦Ils ferment le lundi.
+Los días en -s no cambian: el lunes, los lunes.¦Os dias em -s não mudam: el lunes, los lunes.¦I giorni in -s non cambiano: el lunes, los lunes.¦Les jours en -s ne changent pas : el lunes, los lunes.
+Soy de Ecuador.¦Sou do Equador.¦Sono dell'Ecuador.¦Je suis d'Équateur.
+El origen va con ser.¦A origem vai com ser.¦L'origine va con ser.¦L'origine se dit avec ser.
+Estamos en casa.¦Estamos em casa.¦Siamo a casa.¦Nous sommes à la maison.
+El lugar donde estás ahora va con estar.¦O lugar onde você está agora vai com estar.¦Il posto dove sei adesso va con estar.¦L'endroit où tu es maintenant se dit avec estar.
+Ella tiene veinte años.¦Ela tem vinte anos.¦Lei ha vent'anni.¦Elle a vingt ans.
+La edad se tiene.¦A idade se tem.¦Gli anni si hanno.¦L'âge, on l'a.
+¿Cómo estás?¦Como você está?¦Come stai?¦Comment vas-tu ?
+La salud va con stare.¦A saúde vai com stare.¦La salute va con stare.¦La santé se dit avec stare.
+El banco está en la plaza.¦O banco está na praça.¦La banca è in piazza.¦La banque est sur la place.
+La ubicación va con essere.¦A localização vai com essere.¦La posizione va con essere.¦L'emplacement se dit avec essere.
+Tengo hambre.¦Estou com fome.¦Ho fame.¦J'ai faim.
+El hambre se tiene: avere fame.¦A fome se tem: avere fame.¦La fame si ha: avere fame.¦La faim, on l'a : avere fame.
+Los niños están comiendo.¦As crianças estão comendo.¦I bambini stanno mangiando.¦Les enfants sont en train de manger.
+Stare + gerundio.¦Stare + gerúndio.¦Stare + gerundio.¦Stare + gérondif.
+Tengo veinte años.¦Tenho vinte anos.¦Ho vent'anni.¦J'ai vingt ans.
+La edad se tiene: avoir.¦A idade se tem: avoir.¦Gli anni si hanno: avoir.¦L'âge, on l'a : avoir.
+Être sirve para ser y para estar.¦Être serve para ser e para estar.¦Être vale sia per ser sia per estar.¦Être sert pour ser et pour estar.
+Para la salud, el francés usa aller.¦Para a saúde, o francês usa aller.¦Per la salute, il francese usa aller.¦Pour la santé, le français utilise aller.
+La fiesta es en mi casa.¦A festa é na minha casa.¦La festa è a casa mia.¦La fête est chez moi.
+Los eventos tienen lugar con ser, no con estar.¦Os eventos acontecem com ser, não com estar.¦Gli eventi si svolgono con ser, non con estar.¦Les événements ont lieu avec ser, pas avec estar.
+Mi hermana es médica.¦Minha irmã é médica.¦Mia sorella è medico.¦Ma sœur est médecin.
+La profesión define: ser.¦A profissão define: ser.¦La professione definisce: ser.¦Le métier définit : ser.
+La sopa está fría.¦A sopa está fria.¦La zuppa è fredda.¦La soupe est froide.
+Cómo la encuentras: estar.¦Como você a encontra: estar.¦Come la trovi: estar.¦Comment tu la trouves : estar.
+Hablo portugués.¦Falo português.¦Parlo portoghese.¦Je parle portugais.
+Eu termina en -o.¦Eu termina em -o.¦Eu finisce in -o.¦Eu finit en -o.
+¿Trabajas en casa?¦Você trabalha em casa?¦Lavori a casa?¦Tu travailles à la maison ?
+Você lleva el verbo en tercera persona.¦Você leva o verbo na terceira pessoa.¦Você vuole il verbo alla terza persona.¦Você prend le verbe à la troisième personne.
+Comemos mucho.¦Comemos muito.¦Mangiamo molto.¦Nous mangeons beaucoup.
+A gente significa «nosotros», pero el verbo va en singular.¦A gente significa «nós», mas o verbo vai no singular.¦A gente significa «noi», ma il verbo va al singolare.¦A gente veut dire « nous », mais le verbe est au singulier.
+¿Hablas italiano?¦Você fala italiano?¦Parli italiano?¦Tu parles italien ?
+La segunda persona italiana acaba en -i.¦A segunda pessoa italiana termina em -i.¦La seconda persona italiana finisce in -i.¦La deuxième personne italienne finit en -i.
+Vivimos en la ciudad.¦Moramos na cidade.¦Viviamo in città.¦Nous habitons en ville.
+Nosotros es siempre -iamo.¦Nós é sempre -iamo.¦Noi è sempre -iamo.¦« Nous », c'est toujours -iamo.
+Ellos leen un libro.¦Eles leem um livro.¦Leggono un libro.¦Ils lisent un livre.
+Los verbos en -ere hacen -ono.¦Os verbos em -ere fazem -ono.¦I verbi in -ere fanno -ono.¦Les verbes en -ere font -ono.
+Hablamos francés.¦Falamos francês.¦Parliamo francese.¦Nous parlons français.
+Nous lleva -ons.¦Nous leva -ons.¦Nous vuole -ons.¦Nous prend -ons.
+Como pan.¦Como pão.¦Mangio pane.¦Je mange du pain.
+En francés el pronombre es obligatorio.¦Em francês o pronome é obrigatório.¦In francese il pronome è obbligatorio.¦En français, le pronom est obligatoire.
+Llegamos a París.¦Chegamos a Paris.¦Arriviamo a Parigi.¦Nous arrivons à Paris.
+On va con el verbo en singular.¦On vai com o verbo no singular.¦On va con il verbo al singolare.¦On va avec le verbe au singulier.
+Ellos viven en Quito.¦Eles moram em Quito.¦Loro vivono a Quito.¦Ils habitent à Quito.
+Los verbos en -ir hacen -en.¦Os verbos em -ir fazem -en.¦I verbi in -ir fanno -en.¦Les verbes en -ir font -en.
+Yo no puedo venir hoy.¦Eu não posso vir hoje.¦Io oggi non posso venire.¦Moi, je ne peux pas venir aujourd'hui.
+Bajo el acento, o se abre en ue.¦Sob o acento, o se abre em ue.¦Sotto l'accento, o si apre in ue.¦Sous l'accent, o s'ouvre en ue.
+¿A qué hora cenan ustedes?¦A que horas vocês jantam?¦A che ora cenate?¦À quelle heure dînez-vous ?
+Ustedes va con la forma de ellos.¦Ustedes vai com a forma de ellos.¦Ustedes va con la forma di ellos.¦Ustedes prend la forme de ellos.
+Es una buena idea.¦É uma boa ideia.¦È una buona idea.¦C'est une bonne idée.
+Mi hermana es joven.¦Minha irmã é jovem.¦Mia sorella è giovane.¦Ma sœur est jeune.
+El posesivo concuerda con lo poseído: irmã es femenina.¦O possessivo concorda com o que se possui: irmã é feminina.¦Il possessivo concorda con la cosa posseduta: irmã è femminile.¦Le possessif s'accorde avec ce qu'on possède : irmã est féminin.
+Las camisas son blancas.¦As camisas são brancas.¦Le camicie sono bianche.¦Les chemises sont blanches.
+Femenino plural.¦Feminino plural.¦Femminile plurale.¦Féminin pluriel.
+Mi libro es nuevo.¦Meu livro é novo.¦Il mio libro è nuovo.¦Mon livre est neuf.
+El posesivo italiano lleva artículo.¦O possessivo italiano leva artigo.¦Il possessivo italiano vuole l'articolo.¦Le possessif italien prend l'article.
+Mi padre es alto.¦Meu pai é alto.¦Mio padre è alto.¦Mon père est grand.
+Familiar en singular: sin artículo.¦Familiar no singular: sem artigo.¦Familiare al singolare: senza articolo.¦Membre de la famille au singulier : sans article.
+Las casas son pequeñas.¦As casas são pequenas.¦Le case sono piccole.¦Les maisons sont petites.
+Femenino plural en -e.¦Feminino plural em -e.¦Femminile plurale in -e.¦Féminin pluriel en -e.
+Es una buena amiga.¦É uma boa amiga.¦È una buona amica.¦C'est une bonne amie.
+Femenino: bonne.¦Feminino: bonne.¦Femminile: bonne.¦Féminin : bonne.
+Mi escuela es grande.¦Minha escola é grande.¦La mia scuola è grande.¦Mon école est grande.
+Ante vocal, mon también con femeninos.¦Antes de vogal, mon também com femininos.¦Davanti a vocale, mon anche con i femminili.¦Devant une voyelle, mon aussi avec les féminins.
+Una casa pequeña.¦Uma casa pequena.¦Una casa piccola.¦Une petite maison.
+Petit va delante y concuerda.¦Petit vai na frente e concorda.¦Petit va davanti e concorda.¦Petit se place devant et s'accorde.
+Mis hermanas son jóvenes.¦Minhas irmãs são jovens.¦Le mie sorelle sono giovani.¦Mes sœurs sont jeunes.
+Joven no cambia de género y el plural lleva tilde.¦Joven não muda de gênero e o plural leva acento.¦Joven non cambia genere e il plurale porta l'accento.¦Joven ne change pas de genre et le pluriel prend un accent.
+Es un buen profesor.¦É um bom professor.¦È un bravo professore.¦C'est un bon professeur.
+Bueno pierde la o ante un nombre masculino.¦Bueno perde o o antes de um nome masculino.¦Bueno perde la o davanti a un nome maschile.¦Bueno perd le o devant un nom masculin.
+Es una gran ciudad.¦É uma grande cidade.¦È una grande città.¦C'est une grande ville.
+Delante del nombre, gran, en los dos géneros.¦Antes do nome, gran, nos dois gêneros.¦Davanti al nome, gran, nei due generi.¦Devant le nom, gran, aux deux genres.
+No hablo francés.¦Não falo francês.¦Non parlo francese.¦Je ne parle pas français.
+No en portugués es «en el».¦No em português é em + o.¦No in portoghese è «nel».¦No en portugais veut dire « dans le ».
+¿Dónde está la playa?¦Onde fica a praia?¦Dov'è la spiaggia?¦Où est la plage ?
+Los lugares fijos suelen ir con ficar.¦Os lugares fixos costumam ir com ficar.¦I luoghi fissi di solito vanno con ficar.¦Les lieux fixes vont en général avec ficar.
+No veo nada.¦Não vejo nada.¦Non vedo niente.¦Je ne vois rien.
+Niente o nulla.¦Niente ou nulla.¦Niente o nulla.¦Niente ou nulla.
+¿Dónde está la estación?¦Onde fica a estação?¦Dov'è la stazione?¦Où est la gare ?
+Dove pierde la e ante è.¦Dove perde o e antes de è.¦Dove perde la e davanti a è.¦Dove perd le e devant è.
+Nunca como carne.¦Nunca como carne.¦Non mangio mai carne.¦Je ne mange jamais de viande.
+Mai va detrás del verbo.¦Mai vai depois do verbo.¦Mai va dopo il verbo.¦Mai se place après le verbe.
+No hablo italiano.¦Não falo italiano.¦Non parlo italiano.¦Je ne parle pas italien.
+Ne… pas rodea el verbo.¦Ne… pas rodeia o verbo.¦Ne… pas circonda il verbo.¦Ne… pas entoure le verbe.
+Jamais sustituye a pas.¦Jamais substitui pas.¦Jamais sostituisce pas.¦Jamais remplace pas.
+Où con acento es «dónde»; ou sin acento es «o».¦Où com acento é «onde»; ou sem acento é «ou».¦Où con l'accento è «dove»; ou senza accento è «o».¦Où avec accent indique le lieu ; ou sans accent, le choix.
+No veo a nadie.¦Não vejo ninguém.¦Non vedo nessuno.¦Je ne vois personne.
+Nadie para personas, nada para cosas.¦Nadie para pessoas, nada para coisas.¦Nadie per le persone, nada per le cose.¦Nadie pour les personnes, nada pour les choses.
+No quiero nada, gracias.¦Não quero nada, obrigado.¦Non voglio niente, grazie.¦Je ne veux rien, merci.
+Con no delante, nada detrás.¦Com no na frente, nada atrás.¦Con no davanti, nada dietro.¦Avec no devant, nada derrière.
+¿Cuántos años tienes?¦Quantos anos você tem?¦Quanti anni hai?¦Quel âge as-tu ?
+Cuánto concuerda con años.¦Cuánto concorda com años.¦Cuánto concorda con años.¦Cuánto s'accorde avec años.
+Me gusta leer.¦Gosto de ler.¦Mi piace leggere.¦J'aime lire.
+Gostar no suelta nunca su de.¦Gostar não larga nunca seu de.¦Gostar non lascia mai il suo de.¦Gostar ne lâche jamais son de.
+¿Hay leche en la nevera?¦Tem leite na geladeira?¦C'è del latte in frigo?¦Il y a du lait dans le frigo ?
+Al hablar, Brasil usa tem para decir «hay».¦Ao falar, o Brasil usa tem para dizer «há».¦Parlando, il Brasile usa tem per dire «c'è».¦À l'oral, le Brésil utilise tem pour dire « il y a ».
+Quisiera un café, por favor.¦Eu queria um café, por favor.¦Vorrei un caffè, per favore.¦Je voudrais un café, s'il vous plaît.
+El imperfecto suaviza la petición.¦O imperfeito suaviza o pedido.¦L'imperfetto addolcisce la richiesta.¦L'imparfait adoucit la demande.
+Me gustan las manzanas.¦Gosto das maçãs.¦Mi piacciono le mele.¦J'aime les pommes.
+Son varias manzanas: el verbo va en plural.¦São várias maçãs: o verbo vai no plural.¦Sono più mele: il verbo va al plurale.¦Il y a plusieurs pommes : le verbe est au pluriel.
+Hay dos sillas en la cocina.¦Há duas cadeiras na cozinha.¦Ci sono due sedie in cucina.¦Il y a deux chaises dans la cuisine.
+C'è para una, ci sono para varias.¦C'è para uma, ci sono para várias.¦C'è per una, ci sono per più d'una.¦C'è pour une, ci sono pour plusieurs.
+Aquel estudiante es mi hermano.¦Aquele estudante é meu irmão.¦Quello studente è mio fratello.¦Cet étudiant est mon frère.
+Lo studente, quello studente: copia al artículo.¦Lo studente, quello studente: copia o artigo.¦Lo studente, quello studente: copia l'articolo.¦Lo studente, quello studente : il copie l'article.
+Me gusta el café.¦Gosto de café.¦Mi piace il caffè.¦J'aime le café.
+Con los gustos se habla de todo el café: artículo normal.¦Com os gostos se fala de todo o café: artigo normal.¦Con i gusti si parla di tutto il caffè: articolo normale.¦Quand on dit ses goûts, on parle de tout le café : article normal.
+Il y a no cambia nunca.¦Il y a não muda nunca.¦Il y a non cambia mai.¦Il y a ne change jamais.
+Este amigo habla italiano.¦Este amigo fala italiano.¦Questo amico parla italiano.¦Cet ami parle italien.
+Ante vocal, ce se vuelve cet.¦Antes de vogal, ce vira cet.¦Davanti a vocale, ce diventa cet.¦Devant une voyelle, ce devient cet.
+Quisiera un helado, por favor.¦Eu queria um sorvete, por favor.¦Vorrei un gelato, per favore.¦Je voudrais une glace, s'il vous plaît.
+Je voudrais, con s.¦Je voudrais, com s.¦Je voudrais, con la s.¦Je voudrais, avec s.
+Para decir que algo existe, hay.¦Para dizer que algo existe, hay.¦Per dire che qualcosa esiste, hay.¦Pour dire que quelque chose existe, hay.
+Me gustan mucho los gatos.¦Gosto muito de gatos.¦Mi piacciono molto i gatti.¦J'aime beaucoup les chats.
+Los gatos son plural: gustan.¦Os gatos são plural: gustan.¦I gatti sono plurale: gustan.¦Les chats sont au pluriel : gustan.
+A Luis le gusta bailar.¦O Luis gosta de dançar.¦A Luis piace ballare.¦Luis aime danser.
+Con infinitivo, singular.¦Com infinitivo, singular.¦Con l'infinito, singolare.¦Avec un infinitif, singulier.
+Tengo dos hermanas.¦Tenho duas irmãs.¦Ho due sorelle.¦J'ai deux sœurs.
+El dos portugués tiene femenino: duas.¦O dois português tem feminino: duas.¦Il due portoghese ha il femminile: duas.¦Le deux portugais a un féminin : duas.
+El tren sale a las ocho.¦O trem sai às oito.¦Il treno parte alle otto.¦Le train part à huit heures.
+Después del lunes viene el martes.¦Depois da segunda vem a terça.¦Dopo il lunedì viene il martedì.¦Après lundi vient mardi.
+Marta tiene veintiocho años.¦A Marta tem vinte e oito anos.¦Marta ha ventotto anni.¦Marta a vingt-huit ans.
+Ante otto, la decena pierde su vocal.¦Antes de otto, a dezena perde sua vogal.¦Davanti a otto, la decina perde la sua vocale.¦Devant otto, la dizaine perd sa voyelle.
+Son las tres y media.¦São três e meia.¦Sono le tre e mezza.¦Il est trois heures et demie.
+Las horas van en plural, salvo l'una.¦As horas vão no plural, menos l'una.¦Le ore vanno al plurale, tranne l'una.¦Les heures sont au pluriel, sauf l'una.
+Los lunes el museo está cerrado.¦Às segundas o museu está fechado.¦Il lunedì il museo è chiuso.¦Le lundi, le musée est fermé.
+Costumbre: artículo en singular.¦Costume: artigo no singular.¦Abitudine: articolo al singolare.¦Habitude : article au singulier.
+Ella tiene setenta y cinco años.¦Ela tem setenta e cinco anos.¦Lei ha settantacinque anni.¦Elle a soixante-quinze ans.
+Sesenta más quince.¦Sessenta mais quinze.¦Sessanta più quindici.¦Soixante plus quinze.
+Son las tres.¦São três horas.¦Sono le tre.¦Il est trois heures.
+Il est, sea la hora que sea.¦Il est, seja a hora que for.¦Il est, qualunque ora sia.¦Il est, quelle que soit l'heure.
+Es el primero de mayo.¦É primeiro de maio.¦È il primo maggio.¦C'est le premier mai.
+Solo el día uno lleva ordinal.¦Só o dia um leva ordinal.¦Solo il giorno uno vuole l'ordinale.¦Seul le premier jour prend un ordinal.
+Es la una y diez.¦É uma e dez.¦È l'una e dieci.¦Il est une heure dix.
+La una es singular; las demás, plural.¦La una é singular; as demais, plural.¦La una è singolare; le altre, plurale.¦La una est au singulier ; les autres, au pluriel.
+Tengo veintiún años.¦Tenho vinte e um anos.¦Ho ventun anni.¦J'ai vingt et un ans.
+Uno pierde la o ante un nombre masculino.¦Uno perde o o antes de um nome masculino.¦Uno perde la o davanti a un nome maschile.¦Uno perd le o devant un nom masculin.
+Hay doscientas sillas.¦Há duzentas cadeiras.¦Ci sono duecento sedie.¦Il y a deux cents chaises.
+Los cientos concuerdan con el nombre.¦As centenas concordam com o nome.¦Le centinaia concordano con il nome.¦Les centaines s'accordent avec le nom.
+Quiero verlo.¦Quero vê-lo.¦Voglio vederlo.¦Je veux le voir.
+Cae la r y el pronombre pasa a lo.¦Cai o r e o pronome vira lo.¦Cade la r e il pronome diventa lo.¦Le r tombe et le pronom devient lo.
+Te amo.¦Eu te amo.¦Ti amo.¦Je t'aime.
+Te en portugués; ti es italiano.¦Te em português; ti é italiano.¦Te in portoghese; ti è italiano.¦Te en portugais ; ti est italien.
+No la encuentro.¦Não a encontro.¦Non la trovo.¦Je ne la trouve pas.
+Los pronombres son iguales que los artículos: o, a, os, as.¦Os pronomes são iguais aos artigos: o, a, os, as.¦I pronomi sono uguali agli articoli: o, a, os, as.¦Les pronoms sont identiques aux articles : o, a, os, as.
+Ti ante el verbo; te solo si le sigue otro pronombre o tras preposición.¦Ti antes do verbo; te só se vier outro pronome depois ou após preposição.¦Ti davanti al verbo; te solo se segue un altro pronome o dopo preposizione.¦Ti devant le verbe ; te seulement devant un autre pronom ou après une préposition.
+El infinitivo pierde la e final.¦O infinitivo perde o e final.¦L'infinito perde la e finale.¦L'infinitif perd le e final.
+¿Me lo das?¦Você me dá isso?¦Me lo dai?¦Tu me le donnes ?
+Mi se vuelve me delante de lo.¦Mi vira me antes de lo.¦Mi diventa me davanti a lo.¦Mi devient me devant lo.
+Te pierde la e ante vocal.¦Te perde o e antes de vogal.¦Te perde la e davanti a vocale.¦Te perd le e devant une voyelle.
+Quiero comprarlo.¦Quero comprá-lo.¦Voglio comprarlo.¦Je veux l'acheter.
+Va delante del infinitivo y pierde la vocal.¦Vai antes do infinitivo e perde a vogal.¦Va davanti all'infinito e perde la vocale.¦Il se place devant l'infinitif et perd sa voyelle.
+¿La llave? No la encuentro.¦A chave? Não a encontro.¦La chiave? Non la trovo.¦La clé ? Je ne la trouve pas.
+Clé es femenina.¦Clé é feminina.¦Clé è femminile.¦Clé est féminin.
+¿Los libros? Los compro hoy.¦Os livros? Vou comprá-los hoje.¦I libri? Li compro oggi.¦Les livres ? Je les achète aujourd'hui.
+Objeto directo masculino plural.¦Objeto direto masculino plural.¦Oggetto diretto maschile plurale.¦Objet direct masculin pluriel.
+¿María? La vi ayer.¦A María? Eu a vi ontem.¦María? L'ho vista ieri.¦María ? Je l'ai vue hier.
+Complemento directo femenino: la.¦Objeto direto feminino: la.¦Oggetto diretto femminile: la.¦Objet direct féminin : la.
+Le escribo una carta a mi abuela.¦Escrevo uma carta para minha avó.¦Scrivo una lettera a mia nonna.¦J'écris une lettre à ma grand-mère.
+A quién se la escribes: le.¦Para quem você escreve: le.¦A chi la scrivi: le.¦À qui tu l'écris : le.
+Me llamo Ana.¦Eu me chamo Ana.¦Mi chiamo Ana.¦Je m'appelle Ana.
+Con eu, me.¦Com eu, me.¦Con eu, me.¦Avec eu, me.
+¿Te levantas temprano?¦Você se levanta cedo?¦Ti alzi presto?¦Tu te lèves tôt ?
+Você va como ele y ela: se.¦Você vai como ele e ela: se.¦Você va come ele ed ela: se.¦Você va comme ele et ela : se.
+Me ducho por la mañana.¦Tomo banho de manhã.¦Mi faccio la doccia la mattina.¦Je me douche le matin.
+En Brasil, ducharse es tomar banho.¦No Brasil, tomar una ducha é tomar banho.¦In Brasile, farsi la doccia è tomar banho.¦Au Brésil, se doucher se dit tomar banho.
+¡Lávate las manos!¦Lave as mãos!¦Lavati le mani!¦Lave-toi les mains !
+Con el cuerpo basta el artículo.¦Com o corpo basta o artigo.¦Con il corpo basta l'articolo.¦Avec le corps, l'article suffit.
+¿A qué hora te levantas?¦A que horas você se levanta?¦A che ora ti alzi?¦À quelle heure te lèves-tu ?
+Con tu, ti.¦Com tu, ti.¦Con tu, ti.¦Avec tu, ti.
+Nosotros nos sentamos aquí.¦Nós nos sentamos aqui.¦Ci sediamo qui.¦Nous nous asseyons ici.
+Con noi, ci.¦Com noi, ci.¦Con noi, ci.¦Avec noi, ci.
+Mano es femenina: le mani. Y sin posesivo.¦Mano é feminina: le mani. E sem possessivo.¦Mano è femminile: le mani. E senza possessivo.¦Mano est féminin : le mani. Et sans possessif.
+Ante vocal, me se queda en m'.¦Antes de vogal, me fica em m'.¦Davanti a vocale, me si riduce a m'.¦Devant une voyelle, me se réduit à m'.
+Nos levantamos temprano.¦Nós nos levantamos cedo.¦Ci alziamo presto.¦Nous nous levons tôt.
+Dos nous: el que hace y el que recibe.¦Dois nous: o que faz e o que recebe.¦Due nous: chi fa e chi riceve.¦Deux nous : celui qui fait et celui qui reçoit.
+Voy a ducharme.¦Vou tomar banho.¦Vado a farmi la doccia.¦Je vais me doucher.
+También ante el infinitivo cambia con la persona.¦Também antes do infinitivo muda com a pessoa.¦Anche davanti all'infinito cambia con la persona.¦Même devant l'infinitif, il change avec la personne.
+Mis hijos se acuestan a las nueve.¦Meus filhos se deitam às nove.¦I miei figli vanno a letto alle nove.¦Mes enfants se couchent à neuf heures.
+Con ellos, se.¦Com ellos, se.¦Con ellos, se.¦Avec ellos, se.
+Hoy me quedo en casa.¦Hoje fico em casa.¦Oggi resto a casa.¦Aujourd'hui je reste à la maison.
+Quedarse lleva pronombre; en las otras tres lenguas, no.¦Quedarse leva pronome; nas outras três línguas, não.¦Quedarse vuole il pronome; nelle altre tre lingue, no.¦Quedarse prend un pronom ; dans les trois autres langues, non.
+Lávate las manos.¦Lave as mãos.¦Lavati le mani.¦Lave-toi les mains.
+El pronombre ya dice de quién son.¦O pronome já diz de quem são.¦Il pronome dice già di chi sono.¦Le pronom dit déjà à qui elles sont.
+Voy en tren.¦Vou de trem.¦Vado in treno.¦J'y vais en train.
+Transporte con de.¦Transporte com de.¦Trasporto con de.¦Transport avec de.
+Trabajo en Brasil.¦Trabalho no Brasil.¦Lavoro in Brasile.¦Je travaille au Brésil.
+Vivo en Lisboa.¦Moro em Lisboa.¦Vivo a Lisbona.¦J'habite à Lisbonne.
+La mayoría de las ciudades va sin artículo.¦A maioria das cidades vai sem artigo.¦La maggior parte delle città va senza articolo.¦La plupart des villes vont sans article.
+Vivo en Roma.¦Moro em Roma.¦Vivo a Roma.¦J'habite à Rome.
+Ciudades con a.¦Cidades com a.¦Città con a.¦Villes avec a.
+Voy a Italia.¦Vou à Itália.¦Vado in Italia.¦Je vais en Italie.
+Países con in.¦Países com in.¦Paesi con in.¦Pays avec in.
+Un café para ti.¦Um café para você.¦Un caffè per te.¦Un café pour toi.
+Per cubre por y para.¦Per cobre por e para.¦Per copre causa e scopo.¦Per couvre « par » et « pour ».
+Brésil es masculino: au.¦Brésil é masculino: au.¦Brésil è maschile: au.¦Brésil est masculin : au.
+Vivo en Italia.¦Moro na Itália.¦Vivo in Italia.¦J'habite en Italie.
+Italie es femenino: en.¦Italie é feminino: en.¦Italie è femminile: en.¦Italie est féminin : en.
+Ciudades con à.¦Cidades com à.¦Città con à.¦Villes avec à.
+Gracias por tu ayuda.¦Obrigado pela sua ajuda.¦Grazie per il tuo aiuto.¦Merci pour ton aide.
+La causa va con por.¦A causa vai com por.¦La causa va con por.¦La cause se dit avec por.
+Este regalo es para ti.¦Este presente é para você.¦Questo regalo è per te.¦Ce cadeau est pour toi.
+Destino: para.¦Destino: para.¦Destinazione: para.¦Destination : para.
+Vi a tu hermana en el mercado.¦Vi sua irmã no mercado.¦Ho visto tua sorella al mercato.¦J'ai vu ta sœur au marché.
+Ante una persona, el español pone a.¦Antes de uma pessoa, o espanhol põe a.¦Davanti a una persona, lo spagnolo mette a.¦Devant une personne, l'espagnol met a.
+Ayer comí pescado.¦Ontem comi peixe.¦Ieri ho mangiato pesce.¦Hier j'ai mangé du poisson.
+¿Qué hiciste ayer?¦O que você fez ontem?¦Cosa hai fatto ieri?¦Qu'as-tu fait hier ?
+Ella llegó tarde.¦Ela chegou tarde.¦Lei è arrivata tardi.¦Elle est arrivée tard.
+Tercera persona en -ou.¦Terceira pessoa em -ou.¦Terza persona in -ou.¦Troisième personne en -ou.
+Los verbos con objeto llevan avere.¦Os verbos com objeto levam avere.¦I verbi con oggetto vogliono avere.¦Les verbes avec objet prennent avere.
+María fue a Roma.¦A María foi a Roma.¦María è andata a Roma.¦María est allée à Rome.
+Con essere, el participio concuerda.¦Com essere, o particípio concorda.¦Con essere, il participio concorda.¦Avec essere, le participe s'accorde.
+¿Qué has hecho?¦O que você fez?¦Cosa hai fatto?¦Qu'as-tu fait ?
+Los verbos con objeto llevan avoir.¦Os verbos com objeto levam avoir.¦I verbi con oggetto vogliono avoir.¦Les verbes avec objet prennent avoir.
+Ella fue a París.¦Ela foi a Paris.¦Lei è andata a Parigi.¦Elle est allée à Paris.
+Con être, el participio concuerda.¦Com être, o particípio concorda.¦Con être, il participio concorda.¦Avec être, le participe s'accorde.
+Llegamos ayer.¦Chegamos ontem.¦Siamo arrivati ieri.¦Nous sommes arrivés hier.
+Arriver va con être.¦Arriver vai com être.¦Arriver va con être.¦Arriver va avec être.
+Ayer dije la verdad.¦Ontem eu disse a verdade.¦Ieri ho detto la verità.¦Hier j'ai dit la vérité.
+Anoche dormí muy poco.¦Ontem à noite dormi muito pouco.¦Stanotte ho dormito pochissimo.¦Cette nuit j'ai très peu dormi.
+Un hecho cerrado: pretérito.¦Um fato fechado: pretérito.¦Un fatto chiuso: passato.¦Un fait terminé : passé simple.
+Ellos tuvieron una casa nueva.¦Eles tiveram uma casa nova.¦Hanno avuto una casa nuova.¦Ils ont eu une nouvelle maison.
+Cuando era niño, leía mucho.¦Quando eu era criança, lia muito.¦Quando ero bambino, leggevo molto.¦Quand j'étais petit, je lisais beaucoup.
+El fondo de la historia va en imperfecto.¦O fundo da história vai no imperfeito.¦Lo sfondo della storia va all'imperfetto.¦Le décor de l'histoire est à l'imparfait.
+Vivíamos en una isla.¦Morávamos em uma ilha.¦Vivevamo su un'isola.¦Nous habitions sur une île.
+Nós lleva -ávamos.¦Nós leva -ávamos.¦Nós vuole -ávamos.¦Nós prend -ávamos.
+Ella tenía hambre.¦Ela estava com fome.¦Lei aveva fame.¦Elle avait faim.
+Tinha es el imperfecto de ter.¦Tinha é o imperfeito de ter.¦Tinha è l'imperfetto di ter.¦Tinha est l'imparfait de ter.
+De niño leía mucho.¦Quando criança, eu lia muito.¦Da bambino leggevo molto.¦Enfant, je lisais beaucoup.
+Io acaba en -vo.¦Io termina em -vo.¦Io finisce in -vo.¦Io finit en -vo.
+Llovía cuando salimos.¦Chovia quando saímos.¦Pioveva quando siamo usciti.¦Il pleuvait quand nous sommes sortis.
+Lo que duraba va en imperfecto.¦O que durava vai no imperfeito.¦Quello che durava va all'imperfetto.¦Ce qui durait est à l'imparfait.
+Yo era feliz.¦Eu era feliz.¦Ero felice.¦J'étais heureux.
+Dormía cuando llamaste.¦Eu dormia quando você ligou.¦Dormivo quando hai chiamato.¦Je dormais quand tu as appelé.
+Je lleva -ais.¦Je leva -ais.¦Je vuole -ais.¦Je prend -ais.
+Nous lleva -ions.¦Nous leva -ions.¦Nous vuole -ions.¦Nous prend -ions.
+Antes íbamos a la playa los domingos.¦Antes íamos à praia aos domingos.¦Prima la domenica andavamo al mare.¦Avant, nous allions à la plage le dimanche.
+Costumbre en el pasado; íbamos lleva tilde.¦Costume no passado; íbamos leva acento.¦Abitudine nel passato; íbamos vuole l'accento.¦Habitude au passé ; íbamos prend un accent.
+Cuando era niño, vivía en el campo.¦Quando eu era criança, morava no campo.¦Quando ero bambino, vivevo in campagna.¦Quand j'étais petit, j'habitais à la campagne.
+El fondo de la historia: era.¦O fundo da história: era.¦Lo sfondo della storia: era.¦Le décor de l'histoire : era.
+Dormía cuando sonó el teléfono.¦Eu dormia quando o telefone tocou.¦Dormivo quando è squillato il telefono.¦Je dormais quand le téléphone a sonné.
+La acción que irrumpe: pretérito.¦A ação que irrompe: pretérito.¦L'azione che irrompe: passato.¦L'action qui surgit : passé simple.
+Mañana voy a trabajar.¦Amanhã vou trabalhar.¦Domani vado a lavorare.¦Demain je vais travailler.
+Sin a entre ir y el infinitivo.¦Sem a entre ir e o infinitivo.¦Senza a tra ir e l'infinito.¦Pas de a entre ir et l'infinitif.
+Me gustaría aprender italiano.¦Eu gostaria de aprender italiano.¦Mi piacerebbe imparare l'italiano.¦J'aimerais apprendre l'italien.
+Gostar siempre pide de.¦Gostar sempre pede de.¦Gostar vuole sempre de.¦Gostar demande toujours de.
+Vendrán en verano.¦Eles virão no verão.¦Verranno in estate.¦Ils viendront en été.
+Futuro en -ão; viram es «vieron».¦Futuro em -ão; viram é passado.¦Futuro in -ão; viram è «hanno visto».¦Futur en -ão ; viram veut dire « ils ont vu ».
+Un día hablaré cuatro lenguas.¦Um dia falarei quatro línguas.¦Un giorno parlerò quattro lingue.¦Un jour je parlerai quatre langues.
+-are cambia a -er- en futuro.¦-are muda para -er- no futuro.¦-are cambia in -er- al futuro.¦-are devient -er- au futur.
+Me gustaría un café.¦Eu gostaria de um café.¦Mi piacerebbe un caffè.¦J'aimerais un café.
+Tercera persona del condicional: -ebbe.¦Terceira pessoa do condicional: -ebbe.¦Terza persona del condizionale: -ebbe.¦Troisième personne du conditionnel : -ebbe.
+Mañana iré a tu casa.¦Amanhã irei à sua casa.¦Domani verrò a casa tua.¦Demain j'irai chez toi.
+Aller + infinitivo, sin à.¦Aller + infinitivo, sem à.¦Aller + infinito, senza à.¦Aller + infinitif, sans à.
+El condicional lleva s.¦O condicional leva s.¦Il condizionale vuole la s.¦Le conditionnel prend un s.
+Venir: viendr-. Ils lleva -ont.¦Venir: viendr-. Ils leva -ont.¦Venir: viendr-. Ils vuole -ont.¦Venir : viendr-. Ils prend -ont.
+Mañana hará sol.¦Amanhã vai fazer sol.¦Domani ci sarà il sole.¦Demain il fera beau.
+El tren saldrá a las ocho.¦O trem sairá às oito.¦Il treno partirà alle otto.¦Le train partira à huit heures.
+Esta tarde voy a estudiar.¦Esta tarde vou estudar.¦Questo pomeriggio studierò.¦Cet après-midi je vais étudier.
+Al hablar: ir a + infinitivo.¦Ao falar: ir a + infinitivo.¦Parlando: ir a + infinito.¦À l'oral : ir a + infinitif.
+Habla muy rápido.¦Fala muito rápido.¦Parla molto veloce.¦Il parle très vite.
+Delante de un adverbio, muito no cambia.¦Antes de um advérbio, muito não muda.¦Davanti a un avverbio, muito non cambia.¦Devant un adverbe, muito ne change pas.
+He dormido mal esta noche.¦Dormi mal esta noite.¦Ho dormito male stanotte.¦J'ai mal dormi cette nuit.
+Con un verbo, mal con ele, lo contrario de bem.¦Com um verbo, mal com l, o contrário de bem.¦Con un verbo, mal con la l, il contrario di bem.¦Avec un verbe, mal avec un l, le contraire de bem.
+Este vestido es demasiado caro.¦Este vestido é caro demais.¦Questo vestito è troppo caro.¦Cette robe est trop chère.
+Demais va detrás del adjetivo.¦Demais vai depois do adjetivo.¦Demais va dopo l'aggettivo.¦Demais se place après l'adjectif.
+Ya he comido.¦Já comi.¦Ho già mangiato.¦J'ai déjà mangé.
+Entre el auxiliar y el participio.¦Entre o auxiliar e o particípio.¦Tra l'ausiliare e il participio.¦Entre l'auxiliaire et le participe.
+Tu hija canta muy bien.¦Sua filha canta muito bem.¦Tua figlia canta molto bene.¦Ta fille chante très bien.
+Con un verbo, bene.¦Com um verbo, bene.¦Con un verbo, bene.¦Avec un verbe, bene.
+Las chicas están muy cansadas.¦As garotas estão muito cansadas.¦Le ragazze sono molto stanche.¦Les filles sont très fatiguées.
+Delante de un adjetivo, molto no cambia.¦Antes de um adjetivo, molto não muda.¦Davanti a un aggettivo, molto non cambia.¦Devant un adjectif, molto ne change pas.
+Ya he terminado.¦Já terminei.¦Ho già finito.¦J'ai déjà fini.
+Habla despacio.¦Fala devagar.¦Parla lentamente.¦Parle lentement.
+El femenino, lente, más -ment.¦O feminino, lente, mais -ment.¦Il femminile, lente, più -ment.¦Le féminin, lente, plus -ment.
+Trabaja mucho.¦Trabalha muito.¦Lavora molto.¦Il travaille beaucoup.
+Très no va con verbos; con ellos, beaucoup.¦Très não vai com verbos; com eles, beaucoup.¦Très non va con i verbi; con loro, beaucoup.¦Très ne va pas avec les verbes ; avec eux, beaucoup.
+Tu amiga cocina muy bien.¦Sua amiga cozinha muito bem.¦La tua amica cucina molto bene.¦Ton amie cuisine très bien.
+Con un verbo, bien.¦Com um verbo, bien.¦Con un verbo, bien.¦Avec un verbe, bien.
+Hoy hemos trabajado mucho.¦Hoje trabalhamos muito.¦Oggi abbiamo lavorato molto.¦Aujourd'hui nous avons beaucoup travaillé.
+Muy va con adjetivos y adverbios; con un verbo, mucho.¦Muy vai com adjetivos e advérbios; com um verbo, mucho.¦Muy va con aggettivi e avverbi; con un verbo, mucho.¦Muy va avec les adjectifs et les adverbes ; avec un verbe, mucho.
+Todavía no he terminado.¦Ainda não terminei.¦Non ho ancora finito.¦Je n'ai pas encore fini.
+Todavía va fuera: entre he y terminado no entra nada.¦Todavía vai fora: entre he e terminado não entra nada.¦Todavía va fuori: tra he e terminado non entra niente.¦Todavía reste dehors : rien n'entre entre he et terminado.
+El tren es más caro que el autobús.¦O trem é mais caro que o ônibus.¦Il treno è più caro dell'autobus.¦Le train est plus cher que le bus.
+Do que, o solo que.¦Do que, ou só que.¦Do que, o solo que.¦Do que, ou seulement que.
+Es el mejor café de la ciudad.¦É o melhor café da cidade.¦È il miglior caffè della città.¦C'est le meilleur café de la ville.
+Mejor, melhor: la j es lh.¦Mejor, melhor: o j é lh.¦Mejor, melhor: la j è lh.¦Mejor, melhor : le j est lh.
+El vino es tan bueno como el pan.¦O vinho é tão bom quanto o pão.¦Il vino è buono come il pane.¦Le vin est aussi bon que le pain.
+Tão… quanto en Brasil.¦Tão… quanto no Brasil.¦Tão… quanto in Brasile.¦Tão… quanto au Brésil.
+Marco es más alto que yo.¦Marco é mais alto que eu.¦Marco è più alto di me.¦Marco est plus grand que moi.
+Ante pronombre, di.¦Antes de pronome, di.¦Davanti a un pronome, di.¦Devant un pronom, di.
+Es más bonito que útil.¦É mais bonito que útil.¦È più bello che utile.¦C'est plus joli qu'utile.
+Entre dos adjetivos, che.¦Entre dois adjetivos, che.¦Tra due aggettivi, che.¦Entre deux adjectifs, che.
+Ella canta mejor que yo.¦Ela canta melhor que eu.¦Lei canta meglio di me.¦Elle chante mieux que moi.
+Meglio acompaña al verbo.¦Meglio acompanha o verbo.¦Meglio accompagna il verbo.¦Meglio accompagne le verbe.
+Es más alto que yo.¦É mais alto que eu.¦È più alto di me.¦Il est plus grand que moi.
+Plus + adjetivo.¦Plus + adjetivo.¦Plus + aggettivo.¦Plus + adjectif.
+Meilleur acompaña al nombre.¦Meilleur acompanha o nome.¦Meilleur accompagna il nome.¦Meilleur accompagne le nom.
+Mieux acompaña al verbo.¦Mieux acompanha o verbo.¦Mieux accompagna il verbo.¦Mieux accompagne le verbe.
+Este libro es mejor que el otro.¦Este livro é melhor que o outro.¦Questo libro è migliore dell'altro.¦Ce livre est meilleur que l'autre.
+Bueno tiene comparativo propio.¦Bueno tem comparativo próprio.¦Bueno ha un comparativo suo.¦Bueno a son propre comparatif.
+Ella es más alta que yo.¦Ela é mais alta que eu.¦Lei è più alta di me.¦Elle est plus grande que moi.
+Tengo tantos libros como tú.¦Tenho tantos livros quanto você.¦Ho tanti libri quanti ne hai tu.¦J'ai autant de livres que toi.
+Con un nombre, tanto concuerda.¦Com um nome, tanto concorda.¦Con un nome, tanto concorda.¦Avec un nom, tanto s'accorde.
+No cierres la puerta.¦Não feche a porta.¦Non chiudere la porta.¦Ne ferme pas la porte.
+La a de fecha pasa a e.¦O a de fecha passa a e.¦La a di fecha diventa e.¦Le a de fecha devient e.
+Llámame mañana, por favor.¦Me ligue amanhã, por favor.¦Chiamami domani, per favore.¦Appelle-moi demain, s'il te plaît.
+En Brasil, el pronombre abre la frase.¦No Brasil, o pronome abre a frase.¦In Brasile, il pronome apre la frase.¦Au Brésil, le pronom ouvre la phrase.
+No tengas miedo.¦Não tenha medo.¦Non avere paura.¦N'aie pas peur.
+Ter: tenha, como tenga.¦Ter: tenha, como tenga.¦Ter: tenha, come tenga.¦Ter : tenha, comme tenga.
+Marco, ¡no abras la ventana!¦Marco, não abra a janela!¦Marco, non aprire la finestra!¦Marco, n'ouvre pas la fenêtre !
+Con tu, la negación lleva infinitivo.¦Com tu, a negação leva infinitivo.¦Con tu, la negazione vuole l'infinito.¦Avec tu, la négation prend l'infinitif.
+Señora, perdone, ¿dónde está la estación?¦Senhora, desculpe, onde fica a estação?¦Signora, scusi, dov'è la stazione?¦Madame, excusez-moi, où est la gare ?
+Scusa a un amigo, scusi con respeto.¦Scusa a um amigo, scusi com respeito.¦Scusa a un amico, scusi con rispetto.¦Scusa à un ami, scusi avec respect.
+Dime la verdad.¦Me diga a verdade.¦Dimmi la verità.¦Dis-moi la vérité.
+Di' + mi: la m se dobla.¦Di' + mi: o m se dobra.¦Di' + mi: la m raddoppia.¦Di' + mi : le m double.
+¡Ven aquí, Marco!¦Venha aqui, Marco!¦Vieni qui, Marco!¦Viens ici, Marco !
+Es la misma forma que tu vieni.¦É a mesma forma que tu vieni.¦È la stessa forma di tu vieni.¦C'est la même forme que tu vieni.
+Abre la ventana, por favor.¦Abra a janela, por favor.¦Apri la finestra, per favore.¦Ouvre la fenêtre, s'il te plaît.
+Ouvrir se conjuga como los en -er: sin s.¦Ouvrir se conjuga como os em -er: sem s.¦Ouvrir si coniuga come quelli in -er: senza s.¦Ouvrir se conjugue comme ceux en -er : sans s.
+Detrás del verbo, me se vuelve moi.¦Depois do verbo, me vira moi.¦Dietro al verbo, me diventa moi.¦Derrière le verbe, me devient moi.
+No llegues tarde.¦Não chegue tarde.¦Non arrivare tardi.¦N'arrive pas en retard.
+La orden negativa va en subjuntivo.¦A ordem negativa vai no subjuntivo.¦L'ordine negativo va al congiuntivo.¦L'ordre négatif se met au subjonctif.
+Cierra la puerta, por favor.¦Feche a porta, por favor.¦Chiudi la porta, per favore.¦Ferme la porte, s'il te plaît.
+Tú, afirmando: cierra.¦Tú, afirmando: cierra.¦Tú, affermando: cierra.¦Tú, à l'affirmatif : cierra.
+Señor, siéntese aquí.¦Senhor, sente-se aqui.¦Signore, si sieda qui.¦Monsieur, asseyez-vous ici.
+Con usted, se: siéntese.¦Com usted, se: siéntese.¦Con usted, se: siéntese.¦Avec usted, se : siéntese.
+Quiero que vengas.¦Quero que você venha.¦Voglio che tu venga.¦Je veux que tu viennes.
+Querer que pide presente de subjuntivo.¦Querer que pede presente do subjuntivo.¦Querer que vuole il congiuntivo presente.¦Querer que demande le subjonctif présent.
+Llámame cuando llegues.¦Me ligue quando chegar.¦Chiamami quando arrivi.¦Appelle-moi quand tu arrives.
+Futuro de subjuntivo tras quando.¦Futuro do subjuntivo depois de quando.¦Futuro del congiuntivo dopo quando.¦Futur du subjonctif après quando.
+Si quieres, voy.¦Se você quiser, eu vou.¦Se vuoi, vengo.¦Si tu veux, je viens.
+Futuro de subjuntivo tras se.¦Futuro do subjuntivo depois de se.¦Futuro del congiuntivo dopo se.¦Futur du subjonctif après se.
+Volere che pide subjuntivo.¦Volere che pede subjuntivo.¦Volere che vuole il congiuntivo.¦Volere che demande le subjonctif.
+Creo que es verdad.¦Acho que é verdade.¦Penso che sia vero.¦Je crois que c'est vrai.
+Pensare che lleva subjuntivo en italiano.¦Pensare che leva subjuntivo em italiano.¦Pensare che vuole il congiuntivo in italiano.¦Pensare che prend le subjonctif en italien.
+Tengo miedo de que llueva.¦Tenho medo de que chova.¦Ho paura che piova.¦J'ai peur qu'il pleuve.
+Las emociones piden subjuntivo.¦As emoções pedem subjuntivo.¦Le emozioni vogliono il congiuntivo.¦Les émotions demandent le subjonctif.
+Tienes que venir.¦Você tem que vir.¦Devi venire.¦Tu dois venir.
+Il faut que siempre lleva subjuntivo.¦Il faut que sempre leva subjuntivo.¦Il faut que vuole sempre il congiuntivo.¦Il faut que prend toujours le subjonctif.
+Creo que es posible.¦Acho que é possível.¦Penso che sia possibile.¦Je pense que c'est possible.
+Penser que afirmativo va en indicativo.¦Penser que afirmativo vai no indicativo.¦Penser que affermativo va all'indicativo.¦Penser que affirmatif est à l'indicatif.
+Tras quand, futuro.¦Depois de quand, futuro.¦Dopo quand, futuro.¦Après quand, futur.
+Cuando + futuro pide subjuntivo.¦Cuando + futuro pede subjuntivo.¦Cuando + futuro vuole il congiuntivo.¦Cuando + futur demande le subjonctif.
+Quiero que me ayudes.¦Quero que você me ajude.¦Voglio che tu mi aiuti.¦Je veux que tu m'aides.
+Querer que otro: subjuntivo.¦Querer que outro: subjuntivo.¦Volere che un altro: congiuntivo.¦Vouloir qu'un autre : subjonctif.
+No creo que sea verdad.¦Não acredito que seja verdade.¦Non credo che sia vero.¦Je ne crois pas que ce soit vrai.
+La duda pide subjuntivo.¦A dúvida pede subjuntivo.¦Il dubbio vuole il congiuntivo.¦Le doute demande le subjonctif.
+Si llueve mañana, me quedo en casa.¦Se chover amanhã, fico em casa.¦Se domani piove, resto a casa.¦S'il pleut demain, je reste à la maison.
+Condición abierta: futuro de subjuntivo.¦Condição aberta: futuro do subjuntivo.¦Condizione aperta: futuro del congiuntivo.¦Condition ouverte : futur du subjonctif.
+Si tuviera dinero, compraría la casa.¦Se eu tivesse dinheiro, compraria a casa.¦Se avessi soldi, comprerei la casa.¦Si j'avais de l'argent, j'achèterais la maison.
+Condición imaginada: tivesse.¦Condição imaginada: tivesse.¦Condizione immaginata: tivesse.¦Condition imaginée : tivesse.
+En tu lugar, esperaría.¦No seu lugar, eu esperaria.¦Al tuo posto, aspetterei.¦À ta place, j'attendrais.
+Un consejo va en condicional.¦Um conselho vai no condicional.¦Un consiglio va al condizionale.¦Un conseil se met au conditionnel.
+Si fuera rico, viajaría.¦Se eu fosse rico, viajaria.¦Se fossi ricco, viaggerei.¦Si j'étais riche, je voyagerais.
+Si tuviera tiempo, leería.¦Se eu tivesse tempo, leria.¦Se avessi tempo, leggerei.¦Si j'avais le temps, je lirais.
+La otra mitad va en condicional.¦A outra metade vai no condicional.¦L'altra metà va al condizionale.¦L'autre moitié est au conditionnel.
+Si lo hubiera sabido, habría venido.¦Se eu soubesse antes, teria vindo.¦Se l'avessi saputo, sarei venuto.¦Si je l'avais su, je serais venu.
+Venire lleva essere.¦Venire leva essere.¦Venire vuole essere.¦Venire prend essere.
+Tras si, nunca -rais.¦Depois de si, nunca -rais.¦Dopo si, mai -rais.¦Après si, jamais -rais.
+Si quieres, salimos.¦Se você quiser, saímos.¦Se vuoi, usciamo.¦Si tu veux, on sort.
+Tras si, presente, no futuro.¦Depois de si, presente, não futuro.¦Dopo si, presente, non futuro.¦Après si, présent, pas futur.
+El consejo lleva la s del condicional.¦O conselho leva o s do condicional.¦Il consiglio vuole la s del condizionale.¦Le conseil prend le s du conditionnel.
+Si tuviera tiempo, iría.¦Se eu tivesse tempo, iria.¦Se avessi tempo, andrei.¦Si j'avais le temps, j'irais.
+Detrás de si, nunca -ría.¦Depois de si, nunca -ría.¦Dietro a si, mai -ría.¦Derrière si, jamais -ría.
+Si fuera rico, viajaría siempre.¦Se eu fosse rico, viajaria sempre.¦Se fossi ricco, viaggerei sempre.¦Si j'étais riche, je voyagerais toujours.
+Lo imaginado: fuera, viajaría.¦O imaginado: fuera, viajaría.¦L'immaginato: fuera, viajaría.¦L'imaginé : fuera, viajaría.
+Si llueve, nos quedamos en casa.¦Se chover, ficamos em casa.¦Se piove, restiamo a casa.¦S'il pleut, nous restons à la maison.
+Lo probable va en presente.¦O provável vai no presente.¦Il probabile va al presente.¦Le probable est au présent.
+La amiga con la que vivo es médica.¦A amiga com quem moro é médica.¦L'amica con cui vivo è medico.¦L'amie avec qui j'habite est médecin.
+Con personas y preposición, quem.¦Com pessoas e preposição, quem.¦Con persone e preposizione, quem.¦Avec des personnes et une préposition, quem.
+Es caro, pero lo compro.¦É caro, mas eu compro.¦È caro, ma lo compro.¦C'est cher, mais je l'achète.
+Mas es «pero»; mais, «más».¦Mas contrasta; mais soma.¦Mas è «ma»; mais, «più».¦Mas s'oppose ; mais ajoute : « plus ».
+No entiendo lo que dices.¦Não entendo o que você diz.¦Non capisco quello che dici.¦Je ne comprends pas ce que tu dis.
+«Lo que» es o que.¦O «lo que» espanhol é o que.¦«Quello che» è o que.¦« Ce que » se dit o que.
+Tras preposición, siempre cui.¦Depois de preposição, sempre cui.¦Dopo preposizione, sempre cui.¦Après une préposition, toujours cui.
+Sin preposición, che.¦Sem preposição, che.¦Senza preposizione, che.¦Sans préposition, che.
+Es tarde, así que me voy.¦É tarde, então vou embora.¦È tardi, quindi me ne vado.¦Il est tard, donc je m'en vais.
+Quindi saca una consecuencia.¦Quindi tira uma consequência.¦Quindi trae una conseguenza.¦Quindi tire une conséquence.
+La mujer que habla es mi tía.¦A mulher que fala é minha tia.¦La donna che parla è mia zia.¦La femme qui parle est ma tante.
+Detrás viene el verbo: ella actúa.¦Atrás vem o verbo: ela age.¦Dopo viene il verbo: lei agisce.¦Le verbe suit : c'est elle qui agit.
+El libro que leo es largo.¦O livro que leio é longo.¦Il libro che leggo è lungo.¦Le livre que je lis est long.
+Detrás viene otro sujeto, je.¦Atrás vem outro sujeito, je.¦Dopo viene un altro soggetto, je.¦Un autre sujet suit, je.
+Es la película de la que te hablé.¦É o filme de que te falei.¦È il film di cui ti ho parlato.¦C'est le film dont je t'ai parlé.
+Parler de: el de se esconde en dont.¦Parler de: o de se esconde em dont.¦Parler de: il de si nasconde in dont.¦Parler de : le de se cache dans dont.
+Una idea entera pide lo que.¦Uma ideia inteira pede lo que.¦Un'idea intera vuole lo que.¦Une idée entière demande lo que.
+La casa en la que vivo es vieja.¦A casa em que moro é velha.¦La casa in cui vivo è vecchia.¦La maison dans laquelle j'habite est vieille.
+Preposición + la que.¦Preposição + la que.¦Preposizione + la que.¦Préposition + la que.
+Es la calle donde nací.¦É a rua onde nasci.¦È la via dove sono nato.¦C'est la rue où je suis né.
+Un lugar: donde.¦Um lugar: donde.¦Un luogo: donde.¦Un lieu : donde.
+No necesito eso.¦Não preciso disso.¦Non ne ho bisogno.¦Je n'en ai pas besoin.
+Pienso en eso todos los días.¦Penso nisso todos os dias.¦Ci penso tutti i giorni.¦J'y pense tous les jours.
+¿La iglesia? Voy mañana.¦A igreja? Vou lá amanhã.¦La chiesa? Ci vado domani.¦L'église ? J'y vais demain.
+Un lugar ya nombrado: lá.¦Um lugar já citado: lá.¦Un luogo già nominato: lá.¦Un lieu déjà cité : lá.
+¿El mercado? Voy mañana.¦O mercado? Vou lá amanhã.¦Il mercato? Ci vado domani.¦Le marché ? J'y vais demain.
+Un lugar: ci.¦Um lugar: ci.¦Un luogo: ci.¦Un lieu : ci.
+¿Cuántas naranjas quieres? Quiero tres.¦Quantas laranjas você quer? Quero três.¦Quante arance vuoi? Ne voglio tre.¦Combien d'oranges veux-tu ? J'en veux trois.
+Un número sin nombre: ne.¦Um número sem nome: ne.¦Un numero senza nome: ne.¦Un nombre sans nom : ne.
+¿Qué opinas?¦O que você acha disso?¦Cosa ne pensi?¦Qu'en penses-tu ?
+Un lugar: y.¦Um lugar: y.¦Un luogo: y.¦Un lieu : y.
+¿Limones? Quiero dos.¦Limões? Quero dois.¦Limoni? Ne voglio due.¦Des citrons ? J'en veux deux.
+Un número sin nombre: en.¦Um número sem nome: en.¦Un numero senza nome: en.¦Un nombre sans nom : en.
+Hay muchos.¦Há muitos.¦Ce ne sono molti.¦Il y en a beaucoup.
+Y, en: el rebuzno del burro francés.¦Y, en: o zurro do burro francês.¦Y, en: il raglio dell'asino francese.¦Y, en : le hi-han de l'âne français.
+¿Hermanos? Tengo dos.¦Irmãos? Tenho dois.¦Fratelli? Ne ho due.¦Des frères ? J'en ai deux.
+El español no llena el hueco.¦O espanhol não preenche o espaço.¦Lo spagnolo non riempie lo spazio.¦L'espagnol ne remplit pas le trou.
+El lugar ya nombrado se calla.¦O lugar já citado se cala.¦Il luogo già nominato si tace.¦Le lieu déjà cité se tait.
+No hablemos de eso.¦Não vamos falar disso.¦Non parliamone.¦N'en parlons pas.
+¿La llave? Te la devuelvo mañana.¦A chave? Devolvo a você amanhã.¦La chiave? Te la restituisco domani.¦La clé ? Je te la rends demain.
+En Brasil, la cosa se calla si ya se sabe.¦No Brasil, a coisa se cala se já se sabe.¦In Brasile, la cosa si tace se si sa già.¦Au Brésil, on tait la chose si elle est déjà connue.
+Le mando las fotos a ella.¦Mando as fotos para ela.¦Mando le foto a lei.¦Je lui envoie les photos.
+La persona sale del nudo con para.¦A pessoa sai do nó com para.¦La persona esce dal nodo con para.¦La personne sort du nœud avec para.
+Me habló de eso ayer.¦Ele me falou disso ontem.¦Me ne ha parlato ieri.¦Il m'en a parlé hier.
+¿El libro? Te lo presto yo.¦O livro? Eu te empresto.¦Il libro? Te lo presto io.¦Le livre ? C'est moi qui te le prête.
+Ante lo, ti se abre en te.¦Antes de lo, ti se abre em te.¦Davanti a lo, ti si apre in te.¦Devant lo, ti s'ouvre en te.
+Marta no lo sabe. Se lo digo yo.¦A Marta não sabe. Eu digo a ela.¦Marta non lo sa. Glielo dico io.¦Marta ne le sait pas. C'est moi qui le lui dis.
+Una palabra para él y para ella.¦Uma palavra para ele e para ela.¦Una parola per lui e per lei.¦Un seul mot pour lui et pour elle.
+Las naranjas son buenas: dame tres.¦As laranjas são boas: me dê três.¦Le arance sono buone: dammene tre.¦Les oranges sont bonnes : donne-m'en trois.
+Con un número, ne.¦Com um número, ne.¦Con un numero, ne.¦Avec un nombre, ne.
+Primero la persona, después la cosa.¦Primeiro a pessoa, depois a coisa.¦Prima la persona, poi la cosa.¦D'abord la personne, ensuite la chose.
+¿El secreto? No se lo digo.¦O segredo? Não digo a ele.¦Il segreto? Non glielo dico.¦Le secret ? Je ne le lui dis pas.
+Con lui, la cosa pasa delante.¦Com lui, a coisa passa na frente.¦Con lui, la cosa passa davanti.¦Avec lui, la chose passe devant.
+Tu idea es buena: ¡explícamela!¦Sua ideia é boa: me explique!¦La tua idea è buona: spiegamela!¦Ton idée est bonne : explique-la-moi !
+En la orden, la cosa primero y me → moi.¦Na ordem, a coisa primeiro e me → moi.¦Nell'ordine, la cosa prima e me → moi.¦Dans l'ordre, la chose d'abord et me → moi.
+Ana quiere el libro: se lo doy.¦Ana quer o livro: eu dou a ela.¦Ana vuole il libro: glielo do.¦Ana veut le livre : je le lui donne.
+Le ante lo se disfraza de se.¦Le antes de lo se disfarça de se.¦Le davanti a lo si traveste da se.¦Le devant lo se déguise en se.
+Si tienes la foto, muéstramela.¦Se você tem a foto, me mostre.¦Se hai la foto, mostramela.¦Si tu as la photo, montre-la-moi.
+La orden empuja los pronombres detrás.¦A ordem empurra os pronomes para trás.¦L'ordine spinge i pronomi dietro.¦L'ordre pousse les pronoms derrière.
+Es un secreto: no se lo digas.¦É um segredo: não diga a ele.¦È un segreto: non dirglielo.¦C'est un secret : ne le lui dis pas.
+En negativo, delante del verbo.¦Na negativa, antes do verbo.¦In negativo, davanti al verbo.¦À la forme négative, devant le verbe.
+Cuando llegué, ella ya había salido.¦Quando cheguei, ela já tinha saído.¦Quando sono arrivato, lei era già uscita.¦Quand je suis arrivé, elle était déjà sortie.
+El auxiliar, en imperfecto: tinha.¦O auxiliar, no imperfeito: tinha.¦L'ausiliare, all'imperfetto: tinha.¦L'auxiliaire à l'imparfait : tinha.
+Ya comí, gracias.¦Já comi, obrigado.¦Ho già mangiato, grazie.¦J'ai déjà mangé, merci.
+Con já basta el pretérito.¦Com já basta o pretérito.¦Con já basta il passato semplice.¦Avec já, le passé simple suffit.
+Gracias por haber venido.¦Obrigado por ter vindo.¦Grazie di essere venuto.¦Merci d'être venu.
+El auxiliar portugués es ter.¦O auxiliar português é ter.¦L'ausiliare portoghese è ter.¦L'auxiliaire portugais est ter.
+Cuando llegué, el tren ya había salido.¦Quando cheguei, o trem já tinha saído.¦Quando sono arrivato, il treno era già partito.¦Quand je suis arrivé, le train était déjà parti.
+Partire lleva essere: era partito.¦Partire leva essere: era partito.¦Partire vuole essere: era partito.¦Partire prend essere : era partito.
+Nunca he visto el mar.¦Nunca vi o mar.¦Non ho mai visto il mare.¦Je n'ai jamais vu la mer.
+Mai se sienta en medio.¦Mai se senta no meio.¦Mai si siede in mezzo.¦Mai s'assoit au milieu.
+Después de terminar, salgo.¦Depois de terminar, saio.¦Dopo aver finito, esco.¦Après avoir fini, je sors.
+Dopo pide el infinitivo compuesto.¦Dopo pede o infinitivo composto.¦Dopo vuole l'infinito composto.¦Dopo demande l'infinitif composé.
+Ella ya se había ido.¦Ela já tinha ido embora.¦Lei se n'era già andata.¦Elle était déjà partie.
+Partir lleva être.¦Partir leva être.¦Partir vuole être.¦Partir prend être.
+Después de comer, salimos.¦Depois de comer, saímos.¦Dopo aver mangiato, siamo usciti.¦Après avoir mangé, nous sommes sortis.
+Après + avoir + participio.¦Après + avoir + particípio.¦Après + avoir + participio.¦Après + avoir + participe.
+«Todavía no»: pas encore.¦«Ainda não»: pas encore.¦«Non ancora»: pas encore.¦L'attente continue : pas encore.
+Cuando llegué, ya se había ido.¦Quando cheguei, ele já tinha ido embora.¦Quando sono arrivato, se n'era già andato.¦Quand je suis arrivé, il était déjà parti.
+Lo más antiguo lleva había.¦O mais antigo leva había.¦Il più antico vuole había.¦Le plus ancien prend había.
+Nunca había visto la nieve hasta ese día.¦Eu nunca tinha visto a neve até aquele dia.¦Non avevo mai visto la neve fino a quel giorno.¦Je n'avais jamais vu la neige avant ce jour-là.
+Un pasado antes de otro pasado.¦Um passado antes de outro passado.¦Un passato prima di un altro passato.¦Un passé avant un autre passé.
+El auxiliar español es siempre haber.¦O auxiliar espanhol é sempre haber.¦L'ausiliare spagnolo è sempre haber.¦L'auxiliaire espagnol est toujours haber.
+Acabo de llegar.¦Acabei de chegar.¦Sono appena arrivato.¦Je viens d'arriver.
+En portugués, en pasado.¦Em português, no passado.¦In portoghese, al passato.¦En portugais, au passé.
+Dejó de fumar.¦Parou de fumar.¦Ha smesso di fumare.¦Il a arrêté de fumer.
+Para cortar, de.¦Para cortar, de.¦Per smettere, de.¦Pour couper, de.
+Vivo aquí desde hace dos años.¦Moro aqui há dois anos.¦Vivo qui da due anni.¦J'habite ici depuis deux ans.
+La duración se mide con há.¦A duração se mede com há.¦La durata si misura con há.¦La durée se mesure avec há.
+Appena, en el asiento de en medio.¦Appena, no assento do meio.¦Appena, nel posto in mezzo.¦Appena, sur le siège du milieu.
+Dejé de fumar.¦Parei de fumar.¦Ho smesso di fumare.¦J'ai arrêté de fumer.
+Lo que sigue: presente y da.¦O que continua: presente e da.¦Quello che continua: presente e da.¦Ce qui continue : présent et da.
+El pasado reciente viene.¦O passado recente vem.¦Il passato recente viene.¦Le passé récent vient.
+Sigue trabajando.¦Continua trabalhando.¦Continua a lavorare.¦Il continue à travailler.
+Continuer à + infinitivo.¦Continuer à + infinitivo.¦Continuer à + infinito.¦Continuer à + infinitif.
+Lo que sigue: depuis.¦O que continua: depuis.¦Quello che continua: depuis.¦Ce qui continue : depuis.
+Acabo de llegar, espera un momento.¦Acabei de chegar, espere um momento.¦Sono appena arrivato, aspetta un momento.¦Je viens d'arriver, attends un instant.
+En español, en presente.¦Em espanhol, no presente.¦In spagnolo, al presente.¦En espagnol, au présent.
+Sigue lloviendo.¦Continua chovendo.¦Continua a piovere.¦Il continue de pleuvoir.
+Seguir + gerundio.¦Seguir + gerúndio.¦Seguir + gerundio.¦Seguir + gérondif.
+Llevo dos años viviendo aquí.¦Moro aqui há dois anos.¦Vivo qui da due anni.¦Ça fait deux ans que j'habite ici.
+Llevar + tiempo + gerundio.¦Llevar + tempo + gerúndio.¦Llevar + tempo + gerundio.¦Llevar + durée + gérondif.
+Dijo que vendría mañana.¦Disse que viria amanhã.¦Ha detto che sarebbe venuto domani.¦Il a dit qu'il viendrait demain.
+El futuro, contado en pasado, es condicional.¦O futuro, contado no passado, é condicional.¦Il futuro, raccontato al passato, è condizionale.¦Le futur, raconté au passé, est un conditionnel.
+Me preguntó si quería café.¦Ele me perguntou se eu queria café.¦Mi ha chiesto se volevo un caffè.¦Il m'a demandé si je voulais du café.
+Sí o no: se.¦Sim ou não: se.¦Sì o no: se.¦Oui ou non : se.
+Me dijo que esperara.¦Ele me disse para esperar.¦Mi ha detto di aspettare.¦Il m'a dit d'attendre.
+Orden contada: para + infinitivo.¦Ordem contada: para + infinitivo.¦Ordine riferito: para + infinito.¦Ordre rapporté : para + infinitif.
+Dijo que vendría.¦Disse que viria.¦Ha detto che sarebbe venuto.¦Il a dit qu'il viendrait.
+Futuro desde el pasado: condicional compuesto.¦Futuro a partir do passado: condicional composto.¦Futuro visto dal passato: condizionale composto.¦Futur vu du passé : conditionnel composé.
+Me pidió que esperara.¦Ele me pediu para esperar.¦Mi ha chiesto di aspettare.¦Il m'a demandé d'attendre.
+Orden contada: di + infinitivo.¦Ordem contada: di + infinitivo.¦Ordine riferito: di + infinito.¦Ordre rapporté : di + infinitif.
+Dice que sí.¦Diz que sim.¦Dice di sì.¦Il dit que oui.
+Me preguntó qué quería.¦Ele me perguntou o que eu queria.¦Mi ha chiesto cosa volevo.¦Il m'a demandé ce que je voulais.
+Contada, la pregunta pierde est-ce que.¦Contada, a pergunta perde est-ce que.¦Riferita, la domanda perde est-ce que.¦Rapportée, la question perd est-ce que.
+Futuro contado en pasado: condicional.¦Futuro contado no passado: condicional.¦Futuro raccontato al passato: condizionale.¦Futur raconté au passé : conditionnel.
+Me dijo que no viniera.¦Ele me disse para não vir.¦Mi ha detto di non venire.¦Il m'a dit de ne pas venir.
+Ante infinitivo, ne pas va junto.¦Antes do infinitivo, ne pas vai junto.¦Davanti all'infinito, ne pas sta unito.¦Devant l'infinitif, ne pas reste groupé.
+Me dijo que viniera.¦Ele me disse para vir.¦Mi ha detto di venire.¦Il m'a dit de venir.
+Orden contada en pasado: subjuntivo pasado.¦Ordem contada no passado: subjuntivo passado.¦Ordine riferito al passato: congiuntivo passato.¦Ordre rapporté au passé : subjonctif passé.
+Dijo que volvería al día siguiente.¦Disse que voltaria no dia seguinte.¦Ha detto che sarebbe tornato il giorno dopo.¦Il a dit qu'il reviendrait le lendemain.
+No sé qué quiere.¦Não sei o que ele quer.¦Non so cosa vuole.¦Je ne sais pas ce qu'il veut.
+La pregunta contada conserva la tilde.¦A pergunta contada conserva o acento.¦La domanda riferita conserva l'accento.¦La question rapportée garde l'accent.
+Quería que vinieras.¦Eu queria que você viesse.¦Volevo che venissi.¦Je voulais que tu viennes.
+Pasado con pasado: vieram, viesse.¦Passado com passado: vieram, viesse.¦Passato con passato: vieram, viesse.¦Passé avec passé : vieram, viesse.
+Habla como si lo supiera todo.¦Fala como se soubesse tudo.¦Parla come se sapesse tutto.¦Il parle comme s'il savait tout.
+Como se pide el pasado.¦Como se pede o passado.¦Como se vuole il passato.¦Como se demande le passé.
+No creo que haya llegado.¦Não acredito que tenha chegado.¦Non credo che sia arrivato.¦Je ne crois pas qu'il soit arrivé.
+Auxiliar ter en subjuntivo.¦Auxiliar ter no subjuntivo.¦Ausiliare ter al congiuntivo.¦Auxiliaire ter au subjonctif.
+Me gustaría que vinieras.¦Eu gostaria que você viesse.¦Vorrei che venissi.¦J'aimerais que tu viennes.
+Tras vorrei, siempre imperfecto.¦Depois de vorrei, sempre imperfeito.¦Dopo vorrei, sempre imperfetto.¦Après vorrei, toujours l'imparfait.
+Gasta como si fuera rico.¦Gasta como se fosse rico.¦Spende come se fosse ricco.¦Il dépense comme s'il était riche.
+Come se + imperfecto de subjuntivo.¦Come se + imperfeito do subjuntivo.¦Come se + congiuntivo imperfetto.¦Come se + imparfait du subjonctif.
+Me alegro de que hayas venido.¦Fico feliz que você tenha vindo.¦Sono contento che tu sia venuto.¦Je suis content que tu sois venu.
+Venire lleva essere: sia venuto.¦Venire leva essere: sia venuto.¦Venire vuole essere: sia venuto.¦Venire prend essere : sia venuto.
+El francés se queda en presente.¦O francês fica no presente.¦Il francese resta al presente.¦Le français reste au présent.
+Tras si, imperfecto.¦Depois de si, imperfeito.¦Dopo si, imperfetto.¦Après si, imparfait.
+Es una lástima que hayas perdido el tren.¦É uma pena que você tenha perdido o trem.¦È un peccato che tu abbia perso il treno.¦C'est dommage que tu aies raté le train.
+Que tu aies: subjuntivo de avoir.¦Que tu aies: subjuntivo de avoir.¦Que tu aies: congiuntivo di avoir.¦Que tu aies : subjonctif d'avoir.
+Quería que vinieras conmigo.¦Eu queria que você viesse comigo.¦Volevo che venissi con me.¦Je voulais que tu viennes avec moi.
+Pasado con pasado.¦Passado com passado.¦Passato con passato.¦Passé avec passé.
+Hecho de ayer, opinión de hoy.¦Fato de ontem, opinião de hoje.¦Fatto di ieri, opinione di oggi.¦Fait d'hier, opinion d'aujourd'hui.
+Como si + pasado de subjuntivo.¦Como si + passado do subjuntivo.¦Como si + passato del congiuntivo.¦Como si + passé du subjonctif.
+Deberías haber llamado.¦Você deveria ter ligado.¦Avresti dovuto chiamare.¦Tu aurais dû appeler.
+El pasado va en el infinitivo: ter ligado.¦O passado vai no infinitivo: ter ligado.¦Il passato va nell'infinito: ter ligado.¦Le passé va dans l'infinitif : ter ligado.
+Ojalá hubiera estudiado más.¦Quem dera eu tivesse estudado mais.¦Magari avessi studiato di più.¦Si seulement j'avais étudié davantage.
+Quem me dera + infinitivo compuesto.¦Quem me dera + infinitivo composto.¦Quem me dera + infinito composto.¦Quem me dera + infinitif composé.
+Si hubiera comido, no tendría hambre.¦Se eu tivesse comido, não estaria com fome.¦Se avessi mangiato, non avrei fame.¦Si j'avais mangé, je n'aurais pas faim.
+El resultado es de hoy: condicional simple.¦O resultado é de hoje: condicional simples.¦Il risultato è di oggi: condizionale semplice.¦Le résultat est d'aujourd'hui : conditionnel simple.
+El pasado va en dovere: avresti dovuto.¦O passado vai em dovere: avresti dovuto.¦Il passato va in dovere: avresti dovuto.¦Le passé va dans dovere : avresti dovuto.
+¡Ojalá lo hubiera sabido!¦Quem dera eu soubesse!¦Magari l'avessi saputo!¦Si seulement je l'avais su !
+Magari + subjuntivo pasado.¦Magari + subjuntivo passado.¦Magari + congiuntivo trapassato.¦Magari + subjonctif passé.
+Si hubiera estudiado, sería médico.¦Se eu tivesse estudado, seria médico.¦Se avessi studiato, sarei medico.¦Si j'avais étudié, je serais médecin.
+Resultado de hoy: condicional simple.¦Resultado de hoje: condicional simples.¦Risultato di oggi: condizionale semplice.¦Résultat d'aujourd'hui : conditionnel simple.
+El reproche lleva condicional.¦A recriminação leva condicional.¦Il rimprovero vuole il condizionale.¦Le reproche prend le conditionnel.
+No está: debe de haberse ido.¦Ele não está: deve ter ido embora.¦Non c'è: dev'essere andato via.¦Il n'est pas là : il a dû partir.
+Suposición, sin condicional.¦Suposição, sem condicional.¦Supposizione, senza condizionale.¦Supposition, sans conditionnel.
+Deberías haberme avisado.¦Você deveria ter me avisado.¦Avresti dovuto avvisarmi.¦Tu aurais dû me prévenir.
+El pronombre se pega a haber.¦O pronome se cola em haber.¦Il pronome si attacca a haber.¦Le pronom se colle à haber.
+Ojalá hubieras venido ayer.¦Quem dera você tivesse vindo ontem.¦Magari fossi venuto ieri.¦Si seulement tu étais venu hier.
+Ojalá + hubiera + participio.¦Ojalá + hubiera + particípio.¦Ojalá + hubiera + participio.¦Ojalá + hubiera + participe.
+Si hubiera comido, no tendría hambre ahora.¦Se eu tivesse comido, não estaria com fome agora.¦Se avessi mangiato, adesso non avrei fame.¦Si j'avais mangé, je n'aurais pas faim maintenant.
+Ahora: condicional simple.¦Agora: condicional simples.¦Adesso: condizionale semplice.¦Maintenant : conditionnel simple.
+Aunque es caro, lo compro.¦Embora seja caro, eu compro.¦Anche se è caro, lo compro.¦Bien que ce soit cher, je l'achète.
+Embora, siempre con subjuntivo.¦Embora, sempre com subjuntivo.¦Embora, sempre con il congiuntivo.¦Embora, toujours avec le subjonctif.
+Vámonos antes de que llueva.¦Vamos embora antes que chova.¦Andiamo via prima che piova.¦Partons avant qu'il pleuve.
+Todavía no llueve: subjuntivo.¦Ainda não chove: subjuntivo.¦Non piove ancora: congiuntivo.¦Il ne pleut pas encore : subjonctif.
+Lleva un paraguas en caso de que llueva.¦Leve um guarda-chuva caso chova.¦Porta un ombrello nel caso piova.¦Prends un parapluie au cas où il pleuvrait.
+Caso + subjuntivo presente.¦Caso + presente do subjuntivo.¦Caso + congiuntivo presente.¦Caso + subjonctif présent.
+Aunque está cansada, trabaja.¦Embora esteja cansada, ela trabalha.¦Anche se è stanca, lavora.¦Bien qu'elle soit fatiguée, elle travaille.
+Benché pide subjuntivo; anche se, no.¦Benché pede subjuntivo; anche se, não.¦Benché vuole il congiuntivo; anche se, no.¦Benché demande le subjonctif ; anche se, non.
+Te lo digo para que lo sepas.¦Eu te digo para que você saiba.¦Te lo dico perché tu lo sappia.¦Je te le dis pour que tu le saches.
+Perché con subjuntivo: para que.¦Perché com subjuntivo: para que.¦Perché con il congiuntivo: affinché.¦Perché avec subjonctif : pour que.
+Salimos, a menos que llueva.¦Saímos, a menos que chova.¦Usciamo, a meno che non piova.¦On sort, à moins qu'il ne pleuve.
+Un non que no niega.¦Um non que não nega.¦Un non che non nega.¦Un non qui ne nie pas.
+Aunque es tarde, me quedo.¦Embora seja tarde, eu fico.¦Anche se è tardi, resto.¦Bien qu'il soit tard, je reste.
+Bien que + subjuntivo.¦Bien que + subjuntivo.¦Bien que + congiuntivo.¦Bien que + subjonctif.
+Espero hasta que vuelvas.¦Espero até que você volte.¦Aspetto finché non torni.¦J'attends jusqu'à ce que tu reviennes.
+Jusqu'à ce que + subjuntivo.¦Jusqu'à ce que + subjuntivo.¦Jusqu'à ce que + congiuntivo.¦Jusqu'à ce que + subjonctif.
+En caso de que llueva, lleva un paraguas.¦Caso chova, leve um guarda-chuva.¦Nel caso piova, porta un ombrello.¦Au cas où il pleuvrait, prends un parapluie.
+Au cas où lleva condicional.¦Au cas où leva condicional.¦Au cas où vuole il condizionale.¦Au cas où prend le conditionnel.
+Iré aunque no me inviten.¦Irei mesmo que não me convidem.¦Ci andrò anche se non mi invitano.¦J'irai même s'ils ne m'invitent pas.
+Aún no se sabe: subjuntivo.¦Ainda não se sabe: subjuntivo.¦Non si sa ancora: congiuntivo.¦On ne le sait pas encore : subjonctif.
+Salió sin que nadie la viera.¦Ela saiu sem que ninguém a visse.¦È uscita senza che nessuno la vedesse.¦Elle est sortie sans que personne la voie.
+Sin que + subjuntivo, siempre.¦Sin que + subjuntivo, sempre.¦Sin que + congiuntivo, sempre.¦Sin que + subjonctif, toujours.
+Te lo presto con tal de que me lo devuelvas.¦Eu te empresto contanto que você me devolva.¦Te lo presto purché tu me lo restituisca.¦Je te le prête pourvu que tu me le rendes.
+Condición: subjuntivo.¦Condição: subjuntivo.¦Condizione: congiuntivo.¦Condition : subjonctif.
+La casa fue construida en 1900.¦A casa foi construída em 1900.¦La casa è stata costruita nel 1900.¦La maison a été construite en 1900.
+El participio concuerda con casa.¦O particípio concorda com casa.¦Il participio concorda con casa.¦Le participe s'accorde avec casa.
+Aquí se habla portugués.¦Aqui se fala português.¦Qui si parla portoghese.¦Ici, on parle portugais.
+Sin sujeto: se.¦Sem sujeito: se.¦Senza soggetto: se.¦Sans sujet : se.
+El museo está cerrado los lunes.¦O museu está fechado às segundas.¦Il museo è chiuso il lunedì.¦Le musée est fermé le lundi.
+Resultado: estar.¦Resultado: estar.¦Risultato: estar.¦Résultat : estar.
+El libro fue escrito por ella.¦O livro foi escrito por ela.¦Il libro è stato scritto da lei.¦Le livre a été écrit par elle.
+Quien actúa entra con da.¦Quem age entra com da.¦Chi agisce entra con da.¦Celui qui agit entre avec da.
+Se venden dos casas.¦Vendem-se duas casas.¦Si vendono due case.¦Deux maisons à vendre.
+El verbo mira a las casas: plural.¦O verbo olha para as casas: plural.¦Il verbo guarda alle case: plurale.¦Le verbe regarde les maisons : pluriel.
+Cuando uno está cansado, duerme.¦Quando a gente está cansado, dorme.¦Quando si è stanchi, si dorme.¦Quand on est fatigué, on dort.
+Con si, el adjetivo en plural.¦Com si, o adjetivo no plural.¦Con si, l'aggettivo al plurale.¦Avec si, l'adjectif au pluriel.
+Las cartas fueron encontradas.¦As cartas foram encontradas.¦Le lettere sono state trovate.¦Les lettres ont été trouvées.
+Femenino plural: -ées.¦Feminino plural: -ées.¦Femminile plurale: -ées.¦Féminin pluriel : -ées.
+El se de las otras es on.¦O se das outras é on.¦Il se delle altre è on.¦Le se des autres, c'est on.
+Eso no se dice.¦Isso não se diz.¦Questo non si dice.¦Ça ne se dit pas.
+Para las costumbres, el francés sí usa se.¦Para os costumes, o francês usa se, sim.¦Per le abitudini, anche il francese usa se.¦Pour les usages, le français utilise bien se.
+Se alquilan pisos en el centro.¦Alugam-se apartamentos no centro.¦Si affittano appartamenti in centro.¦Appartements à louer au centre-ville.
+El verbo mira a pisos.¦O verbo olha para pisos.¦Il verbo guarda a pisos.¦Le verbe regarde pisos.
+La carta fue encontrada en un cajón.¦A carta foi encontrada em uma gaveta.¦La lettera è stata trovata in un cassetto.¦La lettre a été trouvée dans un tiroir.
+Concuerda con carta.¦Concorda com carta.¦Concorda con carta.¦Il s'accorde avec carta.
+No puedes entrar: el museo está cerrado.¦Você não pode entrar: o museu está fechado.¦Non puoi entrare: il museo è chiuso.¦Tu ne peux pas entrer : le musée est fermé.
+Cómo lo encuentras: estar.¦Como você o encontra: estar.¦Come lo trovi: estar.¦Comment tu le trouves : estar.
+Mandé arreglar el carro en el taller.¦Mandei consertar o carro na oficina.¦Ho fatto riparare la macchina in officina.¦J'ai fait réparer la voiture au garage.
+Lo que encargas: mandar.¦O que você encomenda: mandar.¦Quello che commissioni: mandar.¦Ce que tu fais faire : mandar.
+Se puso triste con la noticia.¦Ficou triste com a notícia.¦È diventato triste per la notizia.¦La nouvelle l'a rendu triste.
+El cambio de ánimo: ficar.¦A mudança de ânimo: ficar.¦Il cambio d'umore: ficar.¦Le changement d'humeur : ficar.
+Eso me pone triste.¦Isso me deixa triste.¦Questo mi rende triste.¦Ça me rend triste.
+Deixar + adjetivo.¦Deixar + adjetivo.¦Deixar + aggettivo.¦Deixar + adjectif.
+Mandé arreglar el carro.¦Mandei consertar o carro.¦Ho fatto riparare la macchina.¦J'ai fait réparer la voiture.
+Fare + infinitivo, sin nada en medio.¦Fare + infinitivo, sem nada no meio.¦Fare + infinito, senza niente in mezzo.¦Fare + infinitif, sans rien au milieu.
+Déjame pensar.¦Me deixe pensar.¦Lasciami pensare.¦Laisse-moi réfléchir.
+Lasciare + infinitivo, sin preposición.¦Lasciare + infinitivo, sem preposição.¦Lasciare + infinito, senza preposizione.¦Lasciare + infinitif, sans préposition.
+La lluvia me pone triste.¦A chuva me deixa triste.¦La pioggia mi rende triste.¦La pluie me rend triste.
+Con adjetivo, rendere.¦Com adjetivo, rendere.¦Con un aggettivo, rendere.¦Avec un adjectif, rendere.
+Con adjetivo, rendre.¦Com adjetivo, rendre.¦Con un aggettivo, rendre.¦Avec un adjectif, rendre.
+Me corto el pelo.¦Vou cortar o cabelo.¦Mi faccio tagliare i capelli.¦Je me fais couper les cheveux.
+Se faire + infinitivo.¦Se faire + infinitivo.¦Se faire + infinito.¦Se faire + infinitif.
+Vi salir a Marie.¦Vi a Marie sair.¦Ho visto uscire Marie.¦J'ai vu Marie sortir.
+El participio concuerda con Marie.¦O particípio concorda com Marie.¦Il participio concorda con Marie.¦Le participe s'accorde avec Marie.
+Se puso rojo de vergüenza.¦Ficou vermelho de vergonha.¦È diventato rosso di vergogna.¦Il a rougi de honte.
+Cambio pasajero: ponerse.¦Mudança passageira: ponerse.¦Cambiamento passeggero: ponerse.¦Changement passager : ponerse.
+Estudió mucho y se hizo abogada.¦Ela estudou muito e virou advogada.¦Ha studiato molto ed è diventata avvocata.¦Elle a beaucoup étudié et est devenue avocate.
+Cambio buscado: hacerse.¦Mudança buscada: hacerse.¦Cambiamento cercato: hacerse.¦Changement recherché : hacerse.
+Mis padres no me dejan salir de noche.¦Meus pais não me deixam sair à noite.¦I miei genitori non mi lasciano uscire la sera.¦Mes parents ne me laissent pas sortir le soir.
+Permitir: dejar + infinitivo.¦Permitir: dejar + infinitivo.¦Permettere: dejar + infinito.¦Permettre : dejar + infinitif.
+Traje fruta para que comamos.¦Trago fruta para comermos.¦Porto della frutta perché mangiamo.¦J'apporte des fruits pour que nous mangions.
+Infinitivo personal: -mos.¦Infinitivo pessoal: -mos.¦Infinito personale: -mos.¦Infinitif personnel : -mos.
+Esto es para que lo haga yo.¦Isto é para eu fazer.¦Questo è da fare a me.¦Ça, c'est à moi de le faire.
+Ante infinitivo, sujeto: eu.¦Antes do infinitivo, sujeito: eu.¦Davanti all'infinito, soggetto: eu.¦Devant l'infinitif, sujet : eu.
+Al salir, apague la luz.¦Ao sair, apague a luz.¦Uscendo, spenga la luce.¦En sortant, éteignez la lumière.
+Ao + infinitivo.¦Ao + infinitivo.¦Ao + infinito.¦Ao + infinitif.
+Llegó corriendo.¦Chegou correndo.¦È arrivato correndo.¦Il est arrivé en courant.
+¿Cómo llegó? Gerundio.¦Como chegou? Gerúndio.¦Come è arrivato? Gerundio.¦Comment est-il arrivé ? Gérondif.
+Terminada la cena, salimos.¦Terminado o jantar, saímos.¦Finita la cena, siamo usciti.¦Une fois le dîner terminé, nous sommes sortis.
+Concuerda con la cena.¦Concorda com la cena.¦Concorda con la cena.¦Il s'accorde avec la cena.
+Es hora de que nos vayamos.¦É hora de irmos embora.¦È ora che andiamo via.¦Il est temps que nous partions.
+Donde el portugués conjuga el infinitivo, el italiano pone che.¦Onde o português conjuga o infinitivo, o italiano põe che.¦Dove il portoghese coniuga l'infinito, l'italiano mette che.¦Là où le portugais conjugue l'infinitif, l'italien met che.
+El gerundio francés lleva en.¦O gerúndio francês leva en.¦Il gerundio francese vuole en.¦Le gérondif français prend en.
+Terminado el trabajo, nos vamos.¦Terminado o trabalho, vamos embora.¦Finito il lavoro, andiamo via.¦Le travail terminé, nous partons.
+Concuerda con le travail.¦Concorda com le travail.¦Concorda con le travail.¦Il s'accorde avec le travail.
+Ten cuidado al cruzar.¦Cuidado ao atravessar.¦Fai attenzione attraversando.¦Fais attention en traversant.
+«Al cruzar» es en traversant.¦«Ao atravessar» é en traversant.¦«Attraversando» è en traversant.¦Le moment et la manière : en traversant.
+Al abrir la puerta, vi la carta.¦Ao abrir a porta, vi a carta.¦Aprendo la porta, ho visto la lettera.¦En ouvrant la porte, j'ai vu la lettre.
+Al + infinitivo.¦Al + infinitivo.¦Al + infinito.¦Al + infinitif.
+Se gana la vida traduciendo.¦Ganha a vida traduzindo.¦Si guadagna da vivere traducendo.¦Il gagne sa vie en traduisant.
+¿Cómo? Gerundio.¦Como? Gerúndio.¦Come? Gerundio.¦Comment ? Gérondif.
+Terminada la reunión, volvimos a casa.¦Terminada a reunião, voltamos para casa.¦Finita la riunione, siamo tornati a casa.¦La réunion terminée, nous sommes rentrés.
+Concuerda con la reunión.¦Concorda com la reunión.¦Concorda con la reunión.¦Il s'accorde avec la reunión.
+Fue ella quien llamó.¦Foi ela quem ligou.¦È stata lei a chiamare.¦C'est elle qui a appelé.
+¿Dónde es que vives?¦Onde é que você mora?¦Dov'è che vivi?¦Où est-ce que tu habites ?
+É que: el foco brasileño.¦É que: o foco brasileiro.¦É que: il faro brasiliano.¦É que : le projecteur brésilien.
+Es así como se hace.¦É assim que se faz.¦È così che si fa.¦C'est comme ça qu'on fait.
+Lugar, tiempo y modo, todo con que.¦Lugar, tempo e modo, tudo com que.¦Luogo, tempo e modo, tutto con que.¦Lieu, temps et manière, tout avec que.
+Fui yo quien lo dijo.¦Fui eu quem disse.¦Sono stato io a dirlo.¦C'est moi qui l'ai dit.
+Sono stato io a + infinitivo.¦Sono stato io a + infinitivo.¦Sono stato io a + infinito.¦Sono stato io a + infinitif.
+El pan lo compro yo.¦O pão, quem compra sou eu.¦Il pane lo compro io.¦Le pain, c'est moi qui l'achète.
+El pronombre guarda el sitio.¦O pronome guarda o lugar.¦Il pronome tiene il posto.¦Le pronom garde la place.
+Es aquí donde vivo.¦É aqui que eu moro.¦È qui che vivo.¦C'est ici que j'habite.
+En italiano, che para todo.¦Em italiano, che para tudo.¦In italiano, che per tutto.¦En italien, che pour tout.
+Soy yo quien tiene razón.¦Sou eu quem tem razão.¦Sono io che ho ragione.¦C'est moi qui ai raison.
+El verbo concuerda con moi: j'ai.¦O verbo concorda com moi: j'ai.¦Il verbo concorda con moi: j'ai.¦Le verbe s'accorde avec moi : j'ai.
+¡Qué lástima!¦Que pena!¦Che peccato!¦Quel dommage !
+Con un nombre, quel.¦Com um nome, quel.¦Con un nome, quel.¦Avec un nom, quel.
+C'est… que, también para lugares.¦C'est… que, também para lugares.¦C'est… que, anche per i luoghi.¦C'est… que, aussi pour les lieux.
+El español elige la palabra del lugar.¦O espanhol escolhe a palavra do lugar.¦Lo spagnolo sceglie la parola del luogo.¦L'espagnol choisit le mot du lieu.
+Los platos los lavo yo.¦A louça, quem lava sou eu.¦I piatti li lavo io.¦La vaisselle, c'est moi qui la fais.
+El pronombre guarda el sitio de los platos.¦O pronome guarda o lugar da louça.¦Il pronome tiene il posto dei piatti.¦Le pronom garde la place de la vaisselle.
+¡Cuánta gente había!¦Quanta gente havia!¦Quanta gente c'era!¦Que de monde il y avait !
+Cantidad: cuánto, y concuerda.¦Quantidade: cuánto, e concorda.¦Quantità: cuánto, e concorda.¦Quantité : cuánto, et il s'accorde.
+No contesta: estará durmiendo.¦Não responde: deve estar dormindo.¦Non risponde: starà dormendo.¦Il ne répond pas : il doit dormir.
+Suponer: deve + infinitivo.¦Supor: deve + infinitivo.¦Supporre: deve + infinito.¦Supposer : deve + infinitif.
+No logro dormir con ese ruido.¦Não consigo dormir com esse barulho.¦Non riesco a dormire con questo rumore.¦Je n'arrive pas à dormir avec ce bruit.
+Lo intentas y no sale: conseguir.¦Você tenta e não sai: conseguir.¦Ci provi e non ti riesce: conseguir.¦Tu essaies et ça ne marche pas : conseguir.
+No hace falta que vengas, todo está listo.¦Não precisa vir, está tudo pronto.¦Non serve che tu venga, è tutto pronto.¦Pas besoin que tu viennes, tout est prêt.
+Sin obligación: não precisa.¦Sem obrigação: não precisa.¦Senza obbligo: não precisa.¦Sans obligation : não precisa.
+Llaman a la puerta: ¿quién será?¦Estão batendo na porta: quem será?¦Bussano alla porta: chi sarà?¦On frappe à la porte : qui ça peut être ?
+El futuro adivina.¦O futuro adivinha.¦Il futuro indovina.¦Le futur devine.
+No logro abrir la botella.¦Não consigo abrir a garrafa.¦Non riesco ad aprire la bottiglia.¦Je n'arrive pas à ouvrir la bouteille.
+Riuscire a: conseguirlo.¦Riuscire a: conseguir.¦Riuscire a: farcela.¦Riuscire a : y arriver.
+Según el periódico, el ladrón habría huido.¦Segundo o jornal, o ladrão teria fugido.¦Secondo il giornale, il ladro sarebbe scappato.¦Selon le journal, le voleur aurait pris la fuite.
+Noticia sin confirmar: condicional.¦Notícia sem confirmar: condicional.¦Notizia non confermata: condizionale.¦Nouvelle non confirmée : conditionnel.
+El presidente estaría enfermo, según la prensa.¦O presidente estaria doente, segundo a imprensa.¦Il presidente sarebbe malato, secondo la stampa.¦Le président serait malade, selon la presse.
+El guante del periodista: condicional.¦A luva do jornalista: condicional.¦Il guanto del giornalista: condizionale.¦Les gants du journaliste : conditionnel.
+No logro dormir.¦Não consigo dormir.¦Non riesco a dormire.¦Je n'arrive pas à dormir.
+Arriver à: conseguirlo.¦Arriver à: conseguir.¦Arriver à: riuscirci.¦Arriver à : réussir.
+¿Sabes conducir?¦Você sabe dirigir?¦Sai guidare?¦Tu sais conduire ?
+Lo aprendido: savoir.¦O aprendido: savoir.¦Quello che si è imparato: savoir.¦Ce qu'on a appris : savoir.
+El futuro que supone.¦O futuro que supõe.¦Il futuro che suppone.¦Le futur qui suppose.
+Deberías descansar, tienes mala cara.¦Você deveria descansar, está com uma cara péssima.¦Dovresti riposare, hai una brutta cera.¦Tu devrais te reposer, tu as mauvaise mine.
+¿Sabes tocar el piano?¦Você sabe tocar piano?¦Sai suonare il pianoforte?¦Tu sais jouer du piano ?
+Lo que se aprende: saber.¦O que se aprende: saber.¦Quello che si impara: saber.¦Ce qui s'apprend : saber.
+Es verdad que es caro, pero dura más.¦É verdade que é caro, mas dura mais.¦È vero che è caro, ma dura di più.¦C'est vrai que c'est cher, mais ça dure plus longtemps.
+Primero concedes, luego giras.¦Primeiro você concede, depois vira.¦Prima concedi, poi ribalti.¦D'abord tu concèdes, puis tu retournes.
+Ya que vas a la cocina, trae agua.¦Já que você vai à cozinha, traga água.¦Già che vai in cucina, porta dell'acqua.¦Puisque tu vas à la cuisine, apporte de l'eau.
+Causa conocida: já que.¦Causa conhecida: já que.¦Causa nota: já que.¦Cause connue : já que.
+Estaba tan cansado que me dormí.¦Eu estava tão cansado que dormi.¦Ero così stanco che mi sono addormentato.¦J'étais si fatigué que je me suis endormi.
+Ante adjetivo, tão.¦Antes de adjetivo, tão.¦Davanti a un aggettivo, tão.¦Devant un adjectif, tão.
+Como llovía, me quedé en casa.¦Como chovia, fiquei em casa.¦Siccome pioveva, sono rimasto a casa.¦Comme il pleuvait, je suis resté à la maison.
+La causa abre la frase: siccome.¦A causa abre a frase: siccome.¦La causa apre la frase: siccome.¦La cause ouvre la phrase : siccome.
+No tenemos dinero; por lo tanto, no viajamos.¦Não temos dinheiro; portanto, não viajamos.¦Non abbiamo soldi; pertanto, non viaggiamo.¦Nous n'avons pas d'argent ; par conséquent, nous ne voyageons pas.
+Pertanto saca la conclusión.¦Pertanto tira a conclusão.¦Pertanto trae la conclusione.¦Pertanto tire la conclusion.
+Ella prefiere la ciudad, mientras que él, el campo.¦Ela prefere a cidade, enquanto ele, o campo.¦Lei preferisce la città, mentre lui la campagna.¦Elle préfère la ville, tandis que lui, la campagne.
+Mentre también contrasta.¦Mentre também contrasta.¦Mentre serve anche a contrapporre.¦Mentre oppose aussi.
+Ya que estás aquí, ayúdame.¦Já que você está aqui, me ajude.¦Visto che sei qui, aiutami.¦Puisque tu es là, aide-moi.
+Causa que ambos conocen: puisque.¦Causa que os dois conhecem: puisque.¦Causa che conoscono entrambi: puisque.¦Cause que tous deux connaissent : puisque.
+Llegamos tarde por culpa del tren.¦Chegamos tarde por culpa do trem.¦Siamo arrivati tardi per colpa del treno.¦Nous sommes arrivés en retard à cause du train.
+Con un nombre y efecto malo: à cause de.¦Com um nome e efeito ruim: à cause de.¦Con un nome ed effetto negativo: à cause de.¦Avec un nom et un effet négatif : à cause de.
+Es caro, es cierto, pero es sólido.¦É caro, é verdade, mas é sólido.¦È caro, certo, ma è solido.¦C'est cher, certes, mais c'est solide.
+Certes concede y anuncia un mais.¦Certes concede e anuncia um mais.¦Certes concede e annuncia un mais.¦Certes concède et annonce un mais.
+Como no había trenes, tomamos un taxi.¦Como não havia trens, pegamos um táxi.¦Siccome non c'erano treni, abbiamo preso un taxi.¦Comme il n'y avait pas de trains, nous avons pris un taxi.
+Para abrir la frase, como.¦Para abrir a frase, como.¦Per aprire la frase, como.¦Pour ouvrir la phrase, como.
+Hace tanto calor que no duermo.¦Faz tanto calor que não durmo.¦Fa così caldo che non dormo.¦Il fait si chaud que je ne dors pas.
+Con un nombre, tanto.¦Com um nome, tanto.¦Con un nome, tanto.¦Avec un nom, tanto.
+Es caro; sin embargo, lo compré.¦É caro; mesmo assim, eu comprei.¦È caro; tuttavia, l'ho comprato.¦C'est cher ; pourtant, je l'ai acheté.
+Contraste, no consecuencia.¦Contraste, não consequência.¦Contrasto, non conseguenza.¦Contraste, pas conséquence.
+El imperfecto suaviza.¦O imperfeito suaviza.¦L'imperfetto addolcisce.¦L'imparfait adoucit.
+Buenos días, ¿necesita ayuda?¦Bom dia, o senhor precisa de ajuda?¦Buongiorno, ha bisogno di aiuto?¦Bonjour, avez-vous besoin d'aide ?
+Cortesía: o senhor, a senhora.¦Cortesia: o senhor, a senhora.¦Cortesia: o senhor, a senhora.¦Politesse : o senhor, a senhora.
+Quedo a la espera. Atentamente, Ana Souza¦Fico no aguardo. Atenciosamente, Ana Souza¦Resto in attesa. Cordiali saluti, Ana Souza¦Dans l'attente de votre réponse. Cordialement, Ana Souza
+Para cerrar; prezada es para abrir.¦Para fechar; prezada é para abrir.¦Per chiudere; prezada è per aprire.¦Pour conclure ; prezada sert à ouvrir.
+Señora, ¿cómo está?¦Senhora, como está?¦Signora, come sta?¦Madame, comment allez-vous ?
+Lei lleva tercera persona.¦Lei leva terceira pessoa.¦Lei vuole la terza persona.¦Lei prend la troisième personne.
+Para pedir, condicional.¦Para pedir, condicional.¦Per chiedere, condizionale.¦Pour demander, conditionnel.
+¿Nos tuteamos?¦Podemos nos tratar por você?¦Ci diamo del tu?¦On se tutoie ?
+Buenos días, señora, ¿podría ayudarme?¦Bom dia, senhora, poderia me ajudar?¦Buongiorno, signora, potrebbe aiutarmi?¦Bonjour, madame, pourriez-vous m'aider ?
+Vous + condicional.¦Vous + condicional.¦Vous + condizionale.¦Vous + conditionnel.
+Tutoyer: decirse tu.¦Tutoyer: tratar-se por tu.¦Tutoyer: darsi del tu.¦Tutoyer : se dire tu.
+No tengo hambre (dicho en la calle).¦Não estou com fome (dito na rua).¦Non ho fame (detto per strada).¦Je n'ai pas faim (dit dans la rue).
+En la calle, ne desaparece.¦Na rua, ne desaparece.¦Per strada, ne sparisce.¦Dans la rue, ne disparaît.
+Señora, ¿la puedo ayudar?¦Senhora, posso ajudá-la?¦Signora, la posso aiutare?¦Madame, puis-je vous aider ?
+La: usted, complemento.¦La: usted, objeto.¦La: usted, oggetto.¦La : usted, complément.
+¿Le importaría cerrar la ventana?¦O senhor se importaria de fechar a janela?¦Le dispiacerebbe chiudere la finestra?¦Cela vous dérangerait de fermer la fenêtre ?
+Pedir en condicional suaviza.¦Pedir no condicional suaviza.¦Chiedere al condizionale addolcisce.¦Demander au conditionnel adoucit.
+Puede pasar, usted primero.¦Pode passar, o senhor primeiro.¦Passi pure, prima Lei.¦Passez, après vous.
+Usted va con tercera persona.¦Usted vai com terceira pessoa.¦Usted va con la terza persona.¦Usted va avec la troisième personne.
+El aprendizaje es lento.¦A aprendizagem é lenta.¦L'apprendimento è lento.¦L'apprentissage est lent.
+-agem es femenino en portugués.¦-agem é feminino em português.¦-agem è femminile in portoghese.¦-agem est féminin en portugais.
+¿Quieres un cafecito?¦Quer um cafezinho?¦Vuoi un caffettino?¦Tu veux un petit café ?
+Tras vocal acentuada, -zinho.¦Depois de vogal acentuada, -zinho.¦Dopo vocale accentata, -zinho.¦Après une voyelle accentuée, -zinho.
+Es imposible salir con esta lluvia.¦É impossível sair com esta chuva.¦È impossibile uscire con questa pioggia.¦C'est impossible de sortir avec cette pluie.
+Ante p, in- pasa a im-.¦Antes de p, in- passa a im-.¦Davanti a p, in- diventa im-.¦Devant p, in- devient im-.
+¡Qué tiempo tan horrible! Llueve desde hace una semana.¦Que tempo horrível! Chove há uma semana.¦Che tempaccio! Piove da una settimana.¦Quel temps affreux ! Il pleut depuis une semaine.
+-accio desprecia.¦-accio despreza.¦-accio disprezza.¦-accio méprise.
+No lo conozco: es un desconocido.¦Não o conheço: é um desconhecido.¦Non lo conosco: è uno sconosciuto.¦Je ne le connais pas : c'est un inconnu.
+La ese que da la vuelta.¦O s que vira tudo do avesso.¦La esse che ribalta.¦Le s qui renverse tout.
+Es ilegal estacionar aquí.¦É ilegal estacionar aqui.¦È illegale parcheggiare qui.¦Il est illégal de se garer ici.
+In- ante l: ill-.¦In- antes de l: ill-.¦In- davanti a l: ill-.¦In- devant l : ill-.
+El tratamiento es largo.¦O tratamento é longo.¦Il trattamento è lungo.¦Le traitement est long.
+Los nombres en -ment, masculinos.¦Os nomes em -ment, masculinos.¦I nomi in -ment, maschili.¦Les noms en -ment, masculins.
+Espera un momentito.¦Espere um momentinho.¦Aspetta un momentino.¦Attends un petit moment.
+Petit hace de diminutivo.¦Petit faz de diminutivo.¦Petit fa da diminutivo.¦Petit sert de diminutif.
+Es una respuesta injusta.¦É uma resposta injusta.¦È una risposta ingiusta.¦C'est une réponse injuste.
+Adjetivos: in-. Verbos: dé-.¦Adjetivos: in-. Verbos: dé-.¦Aggettivi: in-. Verbi: dé-.¦Adjectifs : in-. Verbes : dé-.
+Dio un portazo y se fue.¦Bateu a porta e foi embora.¦Ha sbattuto la porta e se n'è andato.¦Il a claqué la porte et il est parti.
+-azo también es golpe.¦-azo também é golpe.¦-azo è anche un colpo.¦-azo, c'est aussi un coup.
+Deshice la maleta al llegar.¦Desfiz a mala ao chegar.¦Ho disfatto la valigia appena arrivato.¦J'ai défait ma valise en arrivant.
+Des- deshace.¦Des- desfaz.¦Des- disfa.¦Des- défait.
+Es un verbo irregular.¦É um verbo irregular.¦È un verbo irregolare.¦C'est un verbe irrégulier.
+In- ante r: ir-.¦In- antes de r: ir-.¦In- davanti a r: ir-.¦In- devant r : ir-.

@@ -1,14 +1,14 @@
 import React, { useEffect, useState } from "react";
 import { BackHandler, Pressable, Text, View } from "react-native";
 import { bridgesById, wordsById } from "../content";
-import { LANGS, type Lang } from "../core/types";
+import { LANGS, UI_LANGS, type Lang, type UiLang } from "../core/types";
 import { Options, type Picked } from "../ui/answer";
 import { CopyPicker } from "../ui/CopyPicker";
 import { Disclosure } from "../ui/deep";
-import { Button, Chip, Choice, Icon, s, Screen, Txt, WordWall } from "../ui/kit";
+import { Button, Choice, Icon, s, Screen, Txt, WordWall } from "../ui/kit";
 import { say } from "../ui/speech";
 import { useApp } from "../ui/store";
-import { F, LANG_COLOR, LANG_NAME, usePalette } from "../ui/theme";
+import { F, LANG_COLOR, LANG_NAME, UI_NAME, usePalette } from "../ui/theme";
 
 const HELLO: Record<Lang, string> = { es: "Hola", pt: "Olá", it: "Ciao", fr: "Salut" };
 
@@ -31,7 +31,22 @@ function Pick({ lang, mark, on, onPress }: { lang: Lang; mark?: number; on: bool
   );
 }
 
-/** Noche, y la apuesta de después: la misma regla en otra palabra. */
+/** En qué lengua quieres la app. Va lo primero, para que se entienda todo lo demás. */
+function UiPicker({ onPick }: { onPick: (x: UiLang) => void }) {
+  const { ui } = useApp();
+  const p = usePalette();
+  return (
+    <View accessibilityRole="radiogroup" style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", columnGap: 8 }}>
+      {UI_LANGS.map((x) => (
+        <Pressable key={x} accessibilityRole="radio" accessibilityState={{ checked: x === ui }} accessibilityLabel={UI_NAME[x]} onPress={() => onPick(x)} style={{ minHeight: 44, justifyContent: "center" }}>
+          <Text style={{ fontFamily: x === ui ? F.bold : F.body, fontSize: 15, lineHeight: 22, color: x === ui ? p.ink : p.soft, borderBottomWidth: 2, borderBottomColor: x === ui ? p.ink : "transparent" }}>{UI_NAME[x]}</Text>
+        </Pressable>
+      ))}
+    </View>
+  );
+}
+
+/** Noche, y la apuesta de después: la misma regla en otra palabra. Quien ya habla italiano la hace en español. */
 const NIGHT = wordsById.get("noche")!;
 const RULE = bridgesById.get("ct")!;
 
@@ -40,11 +55,12 @@ export default function Welcome() {
   const p = usePalette();
   const [step, setStep] = useState(0);
   const [bet, setBet] = useState<Picked | null>(null);
-  const [knows, setKnows] = useState<Lang[]>(ui === "es" ? ["es"] : []);
+  const [knows, setKnows] = useState<Lang[]>(LANGS.filter((l) => l === ui));
   const [learning, setLearning] = useState<Lang[]>([]);
   const [daily, setDaily] = useState(8);
   const toggle = (list: Lang[], set: (l: Lang[]) => void, l: Lang) => set(list.includes(l) ? list.filter((x) => x !== l) : [...list, l]);
   const open = LANGS.filter((l) => !knows.includes(l));
+  const guess: { word: string; lang: Lang } = ui === "it" ? { word: "ocho", lang: "es" } : { word: "otto", lang: "it" };
 
   // El botón «atrás» de Android vuelve al paso anterior en vez de cerrar la app.
   useEffect(() => {
@@ -56,10 +72,10 @@ export default function Welcome() {
   if (step === 0)
     return (
       <Screen
-        right={<Chip label={ui === "es" ? "English" : "Español"} onPress={() => setUi(ui === "es" ? "en" : "es")} />}
         hero={
           <>
-            <View style={[s.column, { gap: 8, paddingBottom: 20 }]}>
+            <View style={[s.column, { gap: 8, paddingTop: 8, paddingBottom: 20 }]}>
+              <UiPicker onPick={(x) => { setUi(x); setKnows(LANGS.filter((l) => l === x)); setBet(null); }} />
               <Txt k="title">{L("No son cuatro palabras. Es una regla.", "They aren't four words. They're one rule.")}</Txt>
               <Txt soft>{L("RomanicaLang te enseña las lenguas romances por lo que ya sabes.", "RomanicaLang teaches you the Romance languages as one system.")}</Txt>
             </View>
@@ -70,7 +86,7 @@ export default function Welcome() {
       >
         <View style={{ gap: 12, marginTop: 20 }}>
           <Txt k="sub" style={{ fontSize: 19, lineHeight: 26 }}>{L("Si noche es notte, ¿cómo será ocho en italiano?", "If Spanish noche is Italian notte, what's Spanish ocho in Italian?")}</Txt>
-          <Options row items={["octo", "otto", "oche"]} answer="otto" result={bet} onPick={(o) => { setBet({ right: o === "otto", said: o }); say("otto", "it", st); }} />
+          <Options row items={["octo", guess.word, "oche"]} answer={guess.word} result={bet} onPick={(o) => { setBet({ right: o === guess.word, said: o }); say(guess.word, guess.lang, st); }} />
           {bet ? (
             <Txt accessibilityLiveRegion="polite">
               {bet.right ? L("Acabas de decir una palabra en italiano sin haberla estudiado. ", "You just produced an Italian word you'd never studied. ") : L("Es otto: la ch de noche pasa a tt. ", "It's otto: the ch in noche turns into tt. ")}

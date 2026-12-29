@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Pressable, View } from "react-native";
 import { DIALOGUES } from "../content";
+import { glossLang } from "../core/exercises";
 import { LANGS, type Lang } from "../core/types";
 import type { Props } from "../Navigation";
 import { Quiz, Recap } from "../ui/deep";
@@ -37,7 +38,7 @@ export default function Dialogue({ route, navigation }: Props<"Dialogue">) {
     setPlaying(i);
     say(line.s[lang], lang, st, () => play(i + 1, id));
   }
-  const gloss = (x: (typeof d.lines)[number]["s"]) => (known ? x[known] : ui === "en" || lang === "es" ? x.en : x.es);
+  const gloss = (x: (typeof d.lines)[number]["s"]) => x[glossLang(lang, known, ui)];
   // Al interpretar, la otra persona habla sola en cuanto le toca.
   const cue = mode === "act" ? d.lines[at] : undefined;
   const theirs = cue && cue.who !== role ? cue.s[lang] : null;

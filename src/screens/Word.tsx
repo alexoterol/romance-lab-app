@@ -7,7 +7,7 @@ import type { Props } from "../Navigation";
 import { OwnHook, Rich } from "../ui/deep";
 import { Button, IconButton, LinkRow, Phrase, Screen, Tag, Txt, WordWall } from "../ui/kit";
 import { useApp } from "../ui/store";
-import { usePalette } from "../ui/theme";
+import { LANG_NAME, usePalette } from "../ui/theme";
 
 export default function Word({ route, navigation }: Props<"Word">) {
   const { state, st, dispatch, L, T, ui } = useApp();
@@ -32,8 +32,8 @@ export default function Word({ route, navigation }: Props<"Word">) {
       }
     >
       {ui === "en" ? <Txt k="head">{w.en}</Txt> : null}
-      {w.latin ? <Txt soft>{L("Del latín", "From Latin")} <Txt soft style={{ fontStyle: "italic" }}>{w.latin}</Txt>{w.otherOrigin ? L(`, salvo en ${w.otherOrigin.map((l) => ({ es: "español", pt: "portugués", it: "italiano", fr: "francés" })[l]).join(" y ")}`, `, except in ${w.otherOrigin.map((l) => ({ es: "Spanish", pt: "Portuguese", it: "Italian", fr: "French" })[l]).join(" and ")}`) : ""}.</Txt> : null}
-      {w.ptPT ? <Txt soft>{L(`En Portugal se dice ${w.ptPT.full}; en Brasil, ${w.forms.pt.full}.`, `Portugal says ${w.ptPT.full}; Brazil says ${w.forms.pt.full}.`)}</Txt> : null}
+      {w.latin ? <Txt soft>{L("Del latín", "From Latin")} <Txt soft style={{ fontStyle: "italic" }}>{w.latin}</Txt>{w.otherOrigin ? L(`, salvo en ${w.otherOrigin.map((l) => LANG_NAME[l].es).join(" y ")}`, `, except in ${w.otherOrigin.map((l) => LANG_NAME[l].en).join(" and ")}`, { pt: `, exceto em ${w.otherOrigin.map((l) => LANG_NAME[l].pt).join(" e ")}`, it: `, tranne in ${w.otherOrigin.map((l) => LANG_NAME[l].it).join(" e ")}`, fr: `, sauf en ${w.otherOrigin.map((l) => LANG_NAME[l].fr).join(" et ")}` }) : ""}.</Txt> : null}
+      {w.ptPT ? <Txt soft>{L(`En Portugal se dice ${w.ptPT.full}; en Brasil, ${w.forms.pt.full}.`, `Portugal says ${w.ptPT.full}; Brazil says ${w.forms.pt.full}.`, { pt: `Em Portugal se diz ${w.ptPT.full}; no Brasil, ${w.forms.pt.full}.`, it: `In Portogallo si dice ${w.ptPT.full}; in Brasile, ${w.forms.pt.full}.`, fr: `Au Portugal on dit ${w.ptPT.full} ; au Brésil, ${w.forms.pt.full}.` })}</Txt> : null}
 
       {!missing.length ? (
         <View style={{ flexDirection: "row", gap: 12, flexWrap: "wrap" }}>

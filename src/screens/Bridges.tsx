@@ -62,7 +62,7 @@ function Tryout() {
             <Txt k="small" soft>
               {res!.known
                 ? L("Está en el diccionario.", "It's in the dictionary.")
-                : L(`Es una predicción con el puente «${T(res!.pred!.bridge.title)}». Suele acertar en portugués y fallar algo más en italiano y francés, sobre todo en letras dobles y tildes.`, `A prediction using the “${T(res!.pred!.bridge.title)}” bridge. It's usually right in Portuguese and slips a bit more in Italian and French, mainly on double letters and accents.`)}
+                : L(`Es una predicción con el puente «${T(res!.pred!.bridge.title)}». Suele acertar en portugués y fallar algo más en italiano y francés, sobre todo en letras dobles y tildes.`, `A prediction using the “${T(res!.pred!.bridge.title)}” bridge. It's usually right in Portuguese and slips a bit more in Italian and French, mainly on double letters and accents.`, { pt: `É uma previsão com a ponte «${T(res!.pred!.bridge.title)}». Costuma acertar em português e errar um pouco mais em italiano e francês, sobretudo em letras duplas e acentos.`, it: `È una previsione con il ponte «${T(res!.pred!.bridge.title)}». Di solito indovina in portoghese e sbaglia un po' di più in italiano e francese, soprattutto nelle doppie e negli accenti.`, fr: `C'est une prédiction avec le pont « ${T(res!.pred!.bridge.title)} ». Elle tombe souvent juste en portugais et se trompe un peu plus en italien et en français, surtout sur les lettres doubles et les accents.` })}
             </Txt>
           </View>
         </>

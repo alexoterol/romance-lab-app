@@ -2,7 +2,7 @@ import React, { useMemo, useState } from "react";
 import { Pressable, Text, View } from "react-native";
 import { TENSE_NOTES, VERBS } from "../content";
 import { conjugate, PRONOUNS, TENSES, withPronoun, type Tense } from "../core/conjugate";
-import { LANGS, type Lang, type Text as Bi } from "../core/types";
+import { LANGS, type Lang, type Text as Label } from "../core/types";
 import type { Props } from "../Navigation";
 import { Memo, Rich } from "../ui/deep";
 import { Chip, Icon, s, Screen, Txt } from "../ui/kit";
@@ -10,7 +10,7 @@ import { say, useVoices } from "../ui/speech";
 import { useApp } from "../ui/store";
 import { F, LANG_COLOR, usePalette } from "../ui/theme";
 
-const NAMES: Record<Tense, Bi> = {
+const NAMES: Record<Tense, Label> = {
   pres: { es: "Presente", en: "Present" },
   past: { es: "Pasado", en: "Past" },
   impf: { es: "Imperfecto", en: "Imperfect" },

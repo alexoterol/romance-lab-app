@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Pressable, TextInput, View } from "react-native";
 import { readingsById } from "../content";
-import { shuffle } from "../core/exercises";
+import { glossLang, shuffle } from "../core/exercises";
 import { dictation } from "../core/text";
 import type { Props } from "../Navigation";
 import { AfterAd } from "../ui/adBreak";
@@ -38,7 +38,7 @@ export default function Dictation({ route, navigation }: Props<"Dictation">) {
     return (
       <AfterAd>
         <Screen title={L("Dictado terminado", "Dictation complete")} onBack={navigation.goBack} footer={<Button label={L("Listo", "Done")} onPress={navigation.goBack} />}>
-          <Txt>{L(`Cazaste ${score.right} de ${score.total} palabras de oído.`, `You caught ${score.right} of ${score.total} words by ear.`)}</Txt>
+          <Txt>{L(`Cazaste ${score.right} de ${score.total} palabras de oído.`, `You caught ${score.right} of ${score.total} words by ear.`, { pt: `Você pegou ${score.right} de ${score.total} palavras de ouvido.`, it: `Hai colto ${score.right} parole su ${score.total} a orecchio.`, fr: `Tu as attrapé ${score.right} mots sur ${score.total} à l'oreille.` })}</Txt>
           <Txt soft>{L("Vuelve a oír el texto entero ahora: lo que antes era un río empieza a tener palabras.", "Play the whole text again now: what used to be a blur starts to have words in it.")}</Txt>
         </Screen>
       </AfterAd>
@@ -51,7 +51,7 @@ export default function Dictation({ route, navigation }: Props<"Dictation">) {
   return (
     <Screen
       onBack={navigation.goBack}
-      right={<Txt soft style={{ paddingTop: 10, paddingRight: 10 }}>{L(`${i + 1} de ${list.length}`, `${i + 1} of ${list.length}`)}</Txt>}
+      right={<Txt soft style={{ paddingTop: 10, paddingRight: 10 }}>{L(`${i + 1} de ${list.length}`, `${i + 1} of ${list.length}`, { pt: `${i + 1} de ${list.length}`, it: `${i + 1} di ${list.length}`, fr: `${i + 1} sur ${list.length}` })}</Txt>}
       footer={done ? <Button label={L("Seguir", "Continue")} onPress={() => { setShown(false); setText(""); setI(i + 1); }} /> : <Button label={text.trim() ? L("Comprobar", "Check") : L("No cazo nada: enséñamela", "Can't catch it: show me")} onPress={check} />}
     >
       <Ask lang={lang} label={L("Escribe lo que oyes", "Write what you hear")} />
@@ -64,7 +64,7 @@ export default function Dictation({ route, navigation }: Props<"Dictation">) {
       {done ? (
         <View style={{ gap: 8 }}>
           <Compared words={done.words} />
-          <Txt soft>{known ? x[known] : ui === "en" || lang === "es" ? x.en : x.es}</Txt>
+          <Txt soft>{x[glossLang(lang, known, ui)]}</Txt>
         </View>
       ) : (
         <>

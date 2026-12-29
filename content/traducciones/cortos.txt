@@ -1,0 +1,160 @@
+Presente¦Presente¦Presente¦Présent
+Pasado¦Passado¦Passato¦Passé
+Imperfecto¦Imperfeito¦Imperfetto¦Imparfait
+Futuro¦Futuro¦Futuro¦Futur
+Condicional¦Condicional¦Condizionale¦Conditionnel
+Subjuntivo¦Subjuntivo¦Congiuntivo¦Subjonctif
+Terminar una lección¦Terminar uma lição¦Finire una lezione¦Finir une leçon
+Siete días sin romper la racha¦Sete dias sem quebrar a sequência¦Sette giorni senza rompere la serie¦Sept jours sans casser la série
+Empezar dos lenguas¦Começar duas línguas¦Iniziare due lingue¦Commencer deux langues
+Todo el A1 en una lengua¦Todo o A1 em uma língua¦Tutto l'A1 in una lingua¦Tout le A1 dans une langue
+Cincuenta frases dichas con claridad¦Cinquenta frases ditas com clareza¦Cinquanta frasi dette con chiarezza¦Cinquante phrases dites clairement
+Cien palabras que aguantan tres semanas¦Cem palavras que aguentam três semanas¦Cento parole che reggono tre settimane¦Cent mots qui tiennent trois semaines
+Aprobar una prueba de nivel¦Passar em uma prova de nível¦Superare una prova di livello¦Réussir un test de niveau
+Treinta días sin romper la racha¦Trinta dias sem quebrar a sequência¦Trenta giorni senza rompere la serie¦Trente jours sans casser la série
+Todas las unidades en una lengua¦Todas as unidades em uma língua¦Tutte le unità in una lingua¦Toutes les unités dans une langue
+Hoy no hay repasos. Media lección son seis minutos.¦Hoje não há revisões. Meia lição são seis minutos.¦Oggi non ci sono ripassi. Mezza lezione sono sei minuti.¦Pas de révision aujourd'hui. Une demi-leçon, c'est six minutes.
+Hace una semana que no pasas. No aviso más; tus tarjetas te esperan cuando quieras.¦Faz uma semana que você não aparece. Não aviso mais; seus cartões esperam quando você quiser.¦È una settimana che non passi. Non ti avviso più; le tue schede ti aspettano quando vuoi.¦Ça fait une semaine qu'on ne t'a pas vu. Je n'insiste plus ; tes cartes t'attendent quand tu veux.
+Con animales¦Com animais¦Con gli animali¦Avec des animaux
+Con comida¦Com comida¦Con il cibo¦Avec de la nourriture
+Con el cuerpo¦Com o corpo¦Con il corpo¦Avec le corps
+Del cielo y la tierra¦Do céu e da terra¦Del cielo e della terra¦Du ciel et de la terre
+Con cosas de casa¦Com coisas de casa¦Con le cose di casa¦Avec des objets de la maison
+Con colores¦Com cores¦Con i colori¦Avec des couleurs
+Suerte, dinero y trabajo¦Sorte, dinheiro e trabalho¦Fortuna, soldi e lavoro¦Chance, argent et travail
+Sobre hablar y callar¦Sobre falar e calar¦Sul parlare e il tacere¦Sur parler et se taire
+Refranes¦Provérbios¦Proverbi¦Proverbes
+Nivel A1¦Nível A1¦Livello A1¦Niveau A1
+Lo que se dice todos los días, antes que nada¦O que se diz todos os dias, antes de mais nada¦Quello che si dice ogni giorno, prima di tutto¦Ce qui se dit tous les jours, avant tout le reste
+Nivel A2¦Nível A2¦Livello A2¦Niveau A2
+Para arreglártelas de viaje y en casa¦Para se virar em viagem e em casa¦Per cavartela in viaggio e a casa¦Pour te débrouiller en voyage et à la maison
+Nivel B1¦Nível B1¦Livello B1¦Niveau B1
+Para contar, opinar y resolver problemas¦Para contar, opinar e resolver problemas¦Per raccontare, dire la tua e risolvere problemi¦Pour raconter, donner ton avis et régler des problèmes
+Nivel B2¦Nível B2¦Livello B2¦Niveau B2
+Para trabajar, debatir y seguir las noticias¦Para trabalhar, debater e acompanhar as notícias¦Per lavorare, discutere e seguire le notizie¦Pour travailler, débattre et suivre l'actualité
+Solo en español¦Só em espanhol¦Solo in spagnolo¦Seulement en espagnol
+Solo en portugués¦Só em português¦Solo in portoghese¦Seulement en portugais
+Solo en italiano¦Só em italiano¦Solo in italiano¦Seulement en italien
+Solo en francés¦Só em francês¦Solo in francese¦Seulement en français
+Saludar y presentarte¦Cumprimentar e se apresentar¦Salutare e presentarti¦Saluer et te présenter
+Cuando no entiendes¦Quando você não entende¦Quando non capisci¦Quand tu ne comprends pas
+En el restaurante¦No restaurante¦Al ristorante¦Au restaurant
+Comprar¦Comprar¦Fare acquisti¦Faire des achats
+Moverte y preguntar el camino¦Circular e perguntar o caminho¦Muoverti e chiedere la strada¦Te déplacer et demander ton chemin
+El día a día¦O dia a dia¦La vita di tutti i giorni¦La vie de tous les jours
+Hablar del tiempo¦Falar do tempo¦Parlare del tempo¦Parler du temps qu'il fait
+Celular, wifi y mensajes¦Celular, wi-fi e mensagens¦Cellulare, wifi e messaggi¦Portable, wifi et messages
+Quedar con alguien¦Marcar com alguém¦Darsi appuntamento¦Donner rendez-vous à quelqu'un
+En el hotel¦No hotel¦In hotel¦À l'hôtel
+Por teléfono¦Por telefone¦Al telefono¦Au téléphone
+En el médico y la farmacia¦No médico e na farmácia¦Dal medico e in farmacia¦Chez le médecin et à la pharmacie
+Emergencias¦Emergências¦Emergenze¦Urgences
+Decir cómo te sientes¦Dizer como você se sente¦Dire come ti senti¦Dire comment tu te sens
+Contar lo que te pasó¦Contar o que aconteceu com você¦Raccontare cosa ti è successo¦Raconter ce qui t'est arrivé
+Alquilar y vivir en casa¦Alugar e morar¦Affittare e vivere in casa¦Louer et vivre chez soi
+Opinar¦Opinar¦Dire la propria¦Donner son avis
+Como se habla en la calle¦Como se fala na rua¦Come si parla per strada¦Comme on parle dans la rue
+Trámites¦Burocracia¦Pratiche e documenti¦Démarches
+Reclamar¦Reclamar¦Fare un reclamo¦Faire une réclamation
+En el trabajo¦No trabalho¦Al lavoro¦Au travail
+Reuniones y videollamadas¦Reuniões e videochamadas¦Riunioni e videochiamate¦Réunions et visioconférences
+Entrevista de trabajo¦Entrevista de emprego¦Colloquio di lavoro¦Entretien d'embauche
+Correos y mensajes formales¦E-mails e mensagens formais¦E-mail e messaggi formali¦Courriels et messages formels
+Debatir¦Debater¦Discutere¦Débattre
+Palabras de todo el rato¦Palavras de todo momento¦Parole di ogni momento¦Les mots de tous les instants
+Verbos esenciales¦Verbos essenciais¦Verbi essenziali¦Verbes essentiels
+Números y cantidades¦Números e quantidades¦Numeri e quantità¦Nombres et quantités
+Días, horas y fechas¦Dias, horas e datas¦Giorni, ore e date¦Jours, heures et dates
+Familia y gente¦Família e gente¦Famiglia e persone¦Famille et gens
+Comida y bebida¦Comida e bebida¦Cibo e bevande¦Nourriture et boissons
+Cómo son las cosas¦Como são as coisas¦Come sono le cose¦Comment sont les choses
+La casa¦A casa¦La casa¦La maison
+La ciudad¦A cidade¦La città¦La ville
+Conectores¦Conectores¦Connettivi¦Connecteurs
+Transporte¦Transporte¦Trasporti¦Transports
+Viajes¦Viagens¦Viaggi¦Voyages
+Compras y dinero¦Compras e dinheiro¦Acquisti e soldi¦Achats et argent
+Ropa¦Roupa¦Vestiti¦Vêtements
+El cuerpo¦O corpo¦Il corpo¦Le corps
+Salud¦Saúde¦Salute¦Santé
+Emociones¦Emoções¦Emozioni¦Émotions
+Carácter¦Personalidade¦Carattere¦Caractère
+Cocinar¦Cozinhar¦Cucinare¦Cuisiner
+Tiempo libre¦Tempo livre¦Tempo libero¦Temps libre
+Estudios¦Estudos¦Studi¦Études
+Trabajo¦Trabalho¦Lavoro¦Travail
+Tecnología¦Tecnologia¦Tecnologia¦Technologie
+Naturaleza y clima¦Natureza e clima¦Natura e clima¦Nature et climat
+Animales¦Animais¦Animali¦Animaux
+Países y gentilicios¦Países e gentílicos¦Paesi e nazionalità¦Pays et nationalités
+Más verbos: acciones¦Mais verbos: ações¦Altri verbi: azioni¦D'autres verbes : actions
+Más verbos: pensar y sentir¦Mais verbos: pensar e sentir¦Altri verbi: pensare e sentire¦D'autres verbes : penser et sentir
+Ideas y nombres abstractos¦Ideias e nomes abstratos¦Idee e nomi astratti¦Idées et noms abstraits
+Conceptos con puente¦Conceitos com ponte¦Concetti con ponte¦Notions avec pont
+Sociedad¦Sociedade¦Società¦Société
+Noticias¦Notícias¦Notizie¦Actualités
+Medio ambiente¦Meio ambiente¦Ambiente¦Environnement
+Cognados casi gratis¦Cognatos quase de graça¦Parole affini quasi gratis¦Mots apparentés presque gratuits
+Nombrar cosas con su artículo, también las que cambian de género¦Nomear coisas com o artigo, inclusive as que mudam de gênero¦Nominare le cose con il loro articolo, anche quelle che cambiano genere¦Nommer les choses avec leur article, même celles qui changent de genre
+Unir el artículo a lo que va delante, como en del o al¦Juntar o artigo ao que vem antes, como em do ou ao¦Unire l'articolo a quello che c'è prima, come in del o al¦Joindre l'article à ce qui précède, comme dans du ou au
+Hablar de una cosa y de muchas¦Falar de uma coisa e de muitas¦Parlare di una cosa e di tante¦Parler d'une chose et de plusieurs
+Decir quién eres, cómo estás y cuántos años tienes¦Dizer quem você é, como está e quantos anos tem¦Dire chi sei, come stai e quanti anni hai¦Dire qui tu es, comment tu vas et quel âge tu as
+Contar qué haces un día cualquiera¦Contar o que você faz num dia qualquer¦Raccontare cosa fai in un giorno qualsiasi¦Raconter ce que tu fais un jour ordinaire
+Describir a alguien y decir de quién es algo¦Descrever alguém e dizer de quem é algo¦Descrivere qualcuno e dire di chi è qualcosa¦Décrire quelqu'un et dire à qui est quelque chose
+Preguntar y decir que no¦Perguntar e dizer que não¦Fare domande e dire di no¦Poser des questions et dire non
+Decir qué te gusta y pedir algo con educación¦Dizer do que você gosta e pedir algo com educação¦Dire cosa ti piace e chiedere qualcosa con gentilezza¦Dire ce que tu aimes et demander poliment
+Entender y decir precios, horas y fechas¦Entender e dizer preços, horas e datas¦Capire e dire prezzi, orari e date¦Comprendre et dire les prix, les heures et les dates
+Hablar de alguien sin repetir su nombre¦Falar de alguém sem repetir o nome¦Parlare di qualcuno senza ripeterne il nome¦Parler de quelqu'un sans répéter son nom
+Contar tu rutina, desde que te despiertas¦Contar sua rotina, desde que acorda¦Raccontare la tua giornata, da quando ti svegli¦Raconter ta routine, dès le réveil
+Explicar adónde vas, en qué y para qué¦Explicar aonde você vai, como e para quê¦Spiegare dove vai, con cosa e perché¦Expliquer où tu vas, comment et pour quoi faire
+Contar qué hiciste ayer¦Contar o que você fez ontem¦Raccontare cosa hai fatto ieri¦Raconter ce que tu as fait hier
+Contar cómo eran las cosas antes¦Contar como eram as coisas antes¦Raccontare com'erano le cose prima¦Raconter comment c'était avant
+Hacer planes y decir qué te gustaría¦Fazer planos e dizer o que você gostaria¦Fare progetti e dire cosa ti piacerebbe¦Faire des projets et dire ce que tu aimerais
+Decir cómo, cuándo y cuánto haces algo¦Dizer como, quando e quanto você faz algo¦Dire come, quando e quanto fai qualcosa¦Dire comment, quand et combien tu fais quelque chose
+Comparar dos cosas y elegir la mejor¦Comparar duas coisas e escolher a melhor¦Confrontare due cose e scegliere la migliore¦Comparer deux choses et choisir la meilleure
+Dar indicaciones y pedir un favor¦Dar indicações e pedir um favor¦Dare indicazioni e chiedere un favore¦Indiquer un chemin et demander un service
+Decir qué quieres que haga otra persona¦Dizer o que você quer que outra pessoa faça¦Dire cosa vuoi che faccia un'altra persona¦Dire ce que tu veux que quelqu'un d'autre fasse
+Imaginar qué harías en otra situación¦Imaginar o que você faria em outra situação¦Immaginare cosa faresti in un'altra situazione¦Imaginer ce que tu ferais dans une autre situation
+Juntar dos frases en una para describir algo¦Juntar duas frases em uma para descrever algo¦Unire due frasi in una per descrivere qualcosa¦Réunir deux phrases en une pour décrire quelque chose
+Nombrar un lugar o una cantidad sin repetirlos¦Citar um lugar ou uma quantidade sem repetir¦Nominare un luogo o una quantità senza ripeterli¦Reprendre un lieu ou une quantité sans les répéter
+Usar dos pronombres seguidos, como en me lo das¦Usar dois pronomes seguidos, como em me lo das¦Usare due pronomi di fila, come in me lo dai¦Utiliser deux pronoms à la suite, comme dans tu me le donnes
+Contar qué había pasado antes de lo que cuentas¦Contar o que tinha acontecido antes¦Raccontare cos'era successo prima¦Raconter ce qui s'était passé avant
+Decir qué acabas de hacer, estás haciendo o vas a hacer¦Dizer o que você acabou de fazer, está fazendo ou vai fazer¦Dire cosa hai appena fatto, stai facendo o stai per fare¦Dire ce que tu viens de faire, ce que tu fais ou ce que tu vas faire
+Contar lo que dijo otra persona¦Contar o que outra pessoa disse¦Riferire cosa ha detto un'altra persona¦Rapporter ce que quelqu'un a dit
+Decir qué querías que pasara¦Dizer o que você queria que acontecesse¦Dire cosa volevi che succedesse¦Dire ce que tu voulais qu'il arrive
+Reclamar por lo que se debió hacer¦Reclamar do que deveria ter sido feito¦Protestare per quello che si sarebbe dovuto fare¦Te plaindre de ce qui aurait dû être fait
+Conceder una parte y mantener tu opinión¦Conceder uma parte e manter sua opinião¦Concedere una parte e mantenere la tua opinione¦Concéder un point et garder ton avis
+Decir qué se hace sin decir quién¦Dizer o que se faz sem dizer quem¦Dire cosa si fa senza dire chi¦Dire ce qui se fait sans dire qui
+Contar qué te hizo hacer o sentir alguien¦Contar o que alguém fez você fazer ou sentir¦Raccontare cosa ti ha fatto fare o sentire qualcuno¦Raconter ce que quelqu'un t'a fait faire ou ressentir
+Decir dos acciones en una sola frase, sin atarte¦Dizer duas ações em uma só frase, sem se enrolar¦Dire due azioni in una sola frase, senza incartarti¦Dire deux actions en une seule phrase, sans t'emmêler
+Poner el foco en lo que te importa¦Pôr o foco no que importa para você¦Mettere l'accento su quello che ti importa¦Mettre l'accent sur ce qui compte pour toi
+Suponer, aconsejar y matizar¦Supor, aconselhar e matizar¦Supporre, consigliare e sfumare¦Supposer, conseiller et nuancer
+Ordenar un argumento y defenderlo¦Ordenar um argumento e defendê-lo¦Ordinare un ragionamento e difenderlo¦Ordonner un argument et le défendre
+Cambiar de tono según con quién hablas¦Mudar de tom conforme com quem você fala¦Cambiare tono a seconda di con chi parli¦Changer de ton selon la personne à qui tu parles
+Deducir palabras nuevas por cómo están hechas¦Deduzir palavras novas por como são feitas¦Dedurre parole nuove da come sono fatte¦Deviner des mots nouveaux d'après leur construction
+No caduca.¦Não vence.¦Non scade.¦Sans limite de validité.
+Un examen distinto por nivel, en fechas fijas. Se aprueba o no se aprueba.¦Um exame diferente por nível, em datas fixas. Ou se passa ou não se passa.¦Un esame diverso per ogni livello, in date fisse. O si passa o non si passa.¦Un examen différent par niveau, à dates fixes. On réussit ou on échoue.
+Cinco años.¦Cinco anos.¦Cinque anni.¦Cinq ans.
+Un solo examen por computadora que puntúa sobre 1.000. Eliges tú el día.¦Um único exame por computador que pontua até 1.000. Você escolhe o dia.¦Un solo esame al computer, con punteggio su 1.000. Scegli tu il giorno.¦Un seul examen sur ordinateur, noté sur 1 000. C'est toi qui choisis le jour.
+La decide cada institución que lo recibe.¦Quem decide é cada instituição que o recebe.¦La decide ogni istituzione che lo riceve.¦Chaque institution qui le reçoit en décide.
+Una sola prueba para todos: escrita (3 horas) y oral (unos 20 minutos). Tu nota decide cuál de los cuatro niveles obtienes, y cuenta la más baja de las dos partes.¦Uma prova só para todos: escrita (3 horas) e oral (uns 20 minutos). Sua nota decide qual dos quatro níveis você obtém, e conta a mais baixa das duas partes.¦Una sola prova per tutti: scritta (3 ore) e orale (circa 20 minuti). Il tuo voto decide quale dei quattro livelli ottieni, e conta il più basso delle due parti.¦Une seule épreuve pour tous : écrit (3 heures) et oral (environ 20 minutes). Ta note décide lequel des quatre niveaux tu obtiens, et c'est la plus basse des deux parties qui compte.
+La fuente consultada no indica caducidad; confírmala con quien te lo pida.¦A fonte consultada não indica validade; confirme com quem pedir o exame.¦La fonte consultata non indica una scadenza; verificala con chi te lo chiede.¦La source consultée n'indique pas de limite de validité ; vérifie auprès de qui te le demande.
+Portugués europeo. CIPLE es A2, DEPLE B1, DIPLE B2, DAPLE C1 y DUPLE C2.¦Português europeu. CIPLE é A2, DEPLE B1, DIPLE B2, DAPLE C1 e DUPLE C2.¦Portoghese europeo. CIPLE è A2, DEPLE B1, DIPLE B2, DAPLE C1 e DUPLE C2.¦Portugais européen. CIPLE correspond au A2, DEPLE au B1, DIPLE au B2, DAPLE au C1 et DUPLE au C2.
+CILS Uno es B1; Due, B2; Tre, C1; Quattro, C2.¦CILS Uno é B1; Due, B2; Tre, C1; Quattro, C2.¦CILS Uno è B1; Due, B2; Tre, C1; Quattro, C2.¦CILS Uno correspond au B1 ; Due, au B2 ; Tre, au C1 ; Quattro, au C2.
+La numeración va un paso por detrás: CELI Impatto es A1, CELI 1 es A2, CELI 2 es B1.¦A numeração vai um passo atrás: CELI Impatto é A1, CELI 1 é A2, CELI 2 é B1.¦La numerazione è un passo indietro: CELI Impatto è A1, CELI 1 è A2, CELI 2 è B1.¦La numérotation a un cran de retard : CELI Impatto est A1, CELI 1 est A2, CELI 2 est B1.
+Un certificado por nivel, con el nombre del nivel.¦Um certificado por nível, com o nome do nível.¦Un certificato per livello, con il nome del livello.¦Un certificat par niveau, qui porte le nom du niveau.
+DELF de A1 a B2 y DALF para C1 y C2. Seis diplomas independientes; puedes ir directo al que quieras.¦DELF do A1 ao B2 e DALF para C1 e C2. Seis diplomas independentes; você pode ir direto ao que quiser.¦DELF dall'A1 al B2 e DALF per C1 e C2. Sei diplomi indipendenti; puoi andare direttamente a quello che vuoi.¦DELF du A1 au B2 et DALF pour C1 et C2. Six diplômes indépendants ; tu peux passer directement celui que tu veux.
+Dos años.¦Dois anos.¦Due anni.¦Deux ans.
+Una prueba con puntuación, no un diploma. Se usa para trámites y universidades.¦Uma prova com pontuação, não um diploma. Usa-se para trâmites e universidades.¦Una prova con punteggio, non un diploma. Si usa per pratiche e università.¦Un test avec un score, pas un diplôme. Il sert pour les démarches et les universités.
+Lo que pasa ahora y lo que pasa siempre. En francés sirve además para «estoy haciendo», y en italiano, para los planes de mañana.¦O que acontece agora e o que acontece sempre. Em francês serve também para «estou fazendo», e em italiano, para os planos de amanhã.¦Quello che succede adesso e quello che succede sempre. In francese serve anche per «sto facendo», e in italiano per i programmi di domani.¦Ce qui se passe maintenant et ce qui se passe toujours. En français, il sert aussi pour « je suis en train de », et en italien, pour les projets de demain.
+Para tú, el oeste pone s y el italiano pone i: {es hablas}, {pt falas}, {fr parles}, {it parli}. Para nosotros, busca la m, y en francés, {fr -ons}.¦Para tu, o oeste põe s e o italiano põe i: {es hablas}, {pt falas}, {fr parles}, {it parli}. Para nós, procure o m, e em francês, {fr -ons}.¦Per il tu, l'ovest mette s e l'italiano mette i: {es hablas}, {pt falas}, {fr parles}, {it parli}. Per il noi, cerca la m, e in francese, {fr -ons}.¦Pour « tu », l'ouest met s et l'italien met i : {es hablas}, {pt falas}, {fr parles}, {it parli}. Pour « nous », cherche le m, et en français, {fr -ons}.
+Lo que ocurrió y terminó. Un verbo en español y portugués, dos en italiano y francés. Con «ser», el participio cambia con la persona: {it sono andata}, {fr je suis allée}.¦O que aconteceu e terminou. Um verbo em espanhol e português, dois em italiano e francês. Com «ser», o particípio muda com a pessoa: {it sono andata}, {fr je suis allée}.¦Quello che è successo ed è finito. Un verbo in spagnolo e portoghese, due in italiano e francese. Con «essere», il participio cambia con la persona: {it sono andata}, {fr je suis allée}.¦Ce qui est arrivé et terminé. Un verbe en espagnol et en portugais, deux en italien et en français. Avec « être », le participe change avec la personne : {it sono andata}, {fr je suis allée}.
+Di la serie portuguesa con la mano: {pt -ei}, yo; {pt -ou}, él. {es Hablé}, {pt falei}; {es habló}, {pt falou}. En italiano y francés, memoriza solo el participio: la otra mitad es el presente de tener.¦Diga a série portuguesa com a mão: {pt -ei}, eu; {pt -ou}, ele. {es Hablé}, {pt falei}; {es habló}, {pt falou}. Em italiano e francês, memorize só o particípio: a outra metade é o presente de ter.¦Di' la serie portoghese con la mano: {pt -ei}, io; {pt -ou}, lui. {es Hablé}, {pt falei}; {es habló}, {pt falou}. In italiano e francese, memorizza solo il participio: l'altra metà è il presente di avere.¦Dis la série portugaise avec la main : {pt -ei}, moi ; {pt -ou}, lui. {es Hablé}, {pt falei} ; {es habló}, {pt falou}. En italien et en français, retiens seulement le participe : l'autre moitié est le présent d'avoir.
+El decorado: lo que duraba, lo que se repetía, cómo eran las cosas. Si cabe en una foto, va aquí.¦O cenário: o que durava, o que se repetia, como eram as coisas. Se cabe numa foto, vai aqui.¦Lo sfondo: quello che durava, quello che si ripeteva, com'erano le cose. Se sta in una foto, va qui.¦Le décor : ce qui durait, ce qui se répétait, comment étaient les choses. Si ça tient dans une photo, ça va ici.
+Una letra latina con tres caras: {es -aba}, {pt -ava}, {it -ava}. El francés no la tiene y usa {fr -ais}, {fr -ait}, {fr -aient}, que suenan igual.¦Uma letra latina com três caras: {es -aba}, {pt -ava}, {it -ava}. O francês não a tem e usa {fr -ais}, {fr -ait}, {fr -aient}, que soam igual.¦Una lettera latina con tre facce: {es -aba}, {pt -ava}, {it -ava}. Il francese non ce l'ha e usa {fr -ais}, {fr -ait}, {fr -aient}, che suonano uguali.¦Une lettre latine à trois visages : {es -aba}, {pt -ava}, {it -ava}. Le français ne l'a pas et utilise {fr -ais}, {fr -ait}, {fr -aient}, qui se prononcent pareil.
+Lo que pasará, las promesas y también las suposiciones: {es serán las ocho}. Al hablar, para los planes se prefiere ir más infinitivo, salvo en italiano.¦O que vai acontecer, as promessas e também as suposições: {es serán las ocho}. Ao falar, para os planos se prefere ir mais infinitivo, menos em italiano.¦Quello che succederà, le promesse e anche le supposizioni: {es serán las ocho}. Parlando, per i programmi si preferisce andare più infinito, tranne in italiano.¦Ce qui arrivera, les promesses et aussi les suppositions : {es serán las ocho}. À l'oral, pour les projets, on préfère aller plus l'infinitif, sauf en italien.
+Son el infinitivo y el presente de haber pegados: {fr parler} y {fr ai}, {fr parlerai}. Los irregulares deforman la raíz y nunca la terminación.¦São o infinitivo e o presente de haver colados: {fr parler} e {fr ai}, {fr parlerai}. Os irregulares deformam a raiz e nunca a terminação.¦Sono l'infinito e il presente di avere incollati: {fr parler} e {fr ai}, {fr parlerai}. Gli irregolari deformano la radice e mai la desinenza.¦C'est l'infinitif et le présent d'avoir collés : {fr parler} et {fr ai}, {fr parlerai}. Les irréguliers déforment la racine, jamais la terminaison.
+Lo que pasaría, y la manera amable de pedir y aconsejar. Es la otra mitad de las frases con si.¦O que aconteceria, e a maneira gentil de pedir e aconselhar. É a outra metade das frases com se.¦Quello che succederebbe, e il modo gentile di chiedere e consigliare. È l'altra metà delle frasi con se.¦Ce qui arriverait, et la façon aimable de demander et de conseiller. C'est l'autre moitié des phrases avec si.
+Raíz del futuro con terminación de imperfecto: {es hablaría}, {pt falaria}, {fr parlerais}. El italiano va aparte: {it -ei}, {it -esti}, {it -ebbe}.¦Raiz do futuro com terminação de imperfeito: {es hablaría}, {pt falaria}, {fr parlerais}. O italiano vai à parte: {it -ei}, {it -esti}, {it -ebbe}.¦Radice del futuro con desinenza dell'imperfetto: {es hablaría}, {pt falaria}, {fr parlerais}. L'italiano va per conto suo: {it -ei}, {it -esti}, {it -ebbe}.¦Racine du futur avec terminaison d'imparfait : {es hablaría}, {pt falaria}, {fr parlerais}. L'italien fait bande à part : {it -ei}, {it -esti}, {it -ebbe}.
+Lo que quieres, temes o dudas, y todavía no es un hecho. También las órdenes negativas y las de respeto.¦O que você quer, teme ou duvida, e que ainda não é um fato. Também as ordens negativas e as de respeito.¦Quello che vuoi, temi o metti in dubbio, e che non è ancora un fatto. Anche gli ordini negativi e quelli di cortesia.¦Ce que tu veux, crains ou mets en doute, et qui n'est pas encore un fait. Aussi les ordres négatifs et ceux de politesse.
+Cruza la vocal: -ar toma e, -er e -ir toman a. {es Hablo}, {es hable}; {es vendo}, {es venda}. Para los irregulares, parte de la forma de yo.¦Troque a vogal: -ar pega e, -er e -ir pegam a. {es Hablo}, {es hable}; {es vendo}, {es venda}. Para os irregulares, parta da forma de eu.¦Incrocia la vocale: -ar prende e, -er e -ir prendono a. {es Hablo}, {es hable}; {es vendo}, {es venda}. Per gli irregolari, parti dalla forma di io.¦Croise la voyelle : -ar prend e, -er et -ir prennent a. {es Hablo}, {es hable} ; {es vendo}, {es venda}. Pour les irréguliers, pars de la forme de « je ».

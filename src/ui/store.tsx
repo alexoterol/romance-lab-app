@@ -8,7 +8,8 @@ import { loadTurn } from "./launch";
 import { loadPaused } from "./paused";
 import { planReminders } from "./remind";
 import { refreshVoices } from "./speech";
-import type { Text, UiLang } from "../core/types";
+import { UI_LANGS, type Text, type UiLang } from "../core/types";
+import { textIn } from "../content/i18n";
 
 interface Ctx {
   state: AppState;
@@ -25,7 +26,7 @@ interface Ctx {
   ui: UiLang;
   setUi: (u: UiLang) => void;
   /** Elige el texto según el idioma de la interfaz. */
-  L: (es: string, en: string) => string;
+  L: (es: string, en: string, more?: Record<"pt" | "it" | "fr", string>) => string;
   T: (t: Text) => string;
 }
 
@@ -35,7 +36,8 @@ const read = async (keys: string[]) => Object.fromEntries(await AsyncStorage.mul
 
 function deviceUi(): UiLang {
   try {
-    return Intl.DateTimeFormat().resolvedOptions().locale.toLowerCase().startsWith("en") ? "en" : "es";
+    const own = Intl.DateTimeFormat().resolvedOptions().locale.slice(0, 2).toLowerCase();
+    return UI_LANGS.find((x) => x === own) ?? "en";
   } catch {
     return "es";
   }
@@ -144,8 +146,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         setUiPick(u);
         if (state.settings) dispatch({ type: "settings", patch: { ui: u } });
       },
-      L: (es, en) => (ui === "es" ? es : en),
-      T: (t) => t[ui],
+      L: (es, en, more) => textIn({ es, en, ...more }, ui),
+      T: (t) => textIn(t, ui),
     }),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [state, ui, unsaved, broken, tick]

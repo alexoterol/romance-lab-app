@@ -45,7 +45,7 @@ export default function Aloud({ route, navigation }: Props<"Aloud">) {
       <Txt soft>{L("Frases que ya has estudiado, para decirlas hasta que salgan solas.", "Sentences you've already studied, to say until they come out by themselves.")}</Txt>
       <View>
         {counts.map(({ l, n }) => <LinkRow key={l} left={<Tag lang={l} />} title={LANG_NAME[l].own} onPress={() => setLang(l)}
-          detail={L(`${n.clear} de ${n.total} dichas con claridad`, `${n.clear} of ${n.total} said clearly`)} />)}
+          detail={L(`${n.clear} de ${n.total} dichas con claridad`, `${n.clear} of ${n.total} said clearly`, { pt: `${n.clear} de ${n.total} ditas com clareza`, it: `${n.clear} su ${n.total} dette con chiarezza`, fr: `${n.clear} sur ${n.total} dites clairement` })} />)}
       </View>
     </Screen>
   );
@@ -130,7 +130,7 @@ function Run({ queue, lang, onDone, onMore, onGuide }: { queue: Line[]; lang: La
                 <Button quiet label={L("Oírla", "Hear it")} onPress={() => { quiet(); say(text, lang, st); }} />
                 <Button quiet label={L("Despacio", "Slowly")} onPress={() => { quiet(); say(text, lang, st, undefined, true); }} />
               </>
-            ) : <Txt k="small" soft>{L(`Tu teléfono no tiene voz de ${own.es}, así que no hay modelo que oír. Se instala en sus ajustes de texto a voz.`, `Your phone has no ${own.en} voice, so there's no model to hear. You can install one in its text-to-speech settings.`)}</Txt>}
+            ) : <Txt k="small" soft>{L(`Tu teléfono no tiene voz de ${own.es}, así que no hay modelo que oír. Se instala en sus ajustes de texto a voz.`, `Your phone has no ${own.en} voice, so there's no model to hear. You can install one in its text-to-speech settings.`, { pt: `Seu celular não tem voz de ${own.pt}, então não há modelo para ouvir. Ela se instala nos ajustes de texto para fala.`, it: `Il tuo telefono non ha una voce in ${own.it}, quindi non c'è un modello da ascoltare. Si installa nelle impostazioni di sintesi vocale.`, fr: `Ton téléphone n'a pas de voix en ${own.fr}, il n'y a donc pas de modèle à écouter. Elle s'installe dans les réglages de synthèse vocale.` })}</Txt>}
             {take?.uri && idle ? <Button quiet label={L("Comparar", "Compare")} onPress={() => both(take.uri!)} /> : null}
           </View>
           {before.length ? <Txt k="small" soft>{L("La última vez no se entendió lo marcado.", "Last time, the marked part didn't come through.")}</Txt> : null}
@@ -146,9 +146,9 @@ function Run({ queue, lang, onDone, onMore, onGuide }: { queue: Line[]; lang: La
           {e.way?.kind === "fetch" && !take && idle ? (
             <View style={{ backgroundColor: p.sunk, borderRadius: 8, padding: 14, gap: 10 }}>
               <Txt k="small">{e.fetching
-                ? L(`Bajando el ${own.es}. Mientras tanto, grábate y compárate.`, `Downloading ${own.en}. Meanwhile, record yourself and compare.`)
-                : L(`Tu teléfono puede decirte qué palabras entiende si bajas el ${own.es}. Se baja una vez y funciona sin conexión.`, `Your phone can tell you which words it understands if you download ${own.en}. It downloads once and works offline.`)}</Txt>
-              {e.fetching ? null : <Button quiet label={L(`Bajar el ${own.es}`, `Download ${own.en}`)} onPress={() => void e.fetch()} />}
+                ? L(`Bajando el ${own.es}. Mientras tanto, grábate y compárate.`, `Downloading ${own.en}. Meanwhile, record yourself and compare.`, { pt: `Baixando o ${own.pt}. Enquanto isso, grave e compare.`, it: `Download di ${own.it} in corso. Intanto registrati e confrontati.`, fr: `Téléchargement en cours : ${own.fr}. En attendant, enregistre-toi et compare.` })
+                : L(`Tu teléfono puede decirte qué palabras entiende si bajas el ${own.es}. Se baja una vez y funciona sin conexión.`, `Your phone can tell you which words it understands if you download ${own.en}. It downloads once and works offline.`, { pt: `Seu celular pode dizer que palavras entende se você baixar o ${own.pt}. Baixa uma vez só e funciona sem conexão.`, it: `Il tuo telefono può dirti quali parole capisce se scarichi la lingua: ${own.it}. Si scarica una volta e funziona senza connessione.`, fr: `Ton téléphone peut te dire quels mots il comprend si tu télécharges la langue : ${own.fr}. Un seul téléchargement, et ça marche hors connexion.` })}</Txt>
+              {e.fetching ? null : <Button quiet label={L(`Bajar el ${own.es}`, `Download ${own.en}`, { pt: `Baixar o ${own.pt}`, it: `Scarica: ${own.it}`, fr: `Télécharger : ${own.fr}` })} onPress={() => void e.fetch()} />}
             </View>
           ) : null}
         </View>
@@ -258,14 +258,14 @@ function End({ log, lang, onDone, onMore, onGuide }: { log: Done[]; lang: Lang; 
     >
       <Unsaved />
       <Txt>{log.length
-        ? L(`Dijiste ${log.length} ${log.length === 1 ? "frase" : "frases"}, y ${clear} ${clear === 1 ? "salió clara" : "salieron claras"}.`, `You said ${log.length} ${log.length === 1 ? "sentence" : "sentences"}, and ${clear} came out clearly.`)
+        ? L(`Dijiste ${log.length} ${log.length === 1 ? "frase" : "frases"}, y ${clear} ${clear === 1 ? "salió clara" : "salieron claras"}.`, `You said ${log.length} ${log.length === 1 ? "sentence" : "sentences"}, and ${clear} came out clearly.`, { pt: `Você disse ${log.length} ${log.length === 1 ? "frase" : "frases"}, e ${clear} ${clear === 1 ? "saiu clara" : "saíram claras"}.`, it: `Hai detto ${log.length} ${log.length === 1 ? "frase" : "frasi"}, e ${clear} ${clear === 1 ? "è uscita chiara" : "sono uscite chiare"}.`, fr: `Tu as dit ${log.length} ${log.length === 1 ? "phrase" : "phrases"}, dont ${clear} ${clear === 1 ? "claire" : "claires"}.` })
         : L("No dijiste ninguna. Aquí seguirán cuando tengas un rato y nadie mirando.", "You didn't say any. They'll be here when you have a minute and nobody's watching.")}</Txt>
       {again.length ? (
         <View style={{ gap: 8 }}>
           <Txt k="head">{L("Para repetir", "To say again")}</Txt>
           {again.map((x) => <Phrase key={x.line.id} lang={lang} text={x.line.text} />)}
           <Txt k="small" soft>{L("Serán las primeras la próxima vez.", "They'll come first next time.")}</Txt>
-          <LinkRow title={L(`Cómo suena el ${LANG_NAME[lang].es}`, `How ${LANG_NAME[lang].en} sounds`)} detail={L("De la letra al sonido, con palabras para oír", "From letter to sound, with words to listen to")} onPress={onGuide} />
+          <LinkRow title={L(`Cómo suena el ${LANG_NAME[lang].es}`, `How ${LANG_NAME[lang].en} sounds`, { pt: `Como soa o ${LANG_NAME[lang].pt}`, it: `Come suona: ${LANG_NAME[lang].it}`, fr: `La prononciation : ${LANG_NAME[lang].fr}` })} detail={L("De la letra al sonido, con palabras para oír", "From letter to sound, with words to listen to")} onPress={onGuide} />
         </View>
       ) : null}
     </Screen>

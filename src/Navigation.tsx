@@ -151,7 +151,7 @@ function TabBar() {
         tabBarLabelStyle: { fontFamily: F.semi, fontSize: 13, lineHeight: 18 },
       }}
     >
-      <Tab.Screen name="Today" component={Today} options={tab("today", L("Hoy", "Today"))} />
+      <Tab.Screen name="Today" component={Today} options={tab("today", L("Hoy", "Today", { pt: "Hoje", it: "Oggi", fr: "Accueil" }))} />
       <Tab.Screen name="Path" component={Path} options={tab("path", L("Ruta", "Path"))} />
       <Tab.Screen name="Decks" component={Decks} options={tab("cards", L("Mazos", "Decks"))} />
       <Tab.Screen name="Explore" component={Explore} options={tab("explore", L("Explorar", "Explore"))} />

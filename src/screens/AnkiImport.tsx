@@ -139,7 +139,7 @@ export default function AnkiImport({ route, navigation }: Props<"AnkiImport">) {
   }
 
   const title = L("Traer un mazo de Anki", "Bring a deck from Anki");
-  const num = (n: number) => n.toLocaleString(ui === "es" ? "es-EC" : "en-US");
+  const num = (n: number) => n.toLocaleString({ es: "es-EC", en: "en-US", pt: "pt-BR", it: "it-IT", fr: "fr-FR" }[ui]);
 
   if (step.at === "done") {
     const r = step.result;
@@ -147,13 +147,13 @@ export default function AnkiImport({ route, navigation }: Props<"AnkiImport">) {
     return (
       <Screen title={L("Ya está", "All set")} footer={<Button label={r.decks.length === 1 ? L("Abrir el mazo", "Open the deck") : L("Ver mis mazos", "See my decks")} onPress={() => (r.decks.length === 1 ? navigation.replace("Deck", { id: r.decks[0]!.id, lang }) : navigation.popTo("Tabs", { screen: "Decks", params: { mine: lang } }))} />}>
         <Txt>
-          {r.decks.length === 1 ? L(`${num(n)} tarjetas en «${r.decks[0]!.name}».`, `${num(n)} cards in “${r.decks[0]!.name}”.`) : L(`${num(n)} tarjetas en ${r.decks.length} mazos.`, `${num(n)} cards in ${r.decks.length} decks.`)}
-          {r.cards.length ? L(` ${num(r.cards.length)} siguen por donde ibas en Anki.`, ` ${num(r.cards.length)} carry on from where you were in Anki.`) : ""}
+          {r.decks.length === 1 ? L(`${num(n)} tarjetas en «${r.decks[0]!.name}».`, `${num(n)} cards in “${r.decks[0]!.name}”.`, { pt: `${num(n)} cartões em «${r.decks[0]!.name}».`, it: `${num(n)} schede in «${r.decks[0]!.name}».`, fr: `${num(n)} cartes dans « ${r.decks[0]!.name} ».` }) : L(`${num(n)} tarjetas en ${r.decks.length} mazos.`, `${num(n)} cards in ${r.decks.length} decks.`, { pt: `${num(n)} cartões em ${r.decks.length} baralhos.`, it: `${num(n)} schede in ${r.decks.length} mazzi.`, fr: `${num(n)} cartes dans ${r.decks.length} paquets.` })}
+          {r.cards.length ? L(` ${num(r.cards.length)} siguen por donde ibas en Anki.`, ` ${num(r.cards.length)} carry on from where you were in Anki.`, { pt: ` ${num(r.cards.length)} continuam de onde você estava no Anki.`, it: ` ${num(r.cards.length)} riprendono da dove eri in Anki.`, fr: ` ${num(r.cards.length)} reprennent là où tu en étais dans Anki.` }) : ""}
         </Txt>
         <Unsaved />
-        {r.skipped ? <Txt soft>{L(`Se quedan fuera ${num(r.skipped)} por no tener texto en una de las caras.`, `${num(r.skipped)} left out for having no text on one side.`)}</Txt> : null}
-        {r.suspended ? <Txt soft>{L(`Suspendidas en Anki que no se han traído: ${num(r.suspended)}.`, `Suspended in Anki and not brought over: ${num(r.suspended)}.`)}</Txt> : null}
-        {step.missing ? <Txt soft>{L(`No se pudieron copiar ${num(step.missing)} archivos. Donde falte un audio, leerá la voz del teléfono.`, `${num(step.missing)} files couldn't be copied. Where audio is missing, your phone's voice will read instead.`)}</Txt> : null}
+        {r.skipped ? <Txt soft>{L(`Se quedan fuera ${num(r.skipped)} por no tener texto en una de las caras.`, `${num(r.skipped)} left out for having no text on one side.`, { pt: `Ficam de fora ${num(r.skipped)} por não terem texto em um dos lados.`, it: `Ne restano fuori ${num(r.skipped)} perché non hanno testo su uno dei lati.`, fr: `${num(r.skipped)} laissées de côté, faute de texte sur l'une des faces.` })}</Txt> : null}
+        {r.suspended ? <Txt soft>{L(`Suspendidas en Anki que no se han traído: ${num(r.suspended)}.`, `Suspended in Anki and not brought over: ${num(r.suspended)}.`, { pt: `Suspensos no Anki que não vieram: ${num(r.suspended)}.`, it: `Sospese in Anki e non importate: ${num(r.suspended)}.`, fr: `Suspendues dans Anki et non importées : ${num(r.suspended)}.` })}</Txt> : null}
+        {step.missing ? <Txt soft>{L(`No se pudieron copiar ${num(step.missing)} archivos. Donde falte un audio, leerá la voz del teléfono.`, `${num(step.missing)} files couldn't be copied. Where audio is missing, your phone's voice will read instead.`, { pt: `Não deu para copiar ${num(step.missing)} arquivos. Onde faltar áudio, a voz do celular lê.`, it: `Non è stato possibile copiare ${num(step.missing)} file. Dove manca un audio, leggerà la voce del telefono.`, fr: `${num(step.missing)} fichiers n'ont pas pu être copiés. Là où il manque un audio, la voix du téléphone lira.` })}</Txt> : null}
       </Screen>
     );
   }
@@ -163,7 +163,7 @@ export default function AnkiImport({ route, navigation }: Props<"AnkiImport">) {
       <Screen title={title} onBack={navigation.goBack}>
         <View style={{ gap: 14 }}>
           <Txt accessibilityLiveRegion="polite">
-            {step.at === "reading" ? L("Leyendo el mazo…", "Reading the deck…") : step.total ? L(`Copiando audios e imágenes: ${num(step.done)} de ${num(step.total)}`, `Copying audio and images: ${num(step.done)} of ${num(step.total)}`) : L("Preparando las tarjetas…", "Preparing the cards…")}
+            {step.at === "reading" ? L("Leyendo el mazo…", "Reading the deck…") : step.total ? L(`Copiando audios e imágenes: ${num(step.done)} de ${num(step.total)}`, `Copying audio and images: ${num(step.done)} of ${num(step.total)}`, { pt: `Copiando áudios e imagens: ${num(step.done)} de ${num(step.total)}`, it: `Copia di audio e immagini: ${num(step.done)} su ${num(step.total)}`, fr: `Copie des audios et des images : ${num(step.done)} sur ${num(step.total)}` }) : L("Preparando las tarjetas…", "Preparing the cards…")}
           </Txt>
           {step.at === "copying" && step.total ? <View style={{ flexDirection: "row" }}><Bar value={step.done / step.total} color={LANG_COLOR[lang].bg} /></View> : <ActivityIndicator color={p.ink} style={{ alignSelf: "flex-start" }} />}
         </View>
@@ -187,7 +187,7 @@ export default function AnkiImport({ route, navigation }: Props<"AnkiImport">) {
 
   const toggle = (k: keyof typeof take) => setTake({ ...take, [k]: !take[k] });
   return (
-    <Screen title={title} onBack={navigation.goBack} footer={<Button label={L(`Traer ${num(work.pack.notes.length)} ${work.pack.notes.length === 1 ? "nota" : "notas"}`, `Bring ${num(work.pack.notes.length)} ${work.pack.notes.length === 1 ? "note" : "notes"}`)} disabled={!work.pack.notes.length || !sample.length} onPress={() => void bring()} />}>
+    <Screen title={title} onBack={navigation.goBack} footer={<Button label={L(`Traer ${num(work.pack.notes.length)} ${work.pack.notes.length === 1 ? "nota" : "notas"}`, `Bring ${num(work.pack.notes.length)} ${work.pack.notes.length === 1 ? "note" : "notes"}`, { pt: `Trazer ${num(work.pack.notes.length)} ${work.pack.notes.length === 1 ? "nota" : "notas"}`, it: `Importa ${num(work.pack.notes.length)} ${work.pack.notes.length === 1 ? "nota" : "note"}`, fr: `Importer ${num(work.pack.notes.length)} ${work.pack.notes.length === 1 ? "note" : "notes"}` })} disabled={!work.pack.notes.length || !sample.length} onPress={() => void bring()} />}>
       <Txt soft>{got.file.name}</Txt>
       {error ? <Notice text={error} /> : null}
       {known ? <Notice quiet text={L("Ya tienes un mazo con este nombre. Si es el mismo, se pone al día y conservas lo estudiado. Si es otro, entra aparte.", "You already have a deck with this name. If it's the same one, it's brought up to date and you keep what you've studied. If it isn't, it goes in separately.")} /> : null}
@@ -195,7 +195,7 @@ export default function AnkiImport({ route, navigation }: Props<"AnkiImport">) {
       <View style={{ gap: 10 }}>
         <Txt k="sub">{L("Qué lengua enseña", "Which language it teaches")}</Txt>
         <View style={s.wrap}>{LANGS.map((l) => <Chip key={l} lang={l} label={LANG_NAME[l].own} on={l === lang} onPress={() => { setLang(l); setFixed({}); }} />)}</View>
-        {!st.learning.includes(lang) ? <Txt k="small" soft>{L(`Se añadirá ${LANG_NAME[lang].es} a las lenguas que estudias.`, `${LANG_NAME[lang].en} will be added to the languages you study.`)}</Txt> : null}
+        {!st.learning.includes(lang) ? <Txt k="small" soft>{L(`Se añadirá ${LANG_NAME[lang].es} a las lenguas que estudias.`, `${LANG_NAME[lang].en} will be added to the languages you study.`, { pt: `${LANG_NAME[lang].own} entra nas línguas que você estuda.`, it: `${LANG_NAME[lang].own} si aggiungerà alle lingue che studi.`, fr: `${LANG_NAME[lang].own} s'ajoutera aux langues que tu étudies.` })}</Txt> : null}
       </View>
 
       {got.roots.length > 1 ? (
@@ -239,8 +239,8 @@ export default function AnkiImport({ route, navigation }: Props<"AnkiImport">) {
       <View style={{ gap: 10 }}>
         <Txt k="sub">{L("Qué más traer", "What else to bring")}</Txt>
         <View style={s.wrap}>
-          {audio?.n ? <Chip label={L(`Audios (${num(audio.n)}, ${audio.size})`, `Audio (${num(audio.n)}, ${audio.size})`)} on={take.audio} onPress={() => toggle("audio")} /> : null}
-          {images?.n ? <Chip label={L(`Imágenes (${num(images.n)}, ${images.size})`, `Images (${num(images.n)}, ${images.size})`)} on={take.images} onPress={() => toggle("images")} /> : null}
+          {audio?.n ? <Chip label={L(`Audios (${num(audio.n)}, ${audio.size})`, `Audio (${num(audio.n)}, ${audio.size})`, { pt: `Áudios (${num(audio.n)}, ${audio.size})`, it: `Audio (${num(audio.n)}, ${audio.size})`, fr: `Audios (${num(audio.n)}, ${audio.size})` })} on={take.audio} onPress={() => toggle("audio")} /> : null}
+          {images?.n ? <Chip label={L(`Imágenes (${num(images.n)}, ${images.size})`, `Images (${num(images.n)}, ${images.size})`, { pt: `Imagens (${num(images.n)}, ${images.size})`, it: `Immagini (${num(images.n)}, ${images.size})`, fr: `Images (${num(images.n)}, ${images.size})` })} on={take.images} onPress={() => toggle("images")} /> : null}
           {got.pack.studied ? <Chip label={L("Mi progreso", "My progress")} on={take.progress} onPress={() => toggle("progress")} /> : null}
         </View>
         {!audio?.n && !images?.n && !got.pack.studied ? <Txt soft>{L("Solo trae texto. Los audios los pondrá la voz de tu teléfono.", "It's text only. Your phone's voice will do the audio.")}</Txt> : null}
@@ -251,7 +251,7 @@ export default function AnkiImport({ route, navigation }: Props<"AnkiImport">) {
         <View style={{ gap: 10 }}>
           <Txt k="sub">{L("Submazos", "Subdecks")}</Txt>
           <View style={s.wrap}>
-            <Chip label={L(`Uno por cada submazo (${work.decks.size})`, `One per subdeck (${work.decks.size})`)} on={split} onPress={() => setSplit(true)} />
+            <Chip label={L(`Uno por cada submazo (${work.decks.size})`, `One per subdeck (${work.decks.size})`, { pt: `Um para cada sub-baralho (${work.decks.size})`, it: `Uno per ogni sottomazzo (${work.decks.size})`, fr: `Un par sous-paquet (${work.decks.size})` })} on={split} onPress={() => setSplit(true)} />
             <Chip label={L("Todo en un mazo", "All in one deck")} on={!split} onPress={() => setSplit(false)} />
           </View>
         </View>

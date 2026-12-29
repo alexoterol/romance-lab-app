@@ -47,7 +47,7 @@ SIN TRAMPAS
 Sin cuentas. Tu progreso se guarda en tu teléfono, con una copia automática al día, y puedes sacar otra cuando quieras para llevártelo. Lo que estudias no se envía a nadie. Funciona sin conexión.
 
 BUENO ES SABERLO
-La voz es la de texto a voz de tu teléfono: si falta la de alguna lengua, la app te lleva a instalarla. El portugués es el de Brasil, con las palabras que cambian en Portugal. De A1 a B2 se refiere a la gramática, las palabras y la comprensión que se practican aquí; hablar con soltura pide además hablar con gente. Que el teléfono te diga qué entendió depende del modelo; donde no pueda, te grabas y te comparas.
+La app está en español, inglés, portugués, italiano y francés: la eliges al empezar. La voz es la de texto a voz de tu teléfono: si falta la de alguna lengua, la app te lleva a instalarla. El portugués es el de Brasil, con las palabras que cambian en Portugal. De A1 a B2 se refiere a la gramática, las palabras y la comprensión que se practican aquí; hablar con soltura pide además hablar con gente. Que el teléfono te diga qué entendió depende del modelo; donde no pueda, te grabas y te comparas.
 
 ## en-US
 
@@ -94,4 +94,4 @@ NO TRICKS
 No accounts. Your progress is saved on your phone, with an automatic copy every day, and you can take another whenever you like to carry it with you. What you study isn't sent to anyone. Works offline.
 
 GOOD TO KNOW
-The voice is your phone's text-to-speech: if a language is missing, the app takes you to install it. Portuguese is Brazilian, with the words that differ in Portugal. A1 to B2 refers to the grammar, vocabulary and comprehension practiced here; speaking fluently also takes speaking with people. Whether your phone can tell you what it understood depends on the model; where it can't, you record yourself and compare.
+The app itself comes in English, Spanish, Portuguese, Italian and French. The voice is your phone's text-to-speech: if a language is missing, the app takes you to install it. Portuguese is Brazilian, with the words that differ in Portugal. A1 to B2 refers to the grammar, vocabulary and comprehension practiced here; speaking fluently also takes speaking with people. Whether your phone can tell you what it understood depends on the model; where it can't, you record yourself and compare.

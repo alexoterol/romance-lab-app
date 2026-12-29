@@ -12,6 +12,7 @@ import { clean, unescape } from "./anki";
 import { Database, type Value } from "./sqlite";
 import { cardId, newCard, State, type Card, type Dir } from "./srs";
 import type { MyCard, MyDeck } from "./state";
+import { hash } from "./text";
 import type { Lang } from "./types";
 import { listZip, readEntry, type Entry, type Source } from "./zip";
 
@@ -241,19 +242,6 @@ export function guessRoles(type: NoteType, notes: AnkiNote[], lang: Lang, guess:
 
 // ── La conversión ──────────────────────────────────────────────────────────
 
-/** Resumen corto y estable de un texto: el mismo archivo vuelve a caer en el mismo sitio al actualizar. */
-function hash(t: string): string {
-  let a = 0xdeadbeef;
-  let b = 0x41c6ce57;
-  for (let i = 0; i < t.length; i++) {
-    const c = t.charCodeAt(i);
-    a = Math.imul(a ^ c, 2654435761);
-    b = Math.imul(b ^ c, 1597334677);
-  }
-  a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909);
-  b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909);
-  return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36);
-}
 const SOUND = /\.(mp3|m4a|aac|ogg|oga|opus|wav|flac|3gp|mp4|webm)$/i;
 const IMAGE = /\.(png|jpe?g|gif|webp|bmp)$/i;
 /** El nombre con el que se guarda: sin espacios, acentos ni barras. */

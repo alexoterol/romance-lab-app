@@ -1,11 +1,13 @@
 /** Modelo de contenido. Nada aquí depende de React Native. */
 
 export const LANGS = ["es", "pt", "it", "fr"] as const;
+export const UI_LANGS: readonly UiLang[] = ["es", "en", "pt", "it", "fr"];
 export type Lang = (typeof LANGS)[number];
 
-/** Idioma de la interfaz y de las explicaciones. */
-export type UiLang = "es" | "en";
-export type Text = Record<UiLang, string>;
+/** Las lenguas en las que puede estar la app: la interfaz y las explicaciones. */
+export type UiLang = Lang | "en";
+/** Los que llevan números o nombres dentro traen las cinco; los demás se buscan en content/traducciones. */
+export type Text = { es: string; en: string } & Partial<Record<"pt" | "it" | "fr", string>>;
 /**
  * Texto con formas citadas: "{pt noite}" es portugués, "{la noctem}" latín,
  * "{en night}" inglés y "{no a leite}" una forma incorrecta. La pantalla pinta

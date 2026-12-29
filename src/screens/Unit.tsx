@@ -35,7 +35,7 @@ export default function Unit({ route, navigation }: Props<"Unit">) {
       footer={
         open ? (
           <Button
-            label={was ? L(`Repetir en ${LANG_NAME[target].es}`, `Redo in ${LANG_NAME[target].en}`) : half ? L(`Segunda parte, en ${LANG_NAME[target].es}`, `Part two, in ${LANG_NAME[target].en}`) : L(`Practicar en ${LANG_NAME[target].es}`, `Practice in ${LANG_NAME[target].en}`)}
+            label={was ? L(`Repetir en ${LANG_NAME[target].es}`, `Redo in ${LANG_NAME[target].en}`, { pt: `Repetir em ${LANG_NAME[target].pt}`, it: `Ripeti in ${LANG_NAME[target].it}`, fr: `Refaire en ${LANG_NAME[target].fr}` }) : half ? L(`Segunda parte, en ${LANG_NAME[target].es}`, `Part two, in ${LANG_NAME[target].en}`, { pt: `Segunda parte, em ${LANG_NAME[target].pt}`, it: `Seconda parte, in ${LANG_NAME[target].it}`, fr: `Deuxième partie, en ${LANG_NAME[target].fr}` }) : L(`Practicar en ${LANG_NAME[target].es}`, `Practice in ${LANG_NAME[target].en}`, { pt: `Praticar em ${LANG_NAME[target].pt}`, it: `Esercitati in ${LANG_NAME[target].it}`, fr: `S'entraîner en ${LANG_NAME[target].fr}` })}
             onPress={() => navigation.navigate("Session", { mode: "lesson", unit: u.id, lang: target, part: half && !was ? 2 : 1 })}
           />
         ) : <Button label={L("Desbloquear esta unidad y las demás", "Unlock this unit and the rest")} onPress={() => navigation.navigate("Paywall")} />
@@ -68,7 +68,7 @@ export default function Unit({ route, navigation }: Props<"Unit">) {
           {focus === "all" ? (
             <>
               <Memo text={r.memo} />
-              {st.learning.map((l) => (r.tips[l] ? <Memo key={l} title={L(`Para el ${LANG_NAME[l].es}`, `For ${LANG_NAME[l].en}`)} text={r.tips[l]} /> : null))}
+              {st.learning.map((l) => (r.tips[l] ? <Memo key={l} title={L(`Para el ${LANG_NAME[l].es}`, `For ${LANG_NAME[l].en}`, { pt: `Para o ${LANG_NAME[l].pt}`, it: `Per la lingua: ${LANG_NAME[l].it}`, fr: `Pour cette langue : ${LANG_NAME[l].fr}` })} text={r.tips[l]} /> : null))}
             </>
           ) : (
             <Memo text={r.tips[focus] ?? r.memo} />

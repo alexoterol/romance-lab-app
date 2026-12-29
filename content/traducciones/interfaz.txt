@@ -1,0 +1,496 @@
+# Los textos fijos de la interfaz: es¦pt¦it¦fr. Los que llevan números o nombres dentro están en el código.
+Hoy¦Hoje¦Oggi¦Aujourd'hui
+Ruta¦Rota¦Percorso¦Parcours
+Mazos¦Baralhos¦Mazzi¦Paquets
+Explorar¦Explorar¦Esplora¦Explorer
+Progreso¦Progresso¦Progressi¦Progrès
+No se pudo abrir tu progreso¦Não deu para abrir seu progresso¦Non è stato possibile aprire i tuoi progressi¦Impossible d'ouvrir ta progression
+Reintentar¦Tentar de novo¦Riprova¦Réessayer
+Sigue guardado en el teléfono y no se ha tocado nada. Suele pasar cuando falta espacio: cierra otras apps o libera un poco, y vuelve a probar. Si no se arregla, sigue desde una copia.¦Ele continua guardado no celular e nada foi mexido. Costuma acontecer quando falta espaço: feche outros apps ou libere um pouco e tente de novo. Se não resolver, continue a partir de uma cópia.¦Sono ancora salvati sul telefono e non è stato toccato nulla. Di solito succede quando manca spazio: chiudi altre app o liberane un po', poi riprova. Se non si risolve, riparti da una copia.¦Elle est toujours enregistrée sur le téléphone et rien n'a été touché. Ça arrive surtout quand la place manque : ferme d'autres applis ou libère un peu d'espace, puis réessaie. Si ça ne suffit pas, repars d'une copie.
+Todavía no hay frases¦Ainda não há frases¦Non ci sono ancora frasi¦Pas encore de phrases
+Volver¦Voltar¦Indietro¦Retour
+Aquí salen las frases de las lecciones y las tarjetas que ya has estudiado. Haz una lección y vuelve.¦Aqui aparecem as frases das lições e dos cartões que você já estudou. Faça uma lição e volte.¦Qui compaiono le frasi delle lezioni e delle schede che hai già studiato. Fai una lezione e torna.¦Ici apparaissent les phrases des leçons et des cartes que tu as déjà étudiées. Fais une leçon et reviens.
+En voz alta¦Em voz alta¦Ad alta voce¦À voix haute
+Frases que ya has estudiado, para decirlas hasta que salgan solas.¦Frases que você já estudou, para dizer até saírem sozinhas.¦Frasi che hai già studiato, da dire finché non escono da sole.¦Des phrases déjà étudiées, à dire jusqu'à ce qu'elles viennent toutes seules.
+Salir¦Sair¦Esci¦Quitter
+Oírla¦Ouvir¦Ascoltala¦L'écouter
+Despacio¦Devagar¦Lentamente¦Lentement
+Comparar¦Comparar¦Confronta¦Comparer
+La última vez no se entendió lo marcado.¦Da última vez, não deu para entender o que está marcado.¦L'ultima volta non si è capito quello che è segnato.¦La dernière fois, ce qui est marqué n'a pas été compris.
+¿Se parece?¦Ficou parecido?¦Si somiglia?¦Ça se ressemble ?
+Compárate con el modelo. Primero el ritmo, después cada sonido.¦Compare com o modelo. Primeiro o ritmo, depois cada som.¦Confrontati con il modello. Prima il ritmo, poi ogni suono.¦Compare-toi au modèle. D'abord le rythme, puis chaque son.
+Repetirla¦Repetir¦Ripetila¦La répéter
+Seguir¦Continuar¦Avanti¦Continuer
+Aún no¦Ainda não¦Non ancora¦Pas encore
+Se parece¦Ficou parecido¦Si somiglia¦Ça se ressemble
+La dije bien: oyó mal¦Eu disse certo: ele ouviu mal¦L'ho detta bene: ha sentito male¦Je l'ai bien dite : il a mal entendu
+Grabar otra vez¦Gravar de novo¦Registra di nuovo¦Enregistrer à nouveau
+Saltarla¦Pular¦Saltala¦La passer
+La grabación no sale del teléfono y se borra al seguir.¦A gravação não sai do celular e é apagada quando você continua.¦La registrazione non esce dal telefono e si cancella quando vai avanti.¦L'enregistrement ne quitte pas le téléphone et s'efface quand tu continues.
+, no se entendió¦, não deu para entender¦, non si è capito¦, pas compris
+, casi¦, quase¦, quasi¦, presque
+Parar¦Parar¦Ferma¦Arrêter
+Grabar¦Gravar¦Registra¦Enregistrer
+Te escucho. Toca al acabar.¦Estou ouvindo. Toque quando terminar.¦Ti ascolto. Tocca quando hai finito.¦Je t'écoute. Touche quand tu as fini.
+Un momento…¦Um momento…¦Un momento…¦Un instant…
+Toca y léela en voz alta¦Toque e leia em voz alta¦Tocca e leggila ad alta voce¦Touche et lis-la à voix haute
+Dichas en voz alta¦Ditas em voz alta¦Dette ad alta voce¦Dites à voix haute
+Hasta luego¦Até logo¦A presto¦À bientôt
+Decir otras¦Dizer outras¦Dirne altre¦En dire d'autres
+Listo¦Pronto¦Fatto¦Terminé
+No dijiste ninguna. Aquí seguirán cuando tengas un rato y nadie mirando.¦Você não disse nenhuma. Elas continuam aqui para quando tiver um tempinho e ninguém olhando.¦Non ne hai detta nessuna. Saranno qui quando avrai un momento e nessuno che ti guarda.¦Tu n'en as dit aucune. Elles seront là quand tu auras un moment et personne autour.
+Para repetir¦Para repetir¦Da ripetere¦À répéter
+Serán las primeras la próxima vez.¦Serão as primeiras da próxima vez.¦Saranno le prime la prossima volta.¦Elles passeront en premier la prochaine fois.
+De la letra al sonido, con palabras para oír¦Da letra ao som, com palavras para ouvir¦Dalla lettera al suono, con parole da ascoltare¦De la lettre au son, avec des mots à écouter
+Ese archivo no es un mazo de Anki.¦Esse arquivo não é um baralho do Anki.¦Quel file non è un mazzo di Anki.¦Ce fichier n'est pas un paquet Anki.
+Eso es una copia de tu progreso. Se recupera en Progreso, Ajustes.¦Isso é uma cópia do seu progresso. Dá para recuperar em Progresso, Ajustes.¦Quella è una copia dei tuoi progressi. Si recupera in Progressi, Impostazioni.¦C'est une copie de ta progression. Elle se récupère dans Progrès, Réglages.
+El paquete no trae ninguna nota.¦O pacote não traz nenhuma nota.¦Il pacchetto non contiene nessuna nota.¦Le fichier ne contient aucune note.
+El archivo está incompleto o dañado. Vuelve a descargarlo o a exportarlo.¦O arquivo está incompleto ou danificado. Baixe ou exporte de novo.¦Il file è incompleto o danneggiato. Scaricalo o esportalo di nuovo.¦Le fichier est incomplet ou abîmé. Télécharge-le ou exporte-le à nouveau.
+No se pudo leer ese archivo.¦Não deu para ler esse arquivo.¦Non è stato possibile leggere quel file.¦Impossible de lire ce fichier.
+Con estos campos no sale ninguna tarjeta. Revisa qué va en cada cara.¦Com esses campos não sai nenhum cartão. Confira o que vai em cada lado.¦Con questi campi non viene fuori nessuna scheda. Controlla cosa va su ogni lato.¦Avec ces champs, aucune carte n'est créée. Vérifie ce qui va sur chaque face.
+Traer un mazo de Anki¦Trazer um baralho do Anki¦Importa un mazzo da Anki¦Importer un paquet Anki
+Ya está¦Tudo pronto¦Tutto pronto¦C'est prêt
+Abrir el mazo¦Abrir o baralho¦Apri il mazzo¦Ouvrir le paquet
+Ver mis mazos¦Ver meus baralhos¦Vedi i miei mazzi¦Voir mes paquets
+Leyendo el mazo…¦Lendo o baralho…¦Lettura del mazzo…¦Lecture du paquet…
+Preparando las tarjetas…¦Preparando os cartões…¦Preparazione delle schede…¦Préparation des cartes…
+Elegir archivo¦Escolher arquivo¦Scegli un file¦Choisir un fichier
+Elige un archivo .apkg o .colpkg. Vienen las tarjetas, los audios, las imágenes y, si quieres, tu progreso.¦Escolha um arquivo .apkg ou .colpkg. Vêm os cartões, os áudios, as imagens e, se quiser, seu progresso.¦Scegli un file .apkg o .colpkg. Arrivano le schede, gli audio, le immagini e, se vuoi, i tuoi progressi.¦Choisis un fichier .apkg ou .colpkg. Il apporte les cartes, les audios, les images et, si tu veux, ta progression.
+De dónde sacarlo¦De onde tirar¦Dove trovarlo¦Où le trouver
+Los mazos compartidos de AnkiWeb se descargan ya en este formato.¦Os baralhos compartilhados do AnkiWeb já são baixados nesse formato.¦I mazzi condivisi di AnkiWeb si scaricano già in questo formato.¦Les paquets partagés d'AnkiWeb se téléchargent déjà dans ce format.
+En Anki, menú Archivo, Exportar. Marca «Incluir multimedia» y, para seguir por donde ibas, «Incluir información de programación».¦No Anki, menu Arquivo, Exportar. Marque «Incluir mídia» e, para continuar de onde estava, «Incluir informações de agendamento».¦In Anki, menu File, Esporta. Spunta «Includi file multimediali» e, per riprendere da dove eri, «Includi informazioni di pianificazione».¦Dans Anki, menu Fichier, Exporter. Coche « Inclure les médias » et, pour reprendre où tu en étais, « Inclure les informations de planification ».
+En AnkiDroid, mantén pulsado el mazo y toca Exportar.¦No AnkiDroid, segure o baralho e toque em Exportar.¦In AnkiDroid, tieni premuto il mazzo e tocca Esporta.¦Dans AnkiDroid, appuie longuement sur le paquet et touche Exporter.
+También se abren las notas en texto (.txt) y los .csv.¦Também dá para abrir notas em texto (.txt) e arquivos .csv.¦Si aprono anche le note in formato testo (.txt) e i .csv.¦Les notes en texte (.txt) et les .csv s'ouvrent aussi.
+Ya tienes un mazo con este nombre. Si es el mismo, se pone al día y conservas lo estudiado. Si es otro, entra aparte.¦Você já tem um baralho com esse nome. Se for o mesmo, ele é atualizado e você mantém o que estudou. Se for outro, entra separado.¦Hai già un mazzo con questo nome. Se è lo stesso, si aggiorna e conservi quello che hai studiato. Se è un altro, entra a parte.¦Tu as déjà un paquet de ce nom. Si c'est le même, il est mis à jour et tu gardes ce que tu as étudié. Si c'en est un autre, il est ajouté à part.
+Qué lengua enseña¦Que língua ele ensina¦Quale lingua insegna¦Quelle langue il enseigne
+Qué mazos traer¦Quais baralhos trazer¦Quali mazzi importare¦Quels paquets importer
+Así quedan¦Ficam assim¦Ecco come vengono¦Voilà ce que ça donne
+(una imagen)¦(uma imagem)¦(un'immagine)¦(une image)
+Con estos campos no sale ninguna tarjeta. Elige abajo qué va en cada cara.¦Com esses campos não sai nenhum cartão. Escolha abaixo o que vai em cada lado.¦Con questi campi non viene fuori nessuna scheda. Scegli qui sotto cosa va su ogni lato.¦Avec ces champs, aucune carte n'est créée. Choisis ci-dessous ce qui va sur chaque face.
+Cambiar qué va en cada cara¦Mudar o que vai em cada lado¦Cambia cosa va su ogni lato¦Changer ce qui va sur chaque face
+El paquete trae varios tipos de nota. Cada uno se ajusta por su lado.¦O pacote traz vários tipos de nota. Cada um se ajusta separadamente.¦Il pacchetto contiene più tipi di nota. Ognuno si regola a parte.¦Le fichier contient plusieurs types de note. Chacun se règle séparément.
+Qué más traer¦O que mais trazer¦Cos'altro importare¦Quoi importer d'autre
+Mi progreso¦Meu progresso¦I miei progressi¦Ma progression
+Solo trae texto. Los audios los pondrá la voz de tu teléfono.¦Traz só texto. Os áudios ficam por conta da voz do seu celular.¦Contiene solo testo. L'audio lo metterà la voce del tuo telefono.¦Il ne contient que du texte. C'est la voix de ton téléphone qui le lira.
+Cada tarjeta vuelve el día que le tocaba en Anki. Las suspendidas no se traen.¦Cada cartão volta no dia que tinha marcado no Anki. Os suspensos não vêm.¦Ogni scheda torna il giorno che le toccava in Anki. Quelle sospese non si importano.¦Chaque carte revient le jour prévu dans Anki. Les cartes suspendues ne sont pas importées.
+Submazos¦Sub-baralhos¦Sottomazzi¦Sous-paquets
+Todo en un mazo¦Tudo em um baralho só¦Tutto in un mazzo¦Tout dans un seul paquet
+La frase con huecos¦A frase com lacunas¦La frase con gli spazi vuoti¦La phrase à trous
+Nota al dorso¦Nota no verso¦Nota sul retro¦Note au verso
+En la lengua que aprendes¦Na língua que você aprende¦Nella lingua che impari¦Dans la langue que tu apprends
+Lo que significa¦O que significa¦Cosa significa¦Ce que ça veut dire
+Frase de ejemplo¦Frase de exemplo¦Frase d'esempio¦Phrase d'exemple
+Traducción del ejemplo¦Tradução do exemplo¦Traduzione dell'esempio¦Traduction de l'exemple
+Audio de la palabra¦Áudio da palavra¦Audio della parola¦Audio du mot
+Audio del ejemplo¦Áudio do exemplo¦Audio dell'esempio¦Audio de l'exemple
+Imagen¦Imagem¦Immagine¦Image
+Nada¦Nada¦Niente¦Rien
+Quitar de guardados¦Tirar dos salvos¦Togli dai salvati¦Retirer des favoris
+Guardar¦Salvar¦Salva¦Enregistrer
+Practicar este puente¦Praticar esta ponte¦Esercitati con questo ponte¦Travailler ce pont
+En cursiva, palabras de otro origen: ahí el puente no llega.¦Em itálico, palavras de outra origem: aí a ponte não chega.¦In corsivo, parole di altra origine: lì il ponte non arriva.¦En italique, les mots d'une autre origine : là, le pont ne va pas.
+Partiendo del español y sin contar tildes, la regla sola acierta ¦Partindo do espanhol e sem contar acentos, a regra sozinha acerta ¦Partendo dallo spagnolo e senza contare gli accenti, la regola da sola indovina ¦En partant de l'espagnol et sans compter les accents, la règle seule tombe juste 
+Escribe una palabra larga en una lengua que sepas y mira cómo sería en las otras.¦Escreva uma palavra comprida em uma língua que você saiba e veja como seria nas outras.¦Scrivi una parola lunga in una lingua che sai e guarda come sarebbe nelle altre.¦Écris un mot long dans une langue que tu connais et regarde ce qu'il donnerait dans les autres.
+comunicación, turista, posible…¦comunicação, turista, possível…¦comunicazione, turista, possibile…¦communication, touriste, possible…
+Palabra¦Palavra¦Parola¦Mot
+Está en el diccionario.¦Está no dicionário.¦È nel dizionario.¦Il est dans le dictionnaire.
+Ninguna terminación conocida encaja. Prueba con palabras en -ción, -dad, -ista, -oso o -ble.¦Nenhuma terminação conhecida encaixa. Tente palavras em -ção, -dade, -ista, -oso ou -vel.¦Nessuna desinenza conosciuta va bene. Prova con parole in -zione, -tà, -ista, -oso o -bile.¦Aucune terminaison connue ne correspond. Essaie des mots en -tion, -té, -iste, -eux ou -ble.
+Puentes¦Pontes¦Ponti¦Ponts
+Cambios de sonido¦Mudanças de som¦Cambi di suono¦Changements de son
+El latín se gastó de cuatro maneras, siempre las mismas.¦O latim se gastou de quatro maneiras, sempre as mesmas.¦Il latino si è consumato in quattro modi, sempre gli stessi.¦Le latin s'est usé de quatre façons, toujours les mêmes.
+Terminaciones¦Terminações¦Desinenze¦Terminaisons
+Las palabras cultas se traducen casi solas.¦As palavras cultas se traduzem quase sozinhas.¦Le parole dotte si traducono quasi da sole.¦Les mots savants se traduisent presque tout seuls.
+Ya sabes casi todo lo de la ruta¦Você já sabe quase tudo da rota¦Sai già quasi tutto il percorso¦Tu connais déjà presque tout le parcours
+Empieza por el principio¦Comece pelo começo¦Comincia dall'inizio¦Commence par le début
+Empezar ahí¦Começar por aí¦Comincia da lì¦Commencer là
+Te dejo en el B2, por si hay algo que afinar. Las lecturas largas y la prueba de B2 te van a servir más que las lecciones.¦Deixo você no B2, caso haja algo a refinar. As leituras longas e a prova de B2 vão ajudar mais do que as lições.¦Ti lascio al B2, se c'è qualcosa da rifinire. Le letture lunghe e la prova di B2 ti serviranno più delle lezioni.¦Je te laisse au B2, au cas où il resterait quelque chose à affiner. Les longues lectures et le test de B2 te serviront plus que les leçons.
+Con lo que hay en común, las primeras unidades se hacen rápido.¦Com tanta coisa em comum, as primeiras unidades passam rápido.¦Con tutto quello che c'è in comune, le prime unità si fanno in fretta.¦Avec tout ce qu'il y a en commun, les premières unités vont vite.
+Las unidades de antes siguen abiertas en la Ruta, por si alguna te suena menos de lo que creías.¦As unidades anteriores continuam abertas na Rota, caso alguma soe menos familiar do que você pensava.¦Le unità precedenti restano aperte nel Percorso, se qualcuna ti suona meno familiare di quanto credevi.¦Les unités d'avant restent ouvertes dans le Parcours, au cas où l'une te serait moins familière que prévu.
+Esta unidad va gratis, para que veas cómo es tu nivel. Para las siguientes eliges tú: un solo pago, o gratis con anuncios.¦Esta unidade é grátis, para você ver como é o seu nível. Para as seguintes, você escolhe: um pagamento único ou grátis com anúncios.¦Questa unità è gratis, così vedi com'è il tuo livello. Per le successive scegli tu: un solo pagamento, o gratis con la pubblicità.¦Cette unité est gratuite, pour que tu voies à quoi ressemble ton niveau. Pour les suivantes, tu choisis : un seul paiement, ou gratuit avec de la publicité.
+Unidades que repasar¦Unidades para revisar¦Unità da ripassare¦Unités à revoir
+Lo que fallaste, bien dicho¦O que você errou, dito certo¦Quello che hai sbagliato, detto bene¦Ce que tu as raté, bien dit
+Es una prueba de esta app sobre gramática, palabras y oído. No equivale a un título oficial.¦É uma prova deste app sobre gramática, palavras e escuta. Não equivale a um certificado oficial.¦È una prova di questa app su grammatica, parole e ascolto. Non equivale a un certificato ufficiale.¦C'est un test de cette appli sur la grammaire, les mots et l'écoute. Il n'équivaut pas à un diplôme officiel.
+¿Qué ha dicho?¦O que foi que disse?¦Cosa ha detto?¦Qu'est-ce qui a été dit ?
+¿Qué quiere decir?¦O que quer dizer?¦Cosa vuol dire?¦Qu'est-ce que ça veut dire ?
+Oír otra vez¦Ouvir de novo¦Ascolta di nuovo¦Réécouter
+No lo sé¦Não sei¦Non lo so¦Je ne sais pas
+Compartir el resultado¦Compartilhar o resultado¦Condividi il risultato¦Partager le résultat
+Las palabras¦As palavras¦Le parole¦Les mots
+Mañana, otra frase.¦Amanhã, outra frase.¦Domani, un'altra frase.¦Demain, une autre phrase.
+Ver la frase entera¦Ver a frase inteira¦Vedi la frase intera¦Voir la phrase entière
+Sin diccionario: ¿qué significa lo marcado?¦Sem dicionário: o que significa o que está marcado?¦Senza dizionario: cosa significa la parola evidenziata?¦Sans dictionnaire : que veut dire ce qui est surligné ?
+Pista: ver las otras lenguas¦Dica: ver as outras línguas¦Aiuto: vedi le altre lingue¦Indice : voir les autres langues
+Mazo vacío¦Baralho vazio¦Mazzo vuoto¦Paquet vide
+Aquí ya no queda ninguna tarjeta.¦Aqui não resta nenhum cartão.¦Qui non è rimasta nessuna scheda.¦Il ne reste aucune carte ici.
+En Anki: Archivo, Importar, y elige ese archivo.¦No Anki: Arquivo, Importar, e escolha esse arquivo.¦In Anki: File, Importa, e scegli quel file.¦Dans Anki : Fichier, Importer, puis choisis ce fichier.
+Este aparato no deja compartir archivos.¦Este aparelho não permite compartilhar arquivos.¦Questo dispositivo non permette di condividere file.¦Cet appareil ne permet pas de partager des fichiers.
+No se pudo crear el archivo.¦Não deu para criar o arquivo.¦Non è stato possibile creare il file.¦Impossible de créer le fichier.
+Desbloquear este mazo y los demás¦Desbloquear este baralho e os demais¦Sblocca questo mazzo e gli altri¦Débloquer ce paquet et les autres
+Nada por hoy¦Nada por hoje¦Niente per oggi¦Rien pour aujourd'hui
+Tienes muchas atrasadas. Hoy no se estrenan nuevas: primero lo pendiente.¦Você tem muitos atrasados. Hoje não entram novos: primeiro o que está pendente.¦Hai molti arretrati. Oggi niente schede nuove: prima quello che è in sospeso.¦Tu as beaucoup de retard. Pas de nouvelles cartes aujourd'hui : d'abord ce qui attend.
+Cómo quieres estudiar¦Como você quer estudar¦Come vuoi studiare¦Comment tu veux étudier
+Qué practicas¦O que você pratica¦Cosa eserciti¦Ce que tu travailles
+Entender¦Entender¦Capire¦Comprendre
+Decir¦Dizer¦Dire¦Dire
+Las dos¦Os dois¦Entrambi¦Les deux
+Primero la entiendes y, cuando aguanta unos días, toca decirla. Nunca las dos caras el mismo día.¦Primeiro você entende e, quando ela aguenta alguns dias, é hora de dizer. Nunca os dois lados no mesmo dia.¦Prima la capisci e, quando regge qualche giorno, tocca dirla. Mai i due lati lo stesso giorno.¦D'abord tu la comprends et, quand elle tient quelques jours, il faut la dire. Jamais les deux faces le même jour.
+Al entender¦Ao entender¦Quando capisci¦Pour comprendre
+Leer y oír¦Ler e ouvir¦Leggere e ascoltare¦Lire et écouter
+Solo oír¦Só ouvir¦Solo ascoltare¦Écouter seulement
+Nuevas cada vez¦Novos por vez¦Nuove ogni volta¦Nouvelles à chaque fois
+Cada tarjeta nueva te traerá varios repasos en las semanas siguientes. Con diez al día vas sobrado.¦Cada cartão novo vai trazer várias revisões nas semanas seguintes. Dez por dia já é bastante.¦Ogni scheda nuova ti porterà vari ripassi nelle settimane seguenti. Dieci al giorno bastano e avanzano.¦Chaque nouvelle carte t'apportera plusieurs révisions les semaines suivantes. Dix par jour, c'est largement assez.
+Llevar a Anki¦Levar para o Anki¦Porta in Anki¦Envoyer vers Anki
+Corregir el mazo¦Corrigir o baralho¦Modifica il mazzo¦Corriger le paquet
+Borrar¦Apagar¦Elimina¦Supprimer
+Se borran el mazo y lo que llevabas aprendido de él. No se puede deshacer.¦O baralho e o que você aprendeu nele serão apagados. Não dá para desfazer.¦Si eliminano il mazzo e quello che ne avevi imparato. Non si può annullare.¦Le paquet et ce que tu en avais appris seront supprimés. C'est irréversible.
+Cancelar¦Cancelar¦Annulla¦Annuler
+Borrar el mazo¦Apagar o baralho¦Elimina il mazzo¦Supprimer le paquet
+Lo que hay dentro¦O que tem dentro¦Cosa c'è dentro¦Ce qu'il y a dedans
+Toca para oírlo¦Toque para ouvir¦Tocca per ascoltare¦Touche pour écouter
+firme¦firme¦solida¦solide
+vista¦vista¦vista¦vue
+Un mazo tuyo¦Um baralho seu¦Un mazzo tutto tuo¦Un paquet à toi
+Nombre del mazo¦Nome do baralho¦Nome del mazzo¦Nom du paquet
+Archivo cargado¦Arquivo carregado¦File caricato¦Fichier chargé
+Tarjetas¦Cartões¦Schede¦Cartes
+Dar la vuelta a las caras¦Inverter os lados¦Inverti i lati¦Inverser les faces
+Tarjetas de dos caras. Lee o escucha, contesta para ti y dales la vuelta: la app decide cuándo vuelve cada una.¦Cartões de dois lados. Leia ou ouça, responda para você e vire: o app decide quando cada um volta.¦Schede a due facce. Leggi o ascolta, rispondi tra te e girale: l'app decide quando torna ognuna.¦Des cartes à deux faces. Lis ou écoute, réponds dans ta tête et retourne-les : l'appli décide quand chacune revient.
+Niveles¦Níveis¦Livelli¦Niveaux
+Frases¦Frases¦Frasi¦Phrases
+Temas¦Temas¦Temi¦Thèmes
+Míos¦Meus¦Miei¦Les miens
+Expresiones¦Expressões¦Espressioni¦Expressions
+Trae tus mazos de Anki con sus audios, o haz uno con lo que te encuentres por ahí.¦Traga seus baralhos do Anki com os áudios, ou faça um com o que encontrar por aí.¦Importa i tuoi mazzi di Anki con gli audio, o creane uno con quello che trovi in giro.¦Importe tes paquets Anki avec leurs audios, ou crées-en un avec ce que tu croises.
+Con sus audios, sus imágenes y tu progreso¦Com áudios, imagens e seu progresso¦Con gli audio, le immagini e i tuoi progressi¦Avec ses audios, ses images et ta progression
+Crear un mazo¦Criar um baralho¦Crea un mazzo¦Créer un paquet
+tarjeta¦cartão¦scheda¦carte
+tarjetas¦cartões¦schede¦cartes
+Interpretar¦Interpretar¦Recitare¦Jouer le rôle
+Otra vez, con el otro papel¦De novo, com o outro papel¦Di nuovo, con l'altro ruolo¦Encore, avec l'autre rôle
+Ya lo dije¦Já disse¦L'ho detto¦Je l'ai dit
+Haces de una de las dos personas. Cuando te toque, dilo en voz alta antes de mirar.¦Você faz uma das duas pessoas. Quando for sua vez, diga em voz alta antes de olhar.¦Fai una delle due persone. Quando tocca a te, dillo ad alta voce prima di guardare.¦Tu joues l'une des deux personnes. Quand c'est ton tour, dis-le à voix haute avant de regarder.
+Empiezo yo¦Eu começo¦Comincio io¦Je commence
+Empieza la otra persona¦A outra pessoa começa¦Comincia l'altra persona¦L'autre personne commence
+Te toca decir:¦Sua vez de dizer:¦Tocca a te dire:¦À toi de dire :
+Hecho. Con el otro papel vas a oír lo que acabas de decir, y al revés.¦Feito. Com o outro papel você vai ouvir o que acabou de dizer, e vice-versa.¦Fatto. Con l'altro ruolo sentirai quello che hai appena detto, e viceversa.¦C'est fait. Avec l'autre rôle, tu entendras ce que tu viens de dire, et inversement.
+Oír el diálogo¦Ouvir o diálogo¦Ascolta il dialogo¦Écouter le dialogue
+Toca una línea para ver qué dice.¦Toque numa linha para ver o que diz.¦Tocca una riga per vedere cosa dice.¦Touche une ligne pour voir ce qu'elle dit.
+¿Lo entendiste?¦Deu para entender?¦Hai capito?¦Tu as compris ?
+Al releerlo, fíjate¦Ao reler, repare¦Rileggendo, fai caso¦En relisant, remarque
+Diálogos¦Diálogos¦Dialoghi¦Dialogues
+Óyelos, contesta y después haz de una de las dos personas.¦Ouça, responda e depois faça uma das duas pessoas.¦Ascoltali, rispondi e poi fai una delle due persone.¦Écoute-les, réponds, puis joue l'une des deux personnes.
+Dictado terminado¦Ditado terminado¦Dettato finito¦Dictée terminée
+Vuelve a oír el texto entero ahora: lo que antes era un río empieza a tener palabras.¦Ouça agora o texto inteiro de novo: o que antes era um rio começa a ter palavras.¦Riascolta adesso il testo intero: quello che prima era un fiume comincia ad avere parole.¦Réécoute maintenant le texte entier : ce qui était un flot commence à avoir des mots.
+Hace falta la voz¦Falta a voz¦Serve la voce¦Il faut la voix
+Tu teléfono no tiene voz para esta lengua. Se instala en Ajustes.¦Seu celular não tem voz para esta língua. Ela se instala nos Ajustes.¦Il tuo telefono non ha una voce per questa lingua. Si installa dalle Impostazioni.¦Ton téléphone n'a pas de voix pour cette langue. Elle s'installe dans les Réglages.
+Comprobar¦Conferir¦Controlla¦Vérifier
+No cazo nada: enséñamela¦Não peguei nada: mostre¦Non capisco niente: fammela vedere¦Je n'attrape rien : montre-la-moi
+Escribe lo que oyes¦Escreva o que você ouve¦Scrivi quello che senti¦Écris ce que tu entends
+Lo que oyes¦O que você ouve¦Quello che senti¦Ce que tu entends
+Guardado¦Salvos¦Salvati¦Enregistrés
+Diccionario¦Dicionário¦Dizionario¦Dictionnaire
+Busca en cualquiera de las cuatro¦Busque em qualquer uma das quatro¦Cerca in una qualsiasi delle quattro¦Cherche dans n'importe laquelle des quatre
+Buscar¦Buscar¦Cerca¦Chercher
+Todavía no has guardado nada. Toca la estrella en una palabra o en un puente.¦Você ainda não salvou nada. Toque na estrela em uma palavra ou em uma ponte.¦Non hai ancora salvato niente. Tocca la stella su una parola o su un ponte.¦Tu n'as encore rien enregistré. Touche l'étoile sur un mot ou sur un pont.
+Ninguna palabra coincide. Prueba en otra lengua o quita el tema.¦Nenhuma palavra coincide. Tente em outra língua ou tire o tema.¦Nessuna parola corrisponde. Prova in un'altra lingua o togli il tema.¦Aucun mot ne correspond. Essaie dans une autre langue ou enlève le thème.
+Exámenes oficiales¦Exames oficiais¦Esami ufficiali¦Examens officiels
+Datos consultados en diciembre de 2026. Confirma fechas y precios en la web de cada examen.¦Dados consultados em dezembro de 2026. Confirme datas e preços no site de cada exame.¦Dati consultati a dicembre 2026. Conferma date e prezzi sul sito di ogni esame.¦Données consultées en décembre 2026. Vérifie les dates et les prix sur le site de chaque examen.
+Niveles: ¦Níveis: ¦Livelli: ¦Niveaux : 
+Validez: ¦Validade: ¦Validità: ¦Validité : 
+Fuente¦Fonte¦Fonte¦Source
+Lo que tienen en común¦O que elas têm em comum¦Quello che hanno in comune¦Ce qu'elles ont en commun
+Descifra¦Decifre¦Decifra¦Déchiffre
+Una frase al día, sin diccionario¦Uma frase por dia, sem dicionário¦Una frase al giorno, senza dizionario¦Une phrase par jour, sans dictionnaire
+Falsos amigos¦Falsos amigos¦Falsi amici¦Faux amis
+Burro no es lo que crees¦Burro não é o que você pensa¦Burro non è quello che credi¦Burro n'est pas ce que tu crois
+¿Qué lengua es?¦Que língua é?¦Che lingua è?¦Quelle langue est-ce ?
+Doce palabras, para no mezclarlas¦Doze palavras, para não misturar¦Dodici parole, per non confonderle¦Douze mots, pour ne pas les mélanger
+Leer, oír y hablar¦Ler, ouvir e falar¦Leggere, ascoltare e parlare¦Lire, écouter et parler
+Lecturas¦Leituras¦Letture¦Lectures
+Di las frases que ya has estudiado¦Diga as frases que você já estudou¦Di' le frasi che hai già studiato¦Dis les phrases que tu as déjà étudiées
+Cómo suenan¦Como soam¦Come suonano¦Comment ça se prononce
+Consultar¦Consultar¦Consulta¦Consulter
+Verbos¦Verbos¦Verbi¦Verbes
+Para saber más¦Para saber mais¦Per saperne di più¦Pour aller plus loin
+Taller de memoria¦Oficina de memória¦Laboratorio di memoria¦Atelier de mémoire
+De dónde vienen¦De onde vêm¦Da dove vengono¦D'où elles viennent
+Una lengua que se partió en cuatro¦Uma língua que se partiu em quatro¦Una lingua che si è divisa in quattro¦Une langue qui s'est séparée en quatre
+Dicen lo mismo y cada lengua lo pinta a su manera. Piensa cómo lo dirían las otras antes de tocar.¦Dizem a mesma coisa e cada língua pinta do seu jeito. Pense como as outras diriam antes de tocar.¦Dicono la stessa cosa e ogni lingua la dipinge a modo suo. Pensa a come la direbbero le altre prima di toccare.¦Elles disent la même chose et chaque langue le peint à sa façon. Imagine comment les autres le diraient avant de toucher.
+Jugar¦Jogar¦Gioca¦Jouer
+Se parecen a una palabra que ya conoces y quieren decir otra cosa.¦Parecem uma palavra que você já conhece e querem dizer outra coisa.¦Somigliano a una parola che conosci già e vogliono dire un'altra cosa.¦Ils ressemblent à un mot que tu connais déjà et veulent dire autre chose.
+Esta guía no existe¦Este guia não existe¦Questa guida non esiste¦Ce guide n'existe pas
+Ahora mismo¦Agora mesmo¦Adesso¦Tout de suite
+De dónde sale esto¦De onde vem isto¦Da dove viene¦D'où ça vient
+Qué hacer para que las palabras se queden. Cada técnica acaba con algo que puedes hacer ahora mismo.¦O que fazer para as palavras ficarem. Cada técnica termina com algo que você pode fazer agora mesmo.¦Cosa fare perché le parole restino. Ogni tecnica finisce con qualcosa che puoi fare subito.¦Que faire pour que les mots restent. Chaque technique finit par quelque chose à faire tout de suite.
+Letras, sonidos y dónde cae el acento. Toca las palabras para oírlas.¦Letras, sons e onde cai o acento. Toque nas palavras para ouvir.¦Lettere, suoni e dove cade l'accento. Tocca le parole per ascoltarle.¦Les lettres, les sons et la place de l'accent. Touche les mots pour les écouter.
+hecha¦feita¦fatta¦faite
+a medias¦pela metade¦a metà¦à moitié faite
+sin hacer¦por fazer¦da fare¦à faire
+Hechas: ¦Feitas: ¦Fatte: ¦Faites : 
+Aquí sigues¦Você está aqui¦Sei qui¦Tu es ici
+Veinte preguntas para comprobar que dominas el nivel, o para saltártelo si ya lo sabes.¦Vinte perguntas para conferir se você domina o nível, ou para pular se já sabe.¦Venti domande per verificare che padroneggi il livello, o per saltarlo se lo sai già.¦Vingt questions pour vérifier que tu maîtrises le niveau, ou pour le sauter si tu le connais déjà.
+Encontrar mi nivel¦Encontrar meu nível¦Trova il mio livello¦Trouver mon niveau
+Dos minutos de preguntas para empezar por la unidad que te toca.¦Dois minutos de perguntas para começar pela unidade certa.¦Due minuti di domande per cominciare dall'unità giusta.¦Deux minutes de questions pour commencer par la bonne unité.
+Todo abierto. Gracias.¦Tudo aberto. Obrigado.¦È tutto aperto. Grazie.¦Tout est ouvert. Merci.
+Tienes los cuatro niveles en las cuatro lenguas. Si cambias de teléfono, la compra se recupera sola con tu cuenta de la tienda; tu progreso viaja con la copia de seguridad.¦Você tem os quatro níveis nas quatro línguas. Se trocar de celular, a compra volta sozinha com sua conta da loja; seu progresso viaja com a cópia de segurança.¦Hai i quattro livelli nelle quattro lingue. Se cambi telefono, l'acquisto torna da solo con il tuo account dello store; i tuoi progressi viaggiano con la copia di sicurezza.¦Tu as les quatre niveaux dans les quatre langues. Si tu changes de téléphone, l'achat revient tout seul avec ton compte de la boutique ; ta progression voyage avec la copie de sauvegarde.
+Quita los anuncios¦Tire os anúncios¦Togli la pubblicità¦Enlève la publicité
+Ya sabes más de lo que crees. Sigue hasta B2.¦Você já sabe mais do que pensa. Siga até o B2.¦Sai già più di quanto credi. Continua fino al B2.¦Tu en sais déjà plus que tu ne crois. Continue jusqu'au B2.
+Comprar sin anuncios¦Comprar sem anúncios¦Compra senza pubblicità¦Acheter sans publicité
+Volver al A1, sin anuncios¦Voltar ao A1, sem anúncios¦Torna all'A1, senza pubblicità¦Revenir au A1, sans publicité
+Seguir gratis, con anuncios¦Continuar grátis, com anúncios¦Continua gratis, con la pubblicità¦Continuer gratuitement, avec de la publicité
+28 unidades más, de A2 a B2, en portugués, italiano, francés y español¦Mais 28 unidades, do A2 ao B2, em português, italiano, francês e espanhol¦Altre 28 unità, dall'A2 al B2, in portoghese, italiano, francese e spagnolo¦28 unités de plus, du A2 au B2, en portugais, italien, français et espagnol
+Unas 2.500 tarjetas más por lengua, con sus frases¦Mais uns 2.500 cartões por língua, com suas frases¦Circa altre 2.500 schede per lingua, con le loro frasi¦Environ 2 500 cartes de plus par langue, avec leurs phrases
+Los 78 verbos, las 126 expresiones y todos los mazos de frases y temas¦Os 78 verbos, as 126 expressões e todos os baralhos de frases e temas¦I 78 verbi, le 126 espressioni e tutti i mazzi di frasi e temi¦Les 78 verbes, les 126 expressions et tous les paquets de phrases et de thèmes
+18 lecturas y 18 diálogos más, para oír, escribir al dictado e interpretar¦Mais 18 leituras e 18 diálogos, para ouvir, escrever em ditado e interpretar¦Altre 18 letture e 18 dialoghi, da ascoltare, scrivere sotto dettatura e recitare¦18 lectures et 18 dialogues de plus, à écouter, à écrire en dictée et à jouer
+Las pruebas de A2, B1 y B2¦As provas de A2, B1 e B2¦Le prove di A2, B1 e B2¦Les tests de A2, B1 et B2
+Tus mazos de Anki, con sus audios y sus imágenes¦Seus baralhos do Anki, com áudios e imagens¦I tuoi mazzi di Anki, con audio e immagini¦Tes paquets Anki, avec leurs audios et leurs images
+Un solo pago, para siempre¦Um pagamento único, para sempre¦Un solo pagamento, per sempre¦Un seul paiement, pour toujours
+Sin anuncios, sin suscripción y sin cuenta.¦Sem anúncios, sem assinatura e sem conta.¦Senza pubblicità, senza abbonamento e senza account.¦Sans publicité, sans abonnement et sans compte.
+Ahora sigues gratis, con anuncios¦Agora você segue grátis, com anúncios¦Adesso continui gratis, con la pubblicità¦En ce moment, c'est gratuit, avec de la publicité
+O gratis, con anuncios¦Ou grátis, com anúncios¦O gratis, con la pubblicità¦Ou gratuit, avec de la publicité
+Se abre lo mismo. Sale un anuncio a veces, al terminar algo de A2 a B2. Nunca a mitad de un ejercicio, ni en el A1, ni en los repasos.¦Abre a mesma coisa. De vez em quando aparece um anúncio, ao terminar algo do A2 ao B2. Nunca no meio de um exercício, nem no A1, nem nas revisões.¦Si apre la stessa cosa. Ogni tanto esce una pubblicità, quando finisci qualcosa dall'A2 al B2. Mai a metà di un esercizio, né nell'A1, né nei ripassi.¦Ça ouvre la même chose. Une publicité apparaît parfois, quand tu finis quelque chose du A2 au B2. Jamais au milieu d'un exercice, ni au A1, ni dans les révisions.
+La compra se hace desde la app para teléfono.¦A compra é feita no app para celular.¦L'acquisto si fa dall'app per telefono.¦L'achat se fait depuis l'appli pour téléphone.
+La tienda no contesta. Comprueba la conexión.¦A loja não responde. Confira a conexão.¦Lo store non risponde. Controlla la connessione.¦La boutique ne répond pas. Vérifie la connexion.
+El pago está en camino. Se abrirá todo en cuanto la tienda lo confirme.¦O pagamento está a caminho. Tudo se abre assim que a loja confirmar.¦Il pagamento è in arrivo. Si aprirà tutto appena lo store lo conferma.¦Le paiement est en route. Tout s'ouvrira dès que la boutique le confirmera.
+No se completó la compra. Prueba otra vez en un momento. Si la tienda te mandó un recibo, toca «Ya la compré».¦A compra não foi concluída. Tente de novo daqui a pouco. Se a loja mandou um recibo, toque em «Já comprei».¦L'acquisto non è andato a buon fine. Riprova tra un momento. Se lo store ti ha mandato una ricevuta, tocca «L'ho già comprata».¦L'achat n'a pas abouti. Réessaie dans un instant. Si la boutique t'a envoyé un reçu, touche « Je l'ai déjà achetée ».
+Los anuncios los pone Google, que recibe datos del teléfono como la dirección IP y un identificador. Lo que estudias no se envía. La voz que oyes es la de tu teléfono.¦Os anúncios são do Google, que recebe dados do celular, como o endereço IP e um identificador. O que você estuda não é enviado. A voz que você ouve é a do seu celular.¦La pubblicità è di Google, che riceve dati del telefono come l'indirizzo IP e un identificativo. Quello che studi non viene inviato. La voce che senti è quella del tuo telefono.¦La publicité vient de Google, qui reçoit des données du téléphone comme l'adresse IP et un identifiant. Ce que tu étudies n'est pas envoyé. La voix que tu entends est celle de ton téléphone.
+Ya la compré¦Já comprei¦L'ho già comprata¦Je l'ai déjà achetée
+Esta cuenta de la tienda no tiene la compra. Si la hiciste con otra cuenta, cámbiala en la tienda y vuelve a probar.¦Esta conta da loja não tem a compra. Se você comprou com outra conta, troque na loja e tente de novo.¦Questo account dello store non ha l'acquisto. Se l'hai fatto con un altro account, cambialo nello store e riprova.¦Ce compte de la boutique n'a pas l'achat. Si tu l'as fait avec un autre compte, change-le dans la boutique et réessaie.
+Ajustes¦Ajustes¦Impostazioni¦Réglages
+Guarda una copia de tu progreso¦Guarde uma cópia do seu progresso¦Salva una copia dei tuoi progressi¦Garde une copie de ta progression
+Por si pierdes el teléfono o lo cambias¦Caso você perca ou troque de celular¦Se perdi il telefono o lo cambi¦Au cas où tu perdrais ou changerais de téléphone
+Últimas dos semanas¦Últimas duas semanas¦Ultime due settimane¦Deux dernières semaines
+Respuestas y frases dichas por día en las últimas dos semanas¦Respostas e frases ditas por dia nas últimas duas semanas¦Risposte e frasi dette al giorno nelle ultime due settimane¦Réponses et phrases dites par jour ces deux dernières semaines
+Hace dos semanas¦Há duas semanas¦Due settimane fa¦Il y a deux semaines
+Aquí verás qué recuerdas en cada lengua y cuáles se te cruzan. Haz la primera lección para empezar.¦Aqui você vai ver o que lembra em cada língua e quais se misturam. Faça a primeira lição para começar.¦Qui vedrai cosa ricordi in ogni lingua e quali ti si confondono. Fai la prima lezione per cominciare.¦Tu verras ici ce que tu retiens dans chaque langue et lesquelles se mélangent. Fais la première leçon pour commencer.
+Ya puedes:¦Você já sabe:¦Sai già:¦Tu sais déjà :
+Sin empezar¦Sem começar¦Non iniziata¦Pas commencée
+Lo que se te cruza¦O que se mistura¦Quello che ti si confonde¦Ce qui se mélange
+Entrenar a distinguirlas¦Treinar para distinguir¦Allenati a distinguerle¦S'entraîner à les distinguer
+Las que se te resisten¦As que resistem¦Quelle che ti resistono¦Ceux qui te résistent
+Abre una y escríbele un gancho. Repetirla igual no la va a salvar.¦Abra uma e escreva um gancho. Repetir do mesmo jeito não vai salvá-la.¦Aprine una e scrivile un gancio. Ripeterla allo stesso modo non la salverà.¦Ouvres-en un et écris-lui une accroche. Le répéter pareil ne le sauvera pas.
+Qué hacer con ellas¦O que fazer com elas¦Cosa farne¦Quoi en faire
+Oír el texto¦Ouvir o texto¦Ascolta il testo¦Écouter le texte
+Toca una frase para ver qué dice.¦Toque numa frase para ver o que diz.¦Tocca una frase per vedere cosa dice.¦Touche une phrase pour voir ce qu'elle dit.
+Leer¦Ler¦Leggi¦Lire
+El texto está escondido¦O texto está escondido¦Il testo è nascosto¦Le texte est caché
+Óyelo entero, contesta a las preguntas y después destápalo.¦Ouça inteiro, responda às perguntas e depois mostre o texto.¦Ascoltalo tutto, rispondi alle domande e poi scoprilo.¦Écoute-le en entier, réponds aux questions, puis découvre-le.
+Oír esta frase¦Ouvir esta frase¦Ascolta questa frase¦Écouter cette phrase
+Escríbelo de oído¦Escreva de ouvido¦Scrivilo a orecchio¦Écris-le à l'oreille
+Cinco frases de este texto. Es lo que más enseña a separar las palabras cuando alguien habla.¦Cinco frases deste texto. É o que mais ensina a separar as palavras quando alguém fala.¦Cinque frasi di questo testo. È ciò che più insegna a separare le parole quando qualcuno parla.¦Cinq phrases de ce texte. C'est ce qui apprend le mieux à séparer les mots quand quelqu'un parle.
+Hacer el dictado¦Fazer o ditado¦Fai il dettato¦Faire la dictée
+Para quedarte¦Para levar com você¦Da tenere¦À garder
+Estudiarlas en tarjetas¦Estudar em cartões¦Studiale con le schede¦Les étudier en cartes
+Ahora tú¦Agora é com você¦Ora tocca a te¦À toi maintenant
+Comparar con un ejemplo¦Comparar com um exemplo¦Confronta con un esempio¦Comparer avec un exemple
+Es una manera de decirlo, no la única. Busca una cosa que te gustaría robarle.¦É um jeito de dizer, não o único. Procure uma coisa que você gostaria de roubar dele.¦È un modo di dirlo, non l'unico. Cerca una cosa che ti piacerebbe rubargli.¦C'est une façon de le dire, pas la seule. Cherche une chose que tu aimerais lui voler.
+El mismo texto en las cuatro lenguas. Léelo de corrido, toca lo que se resista y contesta al final.¦O mesmo texto nas quatro línguas. Leia de uma vez, toque no que resistir e responda no final.¦Lo stesso testo nelle quattro lingue. Leggilo di fila, tocca quello che resiste e rispondi alla fine.¦Le même texte dans les quatre langues. Lis-le d'une traite, touche ce qui résiste et réponds à la fin.
+Nada pendiente¦Nada pendente¦Niente in sospeso¦Rien en attente
+Haz una lección para estrenar palabras, o guarda alguna desde el diccionario.¦Faça uma lição para estrear palavras, ou salve alguma no dicionário.¦Fai una lezione per imparare parole nuove, o salvane qualcuna dal dizionario.¦Fais une leçon pour découvrir des mots, ou ajoutes-en depuis le dictionnaire.
+Seguir con la segunda parte¦Seguir com a segunda parte¦Continua con la seconda parte¦Continuer avec la deuxième partie
+Antes de empezar, una apuesta. No cuenta para la nota.¦Antes de começar, um palpite. Não conta para a nota.¦Prima di cominciare, una scommessa. Non conta per il voto.¦Avant de commencer, un pari. Il ne compte pas pour la note.
+El truco y la explicación completa¦O truque e a explicação completa¦Il trucco e la spiegazione completa¦L'astuce et l'explication complète
+Palabra nueva¦Palavra nova¦Parola nuova¦Nouveau mot
+Palabras nuevas¦Palavras novas¦Parole nuove¦Nouveaux mots
+Tócalas para oírlas.¦Toque para ouvir.¦Toccale per ascoltarle.¦Touche-les pour les écouter.
+Lo resaltado es lo que cambia siempre igual entre las cuatro.¦O que está destacado é o que muda sempre igual entre as quatro.¦Quello evidenziato è ciò che cambia sempre allo stesso modo tra le quattro.¦Ce qui est surligné change toujours de la même façon entre les quatre.
+¿Qué oyes?¦O que você ouve?¦Cosa senti?¦Qu'est-ce que tu entends ?
+Tu respuesta¦Sua resposta¦La tua risposta¦Ta réponse
+¿Qué significa?¦O que significa?¦Cosa significa?¦Que veut dire ce mot ?
+Ya lo dije: ver cómo es¦Já disse: ver como é¦L'ho detto: vediamo com'è¦Je l'ai dit : voir la réponse
+Tu gancho¦Seu gancho¦Il tuo gancio¦Ton accroche
+Lo dedujiste¦Você deduziu¦L'hai dedotto¦Tu l'as déduit
+Correcto¦Certo¦Corretto¦Correct
+Se dice así:¦Diz-se assim: ¦Si dice così: ¦On dit comme ça : 
+Bien, salvo alguna tilde¦Certo, menos algum acento¦Bene, tranne qualche accento¦Bien, à un accent près
+Casi entera¦Quase inteira¦Quasi tutta¦Presque entière
+Compárala con lo que escribiste¦Compare com o que você escreveu¦Confrontala con quello che hai scritto¦Compare-la avec ce que tu as écrit
+Aquí no hay puente: viene de otra palabra.¦Aqui não há ponte: vem de outra palavra.¦Qui non c'è ponte: viene da un'altra parola.¦Pas de pont ici : ça vient d'un autre mot.
+Lección terminada¦Lição terminada¦Lezione finita¦Leçon terminée
+Sesión terminada¦Sessão terminada¦Sessione finita¦Séance terminée
+Dejarlo por hoy¦Parar por hoje¦Basta per oggi¦C'est tout pour aujourd'hui
+Para repasar¦Para revisar¦Da ripassare¦À revoir
+Dilas en voz alta¦Diga em voz alta¦Dille ad alta voce¦Dis-les à voix haute
+Las frases de esta lección, un par de minutos¦As frases desta lição, uns dois minutos¦Le frasi di questa lezione, un paio di minuti¦Les phrases de cette leçon, deux minutes environ
+Por lo que fallaste, te conviene¦Pelo que você errou, vale a pena ver¦Per quello che hai sbagliato, ti conviene¦D'après tes erreurs, ça te servira
+Lo que te llevas¦O que você leva¦Quello che ti porti via¦Ce que tu retiens
+Reto fuera de la app¦Desafio fora do app¦Sfida fuori dall'app¦Défi hors de l'appli
+Otra¦Outra¦Un'altra¦Une autre
+Eso no es una copia de RomanicaLang, o está incompleta. Tu progreso sigue como estaba.¦Isso não é uma cópia do RomanicaLang, ou está incompleta. Seu progresso continua como estava.¦Quella non è una copia di RomanicaLang, o è incompleta. I tuoi progressi sono rimasti com'erano.¦Ce n'est pas une copie de RomanicaLang, ou elle est incomplète. Ta progression n'a pas bougé.
+Quitar los anuncios¦Tirar os anúncios¦Togliere la pubblicità¦Enlever la publicité
+Abrir de A2 a B2¦Abrir do A2 ao B2¦Apri dall'A2 al B2¦Ouvrir du A2 au B2
+Recordatorio diario¦Lembrete diário¦Promemoria giornaliero¦Rappel quotidien
+Idioma de la app¦Idioma do app¦Lingua dell'app¦Langue de l'appli
+Lenguas que aprendes, en orden¦Línguas que você aprende, em ordem¦Lingue che impari, in ordine¦Langues que tu apprends, dans l'ordre
+Para cambiar el orden, quítalas y vuelve a tocarlas. Tu progreso se conserva.¦Para mudar a ordem, tire e toque de novo. Seu progresso fica guardado.¦Per cambiare l'ordine, toglile e toccale di nuovo. I tuoi progressi restano.¦Pour changer l'ordre, retire-les et touche-les à nouveau. Ta progression est conservée.
+Palabras nuevas al día¦Palavras novas por dia¦Parole nuove al giorno¦Nouveaux mots par jour
+Son las de las lecciones. En los mazos eliges tú cuántas estrenar cada vez.¦São as das lições. Nos baralhos, você escolhe quantas estrear por vez.¦Sono quelle delle lezioni. Nei mazzi scegli tu quante iniziarne ogni volta.¦Ce sont ceux des leçons. Dans les paquets, tu choisis combien en commencer à chaque fois.
+Portugués¦Português¦Portoghese¦Portugais
+Cambia la voz y palabras como trem y comboio. Las frases y la gramática siguen el uso de Brasil.¦Muda a voz e palavras como trem e comboio. As frases e a gramática seguem o uso do Brasil.¦Cambia la voce e parole come trem e comboio. Le frasi e la grammatica seguono l'uso del Brasile.¦Change la voix et des mots comme trem et comboio. Les phrases et la grammaire suivent l'usage du Brésil.
+De Brasil¦Do Brasil¦Del Brasile¦Du Brésil
+De Portugal¦De Portugal¦Del Portogallo¦Du Portugal
+Voz¦Voz¦Voce¦Voix
+Sonar al responder¦Tocar ao responder¦Suona quando rispondi¦Parler après la réponse
+Solo si la toco¦Só se eu tocar¦Solo se la tocco¦Seulement si je touche
+Qué voz lee cada lengua¦Que voz lê cada língua¦Quale voce legge ogni lingua¦Quelle voix lit chaque langue
+Son las de tu teléfono. Si una te suena rara, prueba otra. Para añadir más, instálalas en sus ajustes de texto a voz.¦São as do seu celular. Se uma soar estranha, experimente outra. Para ter mais, instale nos ajustes de texto para fala.¦Sono quelle del tuo telefono. Se una ti suona strana, provane un'altra. Per averne di più, installale nelle impostazioni di sintesi vocale.¦Ce sont celles de ton téléphone. Si l'une te semble bizarre, essaies-en une autre. Pour en ajouter, installe-les dans les réglages de synthèse vocale.
+Al grabarte¦Ao se gravar¦Quando ti registri¦Quand tu t'enregistres
+Si tu teléfono sabe reconocer esa lengua sin conexión, te dice qué palabras entendió. No es una nota de acento, y a veces se equivoca.¦Se seu celular consegue reconhecer essa língua sem conexão, ele diz que palavras entendeu. Não é uma nota de sotaque, e às vezes ele erra.¦Se il tuo telefono sa riconoscere quella lingua senza connessione, ti dice quali parole ha capito. Non è un voto al tuo accento, e a volte sbaglia.¦Si ton téléphone sait reconnaître cette langue hors connexion, il te dit quels mots il a compris. Ce n'est pas une note d'accent, et il se trompe parfois.
+Decirme qué se entendió¦Dizer o que deu para entender¦Dimmi cosa si è capito¦Me dire ce qui a été compris
+Solo compararme de oído¦Só comparar de ouvido¦Solo confrontarmi a orecchio¦Seulement comparer à l'oreille
+Avanzado¦Avançado¦Avanzate¦Avancé
+Cómo combinarlas¦Como combiná-las¦Come combinarle¦Comment les combiner
+Escalonadas, cada lengua va dos lecciones por detrás de la anterior. Aprender a la vez dos palabras casi iguales hace que se estorben.¦Escalonadas, cada língua vai duas lições atrás da anterior. Aprender ao mesmo tempo duas palavras quase iguais faz uma atrapalhar a outra.¦Scaglionate, ogni lingua va due lezioni dietro la precedente. Imparare insieme due parole quasi uguali fa sì che si disturbino.¦Échelonnées, chaque langue suit la précédente avec deux leçons de retard. Apprendre en même temps deux mots presque identiques fait qu'ils se gênent.
+Escalonadas¦Escalonadas¦Scaglionate¦Échelonnées
+Todas a la vez¦Todas ao mesmo tempo¦Tutte insieme¦Toutes en même temps
+Cuánto quieres recordar¦Quanto você quer lembrar¦Quanto vuoi ricordare¦Combien tu veux retenir
+Es la probabilidad de acertar cuando una tarjeta vuelve. Subir de 90 a 95 % trae muchos más repasos para ganar poco.¦É a probabilidade de acertar quando um cartão volta. Subir de 90 para 95 % traz muito mais revisões para ganhar pouco.¦È la probabilità di indovinare quando una scheda torna. Passare dal 90 al 95 % porta molti più ripassi per guadagnare poco.¦C'est la probabilité de réussir quand une carte revient. Passer de 90 à 95 % apporte beaucoup plus de révisions pour un petit gain.
+Copia de seguridad¦Cópia de segurança¦Copia di sicurezza¦Copie de sauvegarde
+Tu progreso se guarda automáticamente en este teléfono, y la app aparta además una copia al día. Por si lo pierdes o lo cambias, ten también una fuera: guárdala en Drive o envíatela.¦Seu progresso é guardado automaticamente neste celular, e o app ainda separa uma cópia por dia. Caso você perca ou troque de celular, tenha também uma fora: guarde no Drive ou mande para você.¦I tuoi progressi si salvano automaticamente su questo telefono, e in più l'app mette da parte una copia al giorno. Se lo perdi o lo cambi, tienine una anche fuori: salvala su Drive o mandatela.¦Ta progression s'enregistre automatiquement sur ce téléphone, et l'appli met aussi une copie de côté chaque jour. Au cas où tu le perdrais ou en changerais, gardes-en aussi une ailleurs : mets-la sur Drive ou envoie-la-toi.
+ Lleva tus mazos de Anki, pero no sus audios ni sus imágenes: en el otro aparato, vuelve a traer el archivo.¦ Leva seus baralhos do Anki, mas não os áudios nem as imagens: no outro aparelho, traga o arquivo de novo.¦ Contiene i tuoi mazzi di Anki, ma non gli audio né le immagini: sull'altro dispositivo, importa di nuovo il file.¦ Elle contient tes paquets Anki, mais pas leurs audios ni leurs images : sur l'autre appareil, importe à nouveau le fichier.
+Guardar una copia en un archivo¦Guardar uma cópia em um arquivo¦Salva una copia in un file¦Enregistrer une copie dans un fichier
+Si la guardaste o la enviaste, ya está a salvo. Si cerraste el menú sin elegir, no se guardó nada.¦Se você guardou ou enviou, está a salvo. Se fechou o menu sem escolher, nada foi guardado.¦Se l'hai salvata o inviata, è al sicuro. Se hai chiuso il menu senza scegliere, non si è salvato niente.¦Si tu l'as enregistrée ou envoyée, elle est à l'abri. Si tu as fermé le menu sans choisir, rien n'a été enregistré.
+No se pudo crear la copia.¦Não deu para criar a cópia.¦Non è stato possibile creare la copia.¦Impossible de créer la copie.
+Todavía no has guardado ninguna.¦Você ainda não guardou nenhuma.¦Non ne hai ancora salvata nessuna.¦Tu n'en as encore enregistré aucune.
+Como texto, sin archivo¦Como texto, sem arquivo¦Come testo, senza file¦En texte, sans fichier
+Copiar mi progreso como texto¦Copiar meu progresso como texto¦Copia i miei progressi come testo¦Copier ma progression en texte
+Copiado. Pégalo en una nota o envíatelo.¦Copiado. Cole numa nota ou mande para você.¦Copiato. Incollalo in una nota o mandatelo.¦Copié. Colle-le dans une note ou envoie-le-toi.
+No se pudo copiar en este aparato.¦Não deu para copiar neste aparelho.¦Non è stato possibile copiare su questo dispositivo.¦Impossible de copier sur cet appareil.
+Pega aquí una copia¦Cole aqui uma cópia¦Incolla qui una copia¦Colle une copie ici
+Recuperar esta copia¦Recuperar esta cópia¦Recupera questa copia¦Récupérer cette copie
+Sustituir¦Substituir¦Sostituisci¦Remplacer
+Progreso recuperado.¦Progresso recuperado.¦Progressi recuperati.¦Progression récupérée.
+Se borran tus tarjetas, tu racha y lo guardado. Durante unos días puedes volver atrás con la copia automática de hoy, aquí mismo.¦Seus cartões, sua sequência e o que você salvou serão apagados. Durante alguns dias dá para voltar atrás com a cópia automática de hoje, aqui mesmo.¦Si cancellano le tue schede, la tua serie e quello che hai salvato. Per qualche giorno puoi tornare indietro con la copia automatica di oggi, proprio qui.¦Tes cartes, ta série et tes enregistrements seront effacés. Pendant quelques jours, tu peux revenir en arrière avec la copie automatique d'aujourd'hui, ici même.
+Borrar todo¦Apagar tudo¦Cancella tutto¦Tout effacer
+Empezar de cero¦Começar do zero¦Ricomincia da zero¦Repartir de zéro
+Privacidad¦Privacidade¦Privacy¦Confidentialité
+RomanicaLang no tiene cuentas ni envía a ningún sitio lo que estudias. Lo que te grabas se comprueba dentro del teléfono y se borra al salir de la pantalla. La compra la gestiona la tienda de tu teléfono. Si eliges seguir gratis con anuncios, los pone Google, que recibe datos del teléfono como la dirección IP y un identificador; si no, no se activan. Si tienes activada la copia de seguridad del sistema, se guarda una en tu propia cuenta.¦O RomanicaLang não tem contas nem envia a lugar nenhum o que você estuda. O que você grava é verificado dentro do celular e apagado ao sair da tela. A compra é feita pela loja do seu celular. Se você escolher continuar grátis com anúncios, eles são do Google, que recebe dados do celular, como o endereço IP e um identificador; se não, não são ativados. Se a cópia de segurança do sistema estiver ativada, uma é guardada na sua própria conta.¦RomanicaLang non ha account e non invia da nessuna parte quello che studi. Quello che registri si controlla dentro il telefono e si cancella quando esci dalla schermata. L'acquisto lo gestisce lo store del tuo telefono. Se scegli di continuare gratis con la pubblicità, la mette Google, che riceve dati del telefono come l'indirizzo IP e un identificativo; altrimenti non si attiva. Se hai attivato la copia di sicurezza del sistema, se ne salva una nel tuo account.¦RomanicaLang n'a pas de comptes et n'envoie nulle part ce que tu étudies. Ce que tu enregistres est vérifié dans le téléphone et s'efface quand tu quittes l'écran. L'achat passe par la boutique de ton téléphone. Si tu choisis de continuer gratuitement avec de la publicité, elle vient de Google, qui reçoit des données du téléphone comme l'adresse IP et un identifiant ; sinon, elle n'est pas activée. Si la sauvegarde du système est activée, une copie est gardée dans ton propre compte.
+Opciones de privacidad de los anuncios¦Opções de privacidade dos anúncios¦Opzioni di privacy della pubblicità¦Options de confidentialité de la publicité
+Con ayuda de¦Com a ajuda de¦Con l'aiuto di¦Avec l'aide de
+El calendario de repasos es FSRS, de Open Spaced Repetition (licencia MIT). La letra es Sofia Sans, de Lettersoup (SIL OFL 1.1). La voz es la de tu aparato. Los mazos siguen el método que popularizó Anki, pero la app no tiene relación con Anki.¦O calendário de revisões é o FSRS, do Open Spaced Repetition (licença MIT). A letra é a Sofia Sans, da Lettersoup (SIL OFL 1.1). A voz é a do seu aparelho. Os baralhos seguem o método que o Anki popularizou, mas o app não tem relação com o Anki.¦Il calendario dei ripassi è FSRS, di Open Spaced Repetition (licenza MIT). Il carattere è Sofia Sans, di Lettersoup (SIL OFL 1.1). La voce è quella del tuo dispositivo. I mazzi seguono il metodo reso popolare da Anki, ma l'app non ha rapporti con Anki.¦Le calendrier de révision est FSRS, d'Open Spaced Repetition (licence MIT). La police est Sofia Sans, de Lettersoup (SIL OFL 1.1). La voix est celle de ton appareil. Les paquets suivent la méthode popularisée par Anki, mais l'appli n'a aucun lien avec Anki.
+, completa¦, completo¦, completa¦, complète
+, con anuncios¦, com anúncios¦, con pubblicità¦, avec publicité
+Oír¦Ouvir¦Ascolta¦Écouter
+Imagen del mazo¦Imagem do baralho¦Immagine del mazzo¦Image du paquet
+Deshacer¦Desfazer¦Annulla¦Annuler
+¿Qué falta en el hueco? Dilo antes de darle la vuelta.¦O que falta na lacuna? Diga antes de virar.¦Cosa manca nello spazio? Dillo prima di girarla.¦Que manque-t-il dans le trou ? Dis-le avant de la retourner.
+¿Qué oíste? Contesta para ti antes de darle la vuelta.¦O que você ouviu? Responda para você antes de virar.¦Cosa hai sentito? Rispondi tra te prima di girarla.¦Qu'as-tu entendu ? Réponds dans ta tête avant de la retourner.
+¿Qué significa? Contesta para ti antes de darle la vuelta.¦O que significa? Responda para você antes de virar.¦Cosa significa? Rispondi tra te prima di girarla.¦Que veut dire ce mot ? Réponds dans ta tête avant de la retourner.
+Esta se te resiste¦Esta resiste¦Questa ti resiste¦Celui-ci te résiste
+Repetirla igual no la va a salvar. Invéntale una imagen absurda y escríbela.¦Repetir do mesmo jeito não vai salvá-la. Invente uma imagem absurda e escreva.¦Ripeterla allo stesso modo non la salverà. Inventati un'immagine assurda e scrivila.¦Le répéter pareil ne le sauvera pas. Invente une image absurde et écris-la.
+Dar la vuelta¦Virar¦Gira¦Retourner
+La sé¦Eu sei¦La so¦Je le sais
+Ya la sabía¦Já sabia¦La sapevo già¦Je le savais déjà
+Otra vez¦De novo¦Di nuovo¦À revoir
+Difícil¦Difícil¦Difficile¦Difficile
+Bien¦Bem¦Bene¦Bien
+Fácil¦Fácil¦Facile¦Facile
+en un rato¦daqui a pouco¦tra poco¦dans un moment
+1 día¦1 dia¦1 giorno¦1 jour
+Lo que estudiaste vuelve cuando estés a punto de olvidarlo. Adelantarlo sirve de poco.¦O que você estudou volta quando estiver a ponto de esquecer. Adiantar serve de pouco.¦Quello che hai studiato torna quando stai per dimenticarlo. Anticiparlo serve a poco.¦Ce que tu as étudié revient quand tu es sur le point de l'oublier. L'avancer sert à peu de chose.
+Hecho¦Feito¦Fatto¦C'est fait
+Otra tanda¦Outra rodada¦Un altro giro¦Une autre série
+Dales otra mirada¦Dê mais uma olhada¦Dacci un'altra occhiata¦Regarde-les encore une fois
+Ver en las cuatro lenguas¦Ver nas quatro línguas¦Vedi nelle quattro lingue¦Voir dans les quatre langues
+Listo por hoy¦Pronto por hoje¦Fatto per oggi¦C'est bon pour aujourd'hui
+Plan de hoy¦Plano de hoje¦Piano di oggi¦Plan du jour
+Repaso hecho¦Revisão feita¦Ripasso fatto¦Révision faite
+Lo que estás a punto de olvidar¦O que você está a ponto de esquecer¦Quello che stai per dimenticare¦Ce que tu es sur le point d'oublier
+Ya hiciste una hoy. Aquí está la siguiente¦Você já fez uma hoje. Aqui está a próxima¦Oggi ne hai già fatta una. Ecco la prossima¦Tu en as déjà fait une aujourd'hui. Voici la suivante
+La dejaste a medias¦Você parou no meio¦L'hai lasciata a metà¦Tu l'as laissée à moitié
+Del A1, que sigue gratis¦Do A1, que continua grátis¦Dell'A1, che resta gratis¦Du A1, qui reste gratuit
+Lección, segunda parte¦Lição, segunda parte¦Lezione, seconda parte¦Leçon, deuxième partie
+Lección, primera parte¦Lição, primeira parte¦Lezione, prima parte¦Leçon, première partie
+Terminaste el A1¦Você terminou o A1¦Hai finito l'A1¦Tu as fini le A1
+Mira qué viene después¦Veja o que vem depois¦Guarda cosa viene dopo¦Regarde ce qui vient après
+Lectura¦Leitura¦Lettura¦Lecture
+Diálogo¦Diálogo¦Dialogo¦Dialogue
+Empezar¦Começar¦Inizia¦Commencer
+Falta la voz¦Falta a voz¦Manca la voce¦Il manque la voix
+Instalar la voz¦Instalar a voz¦Installa la voce¦Installer la voix
+Está en los ajustes del sistema, en Accesibilidad, Contenido leído, Voces.¦Está nos ajustes do sistema, em Acessibilidade, Conteúdo Falado, Vozes.¦È nelle impostazioni di sistema, in Accessibilità, Contenuto letto ad alta voce, Voci.¦Elle est dans les réglages du système, dans Accessibilité, Contenu énoncé, Voix.
+¿Ya sabes algo?¦Já sabe alguma coisa?¦Sai già qualcosa?¦Tu connais déjà un peu ?
+Dos minutos, para no empezar por lo que ya sabes¦Dois minutos, para não começar pelo que você já sabe¦Due minuti, per non cominciare da quello che sai già¦Deux minutes, pour ne pas commencer par ce que tu sais déjà
+Una palabra, cuatro lenguas¦Uma palavra, quatro línguas¦Una parola, quattro lingue¦Un mot, quatre langues
+Del latín¦Do latim¦Dal latino¦Du latin
+Más palabras con este puente¦Mais palavras com esta ponte¦Altre parole con questo ponte¦D'autres mots avec ce pont
+Con un solo pago¦Com um pagamento único¦Con un solo pagamento¦Avec un seul paiement
+Seguir de A2 a B2¦Continuar do A2 ao B2¦Continua dall'A2 al B2¦Continuer du A2 au B2
+Con un solo pago, o gratis con anuncios¦Com um pagamento único, ou grátis com anúncios¦Con un solo pagamento, o gratis con la pubblicità¦Avec un seul paiement, ou gratuitement avec de la publicité
+Esta unidad no existe¦Esta unidade não existe¦Questa unità non esiste¦Cette unité n'existe pas
+Desbloquear esta unidad y las demás¦Desbloquear esta unidade e as demais¦Sblocca questa unità e le altre¦Débloquer cette unité et les autres
+Al terminar podrás: ¦Ao terminar, você vai conseguir: ¦Alla fine saprai: ¦À la fin, tu sauras : 
+Todas¦Todas¦Tutte¦Toutes
+La explicación completa¦A explicação completa¦La spiegazione completa¦L'explication complète
+Decir sus frases en voz alta¦Dizer as frases em voz alta¦Di' le sue frasi ad alta voce¦Dire ses phrases à voix haute
+Las que ya viste en la lección¦As que você já viu na lição¦Quelle che hai già visto nella lezione¦Celles que tu as déjà vues dans la leçon
+También en esta unidad¦Também nesta unidade¦Anche in questa unità¦Aussi dans cette unité
+Palabras de la unidad¦Palavras da unidade¦Parole dell'unità¦Mots de l'unité
+Toca una forma para oírla.¦Toque numa forma para ouvir.¦Tocca una forma per ascoltarla.¦Touche une forme pour l'écouter.
+Busca un verbo en cualquier lengua¦Busque um verbo em qualquer língua¦Cerca un verbo in qualsiasi lingua¦Cherche un verbe dans n'importe quelle langue
+Buscar un verbo¦Buscar um verbo¦Cerca un verbo¦Chercher un verbe
+Van del más usado al menos usado.¦Vão do mais usado ao menos usado.¦Vanno dal più usato al meno usato.¦Ils vont du plus utilisé au moins utilisé.
+Ese no está entre los que se conjugan aquí. Prueba en el Diccionario.¦Esse não está entre os que se conjugam aqui. Tente no Dicionário.¦Quello non è tra i verbi coniugati qui. Prova nel Dizionario.¦Celui-là ne fait pas partie des verbes conjugués ici. Essaie dans le Dictionnaire.
+No son cuatro palabras. Es una regla.¦Não são quatro palavras. É uma regra.¦Non sono quattro parole. È una regola.¦Ce ne sont pas quatre mots. C'est une règle.
+RomanicaLang te enseña las lenguas romances por lo que ya sabes.¦O RomanicaLang ensina as línguas românicas a partir do que você já sabe.¦RomanicaLang ti insegna le lingue romanze a partire da quello che sai già.¦RomanicaLang t'apprend les langues romanes à partir de ce que tu sais déjà.
+Elegir mis lenguas¦Escolher minhas línguas¦Scegli le mie lingue¦Choisir mes langues
+Saltar la apuesta¦Pular o palpite¦Salta la scommessa¦Passer le pari
+Si noche es notte, ¿cómo será ocho en italiano?¦Se noite é notte, como será oito em italiano?¦Se notte è noche, come sarà otto in spagnolo?¦Si nuit se dit notte, comment dit-on huit en italien ?
+Acabas de decir una palabra en italiano sin haberla estudiado. ¦Você acabou de dizer uma palavra em italiano sem ter estudado. ¦Hai appena detto una parola in spagnolo senza averla studiata. ¦Tu viens de dire un mot en italien sans l'avoir étudié. 
+Es otto: la ch de noche pasa a tt. ¦É otto: o it de noite vira tt. ¦È ocho: la tt di notte diventa ch. ¦C'est otto : le it de nuit devient tt. 
+Ya la usaba en otro teléfono¦Eu já usava em outro celular¦La usavo già su un altro telefono¦Je l'utilisais déjà sur un autre téléphone
+¿Cuáles ya hablas?¦Quais você já fala?¦Quali parli già?¦Lesquelles parles-tu déjà ?
+Continuar¦Continuar¦Continua¦Continuer
+Ninguna, continuar¦Nenhuma, continuar¦Nessuna, continua¦Aucune, continuer
+Ya hablas las cuatro. Deja al menos una sin marcar para aprenderla.¦Você já fala as quatro. Deixe pelo menos uma sem marcar para aprender.¦Le parli già tutte e quattro. Lasciane almeno una senza spunta per impararla.¦Tu parles déjà les quatre. Laisses-en au moins une non cochée pour l'apprendre.
+Lo que ya sabes será tu puente hacia las demás.¦O que você já sabe vai ser sua ponte para as demais.¦Quello che sai già sarà il tuo ponte verso le altre.¦Ce que tu sais déjà sera ton pont vers les autres.
+¿Cuáles quieres aprender?¦Quais você quer aprender?¦Quali vuoi imparare?¦Lesquelles veux-tu apprendre ?
+La primera va por delante y las demás se suman poco a poco, para que no se te mezclen.¦A primeira vai na frente e as outras entram aos poucos, para não se misturarem.¦La prima va avanti e le altre si aggiungono poco a poco, così non ti si mescolano.¦La première passe devant et les autres arrivent peu à peu, pour ne pas se mélanger.
+Una o varias. Tócalas en el orden en que más te importan.¦Uma ou várias. Toque na ordem em que mais importam para você.¦Una o più. Toccale nell'ordine che ti importa di più.¦Une ou plusieurs. Touche-les par ordre d'importance pour toi.
+¿Cuánto tiempo al día?¦Quanto tempo por dia?¦Quanto tempo al giorno?¦Combien de temps par jour ?
+Unos 8 minutos¦Uns 8 minutos¦Circa 8 minuti¦Environ 8 minutes
+5 palabras nuevas. Cabe hasta en un mal día¦5 palavras novas. Cabe até num dia ruim¦5 parole nuove. Ci sta anche in una giornata storta¦5 nouveaux mots. Ça tient même dans une mauvaise journée
+Unos 12 minutos¦Uns 12 minutos¦Circa 12 minuti¦Environ 12 minutes
+8 palabras nuevas. Un buen ritmo para casi todo el mundo¦8 palavras novas. Um bom ritmo para quase todo mundo¦8 parole nuove. Un buon ritmo per quasi tutti¦8 nouveaux mots. Un bon rythme pour presque tout le monde
+20 minutos o más¦20 minutos ou mais¦20 minuti o più¦20 minutes ou plus
+15 palabras nuevas. Los repasos crecen rápido¦15 palavras novas. As revisões crescem rápido¦15 parole nuove. I ripassi crescono in fretta¦15 nouveaux mots. Les révisions s'accumulent vite
+Lo cambias cuando quieras en Ajustes.¦Você muda quando quiser nos Ajustes.¦Puoi cambiarlo quando vuoi nelle Impostazioni.¦Tu peux le changer quand tu veux dans les Réglages.
+Sin cuenta y sin conexión. Tu progreso se guarda automáticamente en tu teléfono.¦Sem conta e sem conexão. Seu progresso é guardado automaticamente no seu celular.¦Senza account e senza connessione. I tuoi progressi si salvano automaticamente sul telefono.¦Sans compte et sans connexion. Ta progression s'enregistre automatiquement sur ton téléphone.
+Añadir a mis repasos¦Adicionar às minhas revisões¦Aggiungi ai miei ripassi¦Ajouter à mes révisions
+nueva¦nova¦nuova¦nouveau
+en repaso¦em revisão¦in ripasso¦en révision
+Para recordarla¦Para lembrar¦Per ricordarla¦Pour le retenir
+Esta palabra se recuerda por su puente: míralo abajo.¦Esta palavra se lembra pela ponte: veja abaixo.¦Questa parola si ricorda grazie al suo ponte: guardalo qui sotto.¦Ce mot se retient par son pont : regarde plus bas.
+Se parecen lo bastante para que baste con compararlas.¦São parecidas o bastante: basta comparar.¦Si somigliano abbastanza: basta confrontarle.¦Ils se ressemblent assez pour qu'il suffise de les comparer.
+Ver la conjugación¦Ver a conjugação¦Vedi la coniugazione¦Voir la conjugaison
+En una frase¦Numa frase¦In una frase¦Dans une phrase
+Abrir una copia guardada¦Abrir uma cópia guardada¦Apri una copia salvata¦Ouvrir une copie enregistrée
+Nunca¦Nunca¦Mai¦Jamais
+El teléfono no deja a RomanicaLang enviar avisos. Se cambia en los ajustes del teléfono, en Notificaciones.¦O celular não deixa o RomanicaLang enviar avisos. Isso muda nos ajustes do celular, em Notificações.¦Il telefono non permette a RomanicaLang di inviare avvisi. Si cambia nelle impostazioni del telefono, in Notifiche.¦Le téléphone n'autorise pas RomanicaLang à envoyer des rappels. Ça se change dans les réglages du téléphone, dans Notifications.
+Uno al día con lo que te toca, y ninguno si ya estudiaste. Si faltas una semana, para.¦Um por dia com o que você tem para fazer, e nenhum se já estudou. Se você sumir uma semana, ele para.¦Uno al giorno con quello che ti tocca, e nessuno se hai già studiato. Se manchi una settimana, smette.¦Un par jour avec ce qui t'attend, et aucun si tu as déjà étudié. Si tu t'absentes une semaine, il s'arrête.
+¿Te aviso mañana?¦Quer que eu avise amanhã?¦Ti avviso domani?¦Je te le rappelle demain ?
+Escribiste: ¦Você escreveu: ¦Hai scritto: ¦Tu as écrit : 
+Para recordarlo¦Para lembrar¦Per ricordarlo¦Pour s'en souvenir
+Escribe tu propio gancho¦Escreva seu próprio gancho¦Scrivi il tuo gancio¦Écris ta propre accroche
+Tu gancho para esta palabra¦Seu gancho para esta palavra¦Il tuo gancio per questa parola¦Ton accroche pour ce mot
+Se entendió todo¦Deu para entender tudo¦Si è capito tutto¦Tout a été compris
+Se entendió una parte¦Deu para entender uma parte¦Si è capita una parte¦Une partie a été comprise
+Tu teléfono no la entendió¦Seu celular não entendeu¦Il tuo telefono non l'ha capita¦Ton téléphone ne l'a pas comprise
+Oyó tu voz, pero ninguna palabra.¦Ouviu sua voz, mas nenhuma palavra.¦Ha sentito la tua voce, ma nessuna parola.¦Il a entendu ta voix, mais aucun mot.
+No se entendió: ¦Não deu para entender: ¦Non si è capito: ¦Pas compris : 
+Casi: ¦Quase: ¦Quasi: ¦Presque : 
+No se oyó nada. Prueba otra vez, un poco más cerca del teléfono.¦Não se ouviu nada. Tente de novo, um pouco mais perto do celular.¦Non si è sentito niente. Riprova, un po' più vicino al telefono.¦On n'a rien entendu. Réessaie, un peu plus près du téléphone.
+El micrófono se cortó. Mira que ninguna otra app lo esté usando y prueba otra vez.¦O microfone foi interrompido. Veja se outro app não está usando e tente de novo.¦Il microfono si è interrotto. Controlla che nessun'altra app lo stia usando e riprova.¦Le micro s'est coupé. Vérifie qu'aucune autre appli ne l'utilise et réessaie.
+Sin permiso para el micrófono no te puedes grabar. La grabación no sale del teléfono.¦Sem permissão para o microfone, você não pode se gravar. A gravação não sai do celular.¦Senza il permesso per il microfono non puoi registrarti. La registrazione non esce dal telefono.¦Sans autorisation pour le micro, tu ne peux pas t'enregistrer. L'enregistrement ne quitte pas le téléphone.
+Abrir los permisos¦Abrir as permissões¦Apri i permessi¦Ouvrir les autorisations
+Grábate¦Grave-se¦Registrati¦Enregistre-toi
+Grabando. Dilo entero, sin prisa.¦Gravando. Diga tudo, sem pressa.¦Sto registrando. Dilla tutta, senza fretta.¦Ça enregistre. Dis tout, sans te presser.
+Primero suena el modelo y después tú. Fíjate en una sola cosa y repite.¦Primeiro toca o modelo e depois você. Repare em uma coisa só e repita.¦Prima si sente il modello e poi tu. Fai caso a una cosa sola e ripeti.¦On entend d'abord le modèle, puis toi. Concentre-toi sur une seule chose et répète.
+masculino¦masculino¦maschile¦masculin
+femenino¦feminino¦femminile¦féminin
+otro origen¦outra origem¦altra origine¦autre origine
+No queda sitio para guardar lo último que hiciste. Borra un mazo grande o libera espacio, o se perderá al cerrar la app.¦Não há espaço para guardar a última coisa que você fez. Apague um baralho grande ou libere espaço, ou ela vai se perder ao fechar o app.¦Non c'è spazio per salvare l'ultima cosa che hai fatto. Elimina un mazzo grande o libera spazio, o si perderà alla chiusura dell'app.¦Il n'y a plus de place pour enregistrer ce que tu viens de faire. Supprime un gros paquet ou libère de l'espace, sinon ce sera perdu à la fermeture de l'appli.
+¿Suena raro? Avisa¦Soa estranho? Avise¦Suona strano? Segnalalo¦Ça sonne bizarre ? Dis-le-nous
+Seguir la lección¦Continuar a lição¦Continua la lezione¦Continuer la leçon
+Leer un texto¦Ler um texto¦Leggi un testo¦Lire un texte
+Oír un diálogo¦Ouvir um diálogo¦Ascolta un dialogo¦Écouter un dialogue

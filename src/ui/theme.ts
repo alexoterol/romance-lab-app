@@ -1,5 +1,5 @@
 import { useColorScheme } from "react-native";
-import type { Lang } from "../core/types";
+import type { Lang, UiLang } from "../core/types";
 
 /**
  * Los colores salen de las placas de calle: cerámica amarilla, azulejo verde,
@@ -54,9 +54,11 @@ export const F = {
 export const COLUMN = 640;
 export const GUTTER = 20;
 
-export const LANG_NAME: Record<Lang, { es: string; en: string; own: string }> = {
-  es: { es: "español", en: "Spanish", own: "Español" },
-  pt: { es: "portugués", en: "Portuguese", own: "Português" },
-  it: { es: "italiano", en: "Italian", own: "Italiano" },
-  fr: { es: "francés", en: "French", own: "Français" },
+export const LANG_NAME: Record<Lang, Record<UiLang | "own", string>> = {
+  es: { es: "español", en: "Spanish", pt: "espanhol", it: "spagnolo", fr: "espagnol", own: "Español" },
+  pt: { es: "portugués", en: "Portuguese", pt: "português", it: "portoghese", fr: "portugais", own: "Português" },
+  it: { es: "italiano", en: "Italian", pt: "italiano", it: "italiano", fr: "italien", own: "Italiano" },
+  fr: { es: "francés", en: "French", pt: "francês", it: "francese", fr: "français", own: "Français" },
 };
+/** El nombre de cada lengua de la app, en su propia lengua. */
+export const UI_NAME: Record<UiLang, string> = { es: LANG_NAME.es.own, en: "English", pt: LANG_NAME.pt.own, it: LANG_NAME.it.own, fr: LANG_NAME.fr.own };

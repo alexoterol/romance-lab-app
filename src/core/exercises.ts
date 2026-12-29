@@ -2,7 +2,7 @@ import { isExercise, Rating, State, type Grade } from "./srs";
 import type { AppState, Settings } from "./state";
 import { buried, dayKey, isDue, lessonCards } from "./state";
 import { distance, stripAccents, tidy, type Verdict } from "./text";
-import type { Bridge, Cloze, FalseFriend, GrammarRow, Lang, Riddle, Text, Unit, Word, WordForm } from "./types";
+import type { UiLang, Bridge, Cloze, FalseFriend, GrammarRow, Lang, Riddle, Text, Unit, Word, WordForm } from "./types";
 import type { Sentence } from "./types";
 import { LANGS } from "./types";
 
@@ -36,6 +36,9 @@ export function shuffle<T>(list: readonly T[], rnd: Random = Math.random): T[] {
 /** La forma que toca según se estudie portugués de Brasil o de Portugal. */
 export const formOf = (w: Word, lang: Lang, st: Pick<Settings, "ptVariant"> | null): WordForm =>
   lang === "pt" && st?.ptVariant === "PT" && w.ptPT ? w.ptPT : w.forms[lang];
+/** En qué lengua se dice lo que algo significa: una que ya se habla o la de la app, si no es justo la que se aprende. */
+export const glossLang = (lang: Lang, from: Lang | undefined, ui: UiLang): UiLang => from ?? (ui !== lang ? ui : lang === "es" ? "en" : "es");
+export const wordIn = (w: Word, l: UiLang, st: Pick<Settings, "ptVariant"> | null = null): string => (l === "en" ? w.en : formOf(w, l, st).full);
 
 const RANK = { A1: 0, A2: 1, B1: 2, B2: 3 } as const;
 const SWAP: Record<Lang, Record<string, string>> = {

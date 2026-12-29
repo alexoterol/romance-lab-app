@@ -1,10 +1,11 @@
 /** Convierte el diccionario, las frases y los mazos propios en tarjetas de dos caras. */
 import { alternate, stubbornOf, type Cards, type DeckItem } from "../core/decks";
 import { FREE_IDIOMS, freeLevel } from "../core/access";
-import { formOf } from "../core/exercises";
+import { formOf, glossLang, wordIn } from "../core/exercises";
 import type { Dir } from "../core/srs";
 import type { MyDeck, Settings } from "../core/state";
 import type { Lang, Level, Text, UiLang } from "../core/types";
+import { textIn } from "./i18n";
 import { EXAMPLES, OWN, PHRASES, SENTENCES, WORDS } from "./generated";
 import { concerns } from "../core/rich";
 import { FIRST, IDIOM_GROUPS, LEVELS, OWN_TITLE, SITUATIONS, THEMES } from "./deckList";
@@ -36,7 +37,9 @@ const KEYS = [...new Map(READINGS.flatMap((r) => r.keys.map((k) => [k.es, { k, l
 /** Todas las tarjetas de fábrica en una lengua. El reverso va en la que ya se habla o, si no hay, en la de la app. */
 export function itemsFor(lang: Lang, st: Pick<Settings, "knows" | "ptVariant">, ui: UiLang): DeckItem[] {
   const from = st.knows.find((l) => l !== lang);
-  const side = (s: Record<Lang, string> & { en: string }) => (from ? s[from] : ui === "en" || lang === "es" ? s.en : s.es);
+  const means = glossLang(lang, from, ui);
+  const side = (s: Record<UiLang, string>) => s[means];
+  const gender = (g: "m" | "f") => textIn(g === "m" ? { es: "masculino", en: "masculine" } : { es: "femenino", en: "feminine" }, ui);
   const words = WORDS.map((w): DeckItem => {
     const f = formOf(w, lang, st);
     const ex = EXAMPLES[w.id]?.[0];
@@ -44,13 +47,14 @@ export function itemsFor(lang: Lang, st: Pick<Settings, "knows" | "ptVariant">, 
     const hidden = f.gender && (!f.article || f.article === "l'" || (lang === "fr" && f.plural)) ? f.gender : undefined;
     const abroad = lang === "pt" && w.ptPT ? (st.ptVariant === "PT" ? w.forms.pt.full : w.ptPT.full) : undefined;
     const hints = [
-      hidden ? (ui === "es" ? (hidden === "m" ? "masculino" : "femenino") : hidden === "m" ? "masculine" : "feminine") : "",
-      abroad ? (st.ptVariant === "PT" ? (ui === "es" ? `en Brasil, ${abroad}` : `${abroad} in Brazil`) : ui === "es" ? `en Portugal, ${abroad}` : `${abroad} in Portugal`) : "",
+      hidden ? gender(hidden) : "",
+      abroad ? textIn(st.ptVariant === "PT" ? { es: `en Brasil, ${abroad}`, en: `${abroad} in Brazil`, pt: `no Brasil, ${abroad}`, it: `in Brasile, ${abroad}`, fr: `au Brésil, ${abroad}` }
+        : { es: `en Portugal, ${abroad}`, en: `${abroad} in Portugal`, pt: `em Portugal, ${abroad}`, it: `in Portogallo, ${abroad}`, fr: `au Portugal, ${abroad}` }, ui) : "",
     ].filter(Boolean);
     const hooks = (hookMap.get(w.id) ?? []).filter((h) => h.langs.includes(lang)).map((h) => h.text);
     return {
       kind: "word", ref: w.id, lang, level: w.level, theme: w.theme, target: f.full,
-      gloss: from ? formOf(w, from, st).full : side({ es: w.forms.es.full, pt: "", it: "", fr: "", en: w.en }),
+      gloss: wordIn(w, means, st),
       ...(hints.length ? { hint: hints.join("; ") } : {}),
       ...(s ? { example: { target: s[lang], gloss: side(s) } } : {}),
       ...(hooks.length ? { hooks } : {}),
@@ -59,14 +63,15 @@ export function itemsFor(lang: Lang, st: Pick<Settings, "knows" | "ptVariant">, 
   const phrases = PHRASES.map((x): DeckItem => ({ kind: "phrase", ref: x.id, lang, level: x.level, theme: x.deck, target: SENTENCES[x.s]![lang], gloss: side(SENTENCES[x.s]!) }));
   const idioms = IDIOMS.map((x): DeckItem => {
     const note = { es: x.note.es, en: x.note.en };
-    return { kind: "phrase", ref: x.id, lang, level: x.level, theme: `x-${x.group}`, target: x[lang], gloss: side(x), hint: x.means[ui], ...(concerns(x.note.es, lang) ? { hooks: [note] } : {}) };
+    return { kind: "phrase", ref: x.id, lang, level: x.level, theme: `x-${x.group}`, target: x[lang], gloss: side(x), hint: textIn(x.means, ui), ...(concerns(x.note.es, lang) ? { hooks: [note] } : {}) };
   });
   const keys = KEYS.map(({ k, level }): DeckItem => ({ kind: "phrase", ref: keyRef(k.es), lang, level, theme: "lecturas", target: k[lang], gloss: side(k) }));
-  // De estas no hay traducción a las otras lenguas: el reverso va en la de la app. Las de español se explican en español.
+  // Estas solo existen en una lengua: el reverso va en la de la app.
+  const plain = glossLang(lang, undefined, ui);
   const own = OWN.filter((x) => x.lang === lang).map((x): DeckItem => ({
-    kind: "own", ref: x.id, lang, level: x.level, theme: "own", target: x.w, gloss: x.gloss[ui],
-    ...(x.gender ? { hint: ui === "es" ? (x.gender === "m" ? "masculino" : "femenino") : x.gender === "m" ? "masculine" : "feminine" } : {}),
-    example: { target: x.example.w, gloss: x.example[ui] },
+    kind: "own", ref: x.id, lang, level: x.level, theme: "own", target: x.w, gloss: textIn(x.gloss, plain),
+    ...(x.gender ? { hint: gender(x.gender) } : {}),
+    example: { target: x.example.w, gloss: textIn(x.example, plain) },
   }));
   const all = [...words, ...phrases, ...idioms, ...keys, ...own];
   const count = new Map<string, number>();

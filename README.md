@@ -43,7 +43,7 @@ Al subirlo a GitHub, `.github/workflows/app.yml` pasa las pruebas y deja un APK 
 - **Guías:** 17 técnicas de memoria con sus fuentes, la pronunciación de cada lengua con palabras para oír, y de dónde vienen las cuatro.
 - **Diccionario:** 2.528 palabras en las cuatro lenguas, 2.452 de ellas con frase de ejemplo. Aparte, 197 palabras muy usadas que solo tiene una lengua (*jeito*, *magari*, *truc*).
 - **338 frases, 78 verbos en seis tiempos, 24 diálogos, 113 falsos amigos,** también para quien aprende español. Fichas de nueve exámenes oficiales con su fuente.
-- Interfaz en español e inglés, modo oscuro, voz del propio teléfono (se puede elegir cuál lee cada lengua), portugués de Brasil o de Portugal, copias de seguridad.
+- La app se puede usar en español, inglés, portugués, italiano o francés (se elige al empezar o en Ajustes), modo oscuro, voz del propio teléfono (se puede elegir cuál lee cada lengua), portugués de Brasil o de Portugal, copias de seguridad.
 
 ## Qué está abierto y qué se elige
 
@@ -193,11 +193,21 @@ Los textos largos marcan las formas que citan, y la app las pinta con el color d
 
 `es`, `pt`, `it`, `fr` son las lenguas; `la`, latín; `en`, inglés; `no`, una forma incorrecta, que sale tachada. Las pruebas fallan si una marca queda abierta, si falta el inglés o si el truco de una lección habla de otra lengua.
 
+### Las lenguas de la app
+
+La app se usa en español, inglés, portugués, italiano o francés. El español y el inglés van juntos en el código o en `content/`; las otras tres, en `content/traducciones/`, una línea por texto:
+
+```
+texto en español¦portugués¦italiano¦francés
+```
+
+El texto en español tiene que ser idéntico al original: si lo cambias, cambia también su línea. Lo que no tenga traducción sale en español. Los textos con valores dentro (`${n} días`) llevan las tres versiones en el propio código. Después, `npm run content`.
+
 ## Lo que falta
 
 - Rellenar los datos de quien publica: `npm run store` dice cuáles.
 - Probarla en teléfonos reales: hasta ahora se ha ejecutado en navegador y se ha empaquetado el código para Android e iOS. La compra, los anuncios, los avisos, la grabación y el reconocimiento de voz no se han probado nunca en un teléfono.
-- Revisión por hablantes nativos.
+- Revisión por hablantes nativos, también de las traducciones de la app.
 - Voces grabadas: hoy la voz es la del teléfono, y su calidad depende del aparato. Al tocar `src/core/voices.ts`: a Android se le pide la lengua sin región («es», no «es-MX»). Con ella, `expo-speech` 58 falla por dentro y pone el idioma del teléfono, y el español suena a inglés.
 - Probar el importador con mazos reales de AnkiWeb: hasta ahora solo ha leído paquetes creados para las pruebas.
 - Sincronizar entre teléfonos, si se quiere.

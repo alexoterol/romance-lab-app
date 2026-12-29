@@ -62,7 +62,7 @@ export default function BridgeDetail({ route, navigation }: Props<"BridgeDetail"
       {rel ? (
         <Txt k="small" soft>
           {L("Partiendo del español y sin contar tildes, la regla sola acierta ", "Starting from Spanish and ignoring accents, the rule alone gets ")}
-          {(["pt", "it", "fr"] as const).map((l) => L(`${rel[l].hits} de ${rel[l].of} en ${LANG_NAME[l].es}`, `${rel[l].hits} of ${rel[l].of} right in ${LANG_NAME[l].en}`)).join(", ")}.
+          {(["pt", "it", "fr"] as const).map((l) => L(`${rel[l].hits} de ${rel[l].of} en ${LANG_NAME[l].es}`, `${rel[l].hits} of ${rel[l].of} right in ${LANG_NAME[l].en}`, { pt: `${rel[l].hits} de ${rel[l].of} em ${LANG_NAME[l].pt}`, it: `${rel[l].hits} su ${rel[l].of} in ${LANG_NAME[l].it}`, fr: `${rel[l].hits} sur ${rel[l].of} en ${LANG_NAME[l].fr}` })).join(", ")}.
         </Txt>
       ) : null}
     </Screen>

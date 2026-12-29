@@ -5,7 +5,7 @@ import { TextInput, View } from "react-native";
 import { RETENTION } from "../core/srs";
 import { dayKey, EMPTY, parseBackup, type AppState } from "../core/state";
 import { backup } from "../core/storage";
-import { LANGS, type Lang } from "../core/types";
+import { LANGS, UI_LANGS, type Lang } from "../core/types";
 import { placeOf } from "../core/voices";
 import type { Props } from "../Navigation";
 import { canChangeConsent, changeConsent } from "../ui/ads";
@@ -22,7 +22,7 @@ import { canRemind, planReminders } from "../ui/remind";
 import { useShop } from "../ui/shop";
 import { say, useVoices, voiceChoice } from "../ui/speech";
 import { useApp } from "../ui/store";
-import { F, LANG_NAME, usePalette } from "../ui/theme";
+import { F, LANG_NAME, UI_NAME, usePalette } from "../ui/theme";
 
 function Group({ title, help, children }: { title: string; help?: string; children: React.ReactNode }) {
   const p = usePalette();
@@ -52,9 +52,9 @@ function VoiceRow({ lang }: { lang: Lang }) {
       <Tag lang={lang} />
       <View style={{ flex: 1 }}>
         <Txt>{placeOf(now, ui) || LANG_NAME[lang].own}</Txt>
-        {list.length > 1 ? <Txt k="small" soft>{L(`Voz ${at + 1} de ${list.length}`, `Voice ${at + 1} of ${list.length}`)}</Txt> : null}
+        {list.length > 1 ? <Txt k="small" soft>{L(`Voz ${at + 1} de ${list.length}`, `Voice ${at + 1} of ${list.length}`, { pt: `Voz ${at + 1} de ${list.length}`, it: `Voce ${at + 1} di ${list.length}`, fr: `Voix ${at + 1} sur ${list.length}` })}</Txt> : null}
       </View>
-      <IconButton name="sound" label={L(`Oír la voz de ${LANG_NAME[lang].es}`, `Hear the ${LANG_NAME[lang].en} voice`)} onPress={() => say(SAMPLE[lang], lang, st)} />
+      <IconButton name="sound" label={L(`Oír la voz de ${LANG_NAME[lang].es}`, `Hear the ${LANG_NAME[lang].en} voice`, { pt: `Ouvir a voz de ${LANG_NAME[lang].pt}`, it: `Ascolta la voce: ${LANG_NAME[lang].it}`, fr: `Écouter la voix : ${LANG_NAME[lang].fr}` })} onPress={() => say(SAMPLE[lang], lang, st)} />
       {list.length > 1 ? <Chip label={L("Otra", "Next")} onPress={next} /> : null}
     </View>
   );
@@ -96,8 +96,7 @@ export default function Settings({ navigation }: Props<"Settings">) {
         </View>
       ) : null}
       <Group title={L("Idioma de la app", "App language")}>
-        <Chip label="Español" on={ui === "es"} onPress={() => setUi("es")} />
-        <Chip label="English" on={ui === "en"} onPress={() => setUi("en")} />
+        {UI_LANGS.map((x) => <Chip key={x} label={UI_NAME[x]} on={ui === x} onPress={() => setUi(x)} />)}
       </Group>
       <Group title={L("Lenguas que aprendes, en orden", "Languages you're learning, in order")} help={L("Para cambiar el orden, quítalas y vuelve a tocarlas. Tu progreso se conserva.", "To reorder, remove them and tap again. Your progress is kept.")}>
         {[...st.learning, ...LANGS.filter((l) => !st.learning.includes(l))].map((l) => <Chip key={l} lang={l} on={st.learning.includes(l)} label={st.learning.includes(l) ? `${st.learning.indexOf(l) + 1}  ${LANG_NAME[l].own}` : LANG_NAME[l].own} onPress={() => toggle(l)} />)}
@@ -111,7 +110,7 @@ export default function Settings({ navigation }: Props<"Settings">) {
           <Chip label={L("De Portugal", "Portugal")} on={st.ptVariant === "PT"} onPress={() => set({ ptVariant: "PT" })} />
         </Group>
       ) : null}
-      <Group title={L("Voz", "Voice")} help={mute.length ? L(`Tu aparato no tiene voz para ${mute.map((l) => LANG_NAME[l].es).join(", ")}. Puedes instalarla en los ajustes de texto a voz del teléfono.`, `Your device has no voice for ${mute.map((l) => LANG_NAME[l].en).join(", ")}. You can install one in your phone's text-to-speech settings.`) : undefined}>
+      <Group title={L("Voz", "Voice")} help={mute.length ? L(`Tu aparato no tiene voz para ${mute.map((l) => LANG_NAME[l].es).join(", ")}. Puedes instalarla en los ajustes de texto a voz del teléfono.`, `Your device has no voice for ${mute.map((l) => LANG_NAME[l].en).join(", ")}. You can install one in your phone's text-to-speech settings.`, { pt: `Seu aparelho não tem voz para ${mute.map((l) => LANG_NAME[l].pt).join(", ")}. Dá para instalar nos ajustes de texto para fala do celular.`, it: `Il tuo dispositivo non ha una voce per: ${mute.map((l) => LANG_NAME[l].it).join(", ")}. Puoi installarla nelle impostazioni di sintesi vocale del telefono.`, fr: `Ton appareil n'a pas de voix pour : ${mute.map((l) => LANG_NAME[l].fr).join(", ")}. Tu peux l'installer dans les réglages de synthèse vocale du téléphone.` }) : undefined}>
         <Chip label={L("Sonar al responder", "Speak after answering")} on={st.autoplay} onPress={() => set({ autoplay: true })} />
         <Chip label={L("Solo si la toco", "Only when tapped")} on={!st.autoplay} onPress={() => set({ autoplay: false })} />
       </Group>
@@ -145,7 +144,7 @@ export default function Settings({ navigation }: Props<"Settings">) {
             .then((ok) => { if (ok) set({ copied: dayKey() }); setNote(ok ? L("Si la guardaste o la enviaste, ya está a salvo. Si cerraste el menú sin elegir, no se guardó nada.", "If you saved or sent it, you're covered. If you closed the menu without choosing, nothing was saved.") : L("Este aparato no deja compartir archivos.", "This device can't share files.")); })
             .catch(() => setNote(L("No se pudo crear la copia.", "Couldn't create the backup.")));
         }} />
-        <Txt k="small" soft>{st.copied ? L(`La última la guardaste el ${dayName(st.copied, ui)}.`, `You last saved one on ${dayName(st.copied, ui)}.`) : L("Todavía no has guardado ninguna.", "You haven't saved one yet.")}</Txt>
+        <Txt k="small" soft>{st.copied ? L(`La última la guardaste el ${dayName(st.copied, ui)}.`, `You last saved one on ${dayName(st.copied, ui)}.`, { pt: `Você guardou a última em ${dayName(st.copied, ui)}.`, it: `L'ultima l'hai salvata: ${dayName(st.copied, ui)}.`, fr: `La dernière date du ${dayName(st.copied, ui)}.` }) : L("Todavía no has guardado ninguna.", "You haven't saved one yet.")}</Txt>
         <CopyPicker quiet onPick={pick} />
         <Disclosure label={L("Como texto, sin archivo", "As text, without a file")}>
           <Button quiet label={L("Copiar mi progreso como texto", "Copy my progress as text")} onPress={() => {
@@ -161,7 +160,7 @@ export default function Settings({ navigation }: Props<"Settings">) {
         </Disclosure>
         {pending ? (
           <View style={{ gap: 10 }}>
-            <Txt>{L(`Tarjetas en esa copia: ${Object.keys(pending.cards).length}. Días de estudio: ${Object.keys(pending.days).length}. Sustituye a lo que tienes ahora aquí.`, `Cards in that backup: ${Object.keys(pending.cards).length}. Days of study: ${Object.keys(pending.days).length}. It replaces what you have here now.`)}</Txt>
+            <Txt>{L(`Tarjetas en esa copia: ${Object.keys(pending.cards).length}. Días de estudio: ${Object.keys(pending.days).length}. Sustituye a lo que tienes ahora aquí.`, `Cards in that backup: ${Object.keys(pending.cards).length}. Days of study: ${Object.keys(pending.days).length}. It replaces what you have here now.`, { pt: `Cartões nessa cópia: ${Object.keys(pending.cards).length}. Dias de estudo: ${Object.keys(pending.days).length}. Ela substitui o que você tem aqui agora.`, it: `Schede in quella copia: ${Object.keys(pending.cards).length}. Giorni di studio: ${Object.keys(pending.days).length}. Sostituisce quello che hai qui adesso.`, fr: `Cartes dans cette copie : ${Object.keys(pending.cards).length}. Jours d'étude : ${Object.keys(pending.days).length}. Elle remplace ce que tu as ici maintenant.` })}</Txt>
             <View style={{ flexDirection: "row", gap: 8 }}>
               <Button quiet style={{ flex: 1 }} label={L("Cancelar", "Cancel")} onPress={() => setPending(null)} />
               <Button style={{ flex: 1 }} label={L("Sustituir", "Replace")} onPress={() => { void keepCopy(state, true).catch(() => undefined); dispatch({ type: "load", state: pending }); forgetPaused(); setPending(null); setPaste(""); setNote(L("Progreso recuperado.", "Progress restored.")); }} />

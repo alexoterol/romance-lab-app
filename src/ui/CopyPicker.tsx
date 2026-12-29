@@ -21,7 +21,7 @@ export function CopyPicker({ onPick, quiet }: { onPick: (s: AppState) => void; q
   return (
     <View style={{ gap: 12 }}>
       <Button quiet={quiet} label={L("Abrir una copia guardada", "Open a saved backup")} onPress={() => take(async () => { const f = await openText(); return f ? parseBackup(f.text.trim()) : undefined; })} />
-      {days.map((day) => <Button key={day} quiet label={L(`Copia automática del ${dayName(day, ui)}`, `Automatic copy from ${dayName(day, ui)}`)} onPress={() => take(() => readCopy(day))} />)}
+      {days.map((day) => <Button key={day} quiet label={L(`Copia automática del ${dayName(day, ui)}`, `Automatic copy from ${dayName(day, ui)}`, { pt: `Cópia automática de ${dayName(day, ui)}`, it: `Copia automatica: ${dayName(day, ui)}`, fr: `Copie automatique du ${dayName(day, ui)}` })} onPress={() => take(() => readCopy(day))} />)}
       {bad ? <Txt k="small" accessibilityLiveRegion="polite">{L("Eso no es una copia de RomanicaLang, o está incompleta. Tu progreso sigue como estaba.", "That isn't a RomanicaLang backup, or it's incomplete. Your progress is unchanged.")}</Txt> : null}
     </View>
   );

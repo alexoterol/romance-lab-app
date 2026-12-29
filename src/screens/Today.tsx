@@ -35,7 +35,7 @@ function Item({ done, title, detail, minutes, lang, onPress, locked }: { done: b
         </View>
         {detail ? <Txt k="small" soft>{detail}</Txt> : null}
       </View>
-      {locked ? <Icon name="lock" size={20} color={p.soft} /> : done || !minutes ? null : <Txt k="small" soft>{L(`${minutes} min`, `${minutes} min`)}</Txt>}
+      {locked ? <Icon name="lock" size={20} color={p.soft} /> : done || !minutes ? null : <Txt k="small" soft>{L(`${minutes} min`, `${minutes} min`, { pt: `${minutes} min`, it: `${minutes} min`, fr: `${minutes} min` })}</Txt>}
     </Pressable>
   );
 }
@@ -69,12 +69,12 @@ export default function Today() {
       <View>
         <View style={{ flexDirection: "row", alignItems: "baseline", justifyContent: "space-between", gap: 12 }}>
           <Txt k="title">{plan.ready ? L("Listo por hoy", "Done for today") : L("Plan de hoy", "Today's plan")}</Txt>
-          {!plan.ready && plan.total ? <Txt soft>{L(`${plan.total} minutos`, `${plan.total} minutes`)}</Txt> : null}
+          {!plan.ready && plan.total ? <Txt soft>{L(`${plan.total} minutos`, `${plan.total} minutes`, { pt: `${plan.total} minutos`, it: `${plan.total} minuti`, fr: `${plan.total} minutes` })}</Txt> : null}
         </View>
         {plan.ready ? (
           <Txt soft style={{ marginTop: 4 }}>
-            {later ? L(`Mañana ${later === 1 ? "vuelve una tarjeta" : `vuelven ${later} tarjetas`}.`, `${later} ${later === 1 ? "card comes" : "cards come"} back tomorrow.`) + " " : ""}
-            {run > 1 ? (used ? L(`Llevas ${run} días. El que faltaste corre de nuestra cuenta.`, `That's ${run} days. The one you missed is on us.`) : L(`Llevas ${run} días seguidos.`, `That's ${run} days in a row.`)) : ""}
+            {later ? L(`Mañana ${later === 1 ? "vuelve una tarjeta" : `vuelven ${later} tarjetas`}.`, `${later} ${later === 1 ? "card comes" : "cards come"} back tomorrow.`, { pt: `Amanhã ${later === 1 ? "volta um cartão" : `voltam ${later} cartões`}.`, it: `Domani ${later === 1 ? "torna una scheda" : `tornano ${later} schede`}.`, fr: `Demain, ${later} ${later === 1 ? "carte revient" : "cartes reviennent"}.` }) + " " : ""}
+            {run > 1 ? (used ? L(`Llevas ${run} días. El que faltaste corre de nuestra cuenta.`, `That's ${run} days. The one you missed is on us.`, { pt: `Você está há ${run} dias. O que faltou fica por nossa conta.`, it: `Sei a ${run} giorni. Quello che hai saltato lo offriamo noi.`, fr: `Tu en es à ${run} jours. Celui que tu as manqué, c'est pour nous.` }) : L(`Llevas ${run} días seguidos.`, `That's ${run} days in a row.`, { pt: `Você está há ${run} dias seguidos.`, it: `Sei a ${run} giorni di fila.`, fr: `Tu en es à ${run} jours de suite.` })) : ""}
           </Txt>
         ) : null}
         <View style={{ marginTop: 6 }}>
@@ -92,19 +92,19 @@ export default function Today() {
           ) : null}
           {aloud && (aloud.due || said) ? (
             <Item done={!!said} lang={aloud.lang} title={L("En voz alta", "Out loud")} minutes={plan.minutes.aloud} onPress={() => nav.navigate("Aloud", { lang: aloud.lang })}
-              detail={said ? L(`${said} ${said === 1 ? "frase dicha" : "frases dichas"} hoy`, `${said} ${said === 1 ? "sentence" : "sentences"} said today`) : L(`${aloud.n} ${aloud.n === 1 ? "frase que ya conoces" : "frases que ya conoces"}`, `${aloud.n} ${aloud.n === 1 ? "sentence" : "sentences"} you already know`)} />
+              detail={said ? L(`${said} ${said === 1 ? "frase dicha" : "frases dichas"} hoy`, `${said} ${said === 1 ? "sentence" : "sentences"} said today`, { pt: `${said} ${said === 1 ? "frase dita" : "frases ditas"} hoje`, it: `${said} ${said === 1 ? "frase detta" : "frasi dette"} oggi`, fr: `${said} ${said === 1 ? "phrase dite" : "phrases dites"} aujourd'hui` }) : L(`${aloud.n} ${aloud.n === 1 ? "frase que ya conoces" : "frases que ya conoces"}`, `${aloud.n} ${aloud.n === 1 ? "sentence" : "sentences"} you already know`, { pt: `${aloud.n} ${aloud.n === 1 ? "frase que você já conhece" : "frases que você já conhece"}`, it: `${aloud.n} ${aloud.n === 1 ? "frase che conosci già" : "frasi che conosci già"}`, fr: `${aloud.n} ${aloud.n === 1 ? "phrase que tu connais déjà" : "phrases que tu connais déjà"}` })} />
           ) : null}
           <Item done={!!marks} title={L("Descifra", "Decipher")} minutes={1} onPress={() => nav.navigate("Decipher")}
-            detail={marks ? squares(marks) : L(`Una frase en ${LANG_NAME[daily.lang].es}, sin diccionario`, `One sentence in ${LANG_NAME[daily.lang].en}, no dictionary`)} />
+            detail={marks ? squares(marks) : L(`Una frase en ${LANG_NAME[daily.lang].es}, sin diccionario`, `One sentence in ${LANG_NAME[daily.lang].en}, no dictionary`, { pt: `Uma frase em ${LANG_NAME[daily.lang].pt}, sem dicionário`, it: `Una frase in ${LANG_NAME[daily.lang].it}, senza dizionario`, fr: `Une phrase en ${LANG_NAME[daily.lang].fr}, sans dictionnaire` })} />
         </View>
       </View>
       {plan.next ? <Button label={plan.ready || plan.open ? plan.next.label : L("Empezar", "Start")} onPress={plan.next.go} />
-        : !lesson && !plan.locked ? <Txt soft>{L(`Terminaste las ${UNITS.length} unidades. Los repasos mantienen lo aprendido, y las lecturas y los diálogos lo ponen a prueba.`, `You've finished all ${UNITS.length} units. Reviews keep it alive and the readings and dialogues put it to the test.`)}</Txt> : null}
+        : !lesson && !plan.locked ? <Txt soft>{L(`Terminaste las ${UNITS.length} unidades. Los repasos mantienen lo aprendido, y las lecturas y los diálogos lo ponen a prueba.`, `You've finished all ${UNITS.length} units. Reviews keep it alive and the readings and dialogues put it to the test.`, { pt: `Você terminou as ${UNITS.length} unidades. As revisões mantêm o que aprendeu, e as leituras e os diálogos põem à prova.`, it: `Hai finito le ${UNITS.length} unità. I ripassi mantengono quello che hai imparato, e le letture e i dialoghi lo mettono alla prova.`, fr: `Tu as fini les ${UNITS.length} unités. Les révisions entretiennent ce que tu sais, et les lectures et les dialogues le mettent à l'épreuve.` })}</Txt> : null}
 
       {mute.length ? (
         <View style={{ gap: 10 }}>
           <Txt k="head">{L("Falta la voz", "The voice is missing")}</Txt>
-          <Txt>{L(`Tu teléfono no tiene instalada la voz de ${mute.map((l) => LANG_NAME[l].es).join(" ni de ")}. Es gratis y se baja una vez.`, `Your phone doesn't have a voice for ${mute.map((l) => LANG_NAME[l].en).join(" or ")}. It's free and downloads once.`)}</Txt>
+          <Txt>{L(`Tu teléfono no tiene instalada la voz de ${mute.map((l) => LANG_NAME[l].es).join(" ni de ")}. Es gratis y se baja una vez.`, `Your phone doesn't have a voice for ${mute.map((l) => LANG_NAME[l].en).join(" or ")}. It's free and downloads once.`, { pt: `Seu celular não tem a voz de ${mute.map((l) => LANG_NAME[l].pt).join(" nem de ")} instalada. É grátis e baixa uma vez só.`, it: `Sul tuo telefono manca la voce di: ${mute.map((l) => LANG_NAME[l].it).join(", ")}. È gratis e si scarica una volta.`, fr: `Il manque une voix sur ton téléphone : ${mute.map((l) => LANG_NAME[l].fr).join(", ")}. C'est gratuit et ça se télécharge une seule fois.` })}</Txt>
           {Platform.OS === "android" ? (
             <Button quiet label={L("Instalar la voz", "Install the voice")} onPress={() => void Linking.sendIntent("com.android.settings.TTS_SETTINGS").catch(() => Linking.openSettings()).catch(() => undefined)} />
           ) : (
@@ -116,7 +116,7 @@ export default function Today() {
       {unplaced.length ? (
         <View>
           <Txt k="head">{L("¿Ya sabes algo?", "Already know some?")}</Txt>
-          {unplaced.map((l) => <LinkRow key={l} left={<Tag lang={l} />} title={L(`Encontrar mi nivel de ${LANG_NAME[l].es}`, `Find my ${LANG_NAME[l].en} level`)} detail={L("Dos minutos, para no empezar por lo que ya sabes", "Two minutes, so you don't start with what you know")} onPress={() => nav.navigate("Check", { mode: "placement", lang: l })} />)}
+          {unplaced.map((l) => <LinkRow key={l} left={<Tag lang={l} />} title={L(`Encontrar mi nivel de ${LANG_NAME[l].es}`, `Find my ${LANG_NAME[l].en} level`, { pt: `Encontrar meu nível de ${LANG_NAME[l].pt}`, it: `Trova il mio livello di ${LANG_NAME[l].it}`, fr: `Trouver mon niveau en ${LANG_NAME[l].fr}` })} detail={L("Dos minutos, para no empezar por lo que ya sabes", "Two minutes, so you don't start with what you know")} onPress={() => nav.navigate("Check", { mode: "placement", lang: l })} />)}
         </View>
       ) : null}
 
@@ -133,7 +133,7 @@ export default function Today() {
         <Txt k="small" soft>
           {L(
             `Empiezas solo con ${LANG_NAME[st.learning[0]!][ui]}. ${LANG_NAME[st.learning[1]!].own} se suma cuando lleves dos lecciones.`,
-            `You start with ${LANG_NAME[st.learning[0]!][ui]} only. ${LANG_NAME[st.learning[1]!].en} joins in after two lessons.`
+            `You start with ${LANG_NAME[st.learning[0]!][ui]} only. ${LANG_NAME[st.learning[1]!].en} joins in after two lessons.`, { pt: `Você começa só com ${LANG_NAME[st.learning[0]!].pt}. ${LANG_NAME[st.learning[1]!].own} entra quando você tiver feito duas lições.`, it: `Cominci solo con ${LANG_NAME[st.learning[0]!].it}. ${LANG_NAME[st.learning[1]!].own} si aggiunge dopo due lezioni.`, fr: `Tu commences avec une seule langue : ${LANG_NAME[st.learning[0]!].fr}. ${LANG_NAME[st.learning[1]!].own} arrive après deux leçons.` }
           )}
         </Txt>
       ) : null}

@@ -1,0 +1,319 @@
+Dos cafés¦Dois cafés¦Due caffè¦Deux cafés
+En la barra de un café¦No balcão de um café¦Al banco di un bar¦Au comptoir d'un café
+¿Qué pide para beber además del café?¦O que pede para beber além do café?¦Cosa ordina da bere oltre al caffè?¦Que commande-t-on à boire en plus du café ?
+Jugo de naranja¦Suco de laranja¦Succo d'arancia¦Du jus d'orange
+Agua¦Água¦Acqua¦De l'eau
+Vino¦Vinho¦Vino¦Du vin
+¿Cuánto paga?¦Quanto paga?¦Quanto paga?¦Combien paie-t-on ?
+Siete euros¦Sete euros¦Sette euro¦Sept euros
+Ocho euros¦Oito euros¦Otto euro¦Huit euros
+Diez euros¦Dez euros¦Dieci euro¦Dix euros
+En Italia, {it un caffè} a secas es un expreso. Y si pides {it un latte}, te servirán un vaso de leche: el café con leche es {it un caffellatte}.¦Na Itália, {it un caffè} sem mais é um expresso. E se você pede {it un latte}, vão servir um copo de leite: o café com leite é {it un caffellatte}.¦In Italia, {it un caffè} e basta è un espresso. E se chiedi {it un latte}, ti serviranno un bicchiere di latte: con il caffè dentro è {it un caffellatte}.¦En Italie, {it un caffè} tout court est un expresso. Et si tu demandes {it un latte}, on te servira un verre de lait : le café au lait est {it un caffellatte}.
+Para el precio hay una frase corta en cada lengua: {pt quanto é?}, {it quant'è?}, {fr ça fait combien ?} Apréndelas como si fueran una sola palabra.¦Para o preço há uma frase curta em cada língua: {pt quanto é?}, {it quant'è?}, {fr ça fait combien ?} Aprenda como se fossem uma só palavra.¦Per il prezzo c'è una frase corta in ogni lingua: {pt quanto é?}, {it quant'è?}, {fr ça fait combien ?} Imparale come se fossero una parola sola.¦Pour le prix, il y a une phrase courte dans chaque langue : {pt quanto é?}, {it quant'è?}, {fr ça fait combien ?} Apprends-les comme un seul mot.
+{it Ecco} y {fr voilà} acompañan el gesto de entregar algo. Quien da las gracias dice {pt obrigado} si es hombre y {pt obrigada} si es mujer.¦{it Ecco} e {fr voilà} acompanham o gesto de entregar algo. Quem agradece diz {pt obrigado} se é homem e {pt obrigada} se é mulher.¦{it Ecco} e {fr voilà} accompagnano il gesto di consegnare qualcosa. Chi ringrazia dice {pt obrigado} se è un uomo e {pt obrigada} se è una donna.¦{it Ecco} et {fr voilà} accompagnent le geste de donner quelque chose. Celui qui remercie dit {pt obrigado}, celle qui remercie {pt obrigada}.
+El tren de las nueve¦O trem das nove¦Il treno delle nove¦Le train de neuf heures
+En la taquilla de la estación¦Na bilheteria da estação¦Alla biglietteria della stazione¦Au guichet de la gare
+¿Qué pasa con el tren?¦O que acontece com o trem?¦Cosa succede al treno?¦Que se passe-t-il avec le train ?
+No sale hoy¦Não sai hoje¦Oggi non parte¦Il ne part pas aujourd'hui
+Llega con retraso¦Chega com atraso¦Arriva in ritardo¦Il arrive en retard
+Ya salió¦Já saiu¦È già partito¦Il est déjà parti
+¿Qué boleto compra?¦Que passagem compra?¦Che biglietto compra?¦Quel billet achète-t-on ?
+Solo ida¦Só ida¦Solo andata¦Un aller simple
+Ida y vuelta¦Ida e volta¦Andata e ritorno¦Un aller-retour
+Tres maneras de interrumpir con respeto: {pt desculpe}, {it scusi}, {fr pardon}. Úsalas antes de cualquier pregunta a un desconocido.¦Três maneiras de interromper com respeito: {pt desculpe}, {it scusi}, {fr pardon}. Use antes de qualquer pergunta a um desconhecido.¦Tre modi di interrompere con rispetto: {pt desculpe}, {it scusi}, {fr pardon}. Usali prima di qualsiasi domanda a uno sconosciuto.¦Trois façons d'interrompre poliment : {pt desculpe}, {it scusi}, {fr pardon}. Utilise-les avant toute question à un inconnu.
+El tren {pt sai} en portugués, como en español. En italiano y francés {it parte}, {fr part}: ellos parten.¦O trem {pt sai} em português, como em espanhol. Em italiano e francês {it parte}, {fr part}: eles partem.¦Il treno {pt sai} in portoghese, come in spagnolo. In italiano e francese {it parte}, {fr part}.¦Le train {pt sai} en portugais, comme en espagnol : il « sort ». En italien et en français {it parte}, {fr part}.
+{it In ritardo} y {fr en retard} llevan dentro {es tardar}. El boleto se cuenta con el verbo ir: {fr un aller simple}, {it solo andata}.¦{it In ritardo} e {fr en retard} levam dentro o {es tardar}. A passagem se conta com o verbo ir: {fr un aller simple}, {it solo andata}.¦{it In ritardo} e {fr en retard} hanno dentro {es tardar}. Il biglietto si racconta con il verbo andare: {fr un aller simple}, {it solo andata}.¦{it In ritardo} et {fr en retard} contiennent {es tardar}. Le billet se dit avec le verbe aller : {fr un aller simple}, {it solo andata}.
+La foto de la abuela¦A foto da avó¦La foto della nonna¦La photo de la grand-mère
+En la cocina¦Na cozinha¦In cucina¦Dans la cuisine
+¿Dónde trabajaba el abuelo?¦Onde o avô trabalhava?¦Dove lavorava il nonno?¦Où travaillait le grand-père ?
+En un molino¦Em um moinho¦In un mulino¦Dans un moulin
+En una escuela¦Em uma escola¦In una scuola¦Dans une école
+En el mar¦No mar¦In mare¦En mer
+¿Qué hace todavía la tía?¦O que a tia ainda faz?¦Cosa fa ancora la zia?¦Que fait encore la tante ?
+Cocina¦Cozinha¦Cucina¦Elle cuisine
+Canta¦Canta¦Canta¦Elle chante
+Trabaja¦Trabalha¦Lavora¦Elle travaille
+La familia italiana va sin artículo, {it mio nonno}, {it mia madre}, {it mia zia}. Los ojos no son familia: {it i tuoi occhi}.¦A família italiana vai sem artigo, {it mio nonno}, {it mia madre}, {it mia zia}. Os olhos não são família: {it i tuoi occhi}.¦La famiglia italiana va senza articolo, {it mio nonno}, {it mia madre}, {it mia zia}. Gli occhi non sono famiglia: {it i tuoi occhi}.¦La famille italienne va sans article, {it mio nonno}, {it mia madre}, {it mia zia}. Les yeux ne sont pas de la famille : {it i tuoi occhi}.
+Todo lo que describe la foto va en imperfecto: {it era giovane}, {it lavorava}; {fr il était jeune}, {fr il travaillait}. No pasa nada, solo se mira.¦Tudo o que descreve a foto vai no imperfeito: {it era giovane}, {it lavorava}; {fr il était jeune}, {fr il travaillait}. Não acontece nada, só se olha.¦Tutto quello che descrive la foto va all'imperfetto: {it era giovane}, {it lavorava}; {fr il était jeune}, {fr il travaillait}. Non succede niente, si guarda e basta.¦Tout ce qui décrit la photo est à l'imparfait : {it era giovane}, {it lavorava} ; {fr il était jeune}, {fr il travaillait}. Il ne se passe rien, on regarde.
+La tía cumple {fr quatre-vingts ans}, cuatro veintes. En italiano, {it ottanta} pierde la vocal para no chocar con {it anni}: {it ottant'anni}.¦A tia faz {fr quatre-vingts ans}, quatro vintes. Em italiano, {it ottanta} perde a vogal para não se chocar com {it anni}: {it ottant'anni}.¦La zia compie {fr quatre-vingts ans}, quattro venti. In italiano, {it ottanta} perde la vocale per non scontrarsi con {it anni}: {it ottant'anni}.¦La tante fête ses {fr quatre-vingts ans}, quatre fois vingt. En italien, {it ottanta} perd sa voyelle pour ne pas heurter {it anni} : {it ottant'anni}.
+Una habitación para dos noches¦Um quarto para duas noites¦Una camera per due notti¦Une chambre pour deux nuits
+En la recepción de un hotel pequeño, tarde¦Na recepção de um hotel pequeno, tarde¦Alla reception di un piccolo albergo, tardi¦À la réception d'un petit hôtel, tard
+¿Cuántas noches se quedan?¦Quantas noites vão ficar?¦Quante notti si fermano?¦Combien de nuits restent-ils ?
+Una¦Uma¦Una¦Une
+Dos¦Duas¦Due¦Deux
+Tres¦Três¦Tre¦Trois
+¿Dónde está la contraseña?¦Onde está a senha?¦Dov'è la password?¦Où est le mot de passe ?
+En la llave¦Na chave¦Sulla chiave¦Sur la clé
+En la pared¦Na parede¦Sulla parete¦Sur le mur
+En el pasaporte¦No passaporte¦Sul passaporto¦Sur le passeport
+«Aquí está» cambia de forma: {pt aqui está}, {it eccola}, {fr la voilà}. El italiano y el francés pegan el pronombre, porque {it la camera} y {fr la chambre} son femeninas.¦Entregar algo muda de forma: {pt aqui está}, {it eccola}, {fr la voilà}. O italiano e o francês grudam o pronome, porque {it la camera} e {fr la chambre} são femininas.¦Consegnare qualcosa cambia forma: {pt aqui está}, {it eccola}, {fr la voilà}. L'italiano e il francese attaccano il pronome, perché {it la camera} e {fr la chambre} sono femminili.¦Remettre quelque chose change de forme : {pt aqui está}, {it eccola}, {fr la voilà}. L'italien et le français collent le pronom, parce que {it la camera} et {fr la chambre} sont féminins.
+Una {it camera} es una habitación, no una cámara de fotos: esa es {it macchina fotografica}.¦Uma {it camera} é um quarto, não uma câmera de fotos: essa é {it macchina fotografica}.¦Una {it camera} è una stanza, non un apparecchio per fare foto: quello è {it macchina fotografica}.¦Une {it camera} est une chambre, pas un appareil photo : celui-là est {it macchina fotografica}.
+¿Dónde está el museo?¦Onde fica o museu?¦Dov'è il museo?¦Où est le musée ?
+En la calle, con un mapa al revés¦Na rua, com um mapa de cabeça para baixo¦Per strada, con una mappa al contrario¦Dans la rue, avec un plan à l'envers
+¿Dónde hay que girar?¦Onde é preciso virar?¦Dove bisogna girare?¦Où faut-il tourner ?
+En la iglesia¦Na igreja¦Alla chiesa¦À l'église
+En el semáforo¦No semáforo¦Al semaforo¦Au feu
+En la plaza¦Na praça¦In piazza¦Sur la place
+¿Por qué no puede entrar en el museo?¦Por que não pode entrar no museu?¦Perché non può entrare nel museo?¦Pourquoi ne peut-on pas entrer au musée ?
+Está lejos¦Está longe¦È lontano¦Il est loin
+Es tarde¦É tarde¦È tardi¦Il est tard
+Los lunes cierra¦Fecha às segundas¦Il lunedì chiude¦Il ferme le lundi
+A un desconocido se le habla de usted: {pt vire}, {it giri}, {fr tournez}. A un amigo, {it gira} y {fr tourne}.¦Com um desconhecido, a forma de respeito: {pt vire}, {it giri}, {fr tournez}. Com um amigo, {it gira} e {fr tourne}.¦A uno sconosciuto si dà del Lei: {pt vire}, {it giri}, {fr tournez}. A un amico, {it gira} e {fr tourne}.¦Un inconnu, on le vouvoie : {pt vire}, {it giri}, {fr tournez}. Un ami, {it gira} et {fr tourne}.
+Los lugares en Brasil {pt ficam}: {pt o museu fica perto}. {pt Está} es para lo que cambia: {pt está fechado}.¦Os lugares no Brasil {pt ficam}: {pt o museu fica perto}. {pt Está} é para o que muda: {pt está fechado}.¦I luoghi in Brasile {pt ficam}: {pt o museu fica perto}. {pt Está} è per quello che cambia: {pt está fechado}.¦Les lieux au Brésil {pt ficam} : {pt o museu fica perto}. {pt Está} est pour ce qui change : {pt está fechado}.
+¿Me das tu número?¦Você me dá seu número?¦Mi dai il tuo numero?¦Tu me donnes ton numéro ?
+Después de clase, en la puerta¦Depois da aula, na porta¦Dopo la lezione, sulla porta¦Après le cours, à la porte
+¿Qué van a hacer el jueves?¦O que vão fazer na quinta?¦Cosa faranno giovedì?¦Que vont-ils faire jeudi ?
+Estudiar en la biblioteca¦Estudar na biblioteca¦Studiare in biblioteca¦Étudier à la bibliothèque
+Ir al cine¦Ir ao cinema¦Andare al cinema¦Aller au cinéma
+Visitar el pueblo de Irene¦Visitar a cidadezinha da Irene¦Visitare il paese di Irene¦Visiter le village d'Irene
+¿De dónde es Pablo?¦De onde é o Pablo?¦Di dov'è Pablo?¦D'où vient Pablo ?
+Del sur¦Do sul¦Del sud¦Du sud
+De la misma ciudad¦Da mesma cidade¦Della stessa città¦De la même ville
+De otro país¦De outro país¦Di un altro paese¦D'un autre pays
+«Hasta el jueves» se acorta en cada lengua: {pt até quinta}, {it a giovedì}, {fr à jeudi}.¦A despedida até um dia se encurta em cada língua: {pt até quinta}, {it a giovedì}, {fr à jeudi}.¦Il saluto fino a un giorno si accorcia in ogni lingua: {pt até quinta}, {it a giovedì}, {fr à jeudi}.¦Se dire au revoir jusqu'à un jour précis est court partout : {pt até quinta}, {it a giovedì}, {fr à jeudi}.
+En Brasil se contesta repitiendo el verbo: {pt você é nova?} {pt Sou}. {pt Você vem?} {pt Vou}.¦No Brasil se responde repetindo o verbo: {pt você é nova?} {pt Sou}. {pt Você vem?} {pt Vou}.¦In Brasile si risponde ripetendo il verbo: {pt você é nova?} {pt Sou}. {pt Você vem?} {pt Vou}.¦Au Brésil, on répond en répétant le verbe : {pt você é nova?} {pt Sou}. {pt Você vem?} {pt Vou}.
+Planes con lluvia¦Planos com chuva¦Piani con la pioggia¦Des projets sous la pluie
+Por teléfono, un sábado¦Por telefone, em um sábado¦Al telefono, un sabato¦Au téléphone, un samedi
+¿Qué van a hacer?¦O que vão fazer?¦Cosa faranno?¦Que vont-ils faire ?
+Ir a la playa¦Ir à praia¦Andare al mare¦Aller à la plage
+Ver una película¦Ver um filme¦Vedere un film¦Regarder un film
+Salir a cenar¦Sair para jantar¦Andare a cena fuori¦Sortir dîner
+¿Qué lleva el invitado al final?¦O que o convidado leva no final?¦Cosa porta l'invitato alla fine?¦Qu'apporte finalement l'invité ?
+La cena¦O jantar¦La cena¦Le dîner
+Sopa¦Sopa¦Zuppa¦De la soupe
+Helado¦Sorvete¦Gelato¦De la glace
+Cuatro futuros para la misma lluvia: {es va a llover}, {pt vai chover}, {it pioverà}, {fr il va pleuvoir}. Solo el italiano lo dice con una palabra.¦Quatro futuros para a mesma chuva: {es va a llover}, {pt vai chover}, {it pioverà}, {fr il va pleuvoir}. Só o italiano diz com uma palavra.¦Quattro futuri per la stessa pioggia: {es va a llover}, {pt vai chover}, {it pioverà}, {fr il va pleuvoir}. Solo l'italiano lo dice con una parola.¦Quatre futurs pour la même pluie : {es va a llover}, {pt vai chover}, {it pioverà}, {fr il va pleuvoir}. Seul l'italien le dit en un mot.
+Para proponer sin imponer, el condicional: {it potremmo}, {fr on pourrait}. El portugués hablado prefiere el imperfecto, {pt podíamos}.¦Para propor sem impor, o condicional: {it potremmo}, {fr on pourrait}. O português falado prefere o imperfeito, {pt podíamos}.¦Per proporre senza imporre, il condizionale: {it potremmo}, {fr on pourrait}. Il portoghese parlato preferisce l'imperfetto, {pt podíamos}.¦Pour proposer sans imposer, le conditionnel : {it potremmo}, {fr on pourrait}. Le portugais parlé préfère l'imparfait, {pt podíamos}.
+{fr Il y en a pour deux}: ahí está la {fr en} que recoge la sopa ya nombrada. El español la calla, {es hay para dos}.¦{fr Il y en a pour deux}: aí está o {fr en} que recolhe a sopa já citada. O espanhol a cala, {es hay para dos}.¦{fr Il y en a pour deux}: ecco la {fr en} che riprende la zuppa già nominata. Lo spagnolo la tace, {es hay para dos}.¦{fr Il y en a pour deux} : voilà le {fr en} qui reprend la soupe déjà citée. L'espagnol la tait, {es hay para dos}.
+Las llaves perdidas¦As chaves perdidas¦Le chiavi perse¦Les clés perdues
+Delante de la puerta de casa¦Em frente à porta de casa¦Davanti alla porta di casa¦Devant la porte de la maison
+¿Dónde estaban las llaves?¦Onde estavam as chaves?¦Dov'erano le chiavi?¦Où étaient les clés ?
+En la tienda¦Na loja¦Nel negozio¦Au magasin
+En el autobús¦No ônibus¦Sull'autobus¦Dans le bus
+En la chaqueta¦Na jaqueta¦Nella giacca¦Dans la veste
+¿Con qué pagó el autobús?¦Com que pagou o ônibus?¦Con cosa ha pagato l'autobus?¦Avec quoi a-t-on payé le bus ?
+Con tarjeta¦Com cartão¦Con la carta¦Par carte
+Con monedas¦Com moedas¦Con le monete¦Avec des pièces
+Sigue el rastro de las llaves: {es las viste}, {pt as viu}, {it le hai viste}, {fr les as-tu vues}. En las dos últimas, el participio está en femenino plural porque habla de ellas.¦Siga o rastro das chaves: {es las viste}, {pt as viu}, {it le hai viste}, {fr les as-tu vues}. Nas duas últimas, o particípio está no feminino plural porque fala delas.¦Segui la traccia delle chiavi: {es las viste}, {pt as viu}, {it le hai viste}, {fr les as-tu vues}. Nelle ultime due, il participio è al femminile plurale perché parla di loro.¦Suis la piste des clés : {es las viste}, {pt as viu}, {it le hai viste}, {fr les as-tu vues}. Dans les deux dernières, le participe est au féminin pluriel parce qu'il parle d'elles.
+{it Eccole!} y {fr les voilà !}: ¡aquí están! Al italiano se le pega el pronombre detrás y al francés, delante.¦{it Eccole!} e {fr les voilà !}: aqui estão! No italiano o pronome gruda atrás e no francês, na frente.¦{it Eccole!} e {fr les voilà !}: trovate! All'italiano il pronome si attacca dietro e al francese, davanti.¦{it Eccole!} et {fr les voilà !} : trouvées ! En italien, le pronom se colle derrière et en français, devant.
+{it Meno male} es «menos mal», palabra por palabra. El portugués dice {pt ainda bem}, y el francés, {fr heureusement}.¦{it Meno male} é o «menos mal» espanhol, palavra por palavra. O português diz {pt ainda bem}, e o francês, {fr heureusement}.¦{it Meno male} è «menos mal» in spagnolo, parola per parola. Il portoghese dice {pt ainda bem}, e il francese, {fr heureusement}.¦{it Meno male} est « moins mal », mot à mot. Le portugais dit {pt ainda bem}, et le français, {fr heureusement}.
+Un kilo de tomates¦Um quilo de tomates¦Un chilo di pomodori¦Un kilo de tomates
+En un puesto del mercado, el sábado¦Em uma barraca do mercado, no sábado¦A una bancarella del mercato, il sabato¦À un étal du marché, le samedi
+¿Cuánto cuestan dos cajas de fresas?¦Quanto custam duas caixas de morangos?¦Quanto costano due cestini di fragole?¦Combien coûtent deux barquettes de fraises ?
+Siete¦Sete¦Sette¦Sept
+Ocho¦Oito¦Otto¦Huit
+Cuatro¦Quatro¦Quattro¦Quatre
+¿Qué pide antes de pagar?¦O que pede antes de pagar?¦Cosa chiede prima di pagare?¦Que demande-t-on avant de payer ?
+Probar las fresas¦Provar os morangos¦Assaggiare le fragole¦Goûter les fraises
+Una bolsa¦Uma sacola¦Una borsa¦Un sac
+Fíjate en cómo cada lengua resuelve «deme dos»: {pt me dê duas}, {it me ne dia due}, {fr donnez-m'en deux}. En italiano y en francés, {it ne} y {fr en} hacen el trabajo de «de ellas».¦Repare em como cada língua resolve a quantidade: {pt me dê duas}, {it me ne dia due}, {fr donnez-m'en deux}. Em italiano e em francês, {it ne} e {fr en} fazem o trabalho de «delas».¦Nota come ogni lingua risolve la quantità: {pt me dê duas}, {it me ne dia due}, {fr donnez-m'en deux}. In italiano e in francese, {it ne} e {fr en} fanno il lavoro di «di esse».¦Remarque comment chaque langue règle la quantité : {pt me dê duas}, {it me ne dia due}, {fr donnez-m'en deux}. En italien et en français, {it ne} et {fr en} font le travail de « de celles-ci ».
+{it Altro?} y {fr et avec ça ?} son las preguntas de todo vendedor. Para terminar, {pt é só}, {it basta così}, {fr ce sera tout}.¦{it Altro?} e {fr et avec ça ?} são as perguntas de todo vendedor. Para terminar, {pt é só}, {it basta così}, {fr ce sera tout}.¦{it Altro?} e {fr et avec ça ?} sono le domande di ogni venditore. Per finire, {pt é só}, {it basta così}, {fr ce sera tout}.¦{it Altro?} et {fr et avec ça ?} sont les questions de tout vendeur. Pour finir, {pt é só}, {it basta così}, {fr ce sera tout}.
+Me queda grande¦Fica grande em mim¦Mi sta grande¦C'est trop grand pour moi
+En una tienda de ropa, en rebajas¦Em uma loja de roupas, em liquidação¦In un negozio di vestiti, durante i saldi¦Dans un magasin de vêtements, pendant les soldes
+¿Por qué no se lleva la chaqueta azul?¦Por que não leva a jaqueta azul?¦Perché non prende la giacca blu?¦Pourquoi ne pas prendre la veste bleue ?
+Es cara¦É cara¦È cara¦Elle est chère
+Le queda grande¦Fica grande¦Gli sta grande¦Elle est trop grande
+No le gusta el color¦Não gosta da cor¦Il colore non piace¦La couleur ne plaît pas
+¿Qué necesita para cambiarla?¦De que precisa para trocá-la?¦Cosa serve per cambiarla?¦Que faut-il pour l'échanger ?
+El recibo¦Da nota¦Lo scontrino¦Le ticket
+A su hermana¦Da irmã¦Sua sorella¦Sa sœur
+La bolsa¦Da sacola¦La borsa¦Le sac
+Que algo te quede bien es {pt ficar bem}, {it stare bene} y {fr aller bien}: {pt ficou bem em você}, {it ti sta bene}, {fr ça te va bien}.¦Uma roupa que cai bem é {pt ficar bem}, {it stare bene} e {fr aller bien}: {pt ficou bem em você}, {it ti sta bene}, {fr ça te va bien}.¦Un vestito che va bene è {pt ficar bem}, {it stare bene} e {fr aller bien}: {pt ficou bem em você}, {it ti sta bene}, {fr ça te va bien}.¦Un vêtement qui convient, c'est {pt ficar bem}, {it stare bene} et {fr aller bien} : {pt ficou bem em você}, {it ti sta bene}, {fr ça te va bien}.
+{it Ce l'ha?} es «¿la tiene?» con un {it ce} que no se traduce, pero que un italiano nunca olvida: {it ce l'ho}, lo tengo.¦{it Ce l'ha?} pergunta se alguém tem a coisa, com um {it ce} que não se traduz, mas que um italiano nunca esquece: {it ce l'ho}, eu tenho.¦{it Ce l'ha?} chiede se qualcuno possiede la cosa, con un {it ce} che non si traduce, ma che un italiano non dimentica mai: {it ce l'ho}.¦{it Ce l'ha?} veut dire « vous l'avez ? » avec un {it ce} qui ne se traduit pas, mais qu'un Italien n'oublie jamais : {it ce l'ho}, je l'ai.
+Una mesa para seis¦Uma mesa para seis¦Un tavolo per sei¦Une table pour six
+Por teléfono, con mucho ruido de fondo¦Por telefone, com muito barulho de fundo¦Al telefono, con molto rumore di fondo¦Au téléphone, avec beaucoup de bruit de fond
+¿A qué hora es la reserva?¦A que horas é a reserva?¦A che ora è la prenotazione?¦À quelle heure est la réservation ?
+A las diez¦Às dez¦Alle dieci¦À dix heures
+¿Cuántos serán?¦Quantos serão?¦Quanti saranno?¦Combien seront-ils ?
+Seis¦Seis¦Sei¦Six
+Para pedir con educación, cada una tiene su tiempo: el imperfecto en {es quería} y {pt queria}; el condicional en {it vorrei} y {fr je voudrais}.¦Para pedir com educação, cada uma tem seu tempo: o imperfeito em {es quería} e {pt queria}; o condicional em {it vorrei} e {fr je voudrais}.¦Per chiedere con educazione, ognuna ha il suo tempo: l'imperfetto in {es quería} e {pt queria}; il condizionale in {it vorrei} e {fr je voudrais}.¦Pour demander poliment, chacune a son temps : l'imparfait avec {es quería} et {pt queria} ; le conditionnel avec {it vorrei} et {fr je voudrais}.
+En un restaurante italiano se reserva {it un tavolo}, en masculino. {it La tavola} es la mesa puesta: {it a tavola!}, ¡a comer!¦Em um restaurante italiano se reserva {it un tavolo}, no masculino. {it La tavola} é a mesa posta: {it a tavola!}, vamos comer!¦In un ristorante italiano si prenota {it un tavolo}, al maschile. {it La tavola} è quella apparecchiata: {it a tavola!}¦Dans un restaurant italien, on réserve {it un tavolo}, au masculin. {it La tavola} est la table mise : {it a tavola!}, à table !
+¿Qué tal el fin de semana?¦Como foi o fim de semana?¦Com'è andato il fine settimana?¦Alors, ce week-end ?
+Lunes por la mañana, junto a la cafetera¦Segunda de manhã, ao lado da cafeteira¦Lunedì mattina, vicino alla macchinetta del caffè¦Lundi matin, près de la machine à café
+¿Dónde durmieron al final?¦Onde dormiram no final?¦Dove hanno dormito alla fine?¦Où ont-ils finalement dormi ?
+En el carro¦No carro¦In macchina¦Dans la voiture
+En un hotel¦Em um hotel¦In un albergo¦À l'hôtel
+¿Qué trajo la compañera?¦O que a colega trouxe?¦Cosa ha portato la collega?¦Qu'a apporté la collègue ?
+Café¦Café¦Caffè¦Du café
+Una película¦Um filme¦Un film¦Un film
+Comida para compartir¦Comida para dividir¦Cibo da condividere¦De quoi manger à partager
+{es Tienda} de campaña es {pt barraca}, {it tenda} y {fr tente}. En Italia, {it la tenda} es también la cortina.¦A {es Tienda} de campaña é {pt barraca}, {it tenda} e {fr tente}. Na Itália, {it la tenda} também é a cortina.¦La {es Tienda} de campaña è {pt barraca}, {it tenda} e {fr tente}. In Italia, {it la tenda} è anche quella della finestra.¦La {es Tienda} de campaña est {pt barraca}, {it tenda} et {fr tente}. En Italie, {it la tenda} est aussi le rideau.
+«Jugábamos cuando se cayó»: el fondo en imperfecto y el golpe en pasado. El italiano y el portugués suelen alargar el fondo: {it stavamo giocando}, {pt estávamos jogando}.¦O fundo no imperfeito e o golpe no passado. O italiano e o português costumam alongar o fundo: {it stavamo giocando}, {pt estávamos jogando}.¦Lo sfondo all'imperfetto e il colpo al passato. L'italiano e il portoghese di solito allungano lo sfondo: {it stavamo giocando}, {pt estávamos jogando}.¦Le décor à l'imparfait et le choc au passé. L'italien et le portugais allongent souvent le décor : {it stavamo giocando}, {pt estávamos jogando}.
+Cuatro lenguas¦Quatro línguas¦Quattro lingue¦Quatre langues
+En una entrevista de trabajo¦Em uma entrevista de emprego¦A un colloquio di lavoro¦À un entretien d'embauche
+¿Cómo evita confundir las lenguas?¦Como evita confundir as línguas?¦Come evita di confondere le lingue?¦Comment éviter de confondre les langues ?
+Estudia todas el mismo día¦Estuda todas no mesmo dia¦Le studia tutte lo stesso giorno¦Les étudier toutes le même jour
+Espera a que una sea fuerte¦Espera que uma esteja forte¦Aspetta che una sia forte¦Attendre qu'une soit solide
+No escribe nunca¦Não escreve nunca¦Non scrive mai¦Ne jamais écrire
+¿Cuándo podría empezar?¦Quando poderia começar?¦Quando potrebbe cominciare?¦Quand serait-ce possible de commencer ?
+Al terminar el mes¦No fim do mês¦Alla fine del mese¦À la fin du mois
+En un año¦Daqui a um ano¦Tra un anno¦Dans un an
+Es una entrevista, y se nota en los pronombres: {it Le} con mayúscula, {fr vous}. En Brasil, {pt você} vale para una empresa y para un amigo.¦É uma entrevista, e se nota nos pronomes: {it Le} com maiúscula, {fr vous}. No Brasil, {pt você} vale para uma empresa e para um amigo.¦È un colloquio, e si nota nei pronomi: {it Le} con la maiuscola, {fr vous}. In Brasile, {pt você} vale per un'azienda e per un amico.¦C'est un entretien, et ça se voit dans les pronoms : {it Le} avec une majuscule, {fr vous}. Au Brésil, {pt você} vaut pour une entreprise et pour un ami.
+{pt Se lhe oferecêssemos}, {it se Le offrissimo}, {fr si nous vous proposions}: la condición imaginada. La oferta todavía no existe.¦{pt Se lhe oferecêssemos}, {it se Le offrissimo}, {fr si nous vous proposions}: a condição imaginada. A oferta ainda não existe.¦{pt Se lhe oferecêssemos}, {it se Le offrissimo}, {fr si nous vous proposions}: la condizione immaginata. L'offerta non esiste ancora.¦{pt Se lhe oferecêssemos}, {it se Le offrissimo}, {fr si nous vous proposions} : la condition imaginée. L'offre n'existe pas encore.
+{es En cuanto termine} lleva subjuntivo en español, y futuro de subjuntivo en portugués, {pt assim que terminar}. El francés esquiva el problema con un nombre: {fr dès la fin du mois}.¦{es En cuanto termine} leva subjuntivo em espanhol, e futuro do subjuntivo em português, {pt assim que terminar}. O francês escapa do problema com um nome: {fr dès la fin du mois}.¦{es En cuanto termine} vuole il congiuntivo in spagnolo, e il futuro del congiuntivo in portoghese, {pt assim que terminar}. Il francese schiva il problema con un nome: {fr dès la fin du mois}.¦{es En cuanto termine} prend le subjonctif en espagnol, et le futur du subjonctif en portugais, {pt assim que terminar}. Le français esquive le problème avec un nom : {fr dès la fin du mois}.
+Se alquila apartamento¦Aluga-se apartamento¦Affittasi appartamento¦Appartement à louer
+Una visita a un apartamento, con la propietaria¦Uma visita a um apartamento, com a proprietária¦Una visita a un appartamento, con la proprietaria¦La visite d'un appartement, avec la propriétaire
+¿Qué está incluido en el alquiler?¦O que está incluído no aluguel?¦Cosa è incluso nell'affitto?¦Qu'est-ce qui est compris dans le loyer ?
+El agua¦A água¦L'acqua¦L'eau
+La luz¦A luz¦La luce¦L'électricité
+Todo¦Tudo¦Tutto¦Tout
+¿Por qué hay algo de prisa?¦Por que há um pouco de pressa?¦Perché c'è un po' di fretta?¦Pourquoi faut-il se dépêcher un peu ?
+Otra persona lo quiere¦Outra pessoa quer o apartamento¦Un'altra persona lo vuole¦Quelqu'un d'autre le veut
+La dueña se va de viaje¦A dona vai viajar¦La proprietaria parte per un viaggio¦La propriétaire part en voyage
+El precio va a subir¦O preço vai subir¦Il prezzo salirà¦Le prix va monter
+«Da a» se traduce igual en las cuatro: {pt dá para}, {it dà su}, {fr donne sur}. Las ventanas romances no miran: dan.¦A janela que olha para a rua se diz igual nas quatro: {pt dá para}, {it dà su}, {fr donne sur}. As janelas românicas não olham: dão.¦La finestra che guarda sulla strada si dice uguale in tutte e quattro: {pt dá para}, {it dà su}, {fr donne sur}. Le finestre romanze non guardano: danno.¦La fenêtre qui regarde la rue se dit pareil dans les quatre : {pt dá para}, {it dà su}, {fr donne sur}. Les fenêtres romanes ne regardent pas : elles donnent.
+«Pensarlo» esconde la partícula del verbo: {it pensarci}, {fr y réfléchir}. En portugués basta {pt pensar}.¦Pensar no assunto esconde a partícula do verbo: {it pensarci}, {fr y réfléchir}. Em português basta {pt pensar}.¦Rifletterci nasconde la particella del verbo: {it pensarci}, {fr y réfléchir}. In portoghese basta {pt pensar}.¦L'idée cache la particule du verbe : {it pensarci}, {fr y réfléchir}. En portugais, {pt pensar} suffit.
+Mira la frase larga del final, {it vuole che glielo tenga}, {fr veut que je le lui garde}: subjuntivo y dos pronombres. Si la entiendes al oírla, estás en B1 de sobra.¦Olhe a frase longa do final, {it vuole che glielo tenga}, {fr veut que je le lui garde}: subjuntivo e dois pronomes. Se você a entende ao ouvi-la, está no B1 com folga.¦Guarda la frase lunga del finale, {it vuole che glielo tenga}, {fr veut que je le lui garde}: congiuntivo e due pronomi. Se la capisci ascoltandola, sei al B1 e oltre.¦Regarde la longue phrase de la fin, {it vuole che glielo tenga}, {fr veut que je le lui garde} : subjonctif et deux pronoms. Si tu la comprends à l'oreille, tu es largement au B1.
+Tres noches sin dormir¦Três noites sem dormir¦Tre notti senza dormire¦Trois nuits sans dormir
+En la consulta de la médica¦No consultório da médica¦Nello studio della dottoressa¦Chez le médecin
+¿Desde cuándo no duerme?¦Desde quando não dorme?¦Da quando non dorme?¦Depuis quand ne dort-on plus ?
+Desde hace tres noches¦Há três noites¦Da tre notti¦Depuis trois nuits
+Desde hace dos semanas¦Há duas semanas¦Da due settimane¦Depuis deux semaines
+Desde ayer¦Desde ontem¦Da ieri¦Depuis hier
+¿Qué le aconseja la médica?¦O que a médica aconselha?¦Cosa consiglia la dottoressa?¦Que conseille la médecin ?
+Dejar el celular en otra habitación¦Deixar o celular em outro quarto¦Lasciare il cellulare in un'altra stanza¦Laisser le portable dans une autre pièce
+Tomar pastillas¦Tomar comprimidos¦Prendere pastiglie¦Prendre des cachets
+Cambiar de trabajo¦Mudar de trabalho¦Cambiare lavoro¦Changer de travail
+Tres maneras de medir lo que dura: {pt há três noites que}, {it sono tre notti che}, {fr ça fait trois nuits que}. El verbo va en presente en todas, porque el problema sigue.¦Três maneiras de medir o que dura: {pt há três noites que}, {it sono tre notti che}, {fr ça fait trois nuits que}. O verbo vai no presente em todas, porque o problema continua.¦Tre modi di misurare quello che dura: {pt há três noites que}, {it sono tre notti che}, {fr ça fait trois nuits que}. Il verbo va al presente in tutte, perché il problema continua.¦Trois façons de mesurer ce qui dure : {pt há três noites que}, {it sono tre notti che}, {fr ça fait trois nuits que}. Le verbe est au présent dans toutes, parce que le problème continue.
+El consejo cambia de forma: el español y el portugués usan {es que} y subjuntivo; {it Le consiglio di} y {fr je vous conseille de}, un infinitivo.¦O conselho muda de forma: o espanhol e o português usam {es que} e subjuntivo; {it Le consiglio di} e {fr je vous conseille de}, um infinitivo.¦Il consiglio cambia forma: lo spagnolo e il portoghese usano {es que} e congiuntivo; {it Le consiglio di} e {fr je vous conseille de}, un infinito.¦Le conseil change de forme : l'espagnol et le portugais utilisent {es que} et le subjonctif ; {it Le consiglio di} et {fr je vous conseille de}, un infinitif.
+La esperanza del final tiene su palabra en cada lengua: {pt tomara que}, {it speriamo che}, {fr pourvu que}.¦A esperança do final tem sua palavra em cada língua: {pt tomara que}, {it speriamo che}, {fr pourvu que}.¦La speranza della fine ha la sua parola in ogni lingua: {pt tomara que}, {it speriamo che}, {fr pourvu que}.¦L'espoir de la fin a son mot dans chaque langue : {pt tomara que}, {it speriamo che}, {fr pourvu que}.
+No quise decir eso¦Eu não quis dizer isso¦Non volevo dire questo¦Ce n'est pas ce que je voulais dire
+Dos amigas, por teléfono, después de una fiesta¦Duas amigas, por telefone, depois de uma festa¦Due amiche, al telefono, dopo una festa¦Deux amies, au téléphone, après une fête
+¿Por qué estaba molesta?¦Por que estava chateada?¦Perché era offesa?¦Pourquoi était-elle vexée ?
+Por una broma sobre su cocina¦Por uma piada sobre sua comida¦Per una battuta sulla sua cucina¦Pour une blague sur sa cuisine
+Porque nadie la llamó¦Porque ninguém ligou para ela¦Perché nessuno l'ha chiamata¦Parce que personne ne l'a appelée
+Porque llegó tarde¦Porque chegou tarde¦Perché è arrivata tardi¦Parce qu'elle est arrivée en retard
+¿Cómo termina la llamada?¦Como termina a ligação?¦Come finisce la telefonata?¦Comment se termine l'appel ?
+En paz y con otra broma¦Em paz e com outra piada¦In pace e con un'altra battuta¦En paix et avec une autre blague
+Con un grito¦Com um grito¦Con un urlo¦Par un cri
+Sin acuerdo¦Sem acordo¦Senza accordo¦Sans accord
+«Querer decir» es de todas: {pt querer dizer}, {it voler dire}, {fr vouloir dire}. Sirve para aclarar y para preguntar qué significa una palabra.¦O «querer decir» espanhol é de todas: {pt querer dizer}, {it voler dire}, {fr vouloir dire}. Serve para esclarecer e para perguntar o que uma palavra significa.¦Il «querer decir» spagnolo è di tutte: {pt querer dizer}, {it voler dire}, {fr vouloir dire}. Serve per chiarire e per chiedere cosa significa una parola.¦Le « querer decir » espagnol est partout : {pt querer dizer}, {it voler dire}, {fr vouloir dire}. Il sert à préciser et à demander le sens d'un mot.
+Aquí están el reproche hacia uno mismo, {it non avrei dovuto dirlo}, {fr je n'aurais pas dû le dire}, y la alegría por algo ya hecho, {it che tu abbia chiamato}, {fr que tu aies appelé}.¦Aqui estão a recriminação a si mesmo, {it non avrei dovuto dirlo}, {fr je n'aurais pas dû le dire}, e a alegria por algo já feito, {it che tu abbia chiamato}, {fr que tu aies appelé}.¦Ecco il rimprovero verso se stessi, {it non avrei dovuto dirlo}, {fr je n'aurais pas dû le dire}, e la gioia per qualcosa di già fatto, {it che tu abbia chiamato}, {fr que tu aies appelé}.¦Voici le reproche envers soi-même, {it non avrei dovuto dirlo}, {fr je n'aurais pas dû le dire}, et la joie pour quelque chose de déjà fait, {it che tu abbia chiamato}, {fr que tu aies appelé}.
+{pt Combinado}, {it affare fatto}, {fr marché conclu}: para cerrar un plan entre amigos.¦{pt Combinado}, {it affare fatto}, {fr marché conclu}: para fechar um plano entre amigos.¦{pt Combinado}, {it affare fatto}, {fr marché conclu}: per chiudere un piano tra amici.¦{pt Combinado}, {it affare fatto}, {fr marché conclu} : pour conclure un projet entre amis.
+Hace un ruido raro¦Faz um barulho estranho¦Fa un rumore strano¦Elle fait un drôle de bruit
+En el taller mecánico, un viernes por la tarde¦Na oficina, em uma sexta à tarde¦In officina, un venerdì pomeriggio¦Au garage, un vendredi après-midi
+¿Cuándo hace el ruido?¦Quando faz o barulho?¦Quando fa il rumore?¦Quand fait-elle ce bruit ?
+Al frenar¦Ao frear¦Quando frena¦En freinant
+Al girar¦Ao virar¦Quando gira¦En tournant
+Al arrancar¦Ao dar partida¦Quando si accende¦En démarrant
+¿Cuánto tardará si son los discos?¦Quanto vai demorar se forem os discos?¦Quanto ci vorrà se sono i dischi?¦Combien de temps faudra-t-il si ce sont les disques ?
+Hasta mañana¦Até amanhã¦Fino a domani¦Jusqu'à demain
+Una hora¦Uma hora¦Un'ora¦Une heure
+Hasta el miércoles¦Até quarta¦Fino a mercoledì¦Jusqu'à mercredi
+¿Qué pide el cliente antes de nada?¦O que o cliente pede antes de tudo?¦Cosa chiede il cliente prima di tutto?¦Que demande le client avant tout ?
+Saber cuánto costará¦Saber quanto vai custar¦Sapere quanto costerà¦Savoir combien ça coûtera
+Un carro prestado¦Um carro emprestado¦Una macchina in prestito¦Une voiture de prêt
+El presupuesto de un arreglo es {pt orçamento}, {it preventivo} y {fr devis}: tres palabras que no se parecen y que salen caras si no las sabes.¦O orçamento de um conserto é {pt orçamento}, {it preventivo} e {fr devis}: três palavras que não se parecem e que saem caras se você não as sabe.¦Il preventivo di una riparazione è {pt orçamento}, {it preventivo} e {fr devis}: tre parole che non si somigliano e che costano care se non le sai.¦Le devis d'une réparation est {pt orçamento}, {it preventivo} et {fr devis} : trois mots qui ne se ressemblent pas et qui coûtent cher quand on ne les connaît pas.
+«Habría que»: {pt seria preciso}, {it bisognerebbe}, {fr il faudrait}. La obligación en condicional, para no asustar al cliente.¦A obrigação no condicional, para não assustar o cliente: {pt seria preciso}, {it bisognerebbe}, {fr il faudrait}.¦L'obbligo al condizionale, per non spaventare il cliente: {pt seria preciso}, {it bisognerebbe}, {fr il faudrait}.¦L'obligation au conditionnel, pour ne pas effrayer le client : {pt seria preciso}, {it bisognerebbe}, {fr il faudrait}.
+{it Ci vorrebbe} es «haría falta» o «tardaría»: el tiempo, en italiano, «se quiere».¦{it Ci vorrebbe} fala do que faria falta ou do que demoraria: o tempo, em italiano, «se quer».¦{it Ci vorrebbe} parla di quello che servirebbe o del tempo necessario: il tempo, in italiano, «si vuole».¦{it Ci vorrebbe} veut dire « il faudrait » : le temps, en italien, « se veut ».
+Se cerró la puerta¦A porta se fechou¦La porta si è chiusa¦La porte s'est fermée
+En el mostrador del aeropuerto, sin aliento¦No balcão do aeroporto, sem fôlego¦Al banco dell'aeroporto, senza fiato¦Au comptoir de l'aéroport, à bout de souffle
+¿Por qué llega tarde la pasajera?¦Por que a passageira chega tarde?¦Perché la passeggera arriva tardi?¦Pourquoi la passagère arrive-t-elle en retard ?
+Había tráfico¦Havia trânsito¦C'era traffico¦Il y avait de la circulation
+Su otro vuelo se retrasó¦Seu outro voo atrasou¦L'altro volo era in ritardo¦Son autre vol a eu du retard
+Se durmió¦Ela dormiu demais¦Si è addormentata¦Elle s'est endormie
+¿Por qué no paga el nuevo vuelo?¦Por que não paga o novo voo?¦Perché non paga il nuovo volo?¦Pourquoi ne paie-t-elle pas le nouveau vol ?
+Los dos estaban en una sola reserva¦Os dois estavam em uma só reserva¦Erano tutti e due in una sola prenotazione¦Les deux étaient sur une seule réservation
+Es muy barato¦É muito barato¦È molto economico¦Il est très bon marché
+Conoce a la empleada¦Conhece a funcionária¦Conosce l'impiegata¦Elle connaît l'employée
+¿Qué pasó con la maleta?¦O que aconteceu com a mala?¦Cosa è successo alla valigia?¦Qu'est devenue la valise ?
+Se perdió¦Se perdeu¦Si è persa¦Elle s'est perdue
+Está en el hotel¦Está no hotel¦È in albergo¦Elle est à l'hôtel
+Se fue en el avión¦Foi no avião¦È partita con l'aereo¦Elle est partie avec l'avion
+«Sin que usted pague»: {pt sem que a senhora pague}, {it senza che Lei paghi}, {fr sans que vous payiez}. Subjuntivo en las cuatro.¦Sem custo para a passageira: {pt sem que a senhora pague}, {it senza che Lei paghi}, {fr sans que vous payiez}. Subjuntivo nas quatro.¦Senza costi per la passeggera: {pt sem que a senhora pague}, {it senza che Lei paghi}, {fr sans que vous payiez}. Congiuntivo in tutte e quattro.¦Sans frais pour la passagère : {pt sem que a senhora pague}, {it senza che Lei paghi}, {fr sans que vous payiez}. Subjonctif dans les quatre.
+«Una vez cerrada la puerta» es italiano y francés de aeropuerto: {it una volta chiusa la porta}, {fr une fois la porte fermée}.¦Italiano e francês de aeroporto: {it una volta chiusa la porta}, {fr une fois la porte fermée}.¦Italiano e francese da aeroporto: {it una volta chiusa la porta}, {fr une fois la porte fermée}.¦De l'italien et du français d'aéroport : {it una volta chiusa la porta}, {fr une fois la porte fermée}.
+Me temo que: {pt receio que}, {it temo che}, {fr je crains que}. En francés, detrás viene a veces un {fr ne} de adorno que no niega nada; aquí hay {fr pas}, y entonces sí.¦Dar uma má notícia: {pt receio que}, {it temo che}, {fr je crains que}. Em francês, atrás às vezes vem um {fr ne} de enfeite que não nega nada; aqui há {fr pas}, e então nega, sim.¦Dare una brutta notizia: {pt receio que}, {it temo che}, {fr je crains que}. In francese, dietro a volte viene un {fr ne} decorativo che non nega niente; qui c'è {fr pas}, e allora nega davvero.¦Annoncer une mauvaise nouvelle : {pt receio que}, {it temo che}, {fr je crains que}. En français, il vient parfois derrière un {fr ne} décoratif qui ne nie rien ; ici il y a {fr pas}, et là, si.
+¿Tú qué harías?¦O que você faria?¦Tu cosa faresti?¦Toi, tu ferais quoi ?
+Dos amigas, un banco del parque y una oferta de trabajo¦Duas amigas, um banco do parque e uma oferta de trabalho¦Due amiche, una panchina del parco e un'offerta di lavoro¦Deux amies, un banc du parc et une offre d'emploi
+¿Qué duda tiene?¦Que dúvida ela tem?¦Che dubbio ha?¦De quoi doute-t-elle ?
+Si aceptar un trabajo lejos¦Se aceita um trabalho longe¦Se accettare un lavoro lontano¦D'accepter un travail loin
+Si dejar a su novio¦Se deixa o namorado¦Se lasciare il suo ragazzo¦De quitter son copain
+Si comprar una casa¦Se compra uma casa¦Se comprare una casa¦D'acheter une maison
+¿Qué le aconseja su amiga?¦O que a amiga aconselha?¦Cosa le consiglia l'amica?¦Que lui conseille son amie ?
+Decir que sí ya¦Dizer que sim já¦Dire di sì subito¦De dire oui tout de suite
+Conocer la vida diaria de allí¦Conhecer a vida diária de lá¦Conoscere la vita quotidiana di là¦De découvrir la vie quotidienne là-bas
+Pedir más dinero¦Pedir mais dinheiro¦Chiedere più soldi¦De demander plus d'argent
+¿Qué promete al final?¦O que promete no final?¦Cosa promette alla fine?¦Que promet-elle à la fin ?
+Mudarse también¦Mudar-se também¦Trasferirsi anche lei¦De déménager aussi
+Llamarla cada día¦Ligar para ela todo dia¦Chiamarla ogni giorno¦De l'appeler chaque jour
+Visitarla todos los meses¦Visitá-la todos os meses¦Andare a trovarla ogni mese¦De lui rendre visite tous les mois
+«Si yo fuera tú»: {pt se eu fosse você}, {fr si j'étais toi}. El italiano se mete dentro del otro: {it se fossi in te}.¦Pôr-se no lugar do outro: {pt se eu fosse você}, {fr si j'étais toi}. O italiano entra dentro do outro: {it se fossi in te}.¦Mettersi al posto dell'altro: {pt se eu fosse você}, {fr si j'étais toi}. L'italiano si mette dentro l'altro: {it se fossi in te}.¦Se mettre à la place de l'autre : {pt se eu fosse você}, {fr si j'étais toi}. L'italien entre dans l'autre : {it se fossi in te}.
+{it Andarci e pentirmene}: {it ci} es el lugar y {it ne}, de eso. Dos palabritas que en español se callan.¦{it Andarci e pentirmene}: {it ci} é o lugar e {it ne}, disso. Duas palavrinhas que em espanhol se calam.¦{it Andarci e pentirmene}: {it ci} è il luogo e {it ne}, di quello. Due paroline che in spagnolo si tacciono.¦{it Andarci e pentirmene} : {it ci} est le lieu et {it ne}, « de ça ». Deux petits mots que l'espagnol tait.
+«Que sepas que»: {pt fique sabendo que}, {it sappi che}, {fr sache que}. Sirve para prometer y para avisar.¦Avisar com carinho: {pt fique sabendo que}, {it sappi che}, {fr sache que}. Serve para prometer e para alertar.¦Avvisare con affetto: {pt fique sabendo que}, {it sappi che}, {fr sache que}. Serve per promettere e per mettere in guardia.¦Prévenir avec affection : {pt fique sabendo que}, {it sappi che}, {fr sache que}. Ça sert à promettre et à avertir.
+El vuelo cancelado¦O voo cancelado¦Il volo cancellato¦Le vol annulé
+En el mostrador de una aerolínea¦No balcão de uma companhia aérea¦Al banco di una compagnia aerea¦Au comptoir d'une compagnie aérienne
+¿Qué condición pone el pasajero?¦Que condição o passageiro põe?¦Che condizione pone il passeggero?¦Quelle condition pose le passager ?
+Que paguen el hotel¦Que paguem o hotel¦Che paghino l'albergo¦Qu'on paie l'hôtel
+Que le den primera clase¦Que lhe deem primeira classe¦Che gli diano la prima classe¦Qu'on lui donne la première classe
+Salir hoy mismo¦Sair hoje mesmo¦Partire oggi stesso¦Partir aujourd'hui même
+¿Qué habría hecho de saberlo antes?¦O que teria feito se soubesse antes?¦Cosa avrebbe fatto sapendolo prima?¦Qu'aurait-il fait s'il l'avait su avant ?
+Tomar el tren¦Pegar o trem¦Prendere il treno¦Prendre le train
+Quedarse en casa¦Ficar em casa¦Restare a casa¦Rester chez lui
+Alquilar un auto¦Alugar um carro¦Noleggiare un'auto¦Louer une voiture
+Observa la escalera de cortesía: nadie grita y todo se pide en condicional, {pt gostaria que}, {it vorrei che}, {fr j'aimerais que}. En una reclamación, la gramática vale más que el volumen.¦Observe a escada de cortesia: ninguém grita e tudo se pede no condicional, {pt gostaria que}, {it vorrei che}, {fr j'aimerais que}. Em uma reclamação, a gramática vale mais que o volume.¦Osserva la scala della cortesia: nessuno urla e tutto si chiede al condizionale, {pt gostaria que}, {it vorrei che}, {fr j'aimerais que}. In un reclamo, la grammatica vale più del volume.¦Observe l'échelle de la politesse : personne ne crie et tout se demande au conditionnel, {pt gostaria que}, {it vorrei che}, {fr j'aimerais que}. Dans une réclamation, la grammaire vaut plus que le volume.
+Tres condiciones con letra pequeña: {pt desde que}, {it a patto che}, {fr à condition que}. Detrás, subjuntivo.¦Três condições com letra miúda: {pt desde que}, {it a patto che}, {fr à condition que}. Atrás, subjuntivo.¦Tre condizioni scritte in piccolo: {pt desde que}, {it a patto che}, {fr à condition que}. Dietro, congiuntivo.¦Trois conditions en petits caractères : {pt desde que}, {it a patto che}, {fr à condition que}. Derrière, le subjonctif.
+El reproche del principio es una condición imposible entera: {it se me l'avessero detto prima, avrei preso il treno}, {fr si on me l'avait dit avant, j'aurais pris le train}.¦A recriminação do começo é uma condição impossível inteira: {it se me l'avessero detto prima, avrei preso il treno}, {fr si on me l'avait dit avant, j'aurais pris le train}.¦Il rimprovero dell'inizio è una condizione impossibile intera: {it se me l'avessero detto prima, avrei preso il treno}, {fr si on me l'avait dit avant, j'aurais pris le train}.¦Le reproche du début est une condition impossible complète : {it se me l'avessero detto prima, avrei preso il treno}, {fr si on me l'avait dit avant, j'aurais pris le train}.
+¿Ciudades sin carros?¦Cidades sem carros?¦Città senza macchine?¦Des villes sans voitures ?
+Dos compañeras de trabajo, a la hora del almuerzo¦Duas colegas de trabalho, na hora do almoço¦Due colleghe, all'ora di pranzo¦Deux collègues, à l'heure du déjeuner
+¿En qué están de acuerdo las dos?¦Em que as duas concordam?¦Su cosa sono d'accordo le due?¦Sur quoi sont-elles d'accord toutes les deux ?
+Primero hay que mejorar el transporte¦Primeiro é preciso melhorar o transporte¦Prima bisogna migliorare i trasporti¦Il faut d'abord améliorer les transports
+Hay que cerrar las tiendas¦É preciso fechar as lojas¦Bisogna chiudere i negozi¦Il faut fermer les magasins
+Todo debe seguir igual¦Tudo deve continuar igual¦Tutto deve restare uguale¦Tout doit rester pareil
+¿Qué argumento da la segunda sobre las tiendas?¦Que argumento a segunda dá sobre as lojas?¦Che argomento dà la seconda sui negozi?¦Quel argument donne la deuxième sur les magasins ?
+En otras ciudades vendieron más¦Em outras cidades venderam mais¦In altre città hanno venduto di più¦Dans d'autres villes, ils ont vendu davantage
+Son demasiado caras¦São caras demais¦Sono troppo cari¦Ils sont trop chers
+Nadie va a pie¦Ninguém vai a pé¦Nessuno va a piedi¦Personne n'y va à pied
+Mira cómo se discute sin pelear: se concede, {it è vero che}, {fr c'est vrai que}, {pt é verdade que}, y luego llega el «pero».¦Veja como se discute sem brigar: concede-se, {it è vero che}, {fr c'est vrai que}, {pt é verdade que}, e depois chega o «mas».¦Guarda come si discute senza litigare: si concede, {it è vero che}, {fr c'est vrai que}, {pt é verdade que}, e poi arriva il «ma».¦Regarde comment on discute sans se disputer : on concède, {it è vero che}, {fr c'est vrai que}, {pt é verdade que}, puis arrive le « mais ».
+{pt Que alguém pense}, {it che qualcuno pensi}, {fr que quelqu'un pense}: un «que» al principio y subjuntivo son un deseo o una orden a quien no está presente.¦{pt Que alguém pense}, {it che qualcuno pensi}, {fr que quelqu'un pense}: um «que» no começo e subjuntivo são um desejo ou uma ordem a quem não está presente.¦{pt Que alguém pense}, {it che qualcuno pensi}, {fr que quelqu'un pense}: un «che» all'inizio e il congiuntivo sono un desiderio o un ordine a chi non è presente.¦{pt Que alguém pense}, {it che qualcuno pensi}, {fr que quelqu'un pense} : un « que » au début et le subjonctif font un souhait ou un ordre à quelqu'un d'absent.
+«No sirve de nada» tiene su verbo en cada una: {pt não adianta}, {it non serve a niente}, {fr ça ne sert à rien}.¦O que é inútil tem seu verbo em cada uma: {pt não adianta}, {it non serve a niente}, {fr ça ne sert à rien}.¦Quello che è inutile ha il suo verbo in ognuna: {pt não adianta}, {it non serve a niente}, {fr ça ne sert à rien}.¦L'inutile a son verbe dans chacune : {pt não adianta}, {it non serve a niente}, {fr ça ne sert à rien}.
+Una conversación pendiente¦Uma conversa pendente¦Una conversazione in sospeso¦Une conversation en attente
+En el despacho de la jefa, con la puerta cerrada¦Na sala da chefe, com a porta fechada¦Nell'ufficio della capa, con la porta chiusa¦Dans le bureau de la cheffe, porte fermée
+¿En qué basa su petición?¦Em que ele baseia seu pedido?¦Su cosa basa la sua richiesta?¦Sur quoi fonde-t-il sa demande ?
+En que otros ganan más en la empresa¦Em que outros ganham mais na empresa¦Sul fatto che altri guadagnano di più in azienda¦Sur le fait que d'autres gagnent plus dans l'entreprise
+En que hace más que al principio¦Em que faz mais que no começo¦Sul fatto che fa più di quanto faceva all'inizio¦Sur le fait qu'il en fait plus qu'au début
+En que tiene otra oferta¦Em que tem outra oferta¦Sul fatto che ha un'altra offerta¦Sur le fait qu'il a une autre offre
+¿Qué objeción pone la jefa?¦Que objeção a chefe faz?¦Che obiezione fa la capa?¦Quelle objection fait la cheffe ?
+El presupuesto ya está cerrado¦O orçamento já está fechado¦Il bilancio è già chiuso¦Le budget est déjà bouclé
+Lleva poco tiempo¦Ele está há pouco tempo¦È lì da poco¦Il est là depuis peu
+El proyecto va mal¦O projeto vai mal¦Il progetto va male¦Le projet va mal
+¿Qué condición pone él al acuerdo?¦Que condição ele põe ao acordo?¦Che condizione pone lui all'accordo?¦Quelle condition pose-t-il à l'accord ?
+Un quince ahora¦Quinze agora¦Un quindici adesso¦Quinze maintenant
+Menos horas¦Menos horas¦Meno ore¦Moins d'heures
+Que quede escrito¦Que fique por escrito¦Che resti scritto¦Que ce soit écrit
+«Siempre que se entregue»: {pt desde que seja entregue}, {it a patto che venga consegnato}, {fr à condition que… soit livré}. Una condición con subjuntivo en las cuatro.¦Condição para entregar: {pt desde que seja entregue}, {it a patto che venga consegnato}, {fr à condition que… soit livré}. Uma condição com subjuntivo nas quatro.¦Condizione per consegnare: {pt desde que seja entregue}, {it a patto che venga consegnato}, {fr à condition que… soit livré}. Una condizione con il congiuntivo in tutte e quattro.¦Condition de livraison : {pt desde que seja entregue}, {it a patto che venga consegnato}, {fr à condition que… soit livré}. Une condition au subjonctif dans les quatre.
+«No hoy, sino una fecha»: el {es sino} español es {pt e sim}, {it ma} y {fr mais}.¦Trocar uma coisa por outra: o {es sino} espanhol é {pt e sim}, {it ma} e {fr mais}.¦Sostituire una cosa con un'altra: il {es sino} spagnolo è {pt e sim}, {it ma} e {fr mais}.¦Remplacer une chose par une autre : le {es sino} espagnol est {pt e sim}, {it ma} et {fr mais}.
+Me lo imaginaba: {pt eu imaginava}, {it me lo aspettavo}, {fr je m'en doutais}. Cuidado: {fr se douter de} es sospechar y {fr douter de}, dudar.¦Não é surpresa: {pt eu imaginava}, {it me lo aspettavo}, {fr je m'en doutais}. Cuidado: {fr se douter de} é suspeitar e {fr douter de}, duvidar.¦Non è una sorpresa: {pt eu imaginava}, {it me lo aspettavo}, {fr je m'en doutais}. Attenzione: {fr se douter de} è sospettare e {fr douter de}, dubitare.¦Ce n'est pas une surprise : {pt eu imaginava}, {it me lo aspettavo}, {fr je m'en doutais}. Attention : {fr se douter de}, c'est soupçonner, et {fr douter de}, ne pas être sûr.
+A mí me aburrió¦Eu achei chato¦A me ha annoiato¦Moi, ça m'a ennuyé
+A la salida del cine, buscando dónde cenar¦Na saída do cinema, procurando onde jantar¦All'uscita del cinema, cercando dove cenare¦À la sortie du cinéma, en cherchant où dîner
+¿Por qué no lloraba él?¦Por que ele não chorava?¦Perché lui non piangeva?¦Pourquoi ne pleurait-il pas ?
+Reía¦Ria¦Rideva¦Il riait
+Bostezaba¦Bocejava¦Sbadigliava¦Il bâillait
+Dormía¦Dormia¦Dormiva¦Il dormait
+¿Cómo defiende ella la película?¦Como ela defende o filme?¦Come difende il film lei?¦Comment défend-elle le film ?
+El aburrimiento es intencionado¦O tédio é intencional¦La noia è voluta¦L'ennui est voulu
+Pasan muchas cosas¦Acontecem muitas coisas¦Succedono molte cose¦Il se passe beaucoup de choses
+Es corta¦É curto¦È breve¦Il est court
+¿Qué quiere decir él con «es un genio»?¦O que ele quer dizer com «é um gênio»?¦Cosa vuol dire lui con «è un genio»?¦Que veut-il dire par « c'est un génie » ?
+Que le encantó¦Que adorou¦Che gli è piaciuto moltissimo¦Qu'il a adoré
+Se burla: logró aburrirlo¦Ele zomba: conseguiu entediá-lo¦Lo prende in giro: è riuscito ad annoiarlo¦Il se moque : il a réussi à l'ennuyer
+Que conoce al director¦Que conhece o diretor¦Che conosce il regista¦Qu'il connaît le réalisateur
+«Por mucho que espere» tiene en francés una fórmula propia, {fr elle a beau attendre}: {fr avoir beau} más infinitivo, y nada de subjuntivo.¦Esperar em vão tem em francês uma fórmula própria, {fr elle a beau attendre}: {fr avoir beau} mais infinitivo, e nada de subjuntivo.¦Aspettare invano ha in francese una formula tutta sua, {fr elle a beau attendre}: {fr avoir beau} più infinito, e niente congiuntivo.¦Attendre en vain a en français une formule à lui, {fr elle a beau attendre} : {fr avoir beau} plus infinitif, et pas de subjonctif.
+Quería que nos aburriéramos: {pt queria que nos entediássemos}, {it voleva che ci annoiassimo}. El francés hablado se conforma con {fr qu'on s'ennuie}.¦A intenção do diretor: {pt queria que nos entediássemos}, {it voleva che ci annoiassimo}. O francês falado se contenta com {fr qu'on s'ennuie}.¦L'intenzione del regista: {pt queria que nos entediássemos}, {it voleva che ci annoiassimo}. Il francese parlato si accontenta di {fr qu'on s'ennuie}.¦L'intention du réalisateur : {pt queria que nos entediássemos}, {it voleva che ci annoiassimo}. Le français parlé se contente de {fr qu'on s'ennuie}.
+La película es {pt o filme}, {it il film}, {fr le film}: masculina en las tres. Por eso {it non ti è piaciuto} y {fr le prochain}.¦A película espanhola é {pt o filme}, {it il film}, {fr le film}: masculina nas três. Por isso {it non ti è piaciuto} e {fr le prochain}.¦La película spagnola è {pt o filme}, {it il film}, {fr le film}: maschile nelle tre. Per questo {it non ti è piaciuto} e {fr le prochain}.¦La película espagnole est {pt o filme}, {it il film}, {fr le film} : masculin dans les trois. D'où {it non ti è piaciuto} et {fr le prochain}.
+Son las dos de la mañana¦São duas da manhã¦Sono le due di notte¦Il est deux heures du matin
+En el rellano de la escalera, en pijama¦No patamar da escada, de pijama¦Sul pianerottolo, in pigiama¦Sur le palier, en pyjama
+¿Quién hace el ruido?¦Quem faz o barulho?¦Chi fa il rumore?¦Qui fait le bruit ?
+El vecino que lee¦O vizinho que lê¦Il vicino che legge¦Le voisin qui lit
+Una orquesta¦Uma orquestra¦Un'orchestra¦Un orchestre
+Una señora del cuarto piso¦Uma senhora do quarto andar¦Una signora del quarto piano¦Une dame du quatrième étage
+¿Qué quiere decir «y compañía»?¦O que quer dizer «e companhia»?¦Cosa vuol dire «e compagnia»?¦Que veut dire « et compagnie » ?
+Que tiene una empresa¦Que tem uma empresa¦Che ha un'azienda¦Qu'elle a une entreprise
+Que no está sola¦Que não está sozinha¦Che non è da sola¦Qu'elle n'est pas seule
+Que es simpática¦Que é simpática¦Che è simpatica¦Qu'elle est sympathique
+¿Por qué no suben?¦Por que não sobem?¦Perché non salgono?¦Pourquoi ne montent-ils pas ?
+Les parece bien que baile¦Acham bom que ela dance¦Gli va bene che balli¦Ils trouvent bien qu'elle danse
+Le tienen miedo¦Têm medo dela¦Hanno paura di lei¦Ils ont peur d'elle
+Son las seis¦São seis horas¦Sono le sei¦Il est six heures
+«Como si tuvieras»: {pt como se você tivesse}, {it come se avessi}. El francés usa {fr on dirait que} y se ahorra el problema.¦A comparação imaginada: {pt como se você tivesse}, {it come se avessi}. O francês usa {fr on dirait que} e se poupa do problema.¦Il paragone immaginato: {pt como se você tivesse}, {it come se avessi}. Il francese usa {fr on dirait que} e si risparmia il problema.¦La comparaison imaginée : {pt como se você tivesse}, {it come se avessi}. Le français utilise {fr on dirait que} et s'épargne le problème.
+Creía que era tuya: {pt achava que era sua}, {fr je croyais que c'était la tienne}, pero {it credevo che fosse la tua}, con subjuntivo.¦Um engano de dono: {pt achava que era sua}, {fr je croyais que c'était la tienne}, mas {it credevo che fosse la tua}, com subjuntivo.¦Uno sbaglio di proprietario: {pt achava que era sua}, {fr je croyais que c'était la tienne}, ma {it credevo che fosse la tua}, con il congiuntivo.¦Une erreur de propriétaire : {pt achava que era sua}, {fr je croyais que c'était la tienne}, mais {it credevo che fosse la tua}, avec le subjonctif.
+Total, ya da igual: {pt de qualquer jeito}, {it tanto}, {fr de toute façon}. Ese {it tanto} del principio no significa «mucho».¦Já não importa: {pt de qualquer jeito}, {it tanto}, {fr de toute façon}. Esse {it tanto} do começo não significa «muito».¦Ormai non importa: {pt de qualquer jeito}, {it tanto}, {fr de toute façon}. Quel {it tanto} iniziale non significa «molto».¦Peu importe maintenant : {pt de qualquer jeito}, {it tanto}, {fr de toute façon}. Ce {it tanto} du début ne veut pas dire « beaucoup ».

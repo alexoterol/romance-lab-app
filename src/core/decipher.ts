@@ -2,7 +2,7 @@
  * «Descifra»: una frase al día en una lengua hermana. Se entiende por lo que ya
  * se sabe, y eso es lo que la app quiere enseñar.
  */
-import { formOf, shuffle, type Random } from "./exercises";
+import { glossLang, shuffle, wordIn, type Random } from "./exercises";
 import type { Settings } from "./state";
 import { distance, stripAccents, tidy } from "./text";
 import { LANGS, type Lang, type Sentence, type Word } from "./types";
@@ -85,7 +85,7 @@ export interface Ask { word: Word; /** Lo que se ve en la frase. */ shown: strin
 
 /** Tres significados por palabra. Uno de los falsos es el que más se le parece por escrito. */
 export function askAbout(p: Puzzle, lang: Lang, from: Lang | null, words: Map<string, Word>, pool: Word[], st: Settings, sentence: Sentence, rnd: Random = Math.random): Ask[] {
-  const mean = (w: Word) => (from ? formOf(w, from, st).full : st.ui === "en" ? w.en : w.forms.es.full);
+  const mean = (w: Word) => wordIn(w, glossLang(lang, from ?? undefined, st.ui), st);
   const order = tokens(sentence[lang]);
   const asks = riddles(p, lang, from, words).map((word): Ask & { at: number } => {
     const shown = shownIn(word, lang, order) ?? word.forms[lang].bare;

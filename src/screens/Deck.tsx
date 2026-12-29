@@ -59,12 +59,12 @@ export default function Deck({ route, navigation }: Props<"Deck">) {
       </View>
       <View style={{ flexDirection: "row", alignItems: "center", gap: 12 }}>
         <Bar value={n.seen / (n.total || 1)} color={LANG_COLOR[lang].bg} />
-        <Txt k="small">{L(`${n.seen} de ${n.total} vistas`, `${n.seen} of ${n.total} seen`)}</Txt>
+        <Txt k="small">{L(`${n.seen} de ${n.total} vistas`, `${n.seen} of ${n.total} seen`, { pt: `${n.seen} de ${n.total} vistos`, it: `${n.seen} su ${n.total} viste`, fr: `${n.seen} sur ${n.total} vues` })}</Txt>
       </View>
       {shut ? <Button label={L("Desbloquear este mazo y los demás", "Unlock this deck and the rest")} onPress={() => navigation.navigate("Paywall")} /> : (
       <Button
         disabled={!due && !fresh}
-        label={due || fresh ? [due ? L(`Repasar ${due}`, `Review ${due}`) : "", fresh ? L(`${due ? "y aprender" : "Aprender"} ${fresh} ${fresh === 1 ? "nueva" : "nuevas"}`, `${due ? "and learn" : "Learn"} ${fresh} new`) : ""].filter(Boolean).join(" ") : L("Nada por hoy", "Nothing for today")}
+        label={due || fresh ? [due ? L(`Repasar ${due}`, `Review ${due}`, { pt: `Revisar ${due}`, it: `Ripassa ${due}`, fr: `Réviser ${due}` }) : "", fresh ? L(`${due ? "y aprender" : "Aprender"} ${fresh} ${fresh === 1 ? "nueva" : "nuevas"}`, `${due ? "and learn" : "Learn"} ${fresh} new`, { pt: `${due ? "e aprender" : "Aprender"} ${fresh} ${fresh === 1 ? "novo" : "novos"}`, it: `${due ? "e impara" : "Impara"} ${fresh} ${fresh === 1 ? "nuova" : "nuove"}`, fr: `${due ? "et apprendre" : "Apprendre"} ${fresh} ${fresh === 1 ? "nouvelle" : "nouvelles"}` }) : ""].filter(Boolean).join(" ") : L("Nada por hoy", "Nothing for today")}
         onPress={() => navigation.navigate("Study", { deck: id, lang })}
       />
       )}
@@ -78,8 +78,8 @@ export default function Deck({ route, navigation }: Props<"Deck">) {
             <Chip label={L("Las dos", "Both")} on={st.deckDir === "both"} onPress={() => set({ deckDir: "both" })} />
           </View>
           <Txt k="small" soft>
-            {st.deckDir === "read" ? L(`Ves ${LANG_NAME[lang].es} y recuerdas qué significa.`, `You see ${LANG_NAME[lang].en} and recall what it means.`)
-              : st.deckDir === "recall" ? L(`Ves tu lengua y lo dices en ${LANG_NAME[lang].es}. Cuesta más y es lo que hace falta para hablar.`, `You see your language and say it in ${LANG_NAME[lang].en}. Harder, and what speaking needs.`)
+            {st.deckDir === "read" ? L(`Ves ${LANG_NAME[lang].es} y recuerdas qué significa.`, `You see ${LANG_NAME[lang].en} and recall what it means.`, { pt: `Você vê ${LANG_NAME[lang].pt} e lembra o que significa.`, it: `Vedi ${LANG_NAME[lang].it} e ricordi cosa significa.`, fr: `Tu vois la phrase en ${LANG_NAME[lang].fr} et tu retrouves ce qu'elle veut dire.` })
+              : st.deckDir === "recall" ? L(`Ves tu lengua y lo dices en ${LANG_NAME[lang].es}. Cuesta más y es lo que hace falta para hablar.`, `You see your language and say it in ${LANG_NAME[lang].en}. Harder, and what speaking needs.`, { pt: `Você vê a sua língua e diz em ${LANG_NAME[lang].pt}. É mais difícil, e é o que falar exige.`, it: `Vedi la tua lingua e lo dici in ${LANG_NAME[lang].it}. È più difficile, ed è quello che serve per parlare.`, fr: `Tu vois ta langue et tu le dis en ${LANG_NAME[lang].fr}. C'est plus dur, et c'est ce qu'il faut pour parler.` })
               : L("Primero la entiendes y, cuando aguanta unos días, toca decirla. Nunca las dos caras el mismo día.", "First you understand it and, once it holds for a few days, you say it. Never both sides on the same day.")}
           </Txt>
         </View>
@@ -126,7 +126,7 @@ export default function Deck({ route, navigation }: Props<"Deck">) {
       <View style={[s.column, s.header]}><IconButton name="back" label={L("Volver", "Back")} onPress={navigation.goBack} /></View>
       <FlatList
         data={shut ? deck.items.slice(0, PEEK) : deck.items}
-        ListFooterComponent={shut ? <View style={[s.column, { paddingTop: 14 }]}><Txt soft>{L(`Y ${deck.items.length - PEEK} más.`, `And ${deck.items.length - PEEK} more.`)}</Txt></View> : undefined}
+        ListFooterComponent={shut ? <View style={[s.column, { paddingTop: 14 }]}><Txt soft>{L(`Y ${deck.items.length - PEEK} más.`, `And ${deck.items.length - PEEK} more.`, { pt: `E mais ${deck.items.length - PEEK}.`, it: `E altre ${deck.items.length - PEEK}.`, fr: `Et ${deck.items.length - PEEK} de plus.` })}</Txt></View> : undefined}
         keyExtractor={(x) => `${x.kind}:${x.ref}`}
         initialNumToRender={12}
         ListHeaderComponent={head}

@@ -40,7 +40,7 @@ export default function Progress() {
       {copyDue(state) ? <LinkRow title={L("Guarda una copia de tu progreso", "Save a copy of your progress")} detail={L("Por si pierdes el teléfono o lo cambias", "In case you lose your phone or switch")} onPress={() => nav.navigate("Settings")} /> : null}
       {any ? (
         <View style={{ gap: 8 }}>
-          <Txt k="head">{run > 0 ? L(`${run} ${run === 1 ? "día" : "días"} en marcha`, `${run} ${run === 1 ? "day" : "days"} going`) : L("Últimas dos semanas", "Last two weeks")}</Txt>
+          <Txt k="head">{run > 0 ? L(`${run} ${run === 1 ? "día" : "días"} en marcha`, `${run} ${run === 1 ? "day" : "days"} going`, { pt: `${run} ${run === 1 ? "dia" : "dias seguidos"}`, it: `${run} ${run === 1 ? "giorno" : "giorni"} di fila`, fr: `${run} ${run === 1 ? "jour" : "jours"} de suite` }) : L("Últimas dos semanas", "Last two weeks")}</Txt>
           <View accessibilityLabel={L("Respuestas y frases dichas por día en las últimas dos semanas", "Answers and sentences said per day over the last two weeks")} style={{ flexDirection: "row", gap: 4, height: 110, alignItems: "flex-end" }}>
             {days.map(({ d, log }) => (
               <View key={dayKey(d)} style={{ flex: 1, justifyContent: "flex-end", height: 110 }}>
@@ -55,8 +55,8 @@ export default function Progress() {
           </View>
           {run > 1 && (rest || used) ? (
             <Txt k="small" soft>{[
-              used ? L(`${used === 1 ? "Faltaste un día y la racha sigue" : "Faltaste dos días y la racha sigue"}.`, `You missed ${used === 1 ? "a day" : "two days"} and your streak lives on.`) : "",
-              rest ? L(`Te ${rest === 1 ? "queda un día libre" : `quedan ${rest} días libres`}: se gana uno por cada siete.`, `You have ${rest} ${rest === 1 ? "day" : "days"} off left: you earn one for every seven.`) : "",
+              used ? L(`${used === 1 ? "Faltaste un día y la racha sigue" : "Faltaste dos días y la racha sigue"}.`, `You missed ${used === 1 ? "a day" : "two days"} and your streak lives on.`, { pt: `${used === 1 ? "Você faltou um dia e a sequência continua" : "Você faltou dois dias e a sequência continua"}.`, it: `${used === 1 ? "Hai saltato un giorno e la serie continua" : "Hai saltato due giorni e la serie continua"}.`, fr: `${used === 1 ? "Tu as manqué un jour et ta série continue" : "Tu as manqué deux jours et ta série continue"}.` }) : "",
+              rest ? L(`Te ${rest === 1 ? "queda un día libre" : `quedan ${rest} días libres`}: se gana uno por cada siete.`, `You have ${rest} ${rest === 1 ? "day" : "days"} off left: you earn one for every seven.`, { pt: `${rest === 1 ? "Resta um dia livre" : `Restam ${rest} dias livres`}: ganha-se um a cada sete.`, it: `${rest === 1 ? "Ti resta un giorno libero" : `Ti restano ${rest} giorni liberi`}: se ne guadagna uno ogni sette.`, fr: `Il te reste ${rest} ${rest === 1 ? "jour libre" : "jours libres"} : on en gagne un tous les sept.` }) : "",
             ].filter(Boolean).join(" ")}</Txt>
           ) : null}
         </View>
@@ -79,23 +79,23 @@ export default function Progress() {
             <View style={{ flexDirection: "row", gap: 10, alignItems: "center" }}><Tag lang={l} /><Txt k="sub">{LANG_NAME[l].own}</Txt></View>
             <View style={{ flexDirection: "row", alignItems: "center", gap: 12 }}>
               <Bar value={(from + UNITS.slice(from).filter((u) => state.done[u.id]?.includes(l)).length) / UNITS.length} color={LANG_COLOR[l].bg} />
-              <Txt k="small">{L(`${units} ${units === 1 ? "unidad hecha" : "unidades hechas"}`, `${units} ${units === 1 ? "unit" : "units"} done`)}</Txt>
+              <Txt k="small">{L(`${units} ${units === 1 ? "unidad hecha" : "unidades hechas"}`, `${units} ${units === 1 ? "unit" : "units"} done`, { pt: `${units} ${units === 1 ? "unidade feita" : "unidades feitas"}`, it: `${units} ${units === 1 ? "unità fatta" : "unità fatte"}`, fr: `${units} ${units === 1 ? "unité faite" : "unités faites"}` })}</Txt>
             </View>
-            {passes.length ? <Txt k="sub">{L(`Superado: ${passes.map((x) => `${x.level} (${x.score} de ${x.total})`).join(", ")}`, `Passed: ${passes.map((x) => `${x.level} (${x.score} of ${x.total})`).join(", ")}`)}</Txt> : null}
+            {passes.length ? <Txt k="sub">{L(`Superado: ${passes.map((x) => `${x.level} (${x.score} de ${x.total})`).join(", ")}`, `Passed: ${passes.map((x) => `${x.level} (${x.score} of ${x.total})`).join(", ")}`, { pt: `Aprovado: ${passes.map((x) => `${x.level} (${x.score} de ${x.total})`).join(", ")}`, it: `Superato: ${passes.map((x) => `${x.level} (${x.score} su ${x.total})`).join(", ")}`, fr: `Réussi : ${passes.map((x) => `${x.level} (${x.score} sur ${x.total})`).join(", ")}` })}</Txt> : null}
             {can.length ? (
               <View style={{ gap: 8 }}>
                 <Txt k="small" soft>{L("Ya puedes:", "You can now:")}</Txt>
                 {can.slice(0, 3).map(line)}
-                {can.length > 3 ? <Disclosure label={L(`Y ${can.length - 3} cosas más`, `And ${can.length - 3} more`)}>{can.slice(3).map(line)}</Disclosure> : null}
+                {can.length > 3 ? <Disclosure label={L(`Y ${can.length - 3} cosas más`, `And ${can.length - 3} more`, { pt: `E mais ${can.length - 3} coisas`, it: `E altre ${can.length - 3} cose`, fr: `Et ${can.length - 3} choses de plus` })}>{can.slice(3).map(line)}</Disclosure> : null}
               </View>
             ) : null}
             <Txt k="small" soft>
               {mine.length
                 ? [
-                    words ? L(`${words} ${words === 1 ? "palabra empezada" : "palabras empezadas"}`, `${words} ${words === 1 ? "word" : "words"} started`) : "",
-                    solid ? L(`${solid} ${solid === 1 ? "tarjeta que aguanta" : "tarjetas que aguantan"} tres semanas`, `${solid} ${solid === 1 ? "card holds" : "cards hold"} for three weeks`) : "",
-                    clear ? L(`${clear} ${clear === 1 ? "frase dicha" : "frases dichas"} con claridad`, `${clear} ${clear === 1 ? "sentence" : "sentences"} said clearly`) : "",
-                    a !== null ? L(`aciertas el ${a} %`, `${a}% right`) : "",
+                    words ? L(`${words} ${words === 1 ? "palabra empezada" : "palabras empezadas"}`, `${words} ${words === 1 ? "word" : "words"} started`, { pt: `${words} ${words === 1 ? "palavra começada" : "palavras começadas"}`, it: `${words} ${words === 1 ? "parola iniziata" : "parole iniziate"}`, fr: `${words} ${words === 1 ? "mot commencé" : "mots commencés"}` }) : "",
+                    solid ? L(`${solid} ${solid === 1 ? "tarjeta que aguanta" : "tarjetas que aguantan"} tres semanas`, `${solid} ${solid === 1 ? "card holds" : "cards hold"} for three weeks`, { pt: `${solid} ${solid === 1 ? "cartão que aguenta" : "cartões que aguentam"} três semanas`, it: `${solid} ${solid === 1 ? "scheda che regge" : "schede che reggono"} tre settimane`, fr: `${solid} ${solid === 1 ? "carte qui tient" : "cartes qui tiennent"} trois semaines` }) : "",
+                    clear ? L(`${clear} ${clear === 1 ? "frase dicha" : "frases dichas"} con claridad`, `${clear} ${clear === 1 ? "sentence" : "sentences"} said clearly`, { pt: `${clear} ${clear === 1 ? "frase dita" : "frases ditas"} com clareza`, it: `${clear} ${clear === 1 ? "frase detta" : "frasi dette"} con chiarezza`, fr: `${clear} ${clear === 1 ? "phrase dite" : "phrases dites"} clairement` }) : "",
+                    a !== null ? L(`aciertas el ${a} %`, `${a}% right`, { pt: `você acerta ${a} %`, it: `indovini il ${a} %`, fr: `${a} % de réussite` }) : "",
                   ].filter(Boolean).join(", ") + "."
                 : L("Sin empezar", "Not started")}
             </Txt>
@@ -103,12 +103,12 @@ export default function Progress() {
         );
       })}
       <View>
-        <Disclosure label={L(`Hitos: ${reached} de ${goals.length}`, `Milestones: ${reached} of ${goals.length}`)}>
+        <Disclosure label={L(`Hitos: ${reached} de ${goals.length}`, `Milestones: ${reached} of ${goals.length}`, { pt: `Marcos: ${reached} de ${goals.length}`, it: `Traguardi: ${reached} su ${goals.length}`, fr: `Étapes : ${reached} sur ${goals.length}` })}>
           {goals.map((x) => (
             <View key={x.id} style={{ flexDirection: "row", gap: 10, alignItems: "center" }}>
               {x.now >= x.goal ? <Icon name="check" size={20} color={p.ok} /> : <View style={{ width: 20 }} />}
               <Txt soft={x.now < x.goal} style={{ flex: 1 }}>{T(x.title)}</Txt>
-              {x.now < x.goal && x.goal > 1 ? <Txt k="small" soft>{L(`${x.now} de ${x.goal}`, `${x.now} of ${x.goal}`)}</Txt> : null}
+              {x.now < x.goal && x.goal > 1 ? <Txt k="small" soft>{L(`${x.now} de ${x.goal}`, `${x.now} of ${x.goal}`, { pt: `${x.now} de ${x.goal}`, it: `${x.now} su ${x.goal}`, fr: `${x.now} sur ${x.goal}` })}</Txt> : null}
             </View>
           ))}
         </Disclosure>
@@ -122,7 +122,7 @@ export default function Progress() {
               <View key={k} style={{ flexDirection: "row", gap: 8, alignItems: "center" }}>
                 <Tag lang={a} /><Tag lang={b} />
                 <Txt k="small" style={{ flex: 1 }}>
-                  {L(`Buscabas ${LANG_NAME[a].es} y salió ${LANG_NAME[b].es} ${n === 1 ? "una vez" : `${n} veces`}`, `You wanted ${LANG_NAME[a].en} and got ${LANG_NAME[b].en} ${n === 1 ? "once" : `${n} times`}`)}
+                  {L(`Buscabas ${LANG_NAME[a].es} y salió ${LANG_NAME[b].es} ${n === 1 ? "una vez" : `${n} veces`}`, `You wanted ${LANG_NAME[a].en} and got ${LANG_NAME[b].en} ${n === 1 ? "once" : `${n} times`}`, { pt: `Você procurava ${LANG_NAME[a].pt} e saiu ${LANG_NAME[b].pt} ${n === 1 ? "uma vez" : `${n} vezes`}`, it: `Cercavi ${LANG_NAME[a].it} e ti è uscito ${LANG_NAME[b].it} ${n === 1 ? "una volta" : `${n} volte`}`, fr: `Tu visais ${LANG_NAME[a].own} et c'est ${LANG_NAME[b].own} qui est sorti, ${n} fois` })}
                 </Txt>
               </View>
             );
@@ -136,7 +136,7 @@ export default function Progress() {
           <Txt soft>{L("Abre una y escríbele un gancho. Repetirla igual no la va a salvar.", "Open one and write it a hook. Repeating it the same way won't save it.")}</Txt>
           {stubborn.map((c) => {
             const w = wordsById.get(c.ref)!;
-            return <LinkRow key={c.id} left={<Tag lang={c.lang} />} title={formOf(w, c.lang, st).full} detail={L(`${c.lapses} fallos`, `${c.lapses} misses`)} onPress={() => nav.navigate("Word", { id: w.id })} />;
+            return <LinkRow key={c.id} left={<Tag lang={c.lang} />} title={formOf(w, c.lang, st).full} detail={L(`${c.lapses} fallos`, `${c.lapses} misses`, { pt: `${c.lapses} erros`, it: `${c.lapses} errori`, fr: `${c.lapses} erreurs` })} onPress={() => nav.navigate("Word", { id: w.id })} />;
           })}
           <Txt k="sub" accessibilityRole="link" onPress={() => nav.navigate("Guide", { id: "rebeldes" })} style={{ textDecorationLine: "underline", paddingVertical: 8 }}>{L("Qué hacer con ellas", "What to do about them")}</Txt>
         </View>

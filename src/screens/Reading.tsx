@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Text, TextInput, View } from "react-native";
 import { readingsById } from "../content";
+import { glossLang } from "../core/exercises";
 import { LANGS, type Lang, type Sentence } from "../core/types";
 import type { Props } from "../Navigation";
 import { Disclosure, Quiz, Recap } from "../ui/deep";
@@ -28,7 +29,7 @@ export default function Reading({ route, navigation }: Props<"Reading">) {
   const [hidden, setHidden] = useState(false);
   const run = useRef(0);
   const known = st.knows.find((l) => l !== lang);
-  const gloss = (x: Sentence) => (known ? x[known] : ui === "en" || lang === "es" ? x.en : x.es);
+  const gloss = (x: Sentence) => x[glossLang(lang, known, ui)];
   const all = r.paras.flat();
   const others = st.learning.filter((l) => l !== lang && l !== known);
 
@@ -60,7 +61,7 @@ export default function Reading({ route, navigation }: Props<"Reading">) {
       ) : null}
       {hidden ? (
         <View style={{ backgroundColor: p.sunk, borderRadius: 12, padding: 20, gap: 8 }}>
-          <Txt k="sub">{playing >= 0 ? L(`Frase ${playing + 1} de ${all.length}`, `Sentence ${playing + 1} of ${all.length}`) : L("El texto está escondido", "The text is hidden")}</Txt>
+          <Txt k="sub">{playing >= 0 ? L(`Frase ${playing + 1} de ${all.length}`, `Sentence ${playing + 1} of ${all.length}`, { pt: `Frase ${playing + 1} de ${all.length}`, it: `Frase ${playing + 1} di ${all.length}`, fr: `Phrase ${playing + 1} sur ${all.length}` }) : L("El texto está escondido", "The text is hidden")}</Txt>
           <Txt soft>{L("Óyelo entero, contesta a las preguntas y después destápalo.", "Listen to all of it, answer the questions, then uncover it.")}</Txt>
         </View>
       ) : (
@@ -136,7 +137,7 @@ export default function Reading({ route, navigation }: Props<"Reading">) {
 
       <Txt k="head" style={{ marginTop: 12 }}>{L("Ahora tú", "Your turn")}</Txt>
       <Txt>{T(r.task)}</Txt>
-      <Draft key={`draft-${lang}`} id={`read:${r.id}:${lang}`} label={L(`Escribe aquí en ${LANG_NAME[lang].es}`, `Write here in ${LANG_NAME[lang].en}`)} />
+      <Draft key={`draft-${lang}`} id={`read:${r.id}:${lang}`} label={L(`Escribe aquí en ${LANG_NAME[lang].es}`, `Write here in ${LANG_NAME[lang].en}`, { pt: `Escreva aqui em ${LANG_NAME[lang].pt}`, it: `Scrivi qui in ${LANG_NAME[lang].it}`, fr: `Écris ici en ${LANG_NAME[lang].fr}` })} />
       <Disclosure label={L("Comparar con un ejemplo", "Compare with an example")}>
         <View style={{ gap: 4 }}>
           <Txt k="small" soft>{L("Es una manera de decirlo, no la única. Busca una cosa que te gustaría robarle.", "It's one way to say it, not the only one. Look for one thing you'd like to steal.")}</Txt>

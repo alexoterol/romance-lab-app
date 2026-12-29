@@ -1,5 +1,6 @@
 import type * as Notifications from "expo-notifications";
 import { Platform } from "react-native";
+import { textIn } from "../content/i18n";
 import { notices } from "../core/remind";
 import type { AppState } from "../core/state";
 
@@ -29,7 +30,7 @@ export async function planReminders(s: AppState): Promise<void> {
   const ui = s.settings?.ui ?? "es";
   for (const n of notices(s))
     await lib.scheduleNotificationAsync({
-      content: { title: "RomanicaLang", body: n.text[ui] },
+      content: { title: "RomanicaLang", body: textIn(n.text, ui) },
       trigger: { type: lib.SchedulableTriggerInputTypes.DATE, date: n.at, channelId: CHANNEL },
     });
 }

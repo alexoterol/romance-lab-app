@@ -175,7 +175,7 @@ export function Heard({ x, lang }: { x: Understood; lang: Lang }) {
       </Txt>
       {x.clarity === 2 ? null : (
         <>
-          <Txt k="small" soft>{x.heard ? L(`Oyó: «${x.heard}»`, `It heard: “${x.heard}”`) : L("Oyó tu voz, pero ninguna palabra.", "It heard your voice, but no words.")}</Txt>
+          <Txt k="small" soft>{x.heard ? L(`Oyó: «${x.heard}»`, `It heard: “${x.heard}”`, { pt: `Ouviu: «${x.heard}»`, it: `Ha sentito: «${x.heard}»`, fr: `Il a entendu : « ${x.heard} »` }) : L("Oyó tu voz, pero ninguna palabra.", "It heard your voice, but no words.")}</Txt>
           {some && lost ? <Txt k="small">{L("No se entendió: ", "Not caught: ")}<Text style={{ fontFamily: F.bold }}>{lost}</Text></Txt> : null}
           {some && near ? <Txt k="small">{L("Casi: ", "Nearly: ")}<Text style={{ fontFamily: F.bold }}>{near}</Text></Txt> : null}
           <Tips words={x.words.filter((w) => w.mark && w.mark !== "ok").map((w) => w.text)} lang={lang} />
@@ -211,7 +211,7 @@ export function EchoTrouble({ e, lang }: { e: EchoState; lang: Lang }) {
       <Txt k="small" soft accessibilityLiveRegion="polite">
         {e.trouble === "silence" ? L("No se oyó nada. Prueba otra vez, un poco más cerca del teléfono.", "Nothing came through. Try again, a little closer to the phone.")
           : e.trouble === "mic" ? L("El micrófono se cortó. Mira que ninguna otra app lo esté usando y prueba otra vez.", "The microphone cut out. Check that no other app is using it and try again.")
-          : L(`Tu teléfono no puede comprobar el ${LANG_NAME[lang].es} sin conexión. Grábate y compárate de oído.`, `Your phone can't check ${LANG_NAME[lang].en} offline. Record yourself and compare by ear.`)}
+          : L(`Tu teléfono no puede comprobar el ${LANG_NAME[lang].es} sin conexión. Grábate y compárate de oído.`, `Your phone can't check ${LANG_NAME[lang].en} offline. Record yourself and compare by ear.`, { pt: `Seu celular não consegue verificar ${LANG_NAME[lang].pt} sem conexão. Grave e compare de ouvido.`, it: `Il tuo telefono non può controllare questa lingua senza connessione (${LANG_NAME[lang].it}). Registrati e confrontati a orecchio.`, fr: `Ton téléphone ne peut pas vérifier cette langue hors connexion (${LANG_NAME[lang].fr}). Enregistre-toi et compare à l'oreille.` })}
       </Txt>
     );
   return (

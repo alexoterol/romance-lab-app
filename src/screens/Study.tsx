@@ -141,7 +141,7 @@ export default function Study({ route, navigation }: Props<"Study">) {
           <Say label={L("Despacio", "Slowly")} color={c.fg} onPress={() => void hear(x, st, { example: x.one, slow: true })} />
         </View>
       ) : (
-        <View style={[s.column, { paddingBottom: 14 }]}><Text style={{ fontFamily: F.body, fontSize: 14, lineHeight: 19, color: c.fg }}>{L(`Tu aparato no tiene voz para ${own}. Se instala en sus ajustes de texto a voz.`, `Your device has no voice for ${own}. You can install one in its text-to-speech settings.`)}</Text></View>
+        <View style={[s.column, { paddingBottom: 14 }]}><Text style={{ fontFamily: F.body, fontSize: 14, lineHeight: 19, color: c.fg }}>{L(`Tu aparato no tiene voz para ${own}. Se instala en sus ajustes de texto a voz.`, `Your device has no voice for ${own}. You can install one in its text-to-speech settings.`, { pt: `Seu aparelho não tem voz para ${own}. Ela se instala nos ajustes de texto para fala.`, it: `Il tuo dispositivo non ha una voce per: ${own}. Si installa nelle impostazioni di sintesi vocale.`, fr: `Ton appareil n'a pas de voix pour : ${own}. Elle s'installe dans les réglages de synthèse vocale.` })}</Text></View>
       )}
     </View>
   );
@@ -156,8 +156,8 @@ export default function Study({ route, navigation }: Props<"Study">) {
     <View style={{ flex: 1, backgroundColor: p.bg, paddingTop: inset.top }}>
       <View style={[s.column, { flexDirection: "row", alignItems: "center", gap: 8, height: 56, paddingHorizontal: 8 }]}>
         <IconButton name="close" label={L("Salir", "Leave")} onPress={navigation.goBack} />
-        <Txt k="small" soft style={{ flex: 1 }} numberOfLines={1} accessibilityLabel={L(`${left.fresh} nuevas, ${left.back} por repetir, ${review} de repaso`, `${left.fresh} new, ${left.back} to repeat, ${review} to review`)}>
-          {[left.fresh ? L(`${left.fresh} nuevas`, `${left.fresh} new`) : "", left.back ? L(`${left.back} por repetir`, `${left.back} to repeat`) : "", review ? L(`${review} de repaso`, `${review} review`) : ""].filter(Boolean).join("  ·  ")}
+        <Txt k="small" soft style={{ flex: 1 }} numberOfLines={1} accessibilityLabel={L(`${left.fresh} nuevas, ${left.back} por repetir, ${review} de repaso`, `${left.fresh} new, ${left.back} to repeat, ${review} to review`, { pt: `${left.fresh} novos, ${left.back} por repetir, ${review} de revisão`, it: `${left.fresh} nuove, ${left.back} da ripetere, ${review} di ripasso`, fr: `${left.fresh} nouvelles, ${left.back} à répéter, ${review} à réviser` })}>
+          {[left.fresh ? L(`${left.fresh} nuevas`, `${left.fresh} new`, { pt: `${left.fresh} novos`, it: `${left.fresh} nuove`, fr: `${left.fresh} nouvelles` }) : "", left.back ? L(`${left.back} por repetir`, `${left.back} to repeat`, { pt: `${left.back} por repetir`, it: `${left.back} da ripetere`, fr: `${left.back} à répéter` }) : "", review ? L(`${review} de repaso`, `${review} review`, { pt: `${review} de revisão`, it: `${review} di ripasso`, fr: `${review} à réviser` }) : ""].filter(Boolean).join("  ·  ")}
         </Txt>
         {past.length ? <IconButton name="undo" label={L("Deshacer", "Undo")} onPress={undo} /> : null}
       </View>
@@ -165,7 +165,7 @@ export default function Study({ route, navigation }: Props<"Study">) {
         {read ? face : (
           <Pressable onPress={flip} disabled={open} accessibilityRole={open ? undefined : "button"}>
             <View style={[s.column, { minHeight: open ? 0 : 220, justifyContent: "center", gap: 14, paddingVertical: 20 }]}>
-              <View style={{ flexDirection: "row", gap: 10, alignItems: "center" }}><Tag lang={x.lang} /><Txt soft>{L(`Dilo en ${own}, en voz alta`, `Say it in ${own}, out loud`)}</Txt></View>
+              <View style={{ flexDirection: "row", gap: 10, alignItems: "center" }}><Tag lang={x.lang} /><Txt soft>{L(`Dilo en ${own}, en voz alta`, `Say it in ${own}, out loud`, { pt: `Diga em ${own}, em voz alta`, it: `Dillo in ${own}, ad alta voce`, fr: `Dis-le en ${own}, à voix haute` })}</Txt></View>
               {meaning}
               {context ? <Txt>{context.gloss}</Txt> : null}
             </View>
@@ -228,7 +228,7 @@ export default function Study({ route, navigation }: Props<"Study">) {
 }
 
 /** Una tarjeta que se estrena no se puntúa todavía: o ya sale, o aún no. */
-function grades(f: Flip, L: (a: string, b: string) => string): [Grade, string][] {
+function grades(f: Flip, L: ReturnType<typeof useApp>["L"]): [Grade, string][] {
   if (f.learning) return [[Rating.Again, L("Aún no", "Not yet")], [Rating.Good, L("La sé", "Got it")], ...(f.step === 0 && !f.missed ? [[Rating.Easy, L("Ya la sabía", "Knew it already")] as [Grade, string]] : [])];
   if (f.missed) return [[Rating.Again, L("Aún no", "Not yet")], [Rating.Good, L("La sé", "Got it")]];
   return [[Rating.Again, L("Otra vez", "Again")], [Rating.Hard, L("Difícil", "Hard")], [Rating.Good, L("Bien", "Good")], [Rating.Easy, L("Fácil", "Easy")]];
@@ -254,12 +254,12 @@ function Picture({ deck, file, label }: { deck: string; file: string; label: str
   return url ? <Image source={{ uri: url }} accessibilityLabel={label} resizeMode="contain" style={{ width: "100%", height: 200 }} /> : null;
 }
 
-function gap(days: number | null, L: (a: string, b: string) => string): string {
+function gap(days: number | null, L: ReturnType<typeof useApp>["L"]): string {
   if (days === null) return L("en un rato", "in a bit");
-  if (days < 31) return days === 1 ? L("1 día", "1 day") : L(`${days} días`, `${days} days`);
+  if (days < 31) return days === 1 ? L("1 día", "1 day") : L(`${days} días`, `${days} days`, { pt: `${days} dias`, it: `${days} giorni`, fr: `${days} jours` });
   const n = days < 365 ? days / 30.4 : days / 365;
   const t = n < 10 ? n.toFixed(1).replace(/\.0$/, "") : String(Math.round(n));
-  return days < 365 ? L(`${t.replace(".", ",")} ${t === "1" ? "mes" : "meses"}`, `${t} ${t === "1" ? "month" : "months"}`) : L(`${t.replace(".", ",")} ${t === "1" ? "año" : "años"}`, `${t} ${t === "1" ? "year" : "years"}`);
+  return days < 365 ? L(`${t.replace(".", ",")} ${t === "1" ? "mes" : "meses"}`, `${t} ${t === "1" ? "month" : "months"}`, { pt: `${t.replace(".", ",")} ${t === "1" ? "mês" : "meses"}`, it: `${t.replace(".", ",")} ${t === "1" ? "mese" : "mesi"}`, fr: `${t.replace(".", ",")} mois` }) : L(`${t.replace(".", ",")} ${t === "1" ? "año" : "años"}`, `${t} ${t === "1" ? "year" : "years"}`, { pt: `${t.replace(".", ",")} ${t === "1" ? "ano" : "anos"}`, it: `${t.replace(".", ",")} ${t === "1" ? "anno" : "anni"}`, fr: `${t.replace(".", ",")} ${t === "1" ? "an" : "ans"}` });
 }
 
 function Done({ tally, next, more, onMore, onUndo, onDone, onWord }: { tally: Tally; next: Next | null; more: number; onMore: () => void; onUndo?: () => void; onDone: () => void; onWord: (id: string) => void }) {
@@ -292,10 +292,10 @@ function Done({ tally, next, more, onMore, onUndo, onDone, onWord }: { tally: Ta
     >
       <Unsaved />
       <Txt>
-        {L(`${tally.done} ${tally.done === 1 ? "tarjeta" : "tarjetas"}, ${tally.first} a la primera.`, `${tally.done} ${tally.done === 1 ? "card" : "cards"}, ${tally.first} right first time.`)}
-        {tally.fresh ? L(` ${tally.fresh} ${tally.fresh === 1 ? "es nueva" : "son nuevas"}.`, ` ${tally.fresh} new.`) : ""}
+        {L(`${tally.done} ${tally.done === 1 ? "tarjeta" : "tarjetas"}, ${tally.first} a la primera.`, `${tally.done} ${tally.done === 1 ? "card" : "cards"}, ${tally.first} right first time.`, { pt: `${tally.done} ${tally.done === 1 ? "cartão" : "cartões"}, ${tally.first} de primeira.`, it: `${tally.done} ${tally.done === 1 ? "scheda" : "schede"}, ${tally.first} al primo colpo.`, fr: `${tally.done} ${tally.done === 1 ? "carte" : "cartes"}, ${tally.first} du premier coup.` })}
+        {tally.fresh ? L(` ${tally.fresh} ${tally.fresh === 1 ? "es nueva" : "son nuevas"}.`, ` ${tally.fresh} new.`, { pt: ` ${tally.fresh} ${tally.fresh === 1 ? "é novo" : "são novos"}.`, it: ` ${tally.fresh} ${tally.fresh === 1 ? "è nuova" : "sono nuove"}.`, fr: ` ${tally.fresh} ${tally.fresh === 1 ? "nouvelle" : "nouvelles"}.` }) : ""}
       </Txt>
-      {later ? <Txt soft>{L(`Mañana ${later === 1 ? "vuelve una" : `vuelven ${later}`}.`, `${later} ${later === 1 ? "comes" : "come"} back tomorrow.`)}</Txt> : null}
+      {later ? <Txt soft>{L(`Mañana ${later === 1 ? "vuelve una" : `vuelven ${later}`}.`, `${later} ${later === 1 ? "comes" : "come"} back tomorrow.`, { pt: `Amanhã ${later === 1 ? "volta um" : `voltam ${later}`}.`, it: `Domani ${later === 1 ? "ne torna una" : `ne tornano ${later}`}.`, fr: `Demain, ${later === 1 ? "une revient" : `${later} reviennent`}.` })}</Txt> : null}
       {tally.missed.length ? (
         <View style={{ gap: 4 }}>
           <Txt k="head">{L("Dales otra mirada", "Give these another look")}</Txt>

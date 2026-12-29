@@ -52,12 +52,12 @@ export default function DeckEdit({ route, navigation }: Props<"DeckEdit">) {
     <Screen
       title={was ? L("Corregir el mazo", "Edit the deck") : L("Un mazo tuyo", "A deck of your own")}
       onBack={navigation.goBack}
-      footer={<Button label={notes.length ? L(`Guardar ${max} ${notes.length === 1 ? "tarjeta" : "tarjetas"}`, `Save ${max} ${notes.length === 1 ? "card" : "cards"}`) : L("Guardar", "Save")} disabled={!name.trim() || !notes.length} onPress={save} />}
+      footer={<Button label={notes.length ? L(`Guardar ${max} ${notes.length === 1 ? "tarjeta" : "tarjetas"}`, `Save ${max} ${notes.length === 1 ? "card" : "cards"}`, { pt: `Salvar ${max} ${notes.length === 1 ? "cartão" : "cartões"}`, it: `Salva ${max} ${notes.length === 1 ? "scheda" : "schede"}`, fr: `Enregistrer ${max} ${notes.length === 1 ? "carte" : "cartes"}` }) : L("Guardar", "Save")} disabled={!name.trim() || !notes.length} onPress={save} />}
     >
       <TextInput value={name} onChangeText={setName} maxLength={60} placeholder={L("Nombre del mazo", "Deck name")} placeholderTextColor={p.soft} accessibilityLabel={L("Nombre del mazo", "Deck name")} style={box} />
       {!was && st.learning.length > 1 ? <View style={s.wrap}>{st.learning.map((l) => <Chip key={l} lang={l} label={LANG_NAME[l].own} on={l === lang} onPress={() => setLang(l)} />)}</View> : null}
       <Txt soft>
-        {L(`Una tarjeta por línea: ${own}, un signo igual y lo que significa. Si quieres, otro igual y una frase de ejemplo.`, `One card per line: ${own}, an equals sign and what it means. If you like, another equals sign and an example sentence.`)}
+        {L(`Una tarjeta por línea: ${own}, un signo igual y lo que significa. Si quieres, otro igual y una frase de ejemplo.`, `One card per line: ${own}, an equals sign and what it means. If you like, another equals sign and an example sentence.`, { pt: `Um cartão por linha: ${own}, um sinal de igual e o que significa. Se quiser, outro igual e uma frase de exemplo.`, it: `Una scheda per riga: ${own}, un segno uguale e cosa significa. Se vuoi, un altro uguale e una frase d'esempio.`, fr: `Une carte par ligne : ${own}, un signe égal et le sens. Si tu veux, un autre égal et une phrase d'exemple.` })}
       </Txt>
       <TextInput
         value={text.length > 2e5 ? "" : text}
@@ -83,8 +83,8 @@ export default function DeckEdit({ route, navigation }: Props<"DeckEdit">) {
             </View>
           ))}
           <View style={s.wrap}><Chip label={L("Dar la vuelta a las caras", "Swap the sides")} on={swap} onPress={() => setSwap(!swap)} /></View>
-          {skipped ? <Txt k="small" soft>{L(`${skipped} ${skipped === 1 ? "línea se salta" : "líneas se saltan"}: les falta una cara o están repetidas.`, `${skipped} ${skipped === 1 ? "line is" : "lines are"} skipped: missing a side or repeated.`)}</Txt> : null}
-          {notes.length > max ? <Txt k="small" soft>{L(`Caben ${max} por mazo. Reparte el resto en otro.`, `This deck holds ${max}. Put the rest in another one.`)}</Txt> : null}
+          {skipped ? <Txt k="small" soft>{L(`${skipped} ${skipped === 1 ? "línea se salta" : "líneas se saltan"}: les falta una cara o están repetidas.`, `${skipped} ${skipped === 1 ? "line is" : "lines are"} skipped: missing a side or repeated.`, { pt: `${skipped} ${skipped === 1 ? "linha é pulada" : "linhas são puladas"}: falta um lado ou estão repetidas.`, it: `${skipped} ${skipped === 1 ? "riga saltata" : "righe saltate"}: manca un lato o sono ripetute.`, fr: `${skipped} ${skipped === 1 ? "ligne ignorée" : "lignes ignorées"} : il manque une face ou elles sont en double.` })}</Txt> : null}
+          {notes.length > max ? <Txt k="small" soft>{L(`Caben ${max} por mazo. Reparte el resto en otro.`, `This deck holds ${max}. Put the rest in another one.`, { pt: `Cabem ${max} por baralho. Coloque o resto em outro.`, it: `Ce ne stanno ${max} per mazzo. Metti il resto in un altro.`, fr: `Un paquet en contient ${max}. Mets le reste dans un autre.` })}</Txt> : null}
         </View>
       ) : null}
     </Screen>

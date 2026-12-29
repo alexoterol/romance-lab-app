@@ -29,7 +29,7 @@ export default function Paywall({ onBack, onChosen }: { onBack: () => void; onCh
       hero={wall}
       footer={
         <View style={{ gap: 8 }}>
-          <Button disabled={busy || !price} label={busy ? L("Un momento…", "One moment…") : price ? L(`Sin anuncios por ${price}`, `No ads for ${price}`) : L("Comprar sin anuncios", "Buy without ads")} onPress={buy} />
+          <Button disabled={busy || !price} label={busy ? L("Un momento…", "One moment…") : price ? L(`Sin anuncios por ${price}`, `No ads for ${price}`, { pt: `Sem anúncios por ${price}`, it: `Senza pubblicità per ${price}`, fr: `Sans publicité pour ${price}` }) : L("Comprar sin anuncios", "Buy without ads")} onPress={buy} />
           {withAds ? <Button quiet label={L("Volver al A1, sin anuncios", "Go back to A1, without ads")} onPress={() => { setAds(false); onChosen?.(); }} />
             : <Button quiet disabled={busy} label={L("Seguir gratis, con anuncios", "Go on for free, with ads")} onPress={() => { setAds(true); onChosen?.(); }} />}
         </View>

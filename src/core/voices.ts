@@ -6,7 +6,7 @@
  * pueden pasarse al inglés. Aquí se ordenan, para que gane siempre la misma.
  */
 import type { Settings } from "./state";
-import type { Lang } from "./types";
+import { UI_LANGS, type Lang, type UiLang } from "./types";
 
 export interface PhoneVoice {
   identifier: string;
@@ -65,9 +65,24 @@ export function pickVoice<V extends PhoneVoice>(all: readonly V[], lang: Lang, s
  */
 export const askedLanguage = (v: PhoneVoice, os: string): string => (os === "android" ? baseOf(v.language) : v.language.replace(/_/g, "-"));
 
-const PLACE: Record<string, [es: string, en: string]> = {
-  MX: ["México", "Mexico"], ES: ["España", "Spain"], US: ["Estados Unidos", "United States"], "419": ["Latinoamérica", "Latin America"], AR: ["Argentina", "Argentina"], CO: ["Colombia", "Colombia"],
-  CL: ["Chile", "Chile"], PE: ["Perú", "Peru"], EC: ["Ecuador", "Ecuador"], VE: ["Venezuela", "Venezuela"], BR: ["Brasil", "Brazil"], PT: ["Portugal", "Portugal"], IT: ["Italia", "Italy"],
-  CH: ["Suiza", "Switzerland"], FR: ["Francia", "France"], CA: ["Canadá", "Canada"], BE: ["Bélgica", "Belgium"],
-};
-export const placeOf = (v: PhoneVoice, ui: "es" | "en"): string => { const r = regionOf(v.language); return PLACE[r]?.[ui === "es" ? 0 : 1] ?? r; };
+/** En el orden de UI_LANGS. */
+const PLACE: Record<string, readonly string[]> = Object.fromEntries(`
+MX México Mexico México Messico Mexique
+ES España Spain Espanha Spagna Espagne
+US Estados_Unidos United_States Estados_Unidos Stati_Uniti États-Unis
+419 Latinoamérica Latin_America América_Latina America_Latina Amérique_latine
+AR Argentina Argentina Argentina Argentina Argentine
+CO Colombia Colombia Colômbia Colombia Colombie
+CL Chile Chile Chile Cile Chili
+PE Perú Peru Peru Perù Pérou
+EC Ecuador Ecuador Equador Ecuador Équateur
+VE Venezuela Venezuela Venezuela Venezuela Venezuela
+BR Brasil Brazil Brasil Brasile Brésil
+PT Portugal Portugal Portugal Portogallo Portugal
+IT Italia Italy Itália Italia Italie
+CH Suiza Switzerland Suíça Svizzera Suisse
+FR Francia France França Francia France
+CA Canadá Canada Canadá Canada Canada
+BE Bélgica Belgium Bélgica Belgio Belgique
+`.trim().split("\n").map((l) => { const [code, ...names] = l.replace(/_/g, "\u00a0").split(" "); return [code, names]; }));
+export const placeOf = (v: PhoneVoice, ui: UiLang): string => { const r = regionOf(v.language); return PLACE[r]?.[UI_LANGS.indexOf(ui)] ?? r; };

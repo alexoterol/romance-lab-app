@@ -1,4 +1,5 @@
 /** Las frases que alguien ya ha estudiado en una lengua, listas para decirlas en voz alta. */
+import { glossLang } from "../core/exercises";
 import { takeTurns, type Line } from "../core/aloud";
 import { State, type Card } from "../core/srs";
 import { halfKey, type AppState, type MyCard } from "../core/state";
@@ -32,7 +33,7 @@ export function linesFor(s: AppState, lang: Lang, unit?: string): Line[] {
     seen.add(text);
     return [{ id: `${id}:${lang}`, lang, text, gloss, from }];
   };
-  const make = (from: Line["from"], id: string, x: Sentence) => line(from, id, x[lang], known ? x[known] : st?.ui === "en" || lang === "es" ? x.en : x.es);
+  const make = (from: Line["from"], id: string, x: Sentence) => line(from, id, x[lang], x[glossLang(lang, known, st?.ui ?? "es")]);
   const units = unit ? UNITS.filter((u) => u.id === unit) : [...UNITS].reverse();
   const lessons = units.flatMap((u) => rowsSeen(u, s, lang).flatMap((r) => [r.example, ...r.examples].flatMap((x, i) => make("lesson", `${r.id}/${i}`, x))));
   if (unit) return lessons;

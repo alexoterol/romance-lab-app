@@ -25,7 +25,7 @@ export default function Expressions({ navigation }: Props<"Expressions">) {
   const list = free ? all : all.slice(0, 2);
   return (
     <Screen title={L("Expresiones", "Expressions")} onBack={navigation.goBack}
-      footer={!free ? <Button label={L(`Desbloquear las ${IDIOMS.length} expresiones`, `Unlock all ${IDIOMS.length} expressions`)} onPress={() => navigation.navigate("Paywall")} /> : <Button label={L(`Estudiarlas en ${LANG_NAME[first].es}`, `Study them in ${LANG_NAME[first].en}`)} onPress={() => navigation.navigate("Deck", { id: `x-${group}`, lang: first })} />}>
+      footer={!free ? <Button label={L(`Desbloquear las ${IDIOMS.length} expresiones`, `Unlock all ${IDIOMS.length} expressions`, { pt: `Desbloquear as ${IDIOMS.length} expressões`, it: `Sblocca le ${IDIOMS.length} espressioni`, fr: `Débloquer les ${IDIOMS.length} expressions` })} onPress={() => navigation.navigate("Paywall")} /> : <Button label={L(`Estudiarlas en ${LANG_NAME[first].es}`, `Study them in ${LANG_NAME[first].en}`, { pt: `Estudar em ${LANG_NAME[first].pt}`, it: `Studiale in ${LANG_NAME[first].it}`, fr: `Les étudier en ${LANG_NAME[first].fr}` })} onPress={() => navigation.navigate("Deck", { id: `x-${group}`, lang: first })} />}>
       <Txt soft>{L("Dicen lo mismo y cada lengua lo pinta a su manera. Piensa cómo lo dirían las otras antes de tocar.", "They say the same thing, and each language paints its own picture. Guess how the others put it before you tap.")}</Txt>
       <View style={s.wrap}>{IDIOM_GROUPS.map((g) => <Chip key={g.id} label={T(g.title)} on={g.id === group} onPress={() => { setGroup(g.id); setOpen(null); }} />)}</View>
       <View>
@@ -34,7 +34,7 @@ export default function Expressions({ navigation }: Props<"Expressions">) {
           return (
             <View key={x.id} style={{ borderBottomWidth: 1, borderBottomColor: p.line }}>
               <Pressable accessibilityRole="button" accessibilityState={{ expanded: on }} onPress={() => setOpen(on ? null : x.id)} style={({ pressed }) => ({ paddingVertical: 14, opacity: pressed ? 0.6 : 1 })}>
-                <Txt k="sub">{known ? x[known] : x[ui]}</Txt>
+                <Txt k="sub">{x[known ?? ui]}</Txt>
                 <Txt k="small" soft>{T(x.means)}</Txt>
               </Pressable>
               {on ? (
@@ -48,7 +48,7 @@ export default function Expressions({ navigation }: Props<"Expressions">) {
           );
         })}
       </View>
-      {free ? null : <Txt soft>{L(`Hay ${all.length - list.length} más en este grupo.`, `There are ${all.length - list.length} more in this group.`)}</Txt>}
+      {free ? null : <Txt soft>{L(`Hay ${all.length - list.length} más en este grupo.`, `There are ${all.length - list.length} more in this group.`, { pt: `Há mais ${all.length - list.length} neste grupo.`, it: `Ce ne sono altre ${all.length - list.length} in questo gruppo.`, fr: `Il y en a ${all.length - list.length} de plus dans ce groupe.` })}</Txt>}
     </Screen>
   );
 }

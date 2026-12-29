@@ -34,7 +34,7 @@ export default function Decks() {
     <Screen title={L("Mazos", "Decks")}>
       <Unsaved />
       {due ? (
-        <Button label={L(`Repasar lo de hoy (${due})`, `Review what's due (${due})`)} onPress={() => nav.navigate("Study", { deck: "due" })} />
+        <Button label={L(`Repasar lo de hoy (${due})`, `Review what's due (${due})`, { pt: `Revisar o de hoje (${due})`, it: `Ripassa quello di oggi (${due})`, fr: `Réviser pour aujourd'hui (${due})` })} onPress={() => nav.navigate("Study", { deck: "due" })} />
       ) : (
         <Txt soft>{L("Tarjetas de dos caras. Lee o escucha, contesta para ti y dales la vuelta: la app decide cuándo vuelve cada una.", "Two-sided cards. Read or listen, answer to yourself and flip: the app decides when each one comes back.")}</Txt>
       )}
@@ -68,7 +68,7 @@ function DeckRow({ deck, locked, count, onPress }: { deck: Deck; locked: boolean
           <Txt k="sub">{T(deck.title)}</Txt>
           {deck.note ? <Txt k="small" soft>{T(deck.note)}</Txt> : null}
           <Txt k="small" soft>
-            {[n, count.seen ? L(`${count.seen} ${count.seen === 1 ? "vista" : "vistas"}`, `${count.seen} seen`) : "", count.due ? L(`${count.due} para hoy`, `${count.due} due`) : ""].filter(Boolean).join(", ")}
+            {[n, count.seen ? L(`${count.seen} ${count.seen === 1 ? "vista" : "vistas"}`, `${count.seen} seen`, { pt: `${count.seen} ${count.seen === 1 ? "visto" : "vistos"}`, it: `${count.seen} ${count.seen === 1 ? "vista" : "viste"}`, fr: `${count.seen} ${count.seen === 1 ? "vue" : "vues"}` }) : "", count.due ? L(`${count.due} para hoy`, `${count.due} due`, { pt: `${count.due} para hoje`, it: `${count.due} per oggi`, fr: `${count.due} pour aujourd'hui` }) : ""].filter(Boolean).join(", ")}
           </Txt>
         </View>
         <Icon name={locked ? "lock" : "next"} size={20} color={p.soft} />

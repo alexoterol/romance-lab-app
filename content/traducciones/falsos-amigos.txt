@@ -1,0 +1,308 @@
+burro¦burro (animal)¦asino¦âne
+mantequilla¦manteiga¦burro (da spalmare)¦beurre
+Un burro que resbala con una loncha de mantequilla. {it Burro} viene de {la butyrum}, igual que {en butter}.¦Um burro que escorrega em uma fatia de manteiga. {it Burro} vem de {la butyrum}, igual a {en butter}.¦Un asino che scivola su una noce di burro. {it Burro} viene da {la butyrum}, come {en butter}.¦Un âne qui glisse sur une plaque de beurre. {it Burro} vient de {la butyrum}, comme {en butter}.
+salir¦sair¦uscire¦sortir
+subir¦subir¦andare su¦monter
+{it Salire le scale} es subir las escaleras: sales, pero por arriba. Para salir por la puerta, {it uscire}.¦{it Salire le scale} é subir as escadas: você sai, mas por cima. Para sair pela porta, {it uscire}.¦{it Salire le scale} è andare di sopra. Per andare fuori dalla porta, {it uscire}.¦{it Salire le scale}, c'est monter l'escalier : tu sors, mais par le haut. Pour sortir par la porte, {it uscire}.
+gamba¦camarão¦gambero¦crevette
+pierna¦perna¦arto inferiore¦jambe
+De la pierna sale el elogio: quien es {it in gamba} es listo y capaz.¦Da perna sai o elogio: quem é {it in gamba} é esperto e capaz.¦Dalla gamba nasce il complimento: chi è {it in gamba} è sveglio e capace.¦De la jambe vient le compliment : quelqu'un d'{it in gamba} est malin et capable.
+caldo¦caldo¦brodo¦bouillon
+caliente¦quente¦ad alta temperatura¦chaud
+El caldo se sirve {it caldo}. En los grifos italianos, la C es la del agua caliente.¦O caldo se serve {it caldo}. Nas torneiras italianas, o C é o da água quente.¦Il brodo si serve {it caldo}. Sui rubinetti italiani, la C è quella dell'acqua che scotta.¦Le bouillon se sert {it caldo}. Sur les robinets italiens, le C est celui de l'eau chaude.
+topo¦toupeira¦talpa¦taupe
+ratón¦rato¦roditore di casa¦souris
+El {it topo} vive en la cocina; la {it talpa} cava en el jardín. Imagina un ratón con casco de minero que se equivocó de casa.¦O {it topo} mora na cozinha; a {it talpa} cava no jardim. Imagine um rato com capacete de mineiro que errou de casa.¦Il {it topo} vive in cucina; la {it talpa} scava in giardino. Immagina un topo con il casco da minatore che ha sbagliato casa.¦Le {it topo} vit dans la cuisine ; la {it talpa} creuse dans le jardin. Imagine une souris avec un casque de mineur qui s'est trompée de maison.
+guardar¦guardar¦conservare¦garder
+mirar¦olhar¦osservare¦regarder
+El guarda mira para guardar. El italiano se quedó con la mirada: {it guarda!}, ¡mira!¦O guarda olha para guardar. O italiano ficou com o olhar: {it guarda!}, olhe!¦La guardia osserva per custodire. L'italiano si è tenuto lo sguardo: {it guarda!}¦Le gardien regarde pour garder. L'italien a retenu le regard : {it guarda!}, regarde !
+largo¦comprido¦lungo¦long
+ancho¦largo¦ampio¦large
+Abre los brazos en cruz: {it largo}. Sube uno hacia el techo: {it lungo}.¦Abra os braços em cruz: {it largo}. Levante um para o teto: {it lungo}.¦Apri le braccia in croce: {it largo}. Alzane uno verso il soffitto: {it lungo}.¦Ouvre les bras en croix : {it largo}. Lève-en un vers le plafond : {it lungo}.
+seta¦cogumelo¦fungo¦champignon
+seda¦seda¦tessuto pregiato¦soie
+Es {es seda} con la t antigua, como {it vita} y {es vida}. La que crece en el bosque es {it fungo}.¦É {es seda} com o t antigo, como {it vita} e {es vida}. O que cresce no bosque é {it fungo}.¦È {es seda} con la t antica, come {it vita} ed {es vida}. Quello che cresce nel bosco è {it fungo}.¦C'est {es seda} avec le t ancien, comme {it vita} et {es vida}. Ce qui pousse dans la forêt, c'est {it fungo}.
+pronto¦logo, em breve¦presto¦bientôt
+listo¦preparado¦preparato¦prêt
+Al descolgar el teléfono, los italianos dicen {it pronto?}: ¿listo para hablar?¦Ao atender o telefone, os italianos dizem {it pronto?}: preparado para falar?¦Quando rispondono al telefono, gli italiani dicono {it pronto?}: preparato a parlare?¦Quand ils décrochent le téléphone, les Italiens disent {it pronto?} : prêt à parler ?
+aceite¦azeite, óleo¦olio¦huile
+vinagre¦vinagre¦condimento acido¦vinaigre
+Es ácido, como el ácido {es acético}. En la ensalada van los dos: {it olio e aceto}.¦É ácido, como o ácido {es acético}. Na salada vão os dois: {it olio e aceto}.¦È acido, come l'acido {es acético}. Nell'insalata vanno tutti e due: {it olio e aceto}.¦Il est acide, comme l'acide {es acético}. Dans la salade, on met les deux : {it olio e aceto}.
+oficina¦escritório¦ufficio¦bureau
+taller mecánico¦oficina mecânica¦laboratorio del meccanico¦garage, atelier
+En la {it officina} huele a grasa; en el {it ufficio}, a café.¦Na {it officina} cheira a graxa; no {it ufficio}, a café.¦Nella {it officina} c'è odore di grasso; nell'{it ufficio}, di caffè.¦Dans l'{it officina}, ça sent la graisse ; dans l'{it ufficio}, le café.
+negocio¦negócio¦affare¦affaire
+tienda¦loja¦bottega¦magasin
+Tiene escaparate y horario. Los negocios de traje son {it affari}.¦Tem vitrine e horário. Os negócios de terno são {it affari}.¦Ha vetrina e orario. Quelli in giacca e cravatta sono {it affari}.¦Il a une vitrine et des horaires. Les affaires en costume sont {it affari}.
+exquisito¦delicioso¦squisito¦exquis
+raro, extraño¦estranho¦strano¦bizarre, étrange
+Si dices que la comida está {pt esquisita}, has dicho que sabe raro. El cocinero espera {pt deliciosa}.¦Em português, {pt esquisita} é estranha; em espanhol, exquisita é uma delícia. O cozinheiro brasileiro espera {pt deliciosa}.¦Se dici che il cibo è {pt esquisita}, hai detto che ha un sapore strano. Il cuoco si aspetta {pt deliciosa}.¦Si tu dis que le plat est {pt esquisita}, tu as dit qu'il a un goût bizarre. Le cuisinier attend {pt deliciosa}.
+polvo¦pó¦polvere¦poussière
+pulpo¦molusco de oito braços¦polpo¦poulpe
+En la carta, el {pt polvo} tiene ocho brazos. El de los muebles es {pt pó}.¦No cardápio, o {pt polvo} tem oito braços. O dos móveis é {pt pó}.¦Sul menù, il {pt polvo} ha otto braccia. Quella sui mobili è {pt pó}.¦Sur la carte, le {pt polvo} a huit bras. Celle des meubles, c'est {pt pó}.
+rato¦momento¦momento¦moment
+El {pt rato} corre detrás del queso; el rato que pasa es {pt um momento}.¦O {pt rato} corre atrás do queijo; o tempo que passa é {pt um momento}.¦Il {pt rato} corre dietro al formaggio; il tempo che passa è {pt um momento}.¦Le {pt rato} court après le fromage ; le temps qui passe, c'est {pt um momento}.
+taller¦oficina¦laboratorio, officina¦atelier
+Al carro lo llevas a la {pt oficina}. Tú trabajas en el {pt escritório}, donde hay escritorios.¦O carro você leva à {pt oficina}. Você trabalha no {pt escritório}, onde há escrivaninhas.¦La macchina la porti alla {pt oficina}. Tu lavori nell'{pt escritório}, dove ci sono le scrivanie.¦La voiture, tu l'emmènes à la {pt oficina}. Toi, tu travailles au {pt escritório}, où il y a des bureaux.
+vaso¦copo¦bicchiere¦verre
+maceta, jarrón¦recipiente para plantas ou flores¦vaso da fiori¦pot de fleurs, vase
+Pide agua en un {pt vaso} y te la traerán con flores. Se bebe en un {pt copo}.¦Peça água em um {pt vaso} e vão trazê-la com flores. Bebe-se em um {pt copo}.¦Chiedi acqua in un {pt vaso} e te la porteranno con i fiori. Si beve in un {pt copo}.¦Demande de l'eau dans un {pt vaso} et on te l'apportera avec des fleurs. On boit dans un {pt copo}.
+Una calle {pt larga} es ancha; una calle {pt comprida}, larga. Igual que en italiano: los brazos en cruz.¦Uma rua {pt larga} é ampla; uma rua {pt comprida}, longa. Igual ao italiano: os braços em cruz.¦Una strada {pt larga} è ampia; una strada {pt comprida}, lunga. Come in italiano: le braccia in croce.¦Une rue {pt larga} est large ; une rue {pt comprida}, longue. Comme en italien : les bras en croix.
+salada¦com sal¦salata¦salée
+ensalada¦prato de folhas e legumes¦insalata¦salade
+La {pt salada} lleva sal, y de ahí el nombre. Lo que tiene demasiada está {pt salgado}.¦A {pt salada} leva sal, e daí o nome. O que tem demais está {pt salgado}.¦La {pt salada} ha il sale, e da lì il nome. Quello che ne ha troppo è {pt salgado}.¦La {pt salada} contient du sel, d'où son nom. Ce qui en a trop est {pt salgado}.
+borracha¦bêbada¦ubriaca¦ivre
+goma de borrar¦goma de apagar¦gomma per cancellare¦gomme
+La {pt borracha} borra. Quien bebió de más está {pt bêbada}.¦A {pt borracha} apaga. Quem bebeu demais está {pt bêbada}.¦La {pt borracha} cancella. Chi ha bevuto troppo è {pt bêbada}.¦La {pt borracha} efface. Celle qui a trop bu est {pt bêbada}.
+cena¦jantar¦cena¦dîner
+escena¦parte de um filme ou de uma peça¦scena¦scène
+La {pt cena} se mira y el {pt jantar} se come. Es {es escena} sin las dos primeras letras.¦A {pt cena} se olha e o {pt jantar} se come. É {es escena} sem as duas primeiras letras.¦La {pt cena} si guarda e il {pt jantar} si mangia. È {es escena} senza le prime due lettere.¦La {pt cena} se regarde et le {pt jantar} se mange. C'est {es escena} sans les deux premières lettres.
+acordar¦combinar¦concordare¦convenir
+despertar¦despertar¦svegliarsi¦se réveiller
+{pt Acordo às sete}: me despierto a las siete. En partes de América, {es recordar} también es despertarse.¦{pt Acordo às sete}: abro os olhos às sete. Em partes da América, {es recordar} também é despertar.¦{pt Acordo às sete}: mi sveglio alle sette. In parti dell'America, anche {es recordar} è svegliarsi.¦{pt Acordo às sete} : je me réveille à sept heures. Dans certaines régions d'Amérique, {es recordar} veut aussi dire se réveiller.
+brincar¦pular¦saltare¦sauter
+jugar¦divertir-se¦giocare¦jouer
+Los niños juegan dando brincos. {pt Estou brincando} es «estoy bromeando». Los deportes, con {pt jogar}.¦As crianças se divertem dando pulos. {pt Estou brincando} é «não é sério». Os esportes, com {pt jogar}.¦I bambini giocano saltellando. {pt Estou brincando} è «sto scherzando». Gli sport, con {pt jogar}.¦Les enfants jouent en faisant des bonds. {pt Estou brincando} veut dire « je plaisante ». Les sports, avec {pt jogar}.
+presunto¦suposto¦presunto¦présumé
+jamón¦carne de porco curada ou cozida¦prosciutto¦jambon
+El presunto culpable está entre dos panes: {pt pão com presunto}.¦O suposto culpado está entre dois pães: {pt pão com presunto}.¦Il presunto colpevole sta tra due fette di pane: {pt pão com presunto}.¦Le coupable présumé est entre deux tranches de pain : {pt pão com presunto}.
+entender¦entender¦capire¦comprendre
+oír¦ouvir¦sentire (con le orecchie)¦percevoir un son
+Primero se oye, {fr j'entends}, y después se comprende, {fr je comprends}. En ese orden.¦Primeiro se ouve, {fr j'entends}, e depois se compreende, {fr je comprends}. Nessa ordem.¦Prima si sente, {fr j'entends}, e poi si capisce, {fr je comprends}. In quest'ordine.¦D'abord on perçoit, {fr j'entends}, et ensuite on saisit, {fr je comprends}. Dans cet ordre.
+gato¦gato¦gatto¦chat
+pastel¦bolo¦torta¦pâtisserie
+El sombrero de {fr gâteau} no tapa ningún gato: el gato francés es {fr chat}.¦O chapéu de {fr gâteau} não esconde nenhum gato: o gato francês é {fr chat}.¦Il cappello di {fr gâteau} non nasconde nessun gatto: il gatto francese è {fr chat}.¦Le chapeau de {fr gâteau} ne cache aucun « gato » : le félin français est {fr chat}.
+nombre¦nome¦nome¦nom
+número, cantidad¦número, quantidade¦numero, quantità¦quantité
+{fr Nombre} es un número con b, como {en number}. El nombre es {fr nom}, corto como una firma.¦{fr Nombre} é um número com b, como {en number}. O nome é {fr nom}, curto como uma assinatura.¦{fr Nombre} è un numero con la b, come {en number}. Il nome è {fr nom}, corto come una firma.¦{fr Nombre} compte, comme {en number}. Pour s'appeler, c'est {fr nom}, court comme une signature.
+sufrir, padecer¦sofrer, padecer¦subire, patire¦endurer
+En francés no subes la montaña, la sufres: {fr subir une opération} es pasar por el quirófano.¦Em francês você não sobe a montanha, você a sofre: {fr subir une opération} é passar pela sala de cirurgia.¦In francese non sali la montagna, la patisci: {fr subir une opération} è passare per la sala operatoria.¦En français, on ne monte pas la montagne, on l'endure : {fr subir une opération}, c'est passer au bloc.
+ensuciar¦sujar¦sporcare¦salir
+{fr Sale} es sucio. Quien sale a jugar vuelve {fr sale}.¦{fr Sale} é sujo. Quem sai para brincar volta {fr sale}.¦{fr Sale} è sporco. Chi esce a giocare torna {fr sale}.¦{fr Sale} n'est pas propre. Qui sort jouer revient {fr sale}.
+equipaje¦bagagem¦bagaglio¦bagages
+tripulación¦tripulação¦personale di bordo¦personnel de bord
+El {fr équipage} es el equipo que lleva el avión. Lo que facturas son {fr les bagages}.¦O {fr équipage} é a equipe que leva o avião. O que você despacha são {fr les bagages}.¦L'{fr équipage} è la squadra che porta l'aereo. Quello che imbarchi sono {fr les bagages}.¦L'{fr équipage} est l'équipe qui conduit l'avion. Ce que tu enregistres, ce sont {fr les bagages}.
+sol¦sol¦sole¦soleil
+suelo¦chão, solo¦suolo¦terrain sous les pieds
+Del cielo al suelo en una sílaba. El {fr sous-sol} es el sótano, y el sol, {fr le soleil}.¦Do céu ao chão em uma sílaba. O {fr sous-sol} é o porão, e o sol, {fr le soleil}.¦Dal cielo al suolo in una sillaba. Il {fr sous-sol} è lo scantinato, e il sole, {fr le soleil}.¦Du ciel à la terre en une syllabe. Le {fr sous-sol}, c'est la cave, et l'astre, {fr le soleil}.
+discutir¦brigar¦litigare¦se disputer
+conversar¦conversar¦chiacchierare¦bavarder
+{fr On discute} con un café y sin enfadarse. Cuando suben las voces, {fr on se dispute}.¦{fr On discute} com um café e sem se irritar. Quando sobem as vozes, {fr on se dispute}.¦{fr On discute} con un caffè e senza arrabbiarsi. Quando si alza la voce, {fr on se dispute}.¦{fr On discute} autour d'un café, sans se fâcher. Quand le ton monte, {fr on se dispute}.
+quitar¦tirar¦togliere¦enlever
+dejar, irse de¦deixar, ir embora de¦lasciare, andare via da¦s'en aller de
+{fr Ne quittez pas}, te dicen por teléfono: no cuelgue. Nadie te está quitando nada.¦{fr Ne quittez pas}, dizem ao telefone: não desligue. Ninguém está tirando nada de você.¦{fr Ne quittez pas}, ti dicono al telefono: resti in linea. Nessuno ti sta togliendo niente.¦{fr Ne quittez pas}, te dit-on au téléphone : restez en ligne. Personne ne t'enlève rien.
+demandar¦processar¦fare causa¦poursuivre en justice
+preguntar, pedir¦perguntar, pedir¦chiedere¦poser une question, prier
+En francés se demanda sin abogados: {fr je te demande} es «te pregunto».¦Em francês se demanda sem advogados: {fr je te demande} é «eu te pergunto».¦In francese si domanda senza avvocati: {fr je te demande} è «ti chiedo».¦En français, on demande sans avocats : {fr je te demande}, c'est une simple question.
+constipado¦resfriado¦raffreddato¦enrhumé
+estreñido¦com prisão de ventre¦stitico¦qui ne va plus aux toilettes
+En la farmacia, con la nariz tapada estás {fr enrhumé}. {fr Constipé} es un atasco más abajo.¦Na farmácia, com o nariz entupido você está {fr enrhumé}. {fr Constipé} é um entupimento mais embaixo.¦In farmacia, con il naso chiuso sei {fr enrhumé}. {fr Constipé} è un ingorgo più in basso.¦À la pharmacie, avec le nez bouché tu es {fr enrhumé}. {fr Constipé}, c'est un bouchon plus bas.
+{fr Pourtant} lleva la contraria. La consecuencia, la de por lo tanto, es {fr donc}.¦{fr Pourtant} contraria. A consequência, a de portanto, é {fr donc}.¦{fr Pourtant} contraddice. La conseguenza, quella di pertanto, è {fr donc}.¦{fr Pourtant} contredit. La conséquence, c'est {fr donc}.
+cámara¦câmera¦macchina fotografica¦appareil photo
+habitación¦quarto¦stanza¦chambre
+En un hotel italiano pides {it una camera} y te dan una llave, no una foto. Es prima de «camarada», quien dormía en tu mismo cuarto.¦Em um hotel italiano você pede {it una camera} e te dão uma chave, não uma foto. É prima de «camarada», quem dormia no mesmo quarto que você.¦In un albergo italiano chiedi {it una camera} e ti danno una chiave, non una foto. È cugina di «camerata», chi dormiva nella tua stessa stanza.¦Dans un hôtel italien, tu demandes {it una camera} et on te donne une clé, pas une photo. C'est la cousine de « camarade », celui qui dormait dans ta chambre.
+cortina¦cortina¦drappo della finestra¦rideau
+La {it tenda} cuelga de la ventana. La de acampar, {it la tenda da campeggio}, también es tela.¦A {it tenda} fica pendurada na janela. A de acampar, {it la tenda da campeggio}, também é tecido.¦La {it tenda} pende dalla finestra. Anche quella per campeggiare, {it la tenda da campeggio}, è di tela.¦La {it tenda} pend à la fenêtre. Celle du camping, {it la tenda da campeggio}, est aussi en toile.
+éxito¦sucesso¦successo¦succès
+resultado¦resultado¦risultato¦résultat
+El {it esito} puede ser malo: es solo cómo sale algo. Para lo bueno, {it successo}.¦O {it esito} pode ser ruim: é só como algo termina. Para o bom, {it successo}.¦L'{it esito} può essere cattivo: è solo come va a finire. Per quello buono, {it successo}.¦L'{it esito} peut être mauvais : c'est juste la façon dont ça finit. Pour le bon, {it successo}.
+embarazada¦grávida¦incinta¦enceinte
+avergonzada¦envergonhada¦che prova vergogna¦gênée, honteuse
+Confundirlas da vergüenza, que es justo lo que significa. Embarazada es {it incinta}.¦Confundi-las dá vergonha, que é justo o que significa. Grávida é {it incinta}.¦Confonderle mette in imbarazzo, che è proprio quello che significa. Per chi aspetta un bambino, {it incinta}.¦Les confondre, c'est gênant, et c'est justement ce que ça veut dire. Enceinte se dit {it incinta}.
+firmar¦assinar¦firmare¦signer
+detener, parar¦deter, parar¦bloccare¦arrêter
+{it La fermata} es donde para el autobús. Para poner tu nombre, {it firmare}, con i.¦{it La fermata} é onde o ônibus para. Para pôr seu nome, {it firmare}, com i.¦{it La fermata} è dove si ferma l'autobus. Per mettere il tuo nome, {it firmare}, con la i.¦{it La fermata}, c'est là où s'arrête le bus. Pour mettre ton nom, {it firmare}, avec un i.
+acordarse¦lembrar-se¦ricordarsi¦se souvenir
+ponerse de acuerdo¦pôr-se de acordo¦mettersi d'accordo¦se mettre d'accord
+Dentro lleva {it accordo}, el acuerdo. El recuerdo está en {it ricordo}.¦Dentro leva {it accordo}, o acordo. A lembrança está em {it ricordo}.¦Dentro c'è {it accordo}. La memoria sta in {it ricordo}.¦Dedans il y a {it accordo}, l'accord. Le souvenir est dans {it ricordo}.
+apellido¦sobrenome¦cognome¦nom de famille
+apodo¦nome dado pelos amigos¦soprannome¦surnom
+En Brasil, Pelé era un {pt apelido}. En Portugal, en cambio, sí es el apellido: mira dónde estás.¦No Brasil, Pelé era um {pt apelido}. Em Portugal, ao contrário, é o sobrenome: veja onde você está.¦In Brasile, Pelé era un {pt apelido}. In Portogallo, invece, è proprio il cognome: guarda dove sei.¦Au Brésil, Pelé était un {pt apelido}. Au Portugal, en revanche, c'est bien le nom de famille : regarde où tu es.
+cadera¦quadril¦anca¦hanche
+silla¦assento com encosto¦sedia¦chaise
+Las dos vienen de {la cathedra}, silla. En español la palabra se mudó del mueble al cuerpo que se sienta.¦As duas vêm de {la cathedra}, assento. Em espanhol a palavra se mudou do móvel para o corpo que se senta.¦Vengono entrambe da {la cathedra}, sedia. In spagnolo la parola si è spostata dal mobile al corpo che si siede.¦Les deux viennent de {la cathedra}, siège. En espagnol, le mot a déménagé du meuble au corps qui s'assoit.
+copo¦floco¦fiocco¦flocon
+Un {pt copo} se llena; un copo de nieve es {pt floco}. Si es de vino y tiene pie, {pt taça}.¦Um {pt copo} se enche; o de neve é {pt floco}. Se é de vinho e tem pé, {pt taça}.¦Un {pt copo} si riempie; un fiocco di neve è {pt floco}. Se è da vino e ha lo stelo, {pt taça}.¦Un {pt copo} se remplit ; un flocon de neige, c'est {pt floco}. S'il est à vin et à pied, {pt taça}.
+pegar, golpear¦bater¦picchiare¦frapper
+tomar, agarrar¦tomar, agarrar¦prendere, afferrare¦prendre, attraper
+{pt Pegar o ônibus} no es violencia: es tomar el autobús. Pegar a alguien es {pt bater}.¦{pt Pegar o ônibus} não é violência: é embarcar nele. O pegar espanhol é {pt bater}.¦{pt Pegar o ônibus} non è violenza: è prendere l'autobus. Picchiare qualcuno è {pt bater}.¦{pt Pegar o ônibus} n'est pas de la violence : c'est prendre le bus. Frapper quelqu'un, c'est {pt bater}.
+sobrenombre¦apelido¦soprannome¦surnom
+El {pt sobrenome} va sobre los papeles oficiales; el {pt apelido}, sobre los amigos.¦O {pt sobrenome} vai nos papéis oficiais; o {pt apelido}, entre os amigos.¦Il {pt sobrenome} va sui documenti ufficiali; l'{pt apelido}, tra gli amici.¦Le {pt sobrenome} va sur les papiers officiels ; l'{pt apelido}, chez les amis.
+ligar, coquetear¦paquerar¦rimorchiare, flirtare¦draguer
+llamar, encender¦telefonar, acender¦telefonare, accendere¦appeler, allumer
+{pt Me liga!} es «¡llámame!». Lo que venga después ya depende de ustedes.¦{pt Me liga!} é «me telefone!». O que vier depois já depende de vocês.¦{pt Me liga!} è «chiamami!». Quello che viene dopo dipende da voi.¦{pt Me liga!}, c'est « appelle-moi ! ». La suite ne dépend que de vous.
+carta¦carta¦lettera¦lettre
+tarjeta; mapa¦cartão; mapa; cardápio¦tessera; mappa¦moyen de paiement ; plan
+Pagas con una {fr carte}, te orientas con una {fr carte} y pides de la {fr carte}. Lo que se envía en un sobre es {fr une lettre}.¦Você paga com uma {fr carte}, se orienta com uma {fr carte} e pede da {fr carte}. O que se manda em um envelope é {fr une lettre}.¦Paghi con una {fr carte}, ti orienti con una {fr carte} e ordini dalla {fr carte}. Quello che si spedisce in una busta è {fr une lettre}.¦Tu paies avec une {fr carte}, tu t'orientes avec une {fr carte} et tu commandes à la {fr carte}. Ce qu'on envoie dans une enveloppe, c'est {fr une lettre}.
+enfermar¦adoecer¦ammalarsi¦tomber malade
+encerrar¦trancar¦rinchiudere¦mettre sous clé
+Dentro está {fr fermer}, cerrar. Enfermarse es {fr tomber malade}, caer malo.¦Dentro está {fr fermer}, fechar. Adoecer é {fr tomber malade}, «cair doente».¦Dentro c'è {fr fermer}, chiudere. Ammalarsi è {fr tomber malade}, «cadere malato».¦Dedans, il y a {fr fermer}. Pour la santé, c'est {fr tomber malade}.
+contestar¦responder¦rispondere¦répondre
+cuestionar, protestar¦questionar, protestar¦mettere in discussione, protestare¦mettre en doute, protester
+Quien {fr conteste} no responde: protesta. Contestar es {fr répondre}.¦Quem {fr conteste} não responde: protesta. Responder é {fr répondre}.¦Chi {fr conteste} non risponde: protesta. Rispondere è {fr répondre}.¦Celui qui {fr conteste} ne répond pas : il proteste. Donner la réplique, c'est {fr répondre}.
+restar¦subtrair¦sottrarre¦soustraire
+quedarse¦ficar¦rimanere¦demeurer
+{fr Je reste} no quita nada: me quedo. Lo que resta es lo que se queda.¦{fr Je reste} não tira nada: eu fico. O que resta é o que fica.¦{fr Je reste} non toglie niente: rimango. Il resto è quello che rimane.¦{fr Je reste} n'enlève rien : je ne pars pas. Le reste, c'est ce qui demeure.
+atender¦prestar atenção, atender¦prestare attenzione¦faire attention
+esperar¦esperar¦aspettare¦patienter
+Te dicen {fr attendez} y tú prestas atención, pero lo que piden es que esperes.¦Dizem {fr attendez} e você presta atenção, mas o que pedem é que espere.¦Ti dicono {fr attendez} e tu presti attenzione, ma quello che chiedono è di aspettare.¦On te dit {fr attendez} et tu fais attention, mais ce qu'on demande, c'est de patienter.
+Dentro de {fr regarder} hay un guardia: el que vigila, mira. Guardar es {fr garder}, sin el re-.¦Dentro de {fr regarder} há um guarda: quem vigia, olha. Guardar é {fr garder}, sem o re-.¦Dentro {fr regarder} c'è una guardia: chi sorveglia, guarda. Conservare è {fr garder}, senza il re-.¦Dans {fr regarder} il y a un garde : celui qui surveille observe. Conserver, c'est {fr garder}, sans le re-.
+débil¦fraco¦debole¦faible
+tonto, ofensivo¦bobo, ofensivo¦stupido, offensivo¦idiot, insultant
+Decir que alguien es {fr débile} es un insulto. Para débil, {fr faible}.¦Dizer que alguém é {fr débile} é um insulto. Para fraco, {fr faible}.¦Dire che qualcuno è {fr débile} è un insulto. Per debole, {fr faible}.¦Dire que quelqu'un est {fr débile} est une insulte. Pour le manque de force, {fr faible}.
+después¦depois¦dopo¦après
+desde¦desde¦da, a partire da¦à partir de
+{fr Depuis} mira hacia atrás, hasta cuando empezó. Después es {fr après}.¦{fr Depuis} olha para trás, até quando começou. Depois é {fr après}.¦{fr Depuis} guarda indietro, fino a quando è cominciato. Dopo è {fr après}.¦{fr Depuis} regarde en arrière, jusqu'au début. Pour la suite, c'est {fr après}.
+acreditar, demostrar¦comprovar, demonstrar¦dimostrare, accreditare¦prouver, attester
+creer¦crer¦credere¦croire
+Lo que tú {pt acreditas}, te lo crees: le das crédito. {pt Não acredito!} es «¡no me lo creo!».¦O que você {pt acredita}, você crê: dá crédito. {pt Não acredito!} é «não pode ser!».¦Quello che {pt acreditas}, lo credi: gli dai credito. {pt Não acredito!} è «non ci credo!».¦Ce que tu {pt acreditas}, tu le crois : tu lui fais crédit. {pt Não acredito!}, c'est « je n'y crois pas ! ».
+todavía¦ainda¦ancora¦encore
+En los periódicos, {pt todavia} es «sin embargo». Todavía se dice {pt ainda}.¦Nos jornais, {pt todavia} é «no entanto». O todavía espanhol se diz {pt ainda}.¦Sui giornali, {pt todavia} è «tuttavia». Ancora si dice {pt ainda}.¦Dans les journaux, {pt todavia} veut dire « cependant ». Encore se dit {pt ainda}.
+engrasado¦engordurado¦unto¦graissé
+gracioso¦divertido¦divertente¦drôle
+Lleva {pt graça} dentro, no grasa: hace gracia.¦Leva {pt graça} dentro, não gordura: faz rir.¦Dentro c'è {pt graça}, non grasso: fa ridere.¦Dedans il y a {pt graça}, pas de graisse : ça fait rire.
+escritorio¦escrivaninha¦scrivania¦table de travail
+En el {pt escritório} hay muchas {pt escrivaninhas}. Y una {pt oficina} es un taller: la cadena entera se corre un puesto.¦No {pt escritório} há muitas {pt escrivaninhas}. E uma {pt oficina} é onde se conserta o carro: a cadeia inteira anda uma casa.¦Nell'{pt escritório} ci sono molte {pt escrivaninhas}. E una {pt oficina} è un'officina: tutta la catena si sposta di un posto.¦Dans l'{pt escritório} il y a beaucoup d'{pt escrivaninhas}. Et une {pt oficina} est un atelier : toute la chaîne se décale d'une place.
+balcón¦varanda¦balcone¦terrasse à l'étage
+mostrador¦móvel onde se atende¦bancone¦comptoir
+En el {pt balcão} pides el café; en la {pt varanda} te lo tomas al sol.¦No {pt balcão} você pede o café; na {pt varanda} você o toma ao sol.¦Al {pt balcão} ordini il caffè; sulla {pt varanda} lo bevi al sole.¦Au {pt balcão} tu commandes le café ; sur la {pt varanda} tu le bois au soleil.
+tirar, lanzar¦jogar, lançar¦tirare, lanciare¦jeter, lancer
+sacar, quitar¦extrair, remover¦togliere, levare¦enlever, ôter
+{pt Tirar uma foto} es sacar una foto, y {pt tirar o casaco}, quitárselo. Lo que vuela por el aire se {pt joga}.¦{pt Tirar uma foto} é fotografar, e {pt tirar o casaco}, removê-lo. O que voa pelo ar se {pt joga}.¦{pt Tirar uma foto} è scattare una foto, e {pt tirar o casaco}, toglierselo. Quello che vola per aria si {pt joga}.¦{pt Tirar uma foto}, c'est prendre une photo, et {pt tirar o casaco}, l'enlever. Ce qui vole dans les airs se {pt joga}.
+más¦mais¦più¦plus
+pero¦porém¦ma¦mais
+Una i lo cambia todo: {pt mas} es pero y {pt mais} es más. El español antiguo también decía {es mas} por pero.¦Um i muda tudo: {pt mas} contrasta e {pt mais} soma. O espanhol antigo também dizia {es mas} por pero.¦Una i cambia tutto: {pt mas} è ma e {pt mais} è più. Anche lo spagnolo antico diceva {es mas} per ma.¦Un i change tout : {pt mas} oppose et {pt mais} ajoute. L'espagnol ancien disait aussi {es mas} pour opposer.
+taza¦xícara¦tazza¦tasse
+copa¦copo com pé; troféu¦calice¦verre à pied, coupe
+El vino va en {pt taça}, y la {pt Taça} del mundo la levanta el capitán. El café, en {pt xícara}.¦O vinho vai em {pt taça}, e a {pt Taça} do mundo quem levanta é o capitão. O café, em {pt xícara}.¦Il vino va in {pt taça}, e la {pt Taça} del mondo la alza il capitano. Il caffè, in {pt xícara}.¦Le vin va dans une {pt taça}, et la {pt Taça} du monde, c'est le capitaine qui la soulève. Le café, dans une {pt xícara}.
+propina¦gorjeta¦mancia¦pourboire
+soborno¦suborno¦bustarella¦pot-de-vin
+Ofrecerle una {pt propina} a un policía puede acabar mal. Al camarero se le deja {pt gorjeta}.¦Oferecer uma {pt propina} a um policial pode acabar mal. Ao garçom se deixa {pt gorjeta}.¦Offrire una {pt propina} a un poliziotto può finire male. Al cameriere si lascia {pt gorjeta}.¦Offrir une {pt propina} à un policier peut mal finir. Au serveur, on laisse une {pt gorjeta}.
+latir¦bater (o coração)¦battere (il cuore)¦battre (le cœur)
+ladrar¦fazer au-au¦abbaiare¦aboyer
+El corazón {pt bate}; el perro {pt late}.¦O coração {pt bate}; o cachorro {pt late}.¦Il cuore {pt bate}; il cane {pt late}.¦Le cœur {pt bate} ; le chien {pt late}.
+empujar¦empurrar¦spingere¦pousser
+jalar¦trazer para si¦tirare verso di sé¦tirer vers soi
+En la puerta dice {pt puxe} y todo el mundo empuja. Es lo contrario: {pt puxe}, hacia ti; {pt empurre}, hacia fuera.¦Na porta está escrito {pt puxe} e quem fala espanhol empurra. É o contrário: {pt puxe}, para você; {pt empurre}, para fora.¦Sulla porta c'è scritto {pt puxe} e tutti spingono. È il contrario: {pt puxe}, verso di te; {pt empurre}, verso fuori.¦Sur la porte il est écrit {pt puxe} et tout le monde pousse. C'est le contraire : {pt puxe}, vers toi ; {pt empurre}, vers l'extérieur.
+cola, rabo¦rabo¦coda¦queue
+pegamento¦adesivo líquido¦colla¦colle
+La {pt cola} pega. La del perro es {pt rabo} y la del banco, {pt fila}.¦A {pt cola} gruda. A do cachorro é {pt rabo} e a do banco, {pt fila}.¦La {pt cola} attacca. Quella del cane è {pt rabo} e quella della banca, {pt fila}.¦La {pt cola} colle. Celle du chien, c'est {pt rabo} et celle de la banque, {pt fila}.
+primo¦primo¦cugino¦cousin
+primero¦primeiro¦davanti a tutti¦premier
+El {it primo} de la lista va delante de todos. El hijo de tu tía es {it cugino}.¦O {it primo} da lista vai antes de todos. O filho da sua tia é {it cugino}.¦Il {it primo} della lista sta davanti a tutti. Il figlio di tua zia è {it cugino}.¦Le {it primo} de la liste passe avant tous. Le fils de ta tante est {it cugino}.
+autista¦autista¦persona autistica¦autiste
+conductor¦motorista¦conducente¦chauffeur
+El {it autista} lleva el {it autobus}. La persona es {it autistica}, con una sílaba más.¦O {it autista} leva o {it autobus}. A pessoa com autismo é {it autistica}, com uma sílaba a mais.¦L'{it autista} guida l'{it autobus}. La persona è {it autistica}, con una sillaba in più.¦L'{it autista} conduit l'{it autobus}. La personne est {it autistica}, avec une syllabe de plus.
+papel¦papel¦foglio per scrivere¦papier
+Una {it lettera} se escribe sobre {it carta}. También es {it carta} la de jugar y la de crédito.¦Uma {it lettera} se escreve em {it carta}. Também é {it carta} a de jogar e a de crédito.¦Una {it lettera} si scrive su {it carta}. È {it carta} anche quella da gioco e quella di credito.¦Une {it lettera} s'écrit sur de la {it carta}. {it carta}, c'est aussi celle à jouer et celle de crédit.
+cantina, bar¦cantina, bar¦mensa, bar¦cantine, bar
+bodega, sótano¦adega, porão¦locale sotterraneo per il vino¦cave
+En la {it cantina} duermen las botellas de vino. Para comer con los compañeros, {it mensa}.¦Na {it cantina} dormem as garrafas de vinho. Para comer com os colegas, {it mensa}.¦Nella {it cantina} dormono le bottiglie di vino. Per mangiare con i colleghi, {it mensa}.¦Dans la {it cantina} dorment les bouteilles de vin. Pour manger avec les collègues, {it mensa}.
+nudo¦nó¦nodo¦nœud
+desnudo¦sem roupa¦senza vestiti¦sans vêtements
+Al italiano le falta el «des-». El de la cuerda es {it nodo}, y el de la garganta, también.¦Ao italiano falta o «des-» do espanhol desnudo. O da corda é {it nodo}, e o da garganta, também.¦All'italiano manca il «des-» dello spagnolo desnudo. Quello della corda è {it nodo}, e anche quello in gola.¦Il manque à l'italien le « des- » de l'espagnol desnudo. Celui de la corde est {it nodo}, et celui de la gorge aussi.
+sembrar¦semear¦seminare¦semer
+parecer¦parecer¦parere¦avoir l'air
+{it Sembra facile}: parece fácil. Piensa en {fr sembler}, que es la misma palabra, y en el semblante, que es lo que uno parece.¦{it Sembra facile}: parece fácil. Pense em {fr sembler}, que é a mesma palavra, e no semblante, que é o que alguém parece.¦{it Sembra facile}: pare facile. Pensa a {fr sembler}, che è la stessa parola, e alle sembianze, che sono quello che uno pare.¦{it Sembra facile} : ça a l'air facile. Pense à {fr sembler}, qui est le même mot, et au semblant, qui est ce qu'on a l'air d'être.
+sufrir, soportar¦sofrer, suportar¦patire, sopportare¦endurer, supporter
+Se {it subisce} una derrota. Para subir, {it salire}. Son dos trampas encadenadas.¦Uma derrota se {it subisce}. Para subir, {it salire}. São duas armadilhas encadeadas.¦Si {it subisce} una sconfitta. Per andare su, {it salire}. Sono due trappole in catena.¦On {it subisce} une défaite. Pour monter, {it salire}. Ce sont deux pièges enchaînés.
+mórbido¦mórbido¦morboso¦morbide
+suave, blando¦macio, fofo¦soffice¦doux, moelleux
+Una almohada {it morbida} es una buena noticia.¦Um travesseiro {it morbida} é uma boa notícia.¦Una federa {it morbida} è una buona notizia.¦Une couverture {it morbida} est une bonne nouvelle.
+divisa, moneda¦divisa, moeda¦valuta¦devise, monnaie
+uniforme¦uniforme¦uniforme¦uniforme
+El policía lleva {it la divisa}. Para cambiar dinero, pregunta por {it la valuta}.¦O policial veste {it la divisa}. Para trocar dinheiro, pergunte por {it la valuta}.¦Il poliziotto porta {it la divisa}. Per cambiare i soldi, chiedi di {it la valuta}.¦Le policier porte {it la divisa}. Pour changer de l'argent, demande {it la valuta}.
+Igual que en francés, {fr équipage}: el {it equipaggio} vuela el avión, y los {it bagagli} van abajo.¦Igual ao francês, {fr équipage}: o {it equipaggio} voa o avião, e os {it bagagli} vão embaixo.¦Come in francese, {fr équipage}: l'{it equipaggio} fa volare l'aereo, e i {it bagagli} vanno sotto.¦Comme en français, {fr équipage} : l'{it equipaggio} fait voler l'avion, et les {it bagagli} vont en soute.
+asilo de ancianos¦asilo de idosos¦casa di riposo¦maison de retraite
+guardería¦creche, jardim de infância¦scuola dell'infanzia¦école maternelle
+Al {it asilo} se va con tres años y un babero. Los abuelos viven en una {it casa di riposo}.¦Ao {it asilo} se vai com três anos e um babador. Os avós moram em uma {it casa di riposo}.¦All'{it asilo} si va a tre anni e con il grembiule. I nonni vivono in una {it casa di riposo}.¦À l'{it asilo}, on va à trois ans avec un bavoir. Les grands-parents vivent dans une {it casa di riposo}.
+proceso¦processo¦processo, procedimento¦processus
+juicio¦julgamento¦causa in tribunale¦affaire au tribunal
+Un {fr procès} tiene juez y abogados. Un proceso cualquiera es {fr un processus}.¦Um {fr procès} tem juiz e advogados. Um processo qualquer é {fr un processus}.¦Un {fr procès} ha giudice e avvocati. Un processo qualsiasi è {fr un processus}.¦Un {fr procès} a un juge et des avocats. Une suite d'étapes, c'est {fr un processus}.
+exprimir¦espremer¦spremere¦presser
+expresar¦expressar¦esprimere¦dire ce qu'on pense
+Una opinión se {fr exprime}; una naranja se {fr presse}: por eso el jugo es {fr une orange pressée}.¦Uma opinião se {fr exprime}; uma laranja se {fr presse}: por isso o suco é {fr une orange pressée}.¦Un'opinione si {fr exprime}; un'arancia si {fr presse}: per questo la spremuta è {fr une orange pressée}.¦Une opinion s'{fr exprime} ; une orange se {fr presse} : d'où {fr une orange pressée}.
+romano¦romano¦romano¦romain
+novela¦livro de ficção¦romanzo¦livre de fiction
+Las primeras novelas se llamaron así por estar en {fr roman}, la lengua del pueblo, y no en latín. El de Roma es {fr romain}.¦Os primeiros romances se chamaram assim por estarem em {fr roman}, a língua do povo, e não em latim. O de Roma é {fr romain}.¦I primi romanzi si chiamarono così perché erano in {fr roman}, la lingua del popolo, e non in latino. Quello di Roma è {fr romain}.¦Les premiers romans ont reçu ce nom parce qu'ils étaient en {fr roman}, la langue du peuple, et non en latin. Celui de Rome est {fr romain}.
+Un río {fr large} cuesta cruzarlo; uno {fr long}, recorrerlo.¦Um rio {fr large} custa para atravessar; um {fr long}, para percorrer.¦Un fiume {fr large} è faticoso da attraversare; uno {fr long}, da percorrere.¦Un fleuve {fr large} est dur à traverser ; un {fr long}, à parcourir.
+timbre¦campainha¦campanello¦sonnette
+sello, estampilla¦selo¦francobollo¦vignette de la poste
+El {fr timbre} va en la carta. En la puerta se toca {fr la sonnette}.¦O {fr timbre} vai na carta. Na porta se toca {fr la sonnette}.¦Il {fr timbre} va sulla lettera. Alla porta si suona {fr la sonnette}.¦Le {fr timbre} va sur la lettre. À la porte, on sonne à {fr la sonnette}.
+jalar; disparar¦puxar; atirar¦tirare; sparare¦amener vers soi ; faire feu
+En la puerta, {fr tirez} es «jale». Lo que se bota a la basura se {fr jette}.¦Na porta, {fr tirez} é «puxe». O que vai para o lixo se {fr jette}.¦Sulla porta, {fr tirez} è «tirare». Quello che va nella spazzatura si {fr jette}.¦Sur la porte, {fr tirez} t'invite à l'amener vers toi. Ce qui va à la poubelle se {fr jette}.
+figura¦figura¦figura¦silhouette
+cara¦rosto¦faccia¦visage
+{fr Se laver la figure} es lavarse la cara.¦{fr Se laver la figure} é lavar o rosto.¦{fr Se laver la figure} è lavarsi la faccia.¦{fr Se laver la figure}, c'est se laver le visage.
+dos¦dois¦due¦deux
+espalda¦costas¦schiena¦partie arrière du corps
+{fr J'ai mal au dos}: no te duelen dos cosas, te duele la espalda. {la Dorsum} dio también {es dorso}.¦{fr J'ai mal au dos}: não doem duas coisas, doem as costas. {la Dorsum} também deu {es dorso}.¦{fr J'ai mal au dos}: non ti fanno male due cose, ti fa male la schiena. {la Dorsum} ha dato anche {es dorso}.¦{fr J'ai mal au dos} : ce ne sont pas deux choses qui font mal, c'est la colonne. {la Dorsum} a aussi donné {es dorso}.
+hombre¦homem¦uomo¦homme
+sombra¦sombra¦zona senza sole¦endroit sans soleil
+{fr À l'ombre} se está fresco. Con h, dos emes y sin be, {fr homme}.¦{fr À l'ombre} se está fresco. Com h, dois emes e sem b, {fr homme}.¦{fr À l'ombre} si sta freschi. Con l'acca, due emme e senza b, {fr homme}.¦{fr À l'ombre}, on est au frais. Avec un h, deux m et sans b, {fr homme}.
+criar¦criar¦allevare¦élever
+gritar¦gritar¦gridare¦hurler
+Se puede {fr élever} a un niño sin {fr crier}.¦Dá para {fr élever} uma criança sem {fr crier}.¦Si può {fr élever} un bambino senza {fr crier}.¦On peut {fr élever} un enfant sans {fr crier}.
+sala¦sala¦sala¦salle
+sucio¦sujo¦sporco¦pas propre
+Con una ele está sucia; con dos es {fr une salle}. Y en la puerta de una tienda, las rebajas son {fr les soldes}.¦Com um l está suja; com dois é {fr une salle}. E na porta de uma loja, as liquidações são {fr les soldes}.¦Con una elle è sporca; con due è {fr une salle}. E sulla porta di un negozio, i saldi sono {fr les soldes}.¦Avec un l, elle n'est pas propre ; avec deux, c'est {fr une salle}. Et sur la porte d'un magasin, les rabais sont {fr les soldes}.
+curso¦curso¦corso¦cours
+carrera; recado¦corrida; compra¦corsa; commissione¦épreuve de vitesse ; achat
+En una {fr course} se corre, y {fr faire les courses} es ir a la compra. El curso es {fr un cours}.¦Em uma {fr course} se corre, e {fr faire les courses} é ir às compras. O curso é {fr un cours}.¦In una {fr course} si corre, e {fr faire les courses} è andare a fare la spesa. Il corso è {fr un cours}.¦Dans une {fr course}, on court, et {fr faire les courses}, c'est aller au marché. La leçon, c'est {fr un cours}.
+que espera un bebé¦que espera um bebê¦che aspetta un bambino¦qui attend un bébé
+La trampa es doble: {en embarrassed} y {it imbarazzata} son avergonzada. {es Estoy embarazada} trae felicitaciones.¦A armadilha é dupla: {en embarrassed} e {it imbarazzata} são envergonhada. {es Estoy embarazada} traz parabéns.¦La trappola è doppia: {en embarrassed} e {it imbarazzata} parlano di vergogna. {es Estoy embarazada} porta congratulazioni.¦Le piège est double : {en embarrassed} et {it imbarazzata} parlent de gêne. {es Estoy embarazada} attire des félicitations.
+salida¦saída¦uscita¦sortie
+triunfo¦triunfo¦trionfo¦réussite
+Quien tiene {es éxito} salió bien de algo. En la puerta pone {es salida}.¦Quem tem {es éxito} saiu bem de algo. Na porta está escrito {es salida}.¦Chi ha {es éxito} è uscito bene da qualcosa. Sulla porta c'è scritto {es salida}.¦Celui qui a du {es éxito} s'en est bien sorti. Sur la porte, on lit {es salida}.
+alfombra¦tapete, carpete¦tappeto¦tapis
+cubierta para papeles¦pasta para papéis¦cartellina per documenti¦chemise à papiers
+La {es carpeta} guarda papeles; por la {es alfombra} se camina.¦A {es carpeta} guarda papéis; sobre a {es alfombra} se anda.¦La {es carpeta} conserva documenti; sull'{es alfombra} si cammina.¦La {es carpeta} range des papiers ; sur l'{es alfombra}, on marche.
+razonable¦sensato¦ragionevole¦raisonnable
+que siente mucho¦que sente muito¦che sente molto¦qui ressent beaucoup
+En las cuatro lenguas, {fr sensible} e {it sensibile} incluidos, habla de sentir. Quien piensa bien es {es sensato}.¦Nas quatro línguas, {fr sensible} e {it sensibile} incluídos, fala de sentir. Quem pensa bem é {es sensato}.¦Nelle quattro lingue, {fr sensible} e {it sensibile} compresi, parla di sentire. Chi ragiona bene è {es sensato}.¦Dans les quatre langues, {fr sensible} et {it sensibile} compris, il s'agit de ressentir. Celui qui raisonne bien est {es sensato}.
+ayudar¦ajudar¦aiutare¦aider
+estar presente¦estar presente¦essere presente¦être présent
+{es Asistir a clase} es ir a clase. Una vez allí puedes {es ayudar} a alguien.¦{es Asistir a clase} é ir à aula. Uma vez lá, você pode {es ayudar} alguém.¦{es Asistir a clase} è andare a lezione. Una volta lì puoi {es ayudar} qualcuno.¦{es Asistir a clase}, c'est aller en cours. Une fois là-bas, tu peux {es ayudar} quelqu'un.
+comprender¦compreender¦rendersi conto¦se rendre compte
+hacer, llevar a cabo¦fazer, levar a cabo¦fare, portare a termine¦faire, mener à bien
+Se {es realiza} un proyecto o un sueño. Cuando de pronto entiendes algo, {es te das cuenta}.¦Um projeto ou um sonho se {es realiza}. Quando de repente você entende algo, {es te das cuenta}.¦Un progetto o un sogno si {es realiza}. Quando all'improvviso capisci qualcosa, {es te das cuenta}.¦Un projet ou un rêve se {es realiza}. Quand soudain tu comprends quelque chose, {es te das cuenta}.
+jabón¦sabão¦sapone¦savon
+caldo con cosas dentro¦caldo com coisas dentro¦minestra con cose dentro¦bouillon avec des choses dedans
+La {es sopa} se come con cuchara. Para las manos, {es jabón}, de donde salió también {fr savon}.¦A {es sopa} se come com colher. Para as mãos, {es jabón}, da mesma família de {fr savon}.¦La {es sopa} si mangia con il cucchiaio. Per le mani, {es jabón}, della stessa famiglia di {fr savon}.¦La {es sopa} se mange à la cuillère. Pour les mains, {es jabón}, de la même famille que {fr savon}.
+cuerda¦corda¦corda¦corde
+lo que uno se pone¦o que a gente veste¦quello che si indossa¦ce qu'on met sur soi
+Es la {pt roupa} portuguesa. {it Roba}, en italiano, son cosas en general. Una cuerda es {es cuerda}.¦É a {pt roupa} portuguesa. {it Roba}, em italiano, são coisas em geral. Uma corda é {es cuerda}.¦È la {pt roupa} portoghese. {it Roba}, in italiano, sono cose in generale. Una corda è {es cuerda}.¦C'est la {pt roupa} portugaise. {it Roba}, en italien, ce sont des choses en général. Une corde est {es cuerda}.
+una vez¦uma vez¦una volta¦une fois
+diez más uno¦dez mais um¦dieci più uno¦dix plus un
+De {la undecim}: {es once}, {pt onze}, {fr onze}, {it undici}.¦De {la undecim}: {es once}, {pt onze}, {fr onze}, {it undici}.¦Da {la undecim}: {es once}, {pt onze}, {fr onze}, {it undici}.¦De {la undecim} : {es once}, {pt onze}, {fr onze}, {it undici}.
+ancho o grande¦largo ou grande¦ampio o grande¦vaste ou grand
+de mucha longitud¦de muito comprimento¦di molta lunghezza¦d'une grande longueur
+{pt Largo}, {it largo} y {fr large} quieren decir ancho. Solo el español lo gira hacia lo largo.¦{pt Largo}, {it largo} e {fr large} falam da largura. Só o espanhol virou a palavra para o comprimento.¦{pt Largo}, {it largo} e {fr large} parlano di larghezza. Solo lo spagnolo l'ha girata verso la lunghezza.¦{pt Largo}, {it largo} et {fr large} parlent de largeur. Seul l'espagnol l'a tourné vers la longueur.
+aún¦até agora¦fino ad ora¦jusqu'à maintenant
+Con tilde y en español mira al reloj: {es todavía no}. En portugués, {pt todavia} lleva la contraria.¦Com acento e em espanhol olha o relógio: {es todavía no}. Em português, {pt todavia} contraria.¦Con l'accento e in spagnolo guarda l'orologio: {es todavía no}. In portoghese, {pt todavia} contraddice.¦Avec accent et en espagnol, il regarde l'heure : {es todavía no}. En portugais, {pt todavia} contredit.
+nombre de familia¦nome de família¦nome di famiglia¦nom qu'on hérite
+El {es apellido} se hereda; el {pt apelido} te lo ponen los amigos.¦O {es apellido} se herda; o {pt apelido} quem dá são os amigos.¦L'{es apellido} si eredita; l'{pt apelido} te lo danno gli amici.¦L'{es apellido} s'hérite ; l'{pt apelido}, ce sont les amis qui te le donnent.
+extraño¦esquisito¦bizzarro¦étrange
+muy rico¦muito gostoso¦molto buono¦très bon
+Di que la cena está {es exquisita} y te querrán. En Brasil, {pt esquisita} querría decir rara.¦Diga que o jantar está {es exquisita} e vão gostar de você. No Brasil, {pt esquisita} quer dizer estranha.¦Di' che la cena è {es exquisita} e ti vorranno bene. In Brasile, {pt esquisita} vorrebbe dire strana.¦Dis que le dîner est {es exquisita} et on t'aimera. Au Brésil, {pt esquisita} voudrait dire bizarre.
+sufrir¦sofrer¦soffrire¦souffrir
+ir hacia arriba¦ir para cima¦andare verso l'alto¦aller vers le haut
+{fr Subir} e {it subire} es aguantar algo. En español se {es sube} al autobús, y a veces es lo mismo.¦{fr Subir} e {it subire} é aguentar algo. Em espanhol se {es sube} no ônibus, e às vezes é a mesma coisa.¦{fr Subir} e {it subire} è sopportare qualcosa. In spagnolo si {es sube} sull'autobus, e a volte è la stessa cosa.¦{fr Subir} et {it subire}, c'est endurer quelque chose. En espagnol, on {es sube} dans le bus, et parfois c'est la même chose.
+ensuciar o subir¦sujar ou subir¦sporcare o andare su¦tacher ou monter
+ir hacia fuera¦ir para fora¦andare fuori¦aller dehors
+{fr Salir} es ensuciar, e {it salire}, subir. En español, la puerta de la calle.¦{fr Salir} é sujar, e {it salire}, subir. Em espanhol, a porta da rua.¦{fr Salir} è sporcare, e {it salire}, andare su. In spagnolo, la porta di casa.¦{fr Salir}, c'est tacher, et {it salire}, monter. En espagnol, la porte de la rue.
+grasa líquida, como la de oliva¦gordura líquida, como a de oliva¦grasso liquido, come quello d'oliva¦graisse liquide, comme celle d'olive
+El {it aceto} italiano es vinagre. En la mesa van juntos: {es aceite} y {es vinagre}, {it olio} y {it aceto}.¦O {it aceto} italiano é vinagre. Na mesa vão juntos: {es aceite} e {es vinagre}, {it olio} e {it aceto}.¦L'{it aceto} italiano è vinagre in spagnolo. A tavola vanno insieme: {es aceite} e {es vinagre}, {it olio} e {it aceto}.¦L'{it aceto} italien est du vinaigre. À table ils vont ensemble : {es aceite} et {es vinagre}, {it olio} et {it aceto}.
+florero¦jarro de flores¦portafiori¦vase
+recipiente para beber¦recipiente para beber¦recipiente per bere¦récipient pour boire
+Bebe del {es vaso}. En portugués, {pt vaso} tiene una planta, y en italiano, {it vaso} tiene flores.¦Beba do {es vaso}. Em português, {pt vaso} tem uma planta, e em italiano, {it vaso} tem flores.¦Bevi dal {es vaso}. In portoghese, {pt vaso} ha una pianta, e in italiano, {it vaso} ha dei fiori.¦Bois dans le {es vaso}. En portugais, {pt vaso} contient une plante, et en italien, {it vaso} contient des fleurs.
+animal de orejas largas¦animal de orelhas compridas¦animale dalle orecchie lunghe¦animal aux longues oreilles
+Pan con {it burro} es un desayuno en Roma y un cuento infantil en Madrid.¦Pão com {it burro} é um café da manhã em Roma e um conto infantil em Madri.¦Pane e {it burro} è una colazione a Roma e una favola per bambini a Madrid.¦Du pain et du {it burro}, c'est un petit déjeuner à Rome et un conte pour enfants à Madrid.
+número¦número¦numero¦chiffre
+cómo se llama alguien¦como alguém se chama¦come si chiama qualcuno¦comment on s'appelle
+{es Nombre} es {fr nom}. {fr Nombre} es número. Míralas dos veces antes de rellenar un formulario.¦{es Nombre} é {fr nom}. {fr Nombre} é número. Olhe duas vezes antes de preencher um formulário.¦{es Nombre} è {fr nom}. {fr Nombre} è numero. Guardale due volte prima di compilare un modulo.¦{es Nombre} est {fr nom}. {fr Nombre} sert à compter. Regarde-les deux fois avant de remplir un formulaire.
+En francés puedes {fr entendre} sin entender nada: {fr entendre} es oír, y {fr comprendre}, entender.¦Em francês você pode {fr entendre} sem entender nada: {fr entendre} é ouvir, e {fr comprendre}, entender.¦In francese puoi {fr entendre} senza capire niente: {fr entendre} è sentire, e {fr comprendre}, capire.¦En français, tu peux {fr entendre} sans rien saisir : {fr entendre} se fait avec l'oreille, et {fr comprendre}, avec la tête.
+conservar en un sitio¦conservar em um lugar¦conservare in un posto¦conserver quelque part
+{it Guardare} es mirar. El guarda del museo hace las dos cosas.¦{it Guardare} é olhar. O guarda do museu faz as duas coisas.¦{it Guardare} è osservare. Il custode del museo fa tutte e due le cose.¦{it Guardare}, c'est regarder. Le gardien du musée fait les deux.
+lugar de trabajo con mesas¦lugar de trabalho com mesas¦luogo di lavoro con scrivanie¦lieu de travail avec des tables
+A la {pt oficina} y a la {it officina} se lleva el carro. A la {es oficina}, el almuerzo.¦À {pt oficina} e à {it officina} se leva o carro. À {es oficina}, o almoço.¦Alla {pt oficina} e all'{it officina} si porta la macchina. All'{es oficina}, il pranzo.¦À la {pt oficina} et à l'{it officina}, on amène la voiture. À l'{es oficina}, le déjeuner.

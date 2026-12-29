@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Pressable, Text, View } from "react-native";
 import { CAN, UNITS, unitsById, WORDS } from "../content";
+import { glossLang, wordIn } from "../core/exercises";
 import { exam, EXAM_PASS, LEVEL_ORDER, placementAt, placementNext, type Question } from "../core/level";
 import { dayKey, startOf } from "../core/state";
 import type { Level, Sentence } from "../core/types";
@@ -31,7 +32,7 @@ export default function Check({ route, navigation }: Props<"Check">) {
   const q = list[marks.length];
   const name = LANG_NAME[lang][ui];
   const from = st.knows.find((l) => l !== lang);
-  const side = (x: Sentence) => (from ? x[from] : ui === "en" || lang === "es" ? x.en : x.es);
+  const side = (x: Sentence) => x[glossLang(lang, from, ui)];
 
   const heard = q?.kind === "hear" && voice(lang) ? q.sentence[lang] : null;
   useEffect(() => { if (heard) say(heard, lang, st); return () => void hush(); /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, [heard]);
@@ -58,7 +59,7 @@ export default function Check({ route, navigation }: Props<"Check">) {
     const go = () => { dispatch({ type: "place", lang, unit: unit.id }); navigation.popToTop(); };
     return (
       <Screen
-        title={"all" in where ? L("Ya sabes casi todo lo de la ruta", "You already know most of the path") : first ? L("Empieza por el principio", "Start at the beginning") : L(`Empiezas en la unidad ${unit.n}`, `You start at unit ${unit.n}`)}
+        title={"all" in where ? L("Ya sabes casi todo lo de la ruta", "You already know most of the path") : first ? L("Empieza por el principio", "Start at the beginning") : L(`Empiezas en la unidad ${unit.n}`, `You start at unit ${unit.n}`, { pt: `Você começa na unidade ${unit.n}`, it: `Cominci dall'unità ${unit.n}`, fr: `Tu commences à l'unité ${unit.n}` })}
         footer={<Button label={L("Empezar ahí", "Start there")} onPress={go} />}
       >
         <View style={{ flexDirection: "row", gap: 10, alignItems: "center" }}><Tag lang={lang} /><Txt k="sub" style={{ flex: 1 }}>{unit.level}. {T(unit.title)}</Txt></View>
@@ -84,15 +85,15 @@ export default function Check({ route, navigation }: Props<"Check">) {
     return (
       <AfterAd>
         <Screen
-          title={passed ? L(`${params.level} de ${LANG_NAME[lang].es}, superado`, `${LANG_NAME[lang].en} ${params.level}, passed`) : right / list.length >= 0.6 ? L(`${right} de ${list.length}. Casi.`, `${right} out of ${list.length}. Nearly.`) : L(`${right} de ${list.length}. Todavía no.`, `${right} out of ${list.length}. Not yet.`)}
+          title={passed ? L(`${params.level} de ${LANG_NAME[lang].es}, superado`, `${LANG_NAME[lang].en} ${params.level}, passed`, { pt: `${params.level} de ${LANG_NAME[lang].pt}, aprovado`, it: `${params.level} di ${LANG_NAME[lang].it}, superato`, fr: `${params.level} en ${LANG_NAME[lang].fr}, réussi` }) : right / list.length >= 0.6 ? L(`${right} de ${list.length}. Casi.`, `${right} out of ${list.length}. Nearly.`, { pt: `${right} de ${list.length}. Quase.`, it: `${right} su ${list.length}. Quasi.`, fr: `${right} sur ${list.length}. Presque.` }) : L(`${right} de ${list.length}. Todavía no.`, `${right} out of ${list.length}. Not yet.`, { pt: `${right} de ${list.length}. Ainda não.`, it: `${right} su ${list.length}. Non ancora.`, fr: `${right} sur ${list.length}. Pas encore.` })}
           footer={
             <View style={{ gap: 8 }}>
-              {jump ? <Button label={L(`Seguir por ${up}`, `Go on to ${up}`)} onPress={() => { dispatch({ type: "place", lang, unit: UNITS[goal]!.id }); navigation.popToTop(); }} /> : null}
+              {jump ? <Button label={L(`Seguir por ${up}`, `Go on to ${up}`, { pt: `Continuar pelo ${up}`, it: `Continua con il ${up}`, fr: `Continuer avec le ${up}` })} onPress={() => { dispatch({ type: "place", lang, unit: UNITS[goal]!.id }); navigation.popToTop(); }} /> : null}
               <Button quiet={jump} label={L("Listo", "Done")} onPress={navigation.goBack} />
             </View>
           }
         >
-          <Txt>{passed ? L(`${right} de ${list.length}. Con esto demuestras que ya puedes:`, `${right} out of ${list.length}. That shows you can now:`) : L(`Se pasa con ${Math.ceil(EXAM_PASS * list.length)}. Repasa lo de abajo y vuelve cuando quieras: las preguntas cambian.`, `You pass with ${Math.ceil(EXAM_PASS * list.length)}. Go over what's below and come back whenever you like: the questions change.`)}</Txt>
+          <Txt>{passed ? L(`${right} de ${list.length}. Con esto demuestras que ya puedes:`, `${right} out of ${list.length}. That shows you can now:`, { pt: `${right} de ${list.length}. Isso mostra que você já sabe:`, it: `${right} su ${list.length}. Così dimostri che sai già:`, fr: `${right} sur ${list.length}. Ça montre que tu sais déjà :` }) : L(`Se pasa con ${Math.ceil(EXAM_PASS * list.length)}. Repasa lo de abajo y vuelve cuando quieras: las preguntas cambian.`, `You pass with ${Math.ceil(EXAM_PASS * list.length)}. Go over what's below and come back whenever you like: the questions change.`, { pt: `Passa-se com ${Math.ceil(EXAM_PASS * list.length)}. Revise o que está abaixo e volte quando quiser: as perguntas mudam.`, it: `Si passa con ${Math.ceil(EXAM_PASS * list.length)}. Ripassa quello che c'è qui sotto e torna quando vuoi: le domande cambiano.`, fr: `Il faut ${Math.ceil(EXAM_PASS * list.length)} pour réussir. Revois ce qui suit et reviens quand tu veux : les questions changent.` })}</Txt>
           {passed ? (
             <View style={{ gap: 10 }}>{units.map((u) => <View key={u.id} style={{ flexDirection: "row", gap: 12 }}><Icon name="check" size={20} color={p.ok} /><Txt style={{ flex: 1 }}>{T(CAN[u.id]!)}</Txt></View>)}</View>
           ) : null}
@@ -130,8 +131,8 @@ export default function Check({ route, navigation }: Props<"Check">) {
       case "word":
         return (
           <>
-            <Ask lang={lang} label={L(`¿Cómo se dice en ${LANG_NAME[lang].es}?`, `How do you say it in ${LANG_NAME[lang].en}?`)} />
-            <Txt k="title" style={{ fontSize: 44, lineHeight: 48 }}>{from ? q.word.forms[from].full : ui === "en" || lang === "es" ? q.word.en : q.word.forms.es.full}</Txt>
+            <Ask lang={lang} label={L(`¿Cómo se dice en ${LANG_NAME[lang].es}?`, `How do you say it in ${LANG_NAME[lang].en}?`, { pt: `Como se diz em ${LANG_NAME[lang].pt}?`, it: `Come si dice in ${LANG_NAME[lang].it}?`, fr: `Comment dit-on en ${LANG_NAME[lang].fr} ?` })} />
+            <Txt k="title" style={{ fontSize: 44, lineHeight: 48 }}>{wordIn(q.word, glossLang(lang, from, ui))}</Txt>
             <Options items={q.options} answer="" result={null} onPick={(o) => answer(o === q.answer)} />
           </>
         );
@@ -160,7 +161,7 @@ export default function Check({ route, navigation }: Props<"Check">) {
         footer={<Button quiet label={L("No lo sé", "I don't know")} onPress={() => answer(false)} />}
       >
         <View key={`${level}${marks.length}`} style={{ gap: 20 }}>{body()}</View>
-        {params.mode === "placement" && !marks.length && level === "A1" ? <Txt k="small" soft>{L(`Entre cuatro y dieciséis preguntas de ${name}, y para en cuanto sepa dónde empiezas. Si no sabes una, dilo: adivinar te pondría demasiado arriba.`, `Between four and sixteen ${name} questions, and it stops as soon as it knows where you start. If you don't know one, say so: guessing would put you too high.`)}</Txt> : null}
+        {params.mode === "placement" && !marks.length && level === "A1" ? <Txt k="small" soft>{L(`Entre cuatro y dieciséis preguntas de ${name}, y para en cuanto sepa dónde empiezas. Si no sabes una, dilo: adivinar te pondría demasiado arriba.`, `Between four and sixteen ${name} questions, and it stops as soon as it knows where you start. If you don't know one, say so: guessing would put you too high.`, { pt: `Entre quatro e dezesseis perguntas de ${name}, e para assim que souber onde você começa. Se não souber uma, diga: chutar colocaria você alto demais.`, it: `Tra quattro e sedici domande di ${name}, e si ferma appena sa da dove cominci. Se non ne sai una, dillo: tirando a indovinare finiresti troppo in alto.`, fr: `Entre quatre et seize questions de ${name}, et ça s'arrête dès qu'on sait où tu commences. Si tu ne sais pas, dis-le : deviner te placerait trop haut.` })}</Txt> : null}
       </Screen>
     </View>
   );

@@ -19,7 +19,8 @@ function textFor(n: number, last: boolean): Text {
   if (!n) return { es: "Hoy no hay repasos. Media lección son seis minutos.", en: "No reviews today. Half a lesson takes six minutes." };
   // Unos nueve segundos por tarjeta, y nadie se pone para menos de un minuto.
   const m = Math.max(1, Math.round((Math.min(n, 60) * 9) / 60));
-  return { es: `${n} ${plural(n, "repaso", "repasos")} para hoy: ${m} ${plural(m, "minuto", "minutos")}.`, en: `${n} ${plural(n, "review", "reviews")} for today: ${m} ${plural(m, "minute", "minutes")}.` };
+  return { es: `${n} ${plural(n, "repaso", "repasos")} para hoy: ${m} ${plural(m, "minuto", "minutos")}.`, en: `${n} ${plural(n, "review", "reviews")} for today: ${m} ${plural(m, "minute", "minutes")}.`,
+    pt: `${n} ${plural(n, "revisão", "revisões")} para hoje: ${m} ${plural(m, "minuto", "minutos")}.`, it: `${n} ${plural(n, "ripasso", "ripassi")} per oggi: ${m} ${plural(m, "minuto", "minuti")}.`, fr: `${n} ${plural(n, "révision", "révisions")} pour aujourd'hui : ${m} ${plural(m, "minute", "minutes")}.` };
 }
 
 /** Los próximos avisos. El de hoy se salta si ya se ha estudiado o si la hora pasó. */
