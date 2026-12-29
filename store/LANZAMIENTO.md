@@ -47,7 +47,7 @@ Quien termina el A1 elige: un solo pago, o seguir gratis con anuncios. Hay un an
 ## Compilar
 
 15. `npm install`, `npm test` y `npx expo-doctor`.
-16. `npx eas-cli build -p android --profile preview` da un APK para tu teléfono, **con todo abierto**, sin compra ni anuncios. Prueba esto a mano, porque aquí no se ha podido:
+16. `npm run apk` da un APK para tu teléfono («RomanicaLang prueba», una app aparte de la de la tienda), **con todo abierto**, sin compra ni anuncios. Prueba esto a mano, porque aquí no se ha podido:
     - la voz en las cuatro lenguas, también con el teléfono puesto en inglés y sin conexión, el aviso de Hoy si falta una y el cambio de voz en Ajustes;
     - **que el progreso aguanta**: estudia, cierra la app a la fuerza, reinicia el teléfono y ábrela; actualiza encima de la versión anterior; guarda una copia, borra la app, instálala y recupérala desde la primera pantalla;
     - una lección entera, con el teclado abierto en los pasos de escribir;

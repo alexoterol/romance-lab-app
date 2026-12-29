@@ -20,7 +20,7 @@ En Expo Go no hay tienda ni anuncios, los avisos pueden no funcionar y al grabar
 | `npm run content` | Recompila `content/*.psv` a `src/content/generated.ts` |
 | `npm run check` | Lista las excepciones de cada puente |
 | `npm run store` | Comprueba la ficha de Play y dice qué falta por rellenar antes de publicar |
-| `npx eas-cli build -p android --profile preview` | APK para instalar, con todo abierto (pide cuenta de Expo) |
+| `npm run apk` | APK para instalar en un teléfono, con todo abierto (pide cuenta de Expo). Sale como «RomanicaLang prueba», una app aparte de la de la tienda (`app.config.js`) |
 | `npx eas-cli build -p android --profile anuncios` | APK como el de la tienda, con anuncios de prueba |
 
 Al subirlo a GitHub, `.github/workflows/app.yml` pasa las pruebas y deja un APK de prueba en la pestaña Actions.

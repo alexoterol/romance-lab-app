@@ -1,6 +1,6 @@
 {
   "name": "romanicalang",
-  "version": "0.10.1",
+  "version": "0.10.2",
   "private": true,
   "description": "Aprende portugués, italiano, francés y español como un solo sistema.",
   "main": "index.ts",
@@ -12,6 +12,7 @@
     "content": "tsx scripts/build-content.ts",
     "check": "tsx scripts/check-refs.ts",
     "store": "tsx scripts/check-store.ts",
+    "apk": "npx eas-cli@latest build -p android --profile preview",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
