@@ -10,7 +10,11 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.romanicalang.app",
-      "infoPlist": { "RCTAsyncStorageExcludeFromBackup": false }
+      "infoPlist": {
+        "RCTAsyncStorageExcludeFromBackup": false,
+        "NSSpeechRecognitionUsageDescription": "Para decirte qué palabras se entienden cuando lees en voz alta. Se hace dentro del teléfono.",
+        "NSMicrophoneUsageDescription": "Para grabarte y compararte con el modelo. La grabación no sale del teléfono."
+      }
     },
     "android": {
       "package": "com.romanicalang.app",
@@ -23,22 +27,77 @@
       "adaptiveIcon": {
         "foregroundImage": "./assets/icon-android.png",
         "backgroundColor": "#FFFFFF"
-      }
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ]
     },
     "web": {
       "bundler": "metro",
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
-      ["expo-splash-screen", {"image": "./assets/splash.png", "imageWidth": 180, "backgroundColor": "#FFFFFF", "dark": {"image": "./assets/splash.png", "backgroundColor": "#1A1722"}}],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "imageWidth": 180,
+          "backgroundColor": "#FFFFFF",
+          "dark": {
+            "image": "./assets/splash.png",
+            "backgroundColor": "#1A1722"
+          }
+        }
+      ],
       "expo-font",
-      ["expo-audio", {"microphonePermission": "Para grabarte y compararte con el modelo. La grabación no sale del teléfono.", "recordAudioAndroid": true, "enableBackgroundPlayback": false}],
-      ["expo-speech-recognition", {"microphonePermission": "Para grabarte y compararte con el modelo. La grabación no sale del teléfono.", "speechRecognitionPermission": "Para decirte qué palabras se entienden cuando lees en voz alta. Se hace dentro del teléfono."}],
-      ["expo-notifications", {"icon": "./assets/aviso.png", "color": "#2440B3", "enableRemoteNotifications": false}],
-      ["react-native-google-mobile-ads", {"androidAppId": "ca-app-pub-3940256099942544~3347511713", "iosAppId": "ca-app-pub-3940256099942544~1458002511", "delayAppMeasurementInit": true}],
-      ["expo-iap", {"android": {"store": "play"}}],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Para grabarte y compararte con el modelo. La grabación no sale del teléfono.",
+          "recordAudioAndroid": true,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Para grabarte y compararte con el modelo. La grabación no sale del teléfono.",
+          "speechRecognitionPermission": "Para decirte qué palabras se entienden cuando lees en voz alta. Se hace dentro del teléfono."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/aviso.png",
+          "color": "#2440B3",
+          "enableRemoteNotifications": false
+        }
+      ],
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-3940256099942544~3347511713",
+          "iosAppId": "ca-app-pub-3940256099942544~1458002511",
+          "delayAppMeasurementInit": true
+        }
+      ],
+      [
+        "expo-iap",
+        {
+          "android": {
+            "store": "play"
+          }
+        }
+      ],
+      "./plugins/arranque",
       "./plugins/datos",
       "./plugins/micro"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "494a74b4-58e8-4666-854a-131684e14eb4"
+      }
+    }
   }
 }
