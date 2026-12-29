@@ -1,6 +1,6 @@
 {
   "name": "romanicalang",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "private": true,
   "description": "Aprende portugués, italiano, francés y español como un solo sistema.",
   "main": "index.ts",

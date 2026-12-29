@@ -12,7 +12,7 @@ const SIDE = { pt: 0, it: 1, fr: 2 } as const;
 /** Si falta la traducción, sale en español: se entiende mejor que el inglés desde cualquiera de las otras. */
 export function textIn(t: Text, ui: UiLang): string {
   if (ui === "es" || ui === "en") return t[ui];
-  return t[ui] ?? TRANSLATIONS[hash(t.es)]?.[SIDE[ui]] ?? t.es;
+  const text = t[ui] ?? TRANSLATIONS[hash(t.es)]?.[SIDE[ui]] ?? t.es;
+  // En francés los signos dobles llevan un espacio delante, que no debe partir la línea.
+  return ui === "fr" ? text.replace(/« | (?=[»:;?!])/g, (m) => m.replace(" ", "\u00a0")) : text;
 }
-/** Hay textos largos que todavía no están traducidos: la app lo dice. */
-export const isTranslated = (t: Text, ui: UiLang): boolean => ui === "es" || ui === "en" || t.es === t.en || !!t[ui] || !!TRANSLATIONS[hash(t.es)];

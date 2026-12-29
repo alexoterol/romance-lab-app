@@ -1,0 +1,643 @@
+No apuntes nunca {fr maison} a secas. Apunta {fr la maison}, como si fuera una sola palabra. Si guardas el artículo pegado, cuando recuerdes el nombre vendrá con él.¦Nunca anote {fr maison} sozinho. Anote {fr la maison}, como se fosse uma palavra só. Se você guarda o artigo grudado, quando lembrar do nome ele virá junto.¦Non annotare mai {fr maison} e basta. Annota {fr la maison}, come se fosse una parola sola. Se conservi l'articolo attaccato, quando ricorderai il nome verrà anche lui.¦Ne note jamais {fr maison} tout seul. Note {fr la maison}, comme si c'était un seul mot. Si tu ranges l'article avec, quand le nom te reviendra, il viendra aussi.
+Pistas de masculino¦Pistas de masculino¦Indizi di maschile¦Indices de masculin
+Pistas de femenino¦Pistas de feminino¦Indizi di femminile¦Indices de féminin
+Imagina a un filósofo griego con barba que defiende un {es teorema}, un {es problema} y un {es sistema}. Si la palabra cabe en su discurso, es masculina. Si no cabe, como {es cama}, es femenina.¦Imagine um filósofo grego de barba que defende um {es teorema}, um {es problema} e um {es sistema}. Se a palavra cabe no discurso dele, é masculina. Se não cabe, como {es cama}, é feminina.¦Immagina un filosofo greco con la barba che difende un {es teorema}, un {es problema} e un {es sistema}. Se la parola ci sta nel suo discorso, è maschile. Se non ci sta, come {es cama}, è femminile.¦Imagine un philosophe grec barbu qui défend un {es teorema}, un {es problema} et un {es sistema}. Si le mot tient dans son discours, il est masculin. Sinon, comme {es cama}, il est féminin.
+Problema, plural¦Problema, plural¦Problema, plurale¦Problème, pluriel
+Programa¦Programa¦Programma¦Programme
+Clima¦Clima¦Clima¦Climat
+Poema¦Poema¦Poema¦Poème
+Una nariz que sangra dentro de un vaso de leche con miel y sal. La escena da asco, y por eso se queda. Las cinco cosas que hay en ella, {es nariz}, {es sangre}, {es leche}, {es miel} y {es sal}, son femeninas en español y masculinas en las otras tres.¦Um nariz que sangra dentro de um copo de leite com mel e sal. A cena dá nojo, e por isso fica. As cinco coisas que há nela, {es nariz}, {es sangre}, {es leche}, {es miel} e {es sal}, são femininas em espanhol e masculinas nas outras três.¦Un naso che sanguina dentro un bicchiere di latte con miele e sale. La scena fa schifo, e per questo resta. Le cinque cose che contiene, {es nariz}, {es sangre}, {es leche}, {es miel} e {es sal}, sono femminili in spagnolo e maschili nelle altre tre.¦Un nez qui saigne dans un verre de lait au miel et au sel. La scène dégoûte, et c'est pour ça qu'elle reste. Les cinq choses qu'elle contient, {es nariz}, {es sangre}, {es leche}, {es miel} et {es sal}, sont féminines en espagnol et masculines dans les trois autres.
+Leche¦Leite¦Latte¦Lait
+Sal¦Sal¦Sale¦Sel
+Miel¦Mel¦Miele¦Miel
+Sangre¦Sangue¦Sangue¦Sang
+Nariz¦Nariz¦Naso¦Nez
+Árbol¦Árvore¦Albero¦Arbre
+Puente¦Ponte¦Ponte¦Pont
+Viaje¦Viagem¦Viaggio¦Voyage
+Flor¦Flor¦Fiore¦Fleur
+Mar¦Mar¦Mare¦Mer
+Diente¦Dente¦Dente¦Dent
+En portugués, las tres cortas son femeninas: {pt cor}, {pt dor}, {pt flor}, una sílaba cada una. Las largas son masculinas: {pt amor}, {pt calor}, {pt sabor}, {pt valor}. Dilas marcando las sílabas con la mano y la regla se oye.¦Em português, as três curtas são femininas: {pt cor}, {pt dor}, {pt flor}, uma sílaba cada uma. As longas são masculinas: {pt amor}, {pt calor}, {pt sabor}, {pt valor}. Diga marcando as sílabas com a mão e a regra se ouve.¦In portoghese, le tre corte sono femminili: {pt cor}, {pt dor}, {pt flor}, una sillaba ciascuna. Le lunghe sono maschili: {pt amor}, {pt calor}, {pt sabor}, {pt valor}. Dille battendo le sillabe con la mano e la regola si sente.¦En portugais, les trois courts sont féminins : {pt cor}, {pt dor}, {pt flor}, une syllabe chacun. Les longs sont masculins : {pt amor}, {pt calor}, {pt sabor}, {pt valor}. Dis-les en marquant les syllabes de la main et la règle s'entend.
+Dolor¦Dor¦Dolore¦Douleur
+Calor¦Calor¦Calore¦Chaleur
+Sabor¦Sabor¦Sapore¦Saveur
+Valor¦Valor¦Valore¦Valeur
+Amor¦Amor¦Amore¦Amour
+Di {no il studente} deprisa: se amontonan tres consonantes, l, s y t. Con {it lo studente} sale solo. Cuando dudes, dilo en voz alta. Si se traba, es {it lo}.¦Diga {no il studente} depressa: amontoam-se três consoantes, l, s e t. Com {it lo studente} sai sozinho. Quando tiver dúvida, diga em voz alta. Se travar, é {it lo}.¦Di' {no il studente} in fretta: si ammucchiano tre consonanti, l, s e t. Con {it lo studente} viene da solo. Quando hai un dubbio, dillo ad alta voce. Se ti inceppi, è {it lo}.¦Dis {no il studente} vite : trois consonnes s'entassent, l, s et t. Avec {it lo studente}, ça sort tout seul. En cas de doute, dis-le à voix haute. Si ça coince, c'est {it lo}.
+Ante consonante¦Antes de consoante¦Davanti a consonante¦Devant consonne
+Ante vocal¦Antes de vogal¦Davanti a vocale¦Devant voyelle
+Ante s + consonante o z¦Antes de s + consoante ou z¦Davanti a s + consonante o z¦Devant s + consonne ou z
+Aprende solo la fila de {it della} y cámbiale la cabeza: {it della}, {it alla}, {it dalla}, {it nella}, {it sulla}. Cinco preposiciones y una sola melodía. Cántala levantando un dedo por cada una.¦Aprenda só a fila de {it della} e troque a cabeça: {it della}, {it alla}, {it dalla}, {it nella}, {it sulla}. Cinco preposições e uma só melodia. Cante levantando um dedo para cada uma.¦Impara solo la fila di {it della} e cambiale la testa: {it della}, {it alla}, {it dalla}, {it nella}, {it sulla}. Cinque preposizioni e una sola melodia. Cantala alzando un dito per ognuna.¦Apprends seulement la rangée de {it della} et change-lui la tête : {it della}, {it alla}, {it dalla}, {it nella}, {it sulla}. Cinq prépositions et une seule mélodie. Chante-la en levant un doigt pour chacune.
+De¦De¦Di¦De
+A¦A¦A¦À
+En¦Em¦In¦Dans
+Sobre¦Sobre¦Su¦Sur
+Por¦Por¦Per¦Par
+Junta las dos palabras que se confunden: {pt não no carro}, «no en el carro». Dicha varias veces, la frase obliga a la boca a separar lo que el ojo confunde.¦Junte as duas palavras que se confundem: {pt não no carro}. Dita várias vezes, a frase obriga a boca a separar o que o olho confunde.¦Unisci le due parole che si confondono: {pt não no carro}, «non nella macchina». Detta più volte, la frase obbliga la bocca a separare quello che l'occhio confonde.¦Réunis les deux mots qui se confondent : {pt não no carro}, « pas dans la voiture ». Répétée plusieurs fois, la phrase oblige la bouche à séparer ce que l'œil confond.
+Encima¦Em cima¦Sopra¦Dessus
+Dentro¦Dentro¦Dentro¦Dedans
+En la escuela¦Na escola¦A scuola¦À l'école
+En invierno¦No inverno¦D'inverno¦En hiver
+Tres preguntas en fila. ¿Una parte? {fr du}. ¿Nada, o una cantidad? {fr de}. ¿Todo el que existe? {fr le}. Hazlas en tu próximo desayuno: {fr je mange du pain}, {fr je ne mange pas de fromage}, {fr j'aime le café}.¦Três perguntas em fila. Uma parte? {fr du}. Nada, ou uma quantidade? {fr de}. Todo o que existe? {fr le}. Faça-as no seu próximo café da manhã: {fr je mange du pain}, {fr je ne mange pas de fromage}, {fr j'aime le café}.¦Tre domande in fila. Una parte? {fr du}. Niente, o una quantità? {fr de}. Tutto quello che esiste? {fr le}. Fattele alla prossima colazione: {fr je mange du pain}, {fr je ne mange pas de fromage}, {fr j'aime le café}.¦Trois questions à la file. Une partie ? {fr du}. Rien, ou une quantité ? {fr de}. Tout ce qui existe ? {fr le}. Pose-les à ton prochain petit déjeuner : {fr je mange du pain}, {fr je ne mange pas de fromage}, {fr j'aime le café}.
+Algo de pan¦Um pouco de pão¦Un po' di pane¦Du pain, une partie
+Nada de pan¦Nada de pão¦Niente pane¦Pas de pain
+Mucho pan¦Muito pão¦Molto pane¦Beaucoup de pain
+El pan en general¦O pão em geral¦Il pane in generale¦Le pain en général
+Para el italiano, usa la mano como escalera. {it -a} sube un peldaño, a {it -e}. {it -e} y {it -o} suben hasta arriba, a {it -i}. {it Casa}, {it case}; {it notte}, {it notti}; {it gatto}, {it gatti}.¦Para o italiano, use a mão como escada. {it -a} sobe um degrau, para {it -e}. {it -e} e {it -o} sobem até o topo, para {it -i}. {it Casa}, {it case}; {it notte}, {it notti}; {it gatto}, {it gatti}.¦Per l'italiano, usa la mano come una scala. {it -a} sale un gradino, a {it -e}. {it -e} e {it -o} salgono fino in cima, a {it -i}. {it Casa}, {it case}; {it notte}, {it notti}; {it gatto}, {it gatti}.¦Pour l'italien, utilise ta main comme un escalier. {it -a} monte d'une marche, à {it -e}. {it -e} et {it -o} montent tout en haut, à {it -i}. {it Casa}, {it case} ; {it notte}, {it notti} ; {it gatto}, {it gatti}.
+Hombre¦Homem¦Uomo¦Homme
+Sin cambio¦Sem mudança¦Senza cambiamento¦Sans changement
+Quita la n española y ponla de tejado: {es leones}, {pt leões}; {es manos}, {pt mãos}; {es panes}, {pt pães}. La tilde ondulada nació así, como una n pequeña escrita encima de la vocal para ahorrar sitio.¦Tire o n espanhol e ponha-o de telhado: {es leones}, {pt leões}; {es manos}, {pt mãos}; {es panes}, {pt pães}. O til nasceu assim, como um n pequeno escrito em cima da vogal para economizar espaço.¦Togli la n spagnola e mettila come tetto: {es leones}, {pt leões}; {es manos}, {pt mãos}; {es panes}, {pt pães}. La tilde ondulata è nata così, come una piccola n scritta sopra la vocale per risparmiare spazio.¦Enlève le n espagnol et mets-le en toiture : {es leones}, {pt leões} ; {es manos}, {pt mãos} ; {es panes}, {pt pães}. Le tilde ondulé est né ainsi, comme un petit n écrit au-dessus de la voyelle pour gagner de la place.
+En Brasil la l final ya suena «u»: {pt animal} se dice «animau». El francés hizo lo mismo y lo escribe en plural: {fr animaux}. Dilas seguidas y oirás el mismo cambio en dos lenguas.¦No Brasil o l final já soa «u»: {pt animal} se diz «animau». O francês fez o mesmo e o escreve no plural: {fr animaux}. Diga uma depois da outra e vai ouvir a mesma mudança em duas línguas.¦In Brasile la l finale suona ormai «u»: {pt animal} si dice «animau». Il francese ha fatto lo stesso e lo scrive al plurale: {fr animaux}. Dille di fila e sentirai lo stesso cambiamento in due lingue.¦Au Brésil, le l final sonne déjà « ou » : {pt animal} se dit « animaou ». Le français a fait pareil et l'écrit au pluriel : {fr animaux}. Dis-les à la suite et tu entendras le même changement dans deux langues.
+Mueve los dedos y di {it le dita}. Cruza los brazos y di {it le braccia}. Tócate los labios y di {it le labbra}. Tu cuerpo es la ficha: cada plural raro tiene su gesto.¦Mexa os dedos e diga {it le dita}. Cruze os braços e diga {it le braccia}. Toque os lábios e diga {it le labbra}. Seu corpo é a ficha: cada plural estranho tem seu gesto.¦Muovi le dita e di' {it le dita}. Incrocia le braccia e di' {it le braccia}. Toccati le labbra e di' {it le labbra}. Il tuo corpo è la scheda: ogni plurale strano ha il suo gesto.¦Bouge les doigts et dis {it le dita}. Croise les bras et dis {it le braccia}. Touche tes lèvres et dis {it le labbra}. Ton corps est la fiche : chaque pluriel bizarre a son geste.
+Huevo¦Ovo¦Uovo¦Œuf
+Dedo¦Dedo¦Dito¦Doigt
+Brazo¦Braço¦Braccio¦Bras
+Ojo¦Olho¦Occhio¦Œil
+{it Sono} vale por dos: «yo soy» y «ellos son». Decide lo que viene detrás: {it sono stanco}, uno; {it sono stanchi}, varios. Y en francés, {fr es} y {fr est} suenan igual. Son dos formas menos que memorizar.¦{it Sono} vale por dois: «eu sou» e «eles são». Decide o que vem atrás: {it sono stanco}, um; {it sono stanchi}, vários. E em francês, {fr es} e {fr est} soam iguais. São duas formas a menos para memorizar.¦{it Sono} vale per due: io e loro. Decide quello che viene dopo: {it sono stanco}, uno; {it sono stanchi}, più d'uno. E in francese, {fr es} e {fr est} suonano uguali. Sono due forme in meno da memorizzare.¦{it Sono} vaut pour deux : « je suis » et « ils sont ». C'est la suite qui décide : {it sono stanco}, un ; {it sono stanchi}, plusieurs. Et en français, {fr es} et {fr est} se prononcent pareil. Deux formes de moins à mémoriser.
+tú¦tu, você¦tu¦tu
+él, ella¦ele, ela¦lui, lei¦il, elle
+nosotros¦nós¦noi¦nous
+ustedes¦vocês¦voi¦vous
+ellos¦eles¦loro¦ils
+En italiano, {it stare} va con {it bene}, {it male} y {it meglio}. Con un adjetivo o un lugar, {it essere}. Memoriza la respuesta entera, que lleva los dos: {it sto bene, ma sono stanco}, estoy bien, pero estoy cansado.¦Em italiano, {it stare} vai com {it bene}, {it male} e {it meglio}. Com um adjetivo ou um lugar, {it essere}. Memorize a resposta inteira, que leva os dois: {it sto bene, ma sono stanco}, estou bem, mas estou cansado.¦In italiano, {it stare} va con {it bene}, {it male} e {it meglio}. Con un aggettivo o un luogo, {it essere}. Memorizza la risposta intera, che li ha tutti e due: {it sto bene, ma sono stanco}.¦En italien, {it stare} va avec {it bene}, {it male} et {it meglio}. Avec un adjectif ou un lieu, {it essere}. Mémorise la réponse entière, qui a les deux : {it sto bene, ma sono stanco}, je vais bien, mais je suis fatigué.
+Estado¦Estado¦Stato¦État
+Dónde estoy¦Onde estou¦Dove sono¦Où je suis
+Lugar fijo¦Lugar fixo¦Luogo fisso¦Lieu fixe
+Dentro de {fr en train de} hay un tren. La acción ya salió de la estación y va en marcha: {fr je suis en train de lire}. No existe con otro sentido, así que la imagen no te puede fallar.¦Dentro de {fr en train de} há um trem. A ação já saiu da estação e está em marcha: {fr je suis en train de lire}. Não existe com outro sentido, então a imagem não pode falhar.¦Dentro {fr en train de} c'è un treno. L'azione è già uscita dalla stazione ed è in marcia: {fr je suis en train de lire}. Non esiste con un altro senso, quindi l'immagine non può sbagliare.¦Dans {fr en train de} il y a un train. L'action a déjà quitté la gare et roule : {fr je suis en train de lire}. L'image ne peut pas te tromper.
+Hablar¦Falar¦Parlare¦Parler
+Dormir¦Dormir¦Dormire¦Dormir
+Con énfasis¦Com ênfase¦Con enfasi¦Avec insistance
+En Brasil las sensaciones te acompañan: {pt estou com fome}, «estoy con hambre», como si el hambre fuera un perro que te sigue. {pt Com fome}, {pt com sede}, {pt com sono}, {pt com frio}, {pt com pressa}: cinco perros y una sola correa, {pt estou com}.¦No Brasil as sensações acompanham você: {pt estou com fome}, como se a fome fosse um cachorro que o segue. {pt Com fome}, {pt com sede}, {pt com sono}, {pt com frio}, {pt com pressa}: cinco cachorros e uma só coleira, {pt estou com}.¦In Brasile le sensazioni ti accompagnano: {pt estou com fome}, «sto con fame», come se la fame fosse un cane che ti segue. {pt Com fome}, {pt com sede}, {pt com sono}, {pt com frio}, {pt com pressa}: cinque cani e un solo guinzaglio, {pt estou com}.¦Au Brésil, les sensations t'accompagnent : {pt estou com fome}, « je suis avec faim », comme si la faim était un chien qui te suit. {pt Com fome}, {pt com sede}, {pt com sono}, {pt com frio}, {pt com pressa} : cinq chiens et une seule laisse, {pt estou com}.
+Hambre¦Fome¦Fame¦Faim
+Sed¦Sede¦Sete¦Soif
+Sueño¦Sono¦Sonno¦Sommeil
+Miedo¦Medo¦Paura¦Peur
+Razón¦Razão¦Ragione¦Raison
+Prisa¦Pressa¦Fretta¦Hâte
+Escribe la tabla en dos columnas, singular y plural, y rodea yo, tú, él y ellos: sale una bota. Dentro de la bota ocurre casi todo lo raro: {es duermo} pero {es dormimos}; {it capisco} pero {it capiamo}; {fr je veux} pero {fr nous voulons}.¦Escreva a tabela em duas colunas, singular e plural, e circule eu, tu, ele e eles: sai uma bota. Dentro da bota acontece quase tudo o que é estranho: {es duermo} mas {es dormimos}; {it capisco} mas {it capiamo}; {fr je veux} mas {fr nous voulons}.¦Scrivi la tabella in due colonne, singolare e plurale, e cerchia io, tu, lui e loro: esce uno stivale. Dentro lo stivale succede quasi tutto quello che è strano: {es duermo} ma {es dormimos}; {it capisco} ma {it capiamo}; {fr je veux} ma {fr nous voulons}.¦Écris le tableau en deux colonnes, singulier et pluriel, et entoure je, tu, il et ils : ça dessine une botte. Dans la botte se passe presque tout ce qui est bizarre : {es duermo} mais {es dormimos} ; {it capisco} mais {it capiamo} ; {fr je veux} mais {fr nous voulons}.
+Vender, singular¦Vender, singular¦Vendere, singolare¦Vendre, singulier
+Vender, plural¦Vender, plural¦Vendere, plurale¦Vendre, pluriel
+Dormir, singular¦Dormir, singular¦Dormire, singolare¦Dormir, singulier
+Dormir, plural¦Dormir, plural¦Dormire, plurale¦Dormir, pluriel
+En francés, si no oyes un pronombre, falta algo. En español e italiano, si lo oyes, pregúntate por qué lo han dicho: casi siempre hay una comparación detrás, yo sí y tú no.¦Em francês, se você não ouve um pronome, falta algo. Em espanhol e italiano, se o ouve, pergunte por que o disseram: quase sempre há uma comparação por trás, eu sim e você não.¦In francese, se non senti un pronome, manca qualcosa. In spagnolo e italiano, se lo senti, chiediti perché l'hanno detto: quasi sempre dietro c'è un confronto, io sì e tu no.¦En français, si tu n'entends pas de pronom, il manque quelque chose. En espagnol et en italien, si tu l'entends, demande-toi pourquoi on l'a dit : il y a presque toujours une comparaison derrière, moi oui et toi non.
+ellos, ellas¦eles, elas¦loro, maschile e femminile¦ils, elles
+{it Scusa} a un amigo, {it scusi} a un desconocido: una vocal cambia el trato. Si dudas, empieza por el respeto. Bajar del usted al tú es un gesto amable; hacer el camino contrario es incómodo.¦{it Scusa} a um amigo, {it scusi} a um desconhecido: uma vogal muda o tratamento. Se tiver dúvida, comece pelo respeito. Descer da formalidade é um gesto gentil; fazer o caminho contrário é incômodo.¦{it Scusa} a un amico, {it scusi} a uno sconosciuto: una vocale cambia il modo di trattarsi. Se hai un dubbio, comincia dal rispetto. Passare dal Lei al tu è un gesto gentile; fare la strada inversa è imbarazzante.¦{it Scusa} à un ami, {it scusi} à un inconnu : une voyelle change le ton. Dans le doute, commence par le respect. Passer du vous au tu est un geste aimable ; faire le chemin inverse est gênant.
+A un desconocido¦A um desconhecido¦A uno sconosciuto¦À un inconnu
+{pt A gente} y {fr on} son un nosotros disfrazado de una sola persona. Piensa en un equipo dentro de una única camiseta gigante: son muchos, pero el número de la espalda es uno, y el verbo mira la espalda.¦{pt A gente} e {fr on} são um nós disfarçado de uma pessoa só. Pense em um time dentro de uma única camiseta gigante: são muitos, mas o número das costas é um, e o verbo olha para as costas.¦{pt A gente} e {fr on} sono un noi travestito da una persona sola. Pensa a una squadra dentro un'unica maglietta gigante: sono in tanti, ma il numero sulla schiena è uno, e il verbo guarda la schiena.¦{pt A gente} et {fr on} sont un nous déguisé en une seule personne. Pense à une équipe dans un unique maillot géant : ils sont nombreux, mais le numéro dans le dos est un seul, et le verbe regarde le dos.
+Nosotros, al hablar¦Nós, ao falar¦Noi, parlando¦Nous, à l'oral
+Nosotros, por escrito¦Nós, por escrito¦Noi, scrivendo¦Nous, à l'écrit
+Se dice¦Diz-se¦Si dice¦Ça se dit
+Aprende el adjetivo francés en femenino y luego recórtalo: {fr blanche}, {fr blanc}; {fr grande}, {fr grand}; {fr heureuse}, {fr heureux}. El femenino guarda la consonante que el masculino esconde, y siempre es más fácil quitar que adivinar.¦Aprenda o adjetivo francês no feminino e depois recorte: {fr blanche}, {fr blanc}; {fr grande}, {fr grand}; {fr heureuse}, {fr heureux}. O feminino guarda a consoante que o masculino esconde, e sempre é mais fácil tirar que adivinhar.¦Impara l'aggettivo francese al femminile e poi ritaglialo: {fr blanche}, {fr blanc}; {fr grande}, {fr grand}; {fr heureuse}, {fr heureux}. Il femminile conserva la consonante che il maschile nasconde, ed è sempre più facile togliere che indovinare.¦Apprends l'adjectif français au féminin, puis coupe : {fr blanche}, {fr blanc} ; {fr grande}, {fr grand} ; {fr heureuse}, {fr heureux}. Le féminin garde la consonne que le masculin cache, et il est toujours plus facile d'enlever que de deviner.
+Rojo¦Vermelho¦Rosso¦Rouge
+Grande¦Grande¦Grande¦Grand
+Blanco¦Branco¦Bianco¦Blanc
+Nuevo¦Novo¦Nuovo¦Nouveau
+Viejo¦Velho¦Vecchio¦Vieux
+Imagina a un viejito guapo, bueno y bajito que abre un desfile: {fr un beau et bon petit vieux}. Belleza, bondad, tamaño y edad van en cabeza, y todos los demás adjetivos, detrás del carro.¦Imagine um velhinho bonito, bom e baixinho que abre um desfile: {fr un beau et bon petit vieux}. Beleza, bondade, tamanho e idade vão na frente, e todos os demais adjetivos, atrás do carro.¦Immagina un vecchietto bello, buono e piccolo che apre una sfilata: {fr un beau et bon petit vieux}. Bellezza, bontà, grandezza ed età vanno in testa, e tutti gli altri aggettivi, dietro al carro.¦Imagine un petit vieux, beau et bon, qui ouvre un défilé : {fr un beau et bon petit vieux}. Beauté, bonté, taille et âge vont en tête, et tous les autres adjectifs, derrière le char.
+De hace tiempo¦De longa data¦Di vecchia data¦De longue date
+De mucha edad¦De muita idade¦Di molta età¦D'un grand âge
+Admirable¦Admirável¦Ammirevole¦Admirable
+De estatura¦De altura¦Di statura¦De taille
+{it Mio padre}, {it mia madre}, {it mio fratello}, {it mia sorella}: cuatro retratos sin marco. Todo lo demás lleva marco: {it il mio libro}, {it la mia casa}, {it i miei amici}. El artículo es el marco.¦{it Mio padre}, {it mia madre}, {it mio fratello}, {it mia sorella}: quatro retratos sem moldura. Todo o resto leva moldura: {it il mio libro}, {it la mia casa}, {it i miei amici}. O artigo é a moldura.¦{it Mio padre}, {it mia madre}, {it mio fratello}, {it mia sorella}: quattro ritratti senza cornice. Tutto il resto ha la cornice: {it il mio libro}, {it la mia casa}, {it i miei amici}. L'articolo è la cornice.¦{it Mio padre}, {it mia madre}, {it mio fratello}, {it mia sorella} : quatre portraits sans cadre. Tout le reste a un cadre : {it il mio libro}, {it la mia casa}, {it i miei amici}. L'article, c'est le cadre.
+Mi¦Meu, minha¦Il mio, la mia¦Mon, ma
+Mis¦Meus, minhas¦I miei, le mie¦Mes
+Tu¦Teu, tua¦Il tuo, la tua¦Ton, ta
+De ella¦Dela¦Di lei¦À elle
+Nuestro¦Nosso¦Nostro¦Notre
+De ellos¦Deles¦Di loro¦À eux
+Lo que cuenta es la palabra que viene justo detrás, no el nombre. {fr Mon amie}, pero {fr ma meilleure amie}: al meter {fr meilleure} en medio ya no hay choque, y vuelve {fr ma}.¦O que conta é a palavra que vem logo atrás, não o nome. {fr Mon amie}, mas {fr ma meilleure amie}: ao meter {fr meilleure} no meio já não há choque, e volta {fr ma}.¦Quello che conta è la parola che viene subito dopo, non il nome. {fr Mon amie}, ma {fr ma meilleure amie}: mettendo {fr meilleure} in mezzo non c'è più scontro, e torna {fr ma}.¦Ce qui compte, c'est le mot juste derrière, pas le nom. {fr Mon amie}, mais {fr ma meilleure amie} : avec {fr meilleure} au milieu, plus de choc, et {fr ma} revient.
+Mi hermana¦Minha irmã¦Mia sorella¦Ma sœur
+Mi amiga¦Minha amiga¦La mia amica¦Mon amie
+Mi mejor amiga¦Minha melhor amiga¦La mia migliore amica¦Ma meilleure amie
+Su historia¦A história dele¦La sua storia¦Son histoire
+El verbo francés es el relleno de un sándwich: {fr ne} arriba, {fr pas} abajo. En los tiempos compuestos el relleno es solo el auxiliar, {fr je n'ai pas mangé}, y el participio se queda fuera del pan.¦O verbo francês é o recheio de um sanduíche: {fr ne} em cima, {fr pas} embaixo. Nos tempos compostos o recheio é só o auxiliar, {fr je n'ai pas mangé}, e o particípio fica fora do pão.¦Il verbo francese è il ripieno di un panino: {fr ne} sopra, {fr pas} sotto. Nei tempi composti il ripieno è solo l'ausiliare, {fr je n'ai pas mangé}, e il participio resta fuori dal pane.¦Le verbe français est la garniture d'un sandwich : {fr ne} dessus, {fr pas} dessous. Aux temps composés, la garniture est seulement l'auxiliaire, {fr je n'ai pas mangé}, et le participe reste hors du pain.
+No sé¦Não sei¦Non lo so¦Je ne sais pas
+No es verdad¦Não é verdade¦Non è vero¦Ce n'est pas vrai
+No quiero salir¦Não quero sair¦Non voglio uscire¦Je ne veux pas sortir
+No he comido¦Não comi¦Non ho mangiato¦Je n'ai pas mangé
+Dos cruces entre hermanas: {it mai} es nunca y {pt mais} es más. {fr Plus} es más, pero dentro de {fr ne… plus} es «ya no». Ponlos en la misma frase, {it non lo voglio più}, ya no lo quiero, y piensa que lo que sobra es el más.¦Dois cruzamentos entre irmãs: {it mai} é nunca e {pt mais} soma. {fr Plus} soma, mas dentro de {fr ne… plus} é «já não». Ponha na mesma frase, {it non lo voglio più}, já não quero, e pense que o que sobra é o mais.¦Due incroci tra sorelle: {it mai} nega e {pt mais} vuol dire più. {fr Plus} è più, ma dentro {fr ne… plus} dice che è finita. Mettili nella stessa frase, {it non lo voglio più}, e pensa che di troppo è proprio il più.¦Deux croisements entre sœurs : {it mai} veut dire jamais et {pt mais} veut dire plus. {fr Plus} ajoute, mais dans {fr ne… plus} il arrête. Mets-les dans la même phrase, {it non lo voglio più}, je n'en veux plus, et pense que c'est le « plus » qui est de trop.
+Nadie¦Ninguém¦Nessuno¦Personne
+Ninguno¦Nenhum¦Nessuno (tra vari)¦Aucun
+Ya no¦Já não¦Non più¦Ne plus
+Todavía no¦Ainda não¦Non ancora¦Pas encore
+El francés tiene dos síes. {fr Oui} responde a una pregunta normal. {fr Si} lleva la contraria: {fr tu ne viens pas ? Si !} Es el «¡que sí!» de un niño al que acusan de no haber hecho la tarea.¦O francês tem dois «sim». {fr Oui} responde a uma pergunta normal. {fr Si} contraria: {fr tu ne viens pas ? Si !} É o «sim, senhor!» de uma criança acusada de não ter feito a lição.¦Il francese ha due sì. {fr Oui} risponde a una domanda normale. {fr Si} contraddice: {fr tu ne viens pas ? Si !} È il «e invece sì!» di un bambino accusato di non aver fatto i compiti.¦Le français a deux oui. {fr Oui} répond à une question normale. {fr Si} contredit : {fr tu ne viens pas ? Si !} C'est la protestation d'un enfant accusé de ne pas avoir fait ses devoirs.
+Directa¦Direta¦Diretta¦Directe
+Para confirmar¦Para confirmar¦Per confermare¦Pour confirmer
+Con cortesía¦Com cortesia¦Con cortesia¦Avec politesse
+«¿No vienes?» «Sí»¦«Você não vem?» «Venho, sim»¦«Non vieni?» «Sì»¦« Tu ne viens pas ? » « Si »
+{it Chi} y {fr qui} son las dos «quién» y las dos suenan «ki». El sonido coincide y la escritura no. En cambio {it qui} suena «cuí» y es «aquí». Guíate por el oído y no por las letras.¦{it Chi} e {fr qui} são os dois «quem» e os dois soam «ki». O som coincide e a escrita não. Já {it qui} soa «cuí» e é «aqui». Guie-se pelo ouvido e não pelas letras.¦{it Chi} e {fr qui} sono la stessa domanda e suonano tutti e due «ki». Il suono coincide e la scrittura no. Invece {it qui} indica un luogo. Fatti guidare dall'orecchio e non dalle lettere.¦{it Chi} et {fr qui} posent la même question et se prononcent tous deux « ki ». Le son coïncide, pas l'écriture. En revanche, {it qui} se dit « koui » et veut dire « ici ». Fie-toi à l'oreille et pas aux lettres.
+Qué¦O quê¦Che cosa¦Quoi
+Quién¦Quem¦Chi¦Qui
+Cómo¦Como¦Come¦Comment
+Por qué¦Por quê¦Perché¦Pourquoi
+Cuánto¦Quanto¦Quanto¦Combien
+Cuál¦Qual¦Quale¦Quel
+Para el portugués, piensa «gusto de leer». Suena antiguo en español, pero existe, y es exactamente {pt gosto de ler}. Para el italiano, cambia gustar por placer: me place, me placen.¦Em português, {pt gosto de ler} põe a pessoa no comando. Para o italiano, troque gostar por agradar: isso me agrada, essas coisas me agradam.¦Per il portoghese, pensa «ho gusto di leggere»: è quasi {pt gosto de ler}, e comando io. L'italiano fa come lo spagnolo: comanda la cosa.¦Pour le portugais, pense « j'ai le goût de lire » : c'est presque {pt gosto de ler}. Pour l'italien, change aimer en plaire : ça me plaît, elles me plaisent.
+Varias cosas¦Várias coisas¦Più cose¦Plusieurs choses
+Una acción¦Uma ação¦Un'azione¦Une action
+A ella¦A ela¦A lei¦À elle (elle aime)
+No me gusta¦Não gosto¦Non mi piace¦Je n'aime pas
+Aprende {fr il y a} como un sonido y no como tres palabras: deprisa se queda en «ia». En italiano, enseña un dedo con {it c'è} y varios con {it ci sono}; la mano te recuerda lo que el español no distingue.¦Aprenda {fr il y a} como um som e não como três palavras: depressa fica em «iá». Em italiano, mostre um dedo com {it c'è} e vários com {it ci sono}; a mão lembra você do que o espanhol não distingue.¦Impara {fr il y a} come un suono e non come tre parole: in fretta si riduce a «ia». In italiano, mostra un dito con {it c'è} e più dita con {it ci sono}; la mano ti ricorda quello che lo spagnolo non distingue.¦Apprends {fr il y a} comme un son et pas comme trois mots : vite, ça devient « ya ». En italien, montre un doigt avec {it c'è} et plusieurs avec {it ci sono} ; la main te rappelle ce que l'espagnol ne distingue pas.
+Uno¦Um¦Uno¦Un
+Varios¦Vários¦Più d'uno¦Plusieurs
+No hay¦Não há¦Non c'è¦Il n'y a pas
+Había¦Havia¦C'era¦Il y avait
+Hace dos años¦Há dois anos¦Due anni fa¦Il y a deux ans
+Una palabra y un dedo bastan para sobrevivir en cualquier mostrador: {pt queria}, {it vorrei}, {fr je voudrais}, y señalas. Apréndela hoy, antes que ninguna tabla.¦Uma palavra e um dedo bastam para sobreviver em qualquer balcão: {pt queria}, {it vorrei}, {fr je voudrais}, e você aponta. Aprenda hoje, antes de qualquer tabela.¦Una parola e un dito bastano per sopravvivere a qualsiasi banco: {pt queria}, {it vorrei}, {fr je voudrais}, e indichi. Imparala oggi, prima di qualsiasi tabella.¦Un mot et un doigt suffisent pour survivre à n'importe quel comptoir : {pt queria}, {it vorrei}, {fr je voudrais}, et tu montres. Apprends-le aujourd'hui, avant tout tableau.
+Pedir la cuenta¦Pedir a conta¦Chiedere il conto¦Demander l'addition
+Ofrecer¦Oferecer¦Offrire¦Proposer
+Aceptar¦Aceitar¦Accettare¦Accepter
+Rechazar¦Recusar¦Rifiutare¦Refuser
+Toca lo que tienes delante y di {it questo}. Señala lo que está lejos y di {it quello}. Hazlo con diez objetos seguidos, sin pararte a traducir: el gesto y la palabra se guardan juntos.¦Toque o que está na sua frente e diga {it questo}. Aponte o que está longe e diga {it quello}. Faça com dez objetos seguidos, sem parar para traduzir: o gesto e a palavra se guardam juntos.¦Tocca quello che hai davanti e di' {it questo}. Indica quello che è lontano e di' {it quello}. Fallo con dieci oggetti di fila, senza fermarti a tradurre: il gesto e la parola si conservano insieme.¦Touche ce que tu as devant toi et dis {it questo}. Montre ce qui est loin et dis {it quello}. Fais-le avec dix objets de suite, sans t'arrêter pour traduire : le geste et le mot se rangent ensemble.
+Masculino¦Masculino¦Maschile¦Masculin
+Femenino¦Feminino¦Femminile¦Féminin
+Lejos¦Longe¦Lontano¦Loin
+Sin nombre¦Sem nome¦Senza nome¦Sans nom
+Cuenta escalones. Cada escalera que subas, cuéntala en la lengua de esta semana. Son diez o veinte números, varias veces al día, sin sacar el teléfono. Al tercer día, cuenta hacia atrás al bajar.¦Conte degraus. Cada escada que você subir, conte na língua desta semana. São dez ou vinte números, várias vezes por dia, sem pegar o telefone. No terceiro dia, conte de trás para a frente ao descer.¦Conta i gradini. Ogni scala che sali, contala nella lingua di questa settimana. Sono dieci o venti numeri, più volte al giorno, senza tirare fuori il telefono. Il terzo giorno, conta all'indietro scendendo.¦Compte les marches. Chaque escalier que tu montes, compte-le dans la langue de cette semaine. Ce sont dix ou vingt nombres, plusieurs fois par jour, sans sortir le téléphone. Le troisième jour, compte à l'envers en descendant.
+Paga 97 en francés con billetes imaginarios: pon cuatro de veinte sobre la mesa y añade diecisiete, {fr quatre-vingt-dix-sept}. Quien ve los cuatro billetes deja de necesitar la regla.¦Pague 97 em francês com notas imaginárias: ponha quatro de vinte na mesa e acrescente dezessete, {fr quatre-vingt-dix-sept}. Quem vê as quatro notas deixa de precisar da regra.¦Paga 97 in francese con banconote immaginarie: metti quattro da venti sul tavolo e aggiungi diciassette, {fr quatre-vingt-dix-sept}. Chi vede le quattro banconote non ha più bisogno della regola.¦Paie 97 en français avec des billets imaginaires : pose quatre billets de vingt sur la table et ajoute dix-sept, {fr quatre-vingt-dix-sept}. Qui voit les quatre billets n'a plus besoin de la règle.
+Cada vez que mires la hora, dila en la lengua que estudias antes de guardar el teléfono. Miras la hora muchas veces al día sin proponértelo: es el repaso más barato que existe.¦Cada vez que olhar a hora, diga na língua que você estuda antes de guardar o telefone. Você olha a hora muitas vezes por dia sem querer: é a revisão mais barata que existe.¦Ogni volta che guardi l'ora, dilla nella lingua che studi prima di mettere via il telefono. Guardi l'ora molte volte al giorno senza volerlo: è il ripasso più economico che esista.¦Chaque fois que tu regardes l'heure, dis-la dans la langue que tu étudies avant de ranger le téléphone. Tu regardes l'heure des dizaines de fois par jour sans y penser : c'est la révision la moins chère qui soit.
+¿A qué hora?¦A que horas?¦A che ora?¦À quelle heure ?
+Cuenta los días portugueses con la mano desde el domingo: pulgar, domingo; índice, {pt segunda}; corazón, {pt terça}; anular, {pt quarta}; meñique, {pt quinta}. El viernes, {pt sexta}, ya no cabe en la mano: es el día en que te vas.¦Conte os dias portugueses com a mão a partir do domingo: polegar, domingo; indicador, {pt segunda}; médio, {pt terça}; anelar, {pt quarta}; mindinho, {pt quinta}. O sexto, {pt sexta}, já não cabe na mão: é o dia em que você sai.¦Conta i giorni portoghesi con la mano dalla domenica: pollice, domenica; indice, {pt segunda}; medio, {pt terça}; anulare, {pt quarta}; mignolo, {pt quinta}. Il venerdì, {pt sexta}, non ci sta più nella mano: è il giorno in cui parti.¦Compte les jours portugais sur ta main à partir du dimanche : pouce, dimanche ; index, {pt segunda} ; majeur, {pt terça} ; annulaire, {pt quarta} ; petit doigt, {pt quinta}. Le vendredi, {pt sexta}, ne tient plus dans la main : c'est le jour où tu pars.
+Jueves¦Quinta¦Giovedì¦Jeudi
+Viernes¦Sexta¦Venerdì¦Vendredi
+Fin de semana¦Fim de semana¦Fine settimana¦Week-end
+Ene–mar¦Jan–mar¦Gen–mar¦Janv.–mars
+Abr–jun¦Abr–jun¦Apr–giu¦Avr.–juin
+Jul–sep¦Jul–set¦Lug–set¦Juil.–sept.
+Oct–dic¦Out–dez¦Ott–dic¦Oct.–déc.
+{it Ci} y {it vi} se confunden mucho. {it Vi} empieza como {it voi}: ustedes. {it Ci} también significa «aquí», y los que estamos aquí somos nosotros.¦{it Ci} e {it vi} se confundem muito. {it Vi} começa como {it voi}: vocês. {it Ci} também significa «aqui», e quem está aqui somos nós.¦{it Ci} e {it vi} si confondono molto. {it Vi} comincia come {it voi}. {it Ci} indica anche il luogo, e quelli che stanno qui siamo noi.¦{it Ci} et {it vi} se confondent beaucoup. {it Vi} commence comme {it voi} : vous. {it Ci} veut dire aussi « ici », et ceux qui sont ici, c'est nous.
+A mí¦A mim¦A me¦À moi
+A ti¦A você¦A te¦À toi
+A nosotros¦A nós¦A noi¦À nous
+A ustedes¦A vocês¦A voi¦À vous
+A ellos¦A eles¦A loro¦À eux (complément)
+Si sabes el artículo, casi siempre sabes el pronombre: {es la llave}, {es la encuentro}; {pt a chave}, {pt a encontro}; {it la chiave}, {it la trovo}; {fr la clé}, {fr je la trouve}. Nacieron de la misma palabra latina.¦Se você sabe o artigo, quase sempre sabe o pronome: {es la llave}, {es la encuentro}; {pt a chave}, {pt a encontro}; {it la chiave}, {it la trovo}; {fr la clé}, {fr je la trouve}. Nasceram da mesma palavra latina.¦Se sai l'articolo, quasi sempre sai il pronome: {es la llave}, {es la encuentro}; {pt a chave}, {pt a encontro}; {it la chiave}, {it la trovo}; {fr la clé}, {fr je la trouve}. Sono nati dalla stessa parola latina.¦Si tu sais l'article, tu sais presque toujours le pronom : {es la llave}, {es la encuentro} ; {pt a chave}, {pt a encontro} ; {it la chiave}, {it la trovo} ; {fr la clé}, {fr je la trouve}. Ils sont nés du même mot latin.
+Lo compro (el pan)¦Eu o compro (o pão)¦Lo compro (il pane)¦Je l'achète (le pain)
+Las compro¦Eu as compro¦Le compro¦Je les achète
+Le escribo a él¦Escrevo a ele¦Gli scrivo (a lui)¦Je lui écris (à lui)
+Le escribo a ella¦Escrevo a ela¦Le scrivo (a lei)¦Je lui écris (à elle)
+Les escribo¦Escrevo a eles¦Scrivo a loro¦Je leur écris
+Piensa en un tren. En español e italiano, el pronombre es el último vagón del infinitivo: {es comprarlo}, {it comprarlo}. En francés es la locomotora: {fr l'acheter}.¦Pense em um trem. Em espanhol e italiano, o pronome é o último vagão do infinitivo: {es comprarlo}, {it comprarlo}. Em francês é a locomotiva: {fr l'acheter}.¦Pensa a un treno. In spagnolo e italiano, il pronome è l'ultimo vagone dell'infinito: {es comprarlo}, {it comprarlo}. In francese è la locomotiva: {fr l'acheter}.¦Pense à un train. En espagnol et en italien, le pronom est le dernier wagon de l'infinitif : {es comprarlo}, {it comprarlo}. En français, c'est la locomotive : {fr l'acheter}.
+Comprarlo¦Comprá-lo¦Comprarlo¦L'acheter
+Venderla¦Vendê-la¦Venderla¦La vendre
+Abrirlo¦Abri-lo¦Aprirlo¦L'ouvrir
+Ayudarte¦Ajudar você¦Aiutarti¦T'aider
+Para el francés, fíjate en la primera letra. Los que empiezan por m, t, n o v van delante: {fr me le}, {fr te le}. Si los dos empiezan por l, el corto va primero: {fr le lui}.¦Para o francês, repare na primeira letra. Os que começam por m, t, n ou v vão na frente: {fr me le}, {fr te le}. Se os dois começam por l, o curto vai primeiro: {fr le lui}.¦Per il francese, guarda la prima lettera. Quelli che cominciano per m, t, n o v vanno davanti: {fr me le}, {fr te le}. Se cominciano tutti e due per l, il corto va prima: {fr le lui}.¦Pour le français, regarde la première lettre. Ceux qui commencent par m, t, n ou v passent devant : {fr me le}, {fr te le}. Si les deux commencent par l, le court passe d'abord : {fr le lui}.
+Me lo da¦Ele me dá isso¦Me lo dà¦Il me le donne
+Te lo doy¦Eu te dou isso¦Te lo do¦Je te le donne
+Se lo doy a él¦Eu dou isso a ele¦Glielo do (a lui)¦Je le lui donne
+Nos lo da¦Ele nos dá isso¦Ce lo dà¦Il nous le donne
+El pronombre es un espejo: repite a quien actúa. {es Yo me}, {pt eu me}, {it io mi}, {fr je me}.¦O pronome é um espelho: repete quem age. {es Yo me}, {pt eu me}, {it io mi}, {fr je me}.¦Il pronome è uno specchio: ripete chi agisce. {es Yo me}, {pt eu me}, {it io mi}, {fr je me}.¦Le pronom est un miroir : il répète celui qui agit. {es Yo me}, {pt eu me}, {it io mi}, {fr je me}.
+Tú¦Tu, você¦Tu¦Toi
+Ella¦Ela¦Lei¦Elle
+Tu nombre te lo pones tú, y en las cuatro empieza por una eme: {es me llamo}, {pt me chamo}, {it mi chiamo}, {fr m'appelle}.¦Quem se chama é você, e nas quatro o nome começa por um eme: {es me llamo}, {pt me chamo}, {it mi chiamo}, {fr m'appelle}.¦Il tuo nome te lo dai tu, e in tutte e quattro comincia per una emme: {es me llamo}, {pt me chamo}, {it mi chiamo}, {fr m'appelle}.¦Ton nom, c'est toi qui te le donnes, et dans les quatre ça commence par un m : {es me llamo}, {pt me chamo}, {it mi chiamo}, {fr m'appelle}.
+¿Cómo te llamas?¦Como você se chama?¦Come ti chiami?¦Comment tu t'appelles ?
+Se llama Ana¦Ela se chama Ana¦Si chiama Ana¦Elle s'appelle Ana
+¿Cómo se llama esto?¦Como se chama isto?¦Come si chiama questo?¦Comment ça s'appelle ?
+Aprende cada verbo con su pronombre, como aprendes un nombre con su artículo: {es despertarse}, {pt acordar}, {it svegliarsi}, {fr se réveiller}.¦Aprenda cada verbo com seu pronome, como você aprende um nome com seu artigo: {es despertarse}, {pt acordar}, {it svegliarsi}, {fr se réveiller}.¦Impara ogni verbo con il suo pronome, come impari un nome con il suo articolo: {es despertarse}, {pt acordar}, {it svegliarsi}, {fr se réveiller}.¦Apprends chaque verbe avec son pronom, comme tu apprends un nom avec son article : {es despertarse}, {pt acordar}, {it svegliarsi}, {fr se réveiller}.
+Me ducho¦Tomo banho¦Mi faccio la doccia¦Je me douche
+Me acuesto¦Eu me deito¦Vado a letto¦Je me couche
+Me quedo¦Eu fico¦Resto¦Je reste
+Descanso¦Descanso¦Mi riposo¦Je me repose
+El cuerpo lleva artículo, no dueño: {es las manos}, {pt as mãos}, {it le mani}, {fr les mains}.¦O corpo leva artigo, não dono: {es las manos}, {pt as mãos}, {it le mani}, {fr les mains}.¦Il corpo ha l'articolo, non il padrone: {es las manos}, {pt as mãos}, {it le mani}, {fr les mains}.¦Le corps prend l'article, pas le propriétaire : {es las manos}, {pt as mãos}, {it le mani}, {fr les mains}.
+Me lavo los dientes¦Escovo os dentes¦Mi lavo i denti¦Je me lave les dents
+Se lava la cara¦Ele lava o rosto¦Si lava la faccia¦Il se lave le visage
+Me corto el pelo¦Corto o cabelo¦Mi taglio i capelli¦Je me coupe les cheveux
+{it Da} es una chincheta clavada en un punto. De dónde vienes: {it vengo da Roma}. A casa de quién vas: {it vado da Marta}. Desde cuándo: {it vivo qui da un anno}. Tres usos y un solo dibujo.¦{it Da} é uma tachinha cravada em um ponto. De onde você vem: {it vengo da Roma}. À casa de quem vai: {it vado da Marta}. Desde quando: {it vivo qui da un anno}. Três usos e um só desenho.¦{it Da} è una puntina piantata in un punto. Da dove vieni: {it vengo da Roma}. A casa di chi vai: {it vado da Marta}. Da quando: {it vivo qui da un anno}. Tre usi e un solo disegno.¦{it Da} est une punaise plantée en un point. D'où tu viens : {it vengo da Roma}. Chez qui tu vas : {it vado da Marta}. Depuis quand : {it vivo qui da un anno}. Trois usages et un seul dessin.
+Voy a Lima¦Vou a Lima¦Vado a Lima¦Je vais à Lima
+Vengo de Lima¦Venho de Lima¦Vengo da Lima¦Je viens de Lima
+En casa de Ana¦Na casa da Ana¦A casa di Ana¦Chez Ana
+Voy a casa¦Vou para casa¦Vado a casa¦Je rentre à la maison
+Aprende primero la frase con tu país y tu ciudad: es la que más vas a decir en tu vida. Después, los tres países que más nombres. Siempre la frase entera, {fr j'habite en Équateur}: la preposición se queda pegada al nombre.¦Aprenda primeiro a frase com seu país e sua cidade: é a que você mais vai dizer na vida. Depois, os três países que mais menciona. Sempre a frase inteira, {fr j'habite en Équateur}: a preposição fica grudada no nome.¦Impara prima la frase con il tuo paese e la tua città: è quella che dirai di più nella vita. Poi, i tre paesi che nomini più spesso. Sempre la frase intera, {fr j'habite en Équateur}: la preposizione resta attaccata al nome.¦Apprends d'abord la phrase avec ton pays et ta ville : c'est celle que tu diras le plus dans ta vie. Ensuite, les trois pays que tu cites le plus. Toujours la phrase entière, {fr j'habite en Équateur} : la préposition reste collée au nom.
+Francia¦França¦Francia¦France
+México¦México¦Messico¦Mexique
+Estados Unidos¦Estados Unidos¦Stati Uniti¦États-Unis
+En francés pregúntate si vas dentro o encima. Dentro, {fr en}: {fr en voiture}, {fr en train}. Encima o con tus piernas, {fr à}: {fr à cheval}, {fr à vélo}, {fr à pied}.¦Em francês, pergunte se você vai dentro ou em cima. Dentro, {fr en}: {fr en voiture}, {fr en train}. Em cima ou com suas pernas, {fr à}: {fr à cheval}, {fr à vélo}, {fr à pied}.¦In francese chiediti se vai dentro o sopra. Dentro, {fr en}: {fr en voiture}, {fr en train}. Sopra o con le tue gambe, {fr à}: {fr à cheval}, {fr à vélo}, {fr à pied}.¦En français, demande-toi si tu es dedans ou dessus. Dedans, {fr en} : {fr en voiture}, {fr en train}. Dessus ou sur tes jambes, {fr à} : {fr à cheval}, {fr à vélo}, {fr à pied}.
+En carro¦De carro¦In macchina¦En voiture
+En autobús¦De ônibus¦In autobus¦En bus
+En bicicleta¦De bicicleta¦In bicicletta¦À vélo
+A caballo¦A cavalo¦A cavallo¦À cheval
+Dos flechas. {es Por} apunta atrás, al motivo; {es para}, adelante, a la meta. En portugués, dibuja la flecha y acertarás. En francés vigila solo {fr par}, con sus tres casos: autor, paso y frecuencia.¦Duas flechas. {es Por} aponta para trás, para o motivo; {es para}, para a frente, para a meta. Em português, desenhe a flecha e você acerta. Em francês vigie só {fr par}, com seus três casos: autor, passagem e frequência.¦Due frecce. {es Por} punta indietro, al motivo; {es para}, avanti, alla meta. In portoghese, disegna la freccia e ci azzeccherai. In francese sorveglia solo {fr par}, con i suoi tre casi: autore, passaggio e frequenza.¦Deux flèches. {es Por} pointe en arrière, vers le motif ; {es para}, en avant, vers le but. En portugais, dessine la flèche et tu tomberas juste. En français, surveille seulement {fr par}, avec ses trois cas : auteur, passage et fréquence.
+Motivo¦Motivo¦Motivo¦Motif
+Meta¦Meta¦Meta¦But
+Autor¦Autor¦Autore¦Auteur
+Paso¦Passagem¦Passaggio¦Passage
+Frecuencia¦Frequência¦Frequenza¦Fréquence
+Para el italiano y el francés ya tienes media frase: el presente de tener. Entrena solo la otra mitad, los participios, en ristra y con ritmo: {it mangiato}, {it bevuto}, {it dormito}; {fr mangé}, {fr bu}, {fr dormi}.¦Para o italiano e o francês você já tem meia frase: o presente de ter. Treine só a outra metade, os particípios, em fila e com ritmo: {it mangiato}, {it bevuto}, {it dormito}; {fr mangé}, {fr bu}, {fr dormi}.¦Per l'italiano e il francese hai già mezza frase: il presente di avere. Allena solo l'altra metà, i participi, in fila e a ritmo: {it mangiato}, {it bevuto}, {it dormito}; {fr mangé}, {fr bu}, {fr dormi}.¦Pour l'italien et le français, tu as déjà la moitié de la phrase : le présent d'avoir. Entraîne seulement l'autre moitié, les participes, à la file et en rythme : {it mangiato}, {it bevuto}, {it dormito} ; {fr mangé}, {fr bu}, {fr dormi}.
+yo hablé¦eu falei¦io ho parlato¦j'ai parlé
+tú hablaste¦você falou¦tu hai parlato¦tu as parlé
+ella habló¦ela falou¦lei ha parlato¦elle a parlé
+hablamos¦falamos¦abbiamo parlato¦nous avons parlé
+hablaron¦falaram¦hanno parlato¦ils ont parlé
+yo vendí¦eu vendi¦io ho venduto¦j'ai vendu
+yo dormí¦eu dormi¦io ho dormito¦j'ai dormi
+Dibuja una casa y recórrela: llegas, entras, subes, te quedas, bajas, sales, te caes, te vas. {fr Arriver}, {fr entrer}, {fr monter}, {fr rester}, {fr descendre}, {fr sortir}, {fr tomber}, {fr partir}: todos con {fr être}. En el dormitorio, nacer y morir. En Francia se enseña así desde hace décadas.¦Desenhe uma casa e percorra: você chega, entra, sobe, fica, desce, sai, cai, vai embora. {fr Arriver}, {fr entrer}, {fr monter}, {fr rester}, {fr descendre}, {fr sortir}, {fr tomber}, {fr partir}: todos com {fr être}. No quarto, nascer e morrer. Na França se ensina assim há décadas.¦Disegna una casa e percorrila: arrivi, entri, sali, resti, scendi, esci, cadi, te ne vai. {fr Arriver}, {fr entrer}, {fr monter}, {fr rester}, {fr descendre}, {fr sortir}, {fr tomber}, {fr partir}: tutti con {fr être}. In camera, nascere e morire. In Francia si insegna così da decenni.¦Dessine une maison et parcours-la : {fr arriver}, {fr entrer}, {fr monter}, {fr rester}, {fr descendre}, {fr sortir}, {fr tomber}, {fr partir}, tous avec {fr être}. Dans la chambre, naître et mourir. En France, on l'enseigne ainsi depuis des décennies.
+Fui¦Fui¦Sono andato¦Je suis allé
+Vine¦Vim¦Sono venuto¦Je suis venu
+Nací¦Nasci¦Sono nato¦Je suis né
+Me quedé¦Fiquei¦Sono rimasto¦Je suis resté
+Salí¦Saí¦Sono uscito¦Je suis sorti
+Apréndelos por rima y no por orden alfabético. {it Fatto}, {it detto}, {it letto}, {it scritto}. {it Preso}, {it chiuso}, {it deciso}, {it perso}. {fr Vu}, {fr bu}, {fr lu}, {fr su}, {fr eu}: cinco palabras y un solo sonido final, porque {fr eu} se dice «ü».¦Aprenda por rima e não por ordem alfabética. {it Fatto}, {it detto}, {it letto}, {it scritto}. {it Preso}, {it chiuso}, {it deciso}, {it perso}. {fr Vu}, {fr bu}, {fr lu}, {fr su}, {fr eu}: cinco palavras e um só som final, porque {fr eu} se diz «ü».¦Imparali per rima e non in ordine alfabetico. {it Fatto}, {it detto}, {it letto}, {it scritto}. {it Preso}, {it chiuso}, {it deciso}, {it perso}. {fr Vu}, {fr bu}, {fr lu}, {fr su}, {fr eu}: cinque parole e un solo suono finale, perché {fr eu} si dice «ü».¦Apprends-les par rime et pas par ordre alphabétique. {it Fatto}, {it detto}, {it letto}, {it scritto}. {it Preso}, {it chiuso}, {it deciso}, {it perso}. {fr Vu}, {fr bu}, {fr lu}, {fr su}, {fr eu} : cinq mots et un seul son final, parce que {fr eu} se dit « u ».
+Abrir¦Abrir¦Aprire¦Ouvrir
+Escribir¦Escrever¦Scrivere¦Écrire
+Poner¦Pôr¦Mettere¦Mettre
+Beber¦Beber¦Bere¦Boire
+Ser¦Ser¦Essere¦Être
+Tener¦Ter¦Avere¦Avoir
+{pt Eu fiz}, {pt ele fez}. Yo con i, como {pt mim}; él con e, como {pt ele}. Con esa pista resuelves {pt tive}, {pt teve} y {pt estive}, {pt esteve}. Una letra y tres verbos.¦{pt Eu fiz}, {pt ele fez}. Eu com i, como {pt mim}; ele com e, como {pt ele}. Com essa pista você resolve {pt tive}, {pt teve} e {pt estive}, {pt esteve}. Uma letra e três verbos.¦{pt Eu fiz}, {pt ele fez}. Io con la i, come {pt mim}; lui con la e, come {pt ele}. Con questo indizio risolvi {pt tive}, {pt teve} e {pt estive}, {pt esteve}. Una lettera e tre verbi.¦{pt Eu fiz}, {pt ele fez}. Moi avec i, comme {pt mim} ; lui avec e, comme {pt ele}. Avec cet indice, tu résous {pt tive}, {pt teve} et {pt estive}, {pt esteve}. Une lettre et trois verbes.
+Hacer: yo, él¦Fazer: eu, ele¦Fare: io, lui¦Faire : je, il
+Poder¦Poder¦Potere¦Pouvoir
+Venir¦Vir¦Venire¦Venir
+Ir¦Ir¦Andare¦Aller
+Canta la serie italiana apoyándote en la v: {it parlavo}, {it parlavi}, {it parlava}, {it parlavamo}, {it parlavate}, {it parlavano}. Cambia de verbo y la melodía no se mueve. En francés, {fr -ais}, {fr -ait} y {fr -aient} suenan igual.¦Cante a série italiana apoiando-se no v: {it parlavo}, {it parlavi}, {it parlava}, {it parlavamo}, {it parlavate}, {it parlavano}. Troque de verbo e a melodia não se move. Em francês, {fr -ais}, {fr -ait} e {fr -aient} soam iguais.¦Canta la serie italiana appoggiandoti alla v: {it parlavo}, {it parlavi}, {it parlava}, {it parlavamo}, {it parlavate}, {it parlavano}. Cambia verbo e la melodia non si muove. In francese, {fr -ais}, {fr -ait} e {fr -aient} suonano uguali.¦Chante la série italienne en t'appuyant sur le v : {it parlavo}, {it parlavi}, {it parlava}, {it parlavamo}, {it parlavate}, {it parlavano}. Change de verbe et la mélodie ne bouge pas. En français, {fr -ais}, {fr -ait} et {fr -aient} se prononcent pareil.
+ella¦ela¦lei¦elle
+yo dormía¦eu dormia¦io dormivo¦je dormais
+Aprende el principio de un cuento en tu lengua nueva y sigue con una frase tuya: {it c'era una volta un gatto che parlava}. Ya tienes {it era} y {it parlava} dentro de una historia, que es como mejor se guardan.¦Aprenda o começo de um conto na sua língua nova e continue com uma frase sua: {it c'era una volta un gatto che parlava}. Você já tem {it era} e {it parlava} dentro de uma história, que é como melhor se guardam.¦Impara l'inizio di una favola nella tua lingua nuova e continua con una frase tua: {it c'era una volta un gatto che parlava}. Hai già {it era} e {it parlava} dentro una storia, che è come si conservano meglio.¦Apprends le début d'un conte dans ta nouvelle langue et continue avec une phrase à toi : {it c'era una volta un gatto che parlava}. Tu as déjà {it era} et {it parlava} dans une histoire, et c'est là qu'ils se gardent le mieux.
+era: yo, tú, ella¦era: eu, você, ela¦ero, eri, era¦j'étais, tu étais, elle était
+éramos, eran¦éramos, eram¦eravamo, erano¦nous étions, ils étaient
+Tenía¦Tinha¦Avevo¦J'avais
+Iba¦Ia¦Andavo¦J'allais
+Hacía¦Fazia¦Facevo¦Je faisais
+Decía¦Dizia¦Dicevo¦Je disais
+La prueba de la cámara. Si se puede contar con una foto, imperfecto: llovía. Si necesitas un vídeo para verlo ocurrir, el otro pasado: empezó a llover.¦A prova da câmera. Se dá para contar com uma foto, imperfeito: chovia. Se você precisa de um vídeo para ver acontecer, o outro passado: começou a chover.¦La prova della macchina fotografica. Se si può raccontare con una foto, imperfetto: pioveva. Se ti serve un video per vederlo succedere, l'altro passato: ha cominciato a piovere.¦Le test de l'appareil photo. Si une photo suffit à le raconter, imparfait : il pleuvait. S'il te faut une vidéo pour le voir se produire, l'autre passé : il a commencé à pleuvoir.
+Piden imperfecto¦Pedem imperfeito¦Vogliono l'imperfetto¦Demandent l'imparfait
+Piden el otro¦Pedem o outro¦Vogliono l'altro¦Demandent l'autre
+Si vienes del español, la {es a} es la que sobra: {es voy a cantar}, {pt vou cantar}. Deja un silencio donde estaba: {pt vou}, respira, {pt cantar}. A los pocos días el silencio desaparece y la frase ya está limpia.¦Se você vem do espanhol, o {es a} é o que sobra: {es voy a cantar}, {pt vou cantar}. Deixe um silêncio onde ele estava: {pt vou}, respire, {pt cantar}. Em poucos dias o silêncio desaparece e a frase já está limpa.¦Se vieni dallo spagnolo, la {es a} è di troppo: {es voy a cantar}, {pt vou cantar}. Lascia un silenzio dov'era: {pt vou}, respira, {pt cantar}. In pochi giorni il silenzio sparisce e la frase è già pulita.¦Si tu viens de l'espagnol, c'est le {es a} qui est en trop : {es voy a cantar}, {pt vou cantar}. Laisse un silence à sa place : {pt vou}, respire, {pt cantar}. En quelques jours, le silence disparaît et la phrase est propre.
+A punto de¦Prestes a¦Sul punto di¦Sur le point de
+Acabo de¦Acabei de¦Ho appena¦Je viens de
+¿Sabes el presente de {fr avoir}? Entonces sabes el futuro: {fr j'ai}, {fr tu as}, {fr il a}, {fr ils ont}. Pégalos detrás del infinitivo y ya está. Un repaso que vale por dos.¦Você sabe o presente de {fr avoir}? Então sabe o futuro: {fr j'ai}, {fr tu as}, {fr il a}, {fr ils ont}. Cole atrás do infinitivo e pronto. Uma revisão que vale por duas.¦Sai il presente di {fr avoir}? Allora sai il futuro: {fr j'ai}, {fr tu as}, {fr il a}, {fr ils ont}. Incollali dietro all'infinito ed è fatta. Un ripasso che vale per due.¦Tu connais le présent de {fr avoir} ? Alors tu connais le futur : {fr j'ai}, {fr tu as}, {fr il a}, {fr ils ont}. Colle-les derrière l'infinitif et c'est fait. Une révision qui en vaut deux.
+En italiano una letra separa dos mundos. {it Parleremo}, hablaremos: una m, seguro. {it Parleremmo}, hablaríamos: dos emes, y el sonido se alarga como se alarga la duda.¦Em italiano uma letra separa dois mundos. {it Parleremo}, falaremos: um m, certeza. {it Parleremmo}, falaríamos: dois emes, e o som se alonga como se alonga a dúvida.¦In italiano una lettera separa due mondi. {it Parleremo}: una emme, sicuro. {it Parleremmo}: due emme, e il suono si allunga come si allunga il dubbio.¦En italien, une lettre sépare deux mondes. {it Parleremo}, nous parlerons : un m, c'est sûr. {it Parleremmo}, nous parlerions : deux m, et le son s'allonge comme s'allonge le doute.
+¿Podrías?¦Você poderia?¦Potresti?¦Tu pourrais ?
+Un cruce entre hermanas: {it verrò} es «vendré» y {fr je verrai} es «veré». Dilas juntas señalando: la italiana se acerca caminando, la francesa se toca el ojo.¦Um cruzamento entre irmãs: {it verrò} é «virei» e {fr je verrai} é «verei». Diga as duas apontando: a italiana se aproxima andando, a francesa toca o olho.¦Un incrocio tra sorelle: {it verrò} viene e {fr je verrai} vede. Dille insieme indicando: l'italiana si avvicina camminando, la francese si tocca l'occhio.¦Un croisement entre sœurs : {it verrò} veut dire « je viendrai » et {fr je verrai} concerne les yeux. Dis-les ensemble en mimant : l'italienne s'approche en marchant, la française touche son œil.
+Querer¦Querer¦Volere¦Vouloir
+Saber¦Saber¦Sapere¦Savoir
+Ver¦Ver¦Vedere¦Voir
+Las cosas se hacen con la mente {es clara}, {pt clara}, {it chiara}, {fr claire}: siempre en femenino.¦As coisas se fazem com a mente {es clara}, {pt clara}, {it chiara}, {fr claire}: sempre no feminino.¦Le cose si fanno con la mente {es clara}, {pt clara}, {it chiara}, {fr claire}: sempre al femminile.¦Les choses se font avec l'esprit {es clara}, {pt clara}, {it chiara}, {fr claire} : toujours au féminin.
+Fácil, fácilmente¦Fácil, facilmente¦Facile, facilmente¦Facile, facilement
+Claro, claramente¦Claro, claramente¦Chiaro, chiaramente¦Clair, clairement
+Rápido, rápidamente¦Rápido, rapidamente¦Rapido, rapidamente¦Rapide, rapidement
+Un nombre pide {es bueno}, {pt bom}, {it buono}, {fr bon}. Un verbo pide {es bien}, {pt bem}, {it bene}, {fr bien}.¦Um nome pede {es bueno}, {pt bom}, {it buono}, {fr bon}. Um verbo pede {es bien}, {pt bem}, {it bene}, {fr bien}.¦Un nome vuole {es bueno}, {pt bom}, {it buono}, {fr bon}. Un verbo vuole {es bien}, {pt bem}, {it bene}, {fr bien}.¦Un nom demande {es bueno}, {pt bom}, {it buono}, {fr bon}. Un verbe demande {es bien}, {pt bem}, {it bene}, {fr bien}.
+Un buen libro¦Um bom livro¦Un buon libro¦Un bon livre
+Escribe bien¦Escreve bem¦Scrive bene¦Il écrit bien
+Un mal día¦Um dia ruim¦Una brutta giornata¦Une mauvaise journée
+Duerme mal¦Dorme mal¦Dorme male¦Il dort mal
+En {it ho già mangiato} y {fr j'ai déjà mangé}, el adverbio va en el bolsillo del verbo. En {es ya he comido} y {pt já comi}, va en la mano.¦Em {it ho già mangiato} e {fr j'ai déjà mangé}, o advérbio vai no bolso do verbo. Em {es ya he comido} e {pt já comi}, vai na mão.¦In {it ho già mangiato} e {fr j'ai déjà mangé}, l'avverbio va nella tasca del verbo. In {es ya he comido} e {pt já comi}, va in mano.¦Dans {it ho già mangiato} et {fr j'ai déjà mangé}, l'adverbe est dans la poche du verbe. Dans {es ya he comido} et {pt já comi}, il est dans la main.
+Todavía no he terminado¦Ainda não terminei¦Non ho ancora finito¦Je n'ai pas encore fini
+Siempre como aquí¦Sempre como aqui¦Mangio sempre qui¦Je mange toujours ici
+Nunca he visto el mar¦Nunca vi o mar¦Non ho mai visto il mare¦Je n'ai jamais vu la mer
+Una palabra para dos trabajos: {pt muito}, {it molto}. Dos palabras, una para cada uno: {es muy} y {es mucho}, {fr très} y {fr beaucoup}.¦Uma palavra para dois trabalhos: {pt muito}, {it molto}. Duas palavras, uma para cada um: {es muy} e {es mucho}, {fr très} e {fr beaucoup}.¦Una parola per due lavori: {pt muito}, {it molto}. Due parole, una per ognuno: {es muy} e {es mucho}, {fr très} e {fr beaucoup}.¦Un mot pour deux métiers : {pt muito}, {it molto}. Deux mots, un pour chacun : {es muy} et {es mucho}, {fr très} et {fr beaucoup}.
+Trabaja mucho¦Trabalha muito¦Lavora molto¦Il travaille beaucoup
+Demasiado caro¦Caro demais¦Troppo caro¦Trop cher
+Bastante lejos¦Bastante longe¦Abbastanza lontano¦Assez loin
+En italiano, cuenta los protagonistas. Dos rivales, {it di}: {it Marco è più alto di Luca}. Uno solo con dos cualidades, {it che}: {it Marco è più simpatico che bello}.¦Em italiano, conte os protagonistas. Dois rivais, {it di}: {it Marco è più alto di Luca}. Um só com duas qualidades, {it che}: {it Marco è più simpatico che bello}.¦In italiano, conta i protagonisti. Due rivali, {it di}: {it Marco è più alto di Luca}. Uno solo con due qualità, {it che}: {it Marco è più simpatico che bello}.¦En italien, compte les protagonistes. Deux rivaux, {it di} : {it Marco è più alto di Luca}. Un seul avec deux qualités, {it che} : {it Marco è più simpatico che bello}.
+Más caro que¦Mais caro que¦Più caro di¦Plus cher que
+Menos caro que¦Menos caro que¦Meno caro di¦Moins cher que
+Más pan que carne¦Mais pão que carne¦Più pane che carne¦Plus de pain que de viande
+Más de diez¦Mais de dez¦Più di dieci¦Plus de dix
+Cada vez más¦Cada vez mais¦Sempre di più¦De plus en plus
+Es una balanza en equilibrio, con una palabra en cada plato: {es tan} y {es como}, {pt tão} y {pt quanto}, {fr aussi} y {fr que}. El italiano se permite vaciar un plato: {it alto come te}.¦É uma balança em equilíbrio, com uma palavra em cada prato: {es tan} e {es como}, {pt tão} e {pt quanto}, {fr aussi} e {fr que}. O italiano se permite esvaziar um prato: {it alto come te}.¦È una bilancia in equilibrio, con una parola su ogni piatto: {es tan} e {es como}, {pt tão} e {pt quanto}, {fr aussi} e {fr que}. L'italiano si permette di svuotare un piatto: {it alto come te}.¦C'est une balance en équilibre, avec un mot sur chaque plateau : {es tan} et {es como}, {pt tão} et {pt quanto}, {fr aussi} et {fr que}. L'italien se permet de vider un plateau : {it alto come te}.
+Tan alto como tú¦Tão alto quanto você¦Alto come te¦Aussi grand que toi
+Tantos libros como tú¦Tantos livros quanto você¦Tanti libri quanti ne hai tu¦Autant de livres que toi
+El mismo libro¦O mesmo livro¦Lo stesso libro¦Le même livre
+Es igual¦É igual¦È uguale¦C'est pareil
+{fr Meilleur} y {it migliore} son largas, como un adjetivo que posa junto al nombre. {fr Mieux} y {it meglio} son cortas, porque van corriendo detrás del verbo.¦{fr Meilleur} e {it migliore} são longas, como um adjetivo que posa ao lado do nome. {fr Mieux} e {it meglio} são curtas, porque vão correndo atrás do verbo.¦{fr Meilleur} e {it migliore} sono lunghe, come un aggettivo che posa accanto al nome. {fr Mieux} e {it meglio} sono corte, perché corrono dietro al verbo.¦{fr Meilleur} et {it migliore} sont longs, comme un adjectif qui pose à côté du nom. {fr Mieux} et {it meglio} sont courts, parce qu'ils courent derrière le verbe.
+Bueno, mejor¦Bom, melhor¦Buono, migliore¦Bon, meilleur
+Bien, mejor¦Bem, melhor¦Bene, meglio¦Bien, mieux
+Malo, peor¦Mau, pior¦Cattivo, peggiore¦Mauvais, pire
+Mayor, menor¦Maior, menor¦Maggiore, minore¦Plus grand, plus petit
+{pt -íssimo} e {it -issimo} llevan dos eses y {es -ísimo}, una. Las dobles italianas se oyen: alarga la s todo lo que pida tu entusiasmo, {it bellissimo}. El oído te dirá cómo se escribe.¦{pt -íssimo} e {it -issimo} levam dois esses e {es -ísimo}, um. As duplas italianas se ouvem: alongue o s tudo o que seu entusiasmo pedir, {it bellissimo}. O ouvido dirá como se escreve.¦{pt -íssimo} e {it -issimo} hanno due esse e {es -ísimo}, una. Le doppie italiane si sentono: allunga la esse quanto chiede il tuo entusiasmo, {it bellissimo}. L'orecchio ti dirà come si scrive.¦{pt -íssimo} et {it -issimo} ont deux s et {es -ísimo}, un seul. Les doubles italiennes s'entendent : allonge le s autant que ton enthousiasme le demande, {it bellissimo}. L'oreille te dira comment ça s'écrit.
+Muy¦Muito¦Molto¦Très
+Demasiado¦Demais¦Troppo¦Trop
+Bastante¦Bastante¦Abbastanza¦Assez
+Buenísimo¦Muito, muito bom¦Buonissimo¦Vraiment très bon
+Las irregulares caben en una tirada con palmadas: {es ven}, {es ten}, {es pon}, {es sal}, {es haz}, {es di}, {es ve}, {es sé}. Las italianas son cinco golpes con apóstrofo: {it va'}, {it fa'}, {it da'}, {it sta'}, {it di'}.¦As irregulares cabem em uma sequência com palmas: {es ven}, {es ten}, {es pon}, {es sal}, {es haz}, {es di}, {es ve}, {es sé}. As italianas são cinco golpes com apóstrofo: {it va'}, {it fa'}, {it da'}, {it sta'}, {it di'}.¦Le irregolari stanno in una tirata a battimani: {es ven}, {es ten}, {es pon}, {es sal}, {es haz}, {es di}, {es ve}, {es sé}. Le italiane sono cinque colpi con l'apostrofo: {it va'}, {it fa'}, {it da'}, {it sta'}, {it di'}.¦Les irrégulières tiennent dans une série de claquements de mains : {es ven}, {es ten}, {es pon}, {es sal}, {es haz}, {es di}, {es ve}, {es sé}. Les italiennes sont cinq coups avec apostrophe : {it va'}, {it fa'}, {it da'}, {it sta'}, {it di'}.
+Ven¦Venha¦Vieni¦Viens
+Haz¦Faça¦Fa'¦Fais
+Di¦Diga¦Di'¦Dis
+Ve (ir)¦Vá¦Va'¦Va
+Sé¦Seja¦Sii¦Sois
+Ten¦Tenha¦Abbi, tieni¦Aie, tiens
+Da¦Dê¦Da'¦Donne
+En italiano, si cabe en una señal de prohibido, ya tienes la orden para {it tu}: {it non correre}, {it non gridare}, {it non toccare}. Imagina el círculo rojo alrededor del verbo.¦Em italiano, se cabe em uma placa de proibido, você já tem a ordem para {it tu}: {it non correre}, {it non gridare}, {it non toccare}. Imagine o círculo vermelho em volta do verbo.¦In italiano, se ci sta su un cartello di divieto, hai già l'ordine per il {it tu}: {it non correre}, {it non gridare}, {it non toccare}. Immagina il cerchio rosso intorno al verbo.¦En italien, si ça tient sur un panneau d'interdiction, tu as déjà l'ordre pour {it tu} : {it non correre}, {it non gridare}, {it non toccare}. Imagine le cercle rouge autour du verbe.
+No comas¦Não coma¦Non mangiare¦Ne mange pas
+No lo toques¦Não toque nisso¦Non toccarlo¦N'y touche pas
+No se preocupe¦Não se preocupe¦Non si preoccupi¦Ne vous inquiétez pas
+En un cartel¦Em uma placa¦Su un cartello¦Sur un panneau
+{it Scusi}, {it mi dica}, {it vada dritto}: apréndelas como tres bloques. Son lo que oirás en un mostrador y al preguntar por una calle, y un bloque entero sale más rápido que una regla.¦{it Scusi}, {it mi dica}, {it vada dritto}: aprenda como três blocos. É o que você vai ouvir em um balcão e ao perguntar por uma rua, e um bloco inteiro sai mais rápido que uma regra.¦{it Scusi}, {it mi dica}, {it vada dritto}: imparali come tre blocchi. Sono quello che sentirai a un banco e quando chiedi di una via, e un blocco intero esce più veloce di una regola.¦{it Scusi}, {it mi dica}, {it vada dritto} : apprends-les comme trois blocs. C'est ce que tu entendras à un comptoir et en demandant une rue, et un bloc entier sort plus vite qu'une règle.
+Perdone¦Desculpe¦Scusi¦Excusez-moi
+Dígame¦Pois não, diga¦Mi dica¦Dites-moi
+Siga derecho¦Siga em frente¦Vada dritto¦Allez tout droit
+Gire a la derecha¦Vire à direita¦Giri a destra¦Tournez à droite
+Vamos¦Vamos¦Andiamo¦Allons
+Sí, detrás; no, delante. Haz el gesto: al pedir, la mano empuja y el pronombre se va al final, {es dímelo}. Al prohibir, la mano frena delante, {es no me lo digas}. Vale igual en francés.¦Sim, atrás; não, na frente. Faça o gesto: ao pedir, a mão empurra e o pronome vai para o final, {es dímelo}. Ao proibir, a mão freia na frente, {es no me lo digas}. Vale igual em francês.¦Sì, dietro; no, davanti. Fai il gesto: quando chiedi, la mano spinge e il pronome va in fondo, {es dímelo}. Quando proibisci, la mano frena davanti, {es no me lo digas}. Vale uguale in francese.¦Oui, derrière ; non, devant. Fais le geste : quand tu demandes, la main pousse et le pronom part à la fin, {es dímelo}. Quand tu interdis, la main freine devant, {es no me lo digas}. C'est pareil en français.
+Dámelo¦Me dê isso¦Dammelo¦Donne-le-moi
+Llámame¦Me ligue¦Chiamami¦Appelle-moi
+Siéntate¦Sente-se¦Siediti¦Assieds-toi
+No me lo digas¦Não me diga isso¦Non dirmelo¦Ne me le dis pas
+Vete¦Vá embora¦Vattene¦Va-t'en
+Cruza los brazos: los verbos en -ar pasan a e y los otros, a a. El gesto es la regla. Para los irregulares, parte de la forma de yo: {es tengo}, {es tenga}; {pt faço}, {pt faça}; {it vengo}, {it venga}.¦Cruze os braços: os verbos em -ar passam a e e os outros, a a. O gesto é a regra. Para os irregulares, parta da forma de eu: {es tengo}, {es tenga}; {pt faço}, {pt faça}; {it vengo}, {it venga}.¦Incrocia le braccia: i verbi in -ar passano a e e gli altri, ad a. Il gesto è la regola. Per gli irregolari, parti dalla forma di io: {es tengo}, {es tenga}; {pt faço}, {pt faça}; {it vengo}, {it venga}.¦Croise les bras : les verbes en -ar passent à e et les autres, à a. Le geste est la règle. Pour les irréguliers, pars de la forme de « je » : {es tengo}, {es tenga} ; {pt faço}, {pt faça} ; {it vengo}, {it venga}.
+Hacer¦Fazer¦Fare¦Faire
+Un semáforo. Lo sé: verde, indicativo. No lo creo: rojo, subjuntivo. Creo que sí: ámbar, y ahí tres lenguas pasan y la italiana frena.¦Um semáforo. Eu sei: verde, indicativo. Não acredito: vermelho, subjuntivo. Acho que sim: amarelo, e aí três línguas passam e a italiana freia.¦Un semaforo. Lo so: verde, indicativo. Non lo credo: rosso, congiuntivo. Credo di sì: giallo, e lì tre lingue passano e l'italiana frena.¦Un feu tricolore. Je le sais : vert, indicatif. Je ne le crois pas : rouge, subjonctif. Je crois que oui : orange, et là trois langues passent et l'italienne freine.
+No creo que sea¦Não acho que seja¦Non credo che sia¦Je ne crois pas que ce soit
+Es verdad que viene¦É verdade que ele vem¦È vero che viene¦C'est vrai qu'il vient
+Quizá venga¦Talvez venha¦Forse verrà¦Peut-être qu'il viendra
+Para que sepas¦Para que você saiba¦Perché tu sappia¦Pour que tu saches
+Tres formas portuguesas cubren casi todo: {pt for}, {pt tiver}, {pt puder}. Guárdalas en una frase que vayas a usar: {pt se eu puder, eu vou; se eu tiver tempo, eu ligo; se for caro, eu não compro}.¦Três formas portuguesas cobrem quase tudo: {pt for}, {pt tiver}, {pt puder}. Guarde em uma frase que você vá usar: {pt se eu puder, eu vou; se eu tiver tempo, eu ligo; se for caro, eu não compro}.¦Tre forme portoghesi coprono quasi tutto: {pt for}, {pt tiver}, {pt puder}. Conservale in una frase che userai: {pt se eu puder, eu vou; se eu tiver tempo, eu ligo; se for caro, eu não compro}.¦Trois formes portugaises couvrent presque tout : {pt for}, {pt tiver}, {pt puder}. Garde-les dans une phrase que tu utiliseras : {pt se eu puder, eu vou; se eu tiver tempo, eu ligo; se for caro, eu não compro}.
+Si puedes¦Se você puder¦Se puoi¦Si tu peux
+En cuanto sepa¦Assim que eu souber¦Appena lo so¦Dès que je sais
+Como quieras¦Como você quiser¦Come vuoi¦Comme tu veux
+Cuando sea mayor¦Quando eu crescer¦Quando sarò grande¦Quand je serai grand
+Aprende una sola frase francesa hasta que salga sin pensar: {fr il faut que j'y aille}, tengo que irme. Sirve para cerrar cualquier conversación y lleva dentro el subjuntivo más raro de todos.¦Aprenda uma só frase francesa até que saia sem pensar: {fr il faut que j'y aille}, preciso ir. Serve para fechar qualquer conversa e leva dentro o subjuntivo mais estranho de todos.¦Impara una sola frase francese finché non esce senza pensare: {fr il faut que j'y aille}, devo andare. Serve per chiudere qualsiasi conversazione e ha dentro il congiuntivo più strano di tutti.¦Apprends une seule phrase française jusqu'à ce qu'elle sorte sans réfléchir : {fr il faut que j'y aille}. Elle sert à conclure n'importe quelle conversation et contient le subjonctif le plus bizarre de tous.
+Es posible que venga¦É possível que venha¦È possibile che venga¦Il est possible qu'il vienne
+Es una lástima¦É uma pena¦È un peccato¦C'est dommage
+Me alegra¦Fico feliz¦Sono contento¦Je suis content
+Está claro¦Está claro¦È chiaro¦C'est clair
+En las escuelas francesas se enseña con una rima: a los {fr si} no les gustan los {fr -rais}. Detrás de {fr si}, nada en {fr -rai} ni en {fr -rais}. En español vale igual: detrás de si, nada en -ré ni en -ría.¦Nas escolas francesas se ensina com uma rima: os {fr si} não gostam dos {fr -rais}. Depois de {fr si}, nada em {fr -rai} nem em {fr -rais}. Em espanhol vale igual: depois do si, nada em -ré nem em -ría.¦Nelle scuole francesi si insegna con una rima: ai {fr si} non piacciono i {fr -rais}. Dietro a {fr si}, niente in {fr -rai} né in {fr -rais}. In spagnolo vale uguale: dietro al si, niente in -ré né in -ría.¦Dans les écoles françaises, on l'enseigne avec une rime : les {fr si} n'aiment pas les {fr -rais}. Derrière {fr si}, rien en {fr -rai} ni en {fr -rais}. En espagnol, c'est pareil : derrière si, rien en -ré ni en -ría.
+Si tienes tiempo¦Se você tiver tempo¦Se hai tempo¦Si tu as le temps
+Si es verdad¦Se for verdade¦Se è vero¦Si c'est vrai
+Si quieres¦Se você quiser¦Se vuoi¦Si tu veux
+A menos que¦A menos que¦A meno che¦À moins que
+Si hablas español, cruza por la forma en {es -ese}: {es tuviese}, {es fuese}, {es pudiese}. Al otro lado te esperan {pt tivesse}, {pt fosse}, {pt pudesse} y {it avessi}, {it fossi}, {it potessi}, con sus dos eses.¦Se você fala espanhol, atravesse pela forma em {es -ese}: {es tuviese}, {es fuese}, {es pudiese}. Do outro lado esperam {pt tivesse}, {pt fosse}, {pt pudesse} e {it avessi}, {it fossi}, {it potessi}, com seus dois esses.¦Se parli spagnolo, attraversa con la forma in {es -ese}: {es tuviese}, {es fuese}, {es pudiese}. Dall'altra parte ti aspettano {pt tivesse}, {pt fosse}, {pt pudesse} e {it avessi}, {it fossi}, {it potessi}, con le loro due esse.¦Si tu parles espagnol, traverse par la forme en {es -ese} : {es tuviese}, {es fuese}, {es pudiese}. De l'autre côté t'attendent {pt tivesse}, {pt fosse}, {pt pudesse} et {it avessi}, {it fossi}, {it potessi}, avec leurs deux s.
+Si fuera¦Se fosse¦Se fosse¦Si c'était
+Si pudiera¦Se eu pudesse¦Se potessi¦Si je pouvais
+Si supiera¦Se eu soubesse¦Se sapessi¦Si je savais
+Si hiciera¦Se eu fizesse¦Se facessi¦Si je faisais
+Ojalá pudiera¦Quem dera eu pudesse¦Magari potessi¦Si seulement je pouvais
+{fr Si j'avais su}, {it se avessi saputo}, {pt se eu tivesse sabido}: es el lamento más repetido del mundo. Dilo con la cara y el suspiro que le corresponden. La emoción ata mejor que la tabla.¦{fr Si j'avais su}, {it se avessi saputo}, {pt se eu tivesse sabido}: é o lamento mais repetido do mundo. Diga com a cara e o suspiro que lhe correspondem. A emoção prende melhor que a tabela.¦{fr Si j'avais su}, {it se avessi saputo}, {pt se eu tivesse sabido}: è il lamento più ripetuto del mondo. Dillo con la faccia e il sospiro giusti. L'emozione lega meglio della tabella.¦{fr Si j'avais su}, {it se avessi saputo}, {pt se eu tivesse sabido} : c'est la plainte la plus répétée du monde. Dis-la avec la tête et le soupir qui vont avec. L'émotion attache mieux que le tableau.
+Si hubieras llamado¦Se você tivesse ligado¦Se avessi chiamato¦Si tu avais appelé
+Habría comprado¦Eu teria comprado¦Avrei comprato¦J'aurais acheté
+No habría ido¦Eu não teria ido¦Non sarei andato¦Je n'y serais pas allé
+{it Se fossi in te}, {pt se eu fosse você}, {fr si j'étais toi}: aprende esa mitad como un cartel fijo y cambia solo el consejo. Practica con lo que le dirías hoy a un amigo.¦{it Se fossi in te}, {pt se eu fosse você}, {fr si j'étais toi}: aprenda essa metade como um cartaz fixo e mude só o conselho. Pratique com o que você diria hoje a um amigo.¦{it Se fossi in te}, {pt se eu fosse você}, {fr si j'étais toi}: impara questa metà come un cartello fisso e cambia solo il consiglio. Esercitati con quello che diresti oggi a un amico.¦{it Se fossi in te}, {pt se eu fosse você}, {fr si j'étais toi} : apprends cette moitié comme un écriteau fixe et change seulement le conseil. Entraîne-toi avec ce que tu dirais aujourd'hui à un ami.
+Deberías descansar¦Você deveria descansar¦Dovresti riposare¦Tu devrais te reposer
+Yo que tú¦Eu, no seu lugar¦Se fossi in te¦À ta place
+Siempre que¦Sempre que¦Purché¦Du moment que
+Si no¦Senão¦Altrimenti¦Sinon
+{fr Qui} acaba en una i de pie, como alguien que hace cosas. {fr Que} acaba en una e sentada, a la que se las hacen. De pie actúa; sentada recibe.¦{fr Qui} termina em um i de pé, como alguém que faz coisas. {fr Que} termina em um e sentado, a quem as fazem. De pé age; sentado recebe.¦{fr Qui} finisce in una i in piedi, come qualcuno che fa cose. {fr Que} finisce in una e seduta, a cui le fanno. In piedi agisce; seduta riceve.¦{fr Qui} finit par un i debout, comme quelqu'un qui fait des choses. {fr Que} finit par un e assis, à qui on les fait. Debout il agit ; assis il reçoit.
+El tren que sale¦O trem que sai¦Il treno che parte¦Le train qui part
+El tren que espero¦O trem que espero¦Il treno che aspetto¦Le train que j'attends
+Lo que quiero¦O que eu quero¦Quello che voglio¦Ce que je veux
+Lo que pasa¦O que acontece¦Quello che succede¦Ce qui se passe
+{it Cui} es tímido y no sale solo: siempre va de la mano de alguien, casi siempre una preposición. Si lo escribes sin compañía, falta algo.¦{it Cui} é tímido e não sai sozinho: sempre vai de mãos dadas com alguém, quase sempre uma preposição. Se você o escreve sem companhia, falta algo.¦{it Cui} è timido e non esce da solo: va sempre per mano a qualcuno, quasi sempre una preposizione. Se lo scrivi senza compagnia, manca qualcosa.¦{it Cui} est timide et ne sort pas seul : il tient toujours quelqu'un par la main, presque toujours une préposition. Si tu l'écris sans compagnie, il manque quelque chose.
+La razón por la que¦A razão pela qual¦La ragione per cui¦La raison pour laquelle
+La mesa sobre la que¦A mesa sobre a qual¦Il tavolo su cui¦La table sur laquelle
+La persona a la que escribo¦A pessoa a quem escrevo¦La persona a cui scrivo¦La personne à qui j'écris
+Deshaz la frase. Si aparece un {fr de}, va {fr dont}: {fr je parle de ce livre}, {fr le livre dont je parle}. Practica solo con {fr parler de} y {fr avoir besoin de} hasta que salga; después, amplía.¦Desmonte a frase. Se aparecer um {fr de}, vai {fr dont}: {fr je parle de ce livre}, {fr le livre dont je parle}. Pratique só com {fr parler de} e {fr avoir besoin de} até sair; depois, amplie.¦Smonta la frase. Se compare un {fr de}, va {fr dont}: {fr je parle de ce livre}, {fr le livre dont je parle}. Esercitati solo con {fr parler de} e {fr avoir besoin de} finché non viene; poi, amplia.¦Défais la phrase. S'il apparaît un {fr de}, on met {fr dont} : {fr je parle de ce livre}, {fr le livre dont je parle}. Entraîne-toi seulement avec {fr parler de} et {fr avoir besoin de} jusqu'à ce que ça sorte ; ensuite, élargis.
+El día en que llegaste¦O dia em que você chegou¦Il giorno in cui sei arrivato¦Le jour où tu es arrivé
+El libro del que hablo¦O livro de que falo¦Il libro di cui parlo¦Le livre dont je parle
+Lo que necesito¦Aquilo de que preciso¦Quello di cui ho bisogno¦Ce dont j'ai besoin
+Un hombre cuyo hijo…¦Um homem cujo filho…¦Un uomo il cui figlio…¦Un homme dont le fils…
+Elige cuatro conectores, uno de cada tipo: sumar, oponer, causar y cerrar. No termines ningún texto de esta semana sin haber usado los cuatro. La semana que viene, cambia de cuatro.¦Escolha quatro conectores, um de cada tipo: somar, opor, causar e fechar. Não termine nenhum texto desta semana sem ter usado os quatro. Na semana que vem, troque os quatro.¦Scegli quattro connettivi, uno per tipo: aggiungere, opporre, causare e chiudere. Non finire nessun testo di questa settimana senza averli usati tutti e quattro. La settimana prossima, cambiali.¦Choisis quatre connecteurs, un de chaque type : ajouter, opposer, causer et conclure. Ne finis aucun texte cette semaine sans avoir utilisé les quatre. La semaine prochaine, change-les.
+Además¦Além disso¦Inoltre¦En plus
+Sin embargo¦No entanto¦Tuttavia¦Cependant
+Por eso¦Por isso¦Per questo¦C'est pourquoi
+Mientras¦Enquanto¦Mentre¦Pendant que
+Por fin¦Enfim¦Finalmente¦Enfin
+{fr Y} es una chincheta en el mapa: ya dijiste el lugar y ahora solo señalas. Una frase hecha lo resume, {fr j'y suis, j'y reste}: aquí estoy y aquí me quedo.¦{fr Y} é uma tachinha no mapa: você já disse o lugar e agora só aponta. Uma frase feita resume, {fr j'y suis, j'y reste}: aqui estou e aqui fico.¦{fr Y} è una puntina sulla mappa: hai già detto il luogo e ora indichi soltanto. Una frase fatta lo riassume, {fr j'y suis, j'y reste}: qui sono e qui resto.¦{fr Y} est une punaise sur la carte : tu as déjà dit le lieu et maintenant tu le montres. Une formule le résume, {fr j'y suis, j'y reste}.
+Vivo allí¦Moro lá¦Ci vivo¦J'y habite
+Pienso en ello¦Penso nisso¦Ci penso¦J'y pense
+No creo en eso¦Não acredito nisso¦Non ci credo¦Je n'y crois pas
+Imagina una caja abierta. {it Ne} y {fr en} son la mano que saca algo de dentro. Cada vez que digas un número sin nombre, mete la mano: {it ne prendo due}, {fr j'en prends deux}.¦Imagine uma caixa aberta. {it Ne} e {fr en} são a mão que tira algo de dentro. Cada vez que disser um número sem nome, ponha a mão: {it ne prendo due}, {fr j'en prends deux}.¦Immagina una scatola aperta. {it Ne} e {fr en} sono la mano che tira fuori qualcosa. Ogni volta che dici un numero senza nome, metti dentro la mano: {it ne prendo due}, {fr j'en prends deux}.¦Imagine une boîte ouverte. {it Ne} et {fr en} sont la main qui en sort quelque chose. Chaque fois que tu dis un nombre sans nom, plonge la main : {it ne prendo due}, {fr j'en prends deux}.
+Tengo uno¦Tenho um¦Ne ho uno¦J'en ai un
+No tengo¦Não tenho¦Non ne ho¦Je n'en ai pas
+Hay muchos¦Há muitos¦Ce ne sono molti¦Il y en a beaucoup
+Hablo de eso¦Falo disso¦Ne parlo¦J'en parle
+Me voy¦Vou embora¦Me ne vado¦Je m'en vais
+{it Che ne pensi?} y {fr qu'est-ce que tu en penses ?} se aprenden enteras. Son la pregunta con la que invitas a cualquiera a seguir hablando, y te dejan la palabra difícil ya puesta.¦{it Che ne pensi?} e {fr qu'est-ce que tu en penses ?} se aprendem inteiras. São a pergunta com que você convida qualquer um a continuar falando, e deixam a palavra difícil já posta.¦{it Che ne pensi?} e {fr qu'est-ce que tu en penses ?} si imparano intere. Sono la domanda con cui inviti chiunque a continuare a parlare, e ti lasciano la parola difficile già al suo posto.¦{it Che ne pensi?} et {fr qu'est-ce que tu en penses ?} s'apprennent en bloc. C'est la question qui invite n'importe qui à continuer de parler, et le mot difficile est déjà en place.
+Lo necesito¦Preciso disso¦Ne ho bisogno¦J'en ai besoin
+Estoy seguro¦Tenho certeza¦Ne sono sicuro¦J'en suis sûr
+No puedo más¦Não aguento mais¦Non ne posso più¦Je n'en peux plus
+¿Cuál va antes, {fr y} o {fr en}? Rebuzna. El burro francés dice {fr hi-han}, que suena como {fr y en}, y ese es el orden: {fr il y en a}.¦Qual vai antes, {fr y} ou {fr en}? Zurre. O burro francês diz {fr hi-han}, que soa como {fr y en}, e essa é a ordem: {fr il y en a}.¦Quale va prima, {fr y} o {fr en}? Raglia. L'asino francese dice {fr hi-han}, che suona come {fr y en}, e quello è l'ordine: {fr il y en a}.¦Lequel vient d'abord, {fr y} ou {fr en} ? Brais. L'âne français dit {fr hi-han}, qui sonne comme {fr y en}, et c'est l'ordre : {fr il y en a}.
+Te doy dos¦Eu te dou dois¦Te ne do due¦Je t'en donne deux
+Piénsalo¦Pense nisso¦Pensaci¦Penses-y
+Toma dos¦Pegue dois¦Prendine due¦Prends-en deux
+No quiero ir¦Não quero ir¦Non voglio andarci¦Je ne veux pas y aller
+Piensa en un cartero: primero mira a quién, luego entrega qué. {es Me lo}, {it me lo}, {fr me le}: persona, cosa.¦Pense em um carteiro: primeiro olha para quem, depois entrega o quê. {es Me lo}, {it me lo}, {fr me le}: pessoa, coisa.¦Pensa a un postino: prima guarda a chi, poi consegna cosa. {es Me lo}, {it me lo}, {fr me le}: persona, cosa.¦Pense à un facteur : d'abord il regarde à qui, ensuite il remet quoi. {es Me lo}, {it me lo}, {fr me le} : personne, chose.
+Me lo dices¦Você me diz isso¦Me lo dici¦Tu me le dis
+Te la mando¦Eu te mando (a carta)¦Te la mando¦Je te l'envoie
+Nos los devuelve¦Ele nos devolve (os livros)¦Ce li restituisce¦Il nous les rend
+En las parejas francesas, las dos eles se ponen por orden alfabético: {fr le} antes que {fr lui}, {fr les} antes que {fr leur}.¦Nos pares franceses, os dois eles vão em ordem alfabética: {fr le} antes de {fr lui}, {fr les} antes de {fr leur}.¦Nelle coppie francesi, le due elle vanno in ordine alfabetico: {fr le} prima di {fr lui}, {fr les} prima di {fr leur}.¦Dans les paires françaises, les deux l vont par ordre alphabétique : {fr le} avant {fr lui}, {fr les} avant {fr leur}.
+Se lo digo (a él)¦Digo isso a ele¦Glielo dico (a lui)¦Je le lui dis (à lui)
+Se la mando (a ella)¦Mando a carta a ela¦Gliela mando (a lei)¦Je la lui envoie (à elle)
+Se los devuelvo (a ellos)¦Devolvo os livros a eles¦Glieli restituisco (a loro)¦Je les leur rends
+Una orden es un empujón: los pronombres salen despedidos hacia atrás. Una negación los sujeta en su sitio.¦Uma ordem é um empurrão: os pronomes saem voando para trás. Uma negação os segura no lugar.¦Un ordine è una spinta: i pronomi volano all'indietro. Una negazione li tiene al loro posto.¦Un ordre est une poussée : les pronoms sont projetés en arrière. Une négation les retient à leur place.
+Dímelo¦Me diga isso¦Dimmelo¦Dis-le-moi
+Muéstramela¦Me mostre (a foto)¦Mostramela¦Montre-la-moi
+Un número suelto echa de menos a su nombre. {it Ne} y {fr en} le hacen compañía; {pt dois} y {es dos} saben estar solos.¦Um número solto sente falta do seu nome. {it Ne} e {fr en} fazem companhia a ele; {pt dois} e {es dos} sabem ficar sozinhos.¦Un numero sciolto sente la mancanza del suo nome. {it Ne} e {fr en} gli fanno compagnia; {pt dois} e {es dos} sanno stare da soli.¦Un nombre isolé regrette son nom. {it Ne} et {fr en} lui tiennent compagnie ; {pt dois} et {es dos} savent rester seuls.
+Me habla de eso¦Ele me fala disso¦Me ne parla¦Il m'en parle
+Te doy uno¦Eu te dou um¦Te ne do uno¦Je t'en donne un
+Le quedan pocos¦Restam poucos a ele¦Gliene restano pochi¦Il lui en reste peu
+Es una foto dentro de otra foto: ya estás en el pasado y das un paso más atrás. El paso lo da el auxiliar; el participio no se entera.¦É uma foto dentro de outra foto: você já está no passado e dá mais um passo atrás. Quem dá o passo é o auxiliar; o particípio nem percebe.¦È una foto dentro un'altra foto: sei già nel passato e fai un altro passo indietro. Il passo lo fa l'ausiliare; il participio non se ne accorge.¦C'est une photo dans une photo : tu es déjà dans le passé et tu fais un pas de plus en arrière. C'est l'auxiliaire qui fait le pas ; le participe ne remarque rien.
+Había hecho¦Eu tinha feito¦Avevo fatto¦J'avais fait
+Había ido¦Eu tinha ido¦Ero andato¦J'étais allé
+Habíamos dicho¦Tínhamos dito¦Avevamo detto¦Nous avions dit
+Hazte la pregunta del detective: ¿qué pasó primero? Ese verbo, y solo ese, da el paso atrás.¦Faça a pergunta do detetive: o que aconteceu primeiro? Esse verbo, e só esse, dá o passo atrás.¦Fatti la domanda dell'investigatore: cosa è successo prima? Quel verbo, e solo quello, fa il passo indietro.¦Pose-toi la question du détective : que s'est-il passé en premier ? Ce verbe, et lui seul, fait le pas en arrière.
+No sabía que te habías mudado¦Eu não sabia que você tinha se mudado¦Non sapevo che ti eri trasferito¦Je ne savais pas que tu avais déménagé
+Era lo que había pedido¦Era o que eu tinha pedido¦Era quello che avevo ordinato¦C'était ce que j'avais commandé
+En italiano y en francés, el auxiliar y el participio son dos asientos de autobús con uno libre en medio: ahí se sienta {it già}, ahí se sienta {fr déjà}.¦Em italiano e em francês, o auxiliar e o particípio são dois assentos de ônibus com um livre no meio: ali se senta {it già}, ali se senta {fr déjà}.¦In italiano e in francese, l'ausiliare e il participio sono due posti d'autobus con uno libero in mezzo: lì si siede {it già}, lì si siede {fr déjà}.¦En italien et en français, l'auxiliaire et le participe sont deux sièges de bus avec une place libre au milieu : là s'assoit {it già}, là s'assoit {fr déjà}.
+Nunca he estado allí¦Nunca estive lá¦Non ci sono mai stato¦Je n'y suis jamais allé
+¿Ya lo has visto?¦Você já viu isso?¦L'hai già visto?¦Tu l'as déjà vu ?
+Siempre lo he sabido¦Eu sempre soube¦L'ho sempre saputo¦Je l'ai toujours su
+Antes, simple; después, doble. Lo de antes aún no está hecho; lo de después ya lleva su «haber»: {it dopo aver}, {fr après avoir}.¦Antes, simples; depois, duplo. O de antes ainda não está feito; o de depois já leva seu auxiliar: {it dopo aver}, {fr après avoir}.¦Prima, semplice; dopo, doppio. Quello di prima non è ancora fatto; quello di dopo ha già il suo «avere»: {it dopo aver}, {fr après avoir}.¦Avant, simple ; après, double. Ce qui est avant n'est pas encore fait ; ce qui est après a déjà son auxiliaire : {it dopo aver}, {fr après avoir}.
+Antes de salir¦Antes de sair¦Prima di uscire¦Avant de sortir
+Después de llegar¦Depois de chegar¦Dopo essere arrivato¦Après être arrivé
+Gracias por haber venido¦Obrigado por ter vindo¦Grazie di essere venuto¦Merci d'être venu
+En francés, el pasado reciente viene y el futuro cercano va: {fr je viens de}, {fr je vais}. Tú estás en medio.¦Em francês, o passado recente vem e o futuro próximo vai: {fr je viens de}, {fr je vais}. Você está no meio.¦In francese, il passato recente viene e il futuro prossimo va: {fr je viens de}, {fr je vais}. Tu stai in mezzo.¦En français, le passé récent vient et le futur proche va : {fr je viens de}, {fr je vais}. Toi, tu es au milieu.
+Acabamos de comer¦Acabamos de comer¦Abbiamo appena mangiato¦Nous venons de manger
+Acababa de salir¦Tinha acabado de sair¦Era appena uscito¦Il venait de sortir
+Estoy a punto de salir¦Estou prestes a sair¦Sto per uscire¦Je suis sur le point de sortir
+El prefijo es un botón de repetir. En italiano, {it ri-}; en francés, {fr re-}, que se queda en {fr r-} ante vocal: {fr rouvrir}.¦O prefixo é um botão de repetir. Em italiano, {it ri-}; em francês, {fr re-}, que fica em {fr r-} antes de vogal: {fr rouvrir}.¦Il prefisso è un tasto per ripetere. In italiano, {it ri-}; in francese, {fr re-}, che si riduce a {fr r-} davanti a vocale: {fr rouvrir}.¦Le préfixe est un bouton « répéter ». En italien, {it ri-} ; en français, {fr re-}, qui se réduit à {fr r-} devant une voyelle : {fr rouvrir}.
+Volver a hacer¦Fazer de novo¦Rifare¦Refaire
+Volver a ver¦Ver de novo¦Rivedere¦Revoir
+No vuelvas a decirlo¦Não diga isso de novo¦Non dirlo più¦Ne le redis pas
+Cortar lleva {es de}; empezar y seguir llevan {es a}. Al dejar algo te alejas de él; al empezar vas hacia él.¦Cortar leva {es de}; começar e continuar levam {es a}. Ao deixar algo você se afasta; ao começar vai na direção dele.¦Smettere vuole {es de}; cominciare e continuare vogliono {es a}. Quando lasci qualcosa te ne allontani; quando cominci ci vai incontro.¦Couper prend {es de} ; commencer et continuer prennent {es a}. En quittant quelque chose, tu t'en éloignes ; en commençant, tu vas vers lui.
+Deja de gritar¦Pare de gritar¦Smetti di gridare¦Arrête de crier
+Sigo estudiando¦Continuo estudando¦Continuo a studiare¦Je continue à étudier
+Empecé a correr¦Comecei a correr¦Ho cominciato a correre¦J'ai commencé à courir
+Pregúntate si todavía pasa. Si pasa, presente. Si no pasa, pasado. El resto es elegir la palabra que mide.¦Pergunte se ainda acontece. Se acontece, presente. Se não acontece, passado. O resto é escolher a palavra que mede.¦Chiediti se succede ancora. Se succede, presente. Se non succede, passato. Il resto è scegliere la parola che misura.¦Demande-toi si ça se passe encore. Si oui, présent. Sinon, passé. Le reste, c'est choisir le mot qui mesure.
+Desde el lunes¦Desde segunda¦Da lunedì¦Depuis lundi
+Hace dos años (y ya no)¦Há dois anos (e já não)¦Due anni fa (e ora non più)¦Il y a deux ans (et plus maintenant)
+¿Cuánto llevas aquí?¦Há quanto tempo você está aqui?¦Da quanto sei qui?¦Depuis quand es-tu ici ?
+El que es la costura entre dos frases. El inglés cose con hilo invisible; las lenguas romances, con hilo a la vista.¦O que é a costura entre duas frases. O inglês costura com linha invisível; as línguas românicas, com linha à vista.¦Il che è la cucitura tra due frasi. L'inglese cuce con filo invisibile; le lingue romanze, con filo a vista.¦Le que est la couture entre deux phrases. L'anglais coud avec un fil invisible ; les langues romanes, avec un fil apparent.
+Dice que sí¦Diz que sim¦Dice di sì¦Il dit que oui
+Creo que no¦Acho que não¦Credo di no¦Je crois que non
+Dicen que nevará¦Dizem que vai nevar¦Dicono che nevicherà¦On dit qu'il va neiger
+Al contar en pasado, todos los verbos dan un paso atrás, como en una foto de grupo. El italiano, en el futuro, da dos: {it sarebbe venuto}.¦Ao contar no passado, todos os verbos dão um passo atrás, como em uma foto de grupo. O italiano, no futuro, dá dois: {it sarebbe venuto}.¦Raccontando al passato, tutti i verbi fanno un passo indietro, come in una foto di gruppo. L'italiano, al futuro, ne fa due: {it sarebbe venuto}.¦En racontant au passé, tous les verbes font un pas en arrière, comme sur une photo de groupe. L'italien, au futur, en fait deux : {it sarebbe venuto}.
+«Estoy enfermo»¦«Estou doente»¦«Sono malato»¦« Je suis malade »
+«Lo compré»¦«Eu comprei»¦«L'ho comprato»¦« Je l'ai acheté »
+«Volveré»¦«Eu voltarei»¦«Tornerò»¦« Je reviendrai »
+Una pregunta contada deja de ser pregunta: pierde el signo, pierde el tono y, en francés, pierde el {fr est-ce que}.¦Uma pergunta contada deixa de ser pergunta: perde o sinal, perde o tom e, em francês, perde o {fr est-ce que}.¦Una domanda riferita smette di essere domanda: perde il segno, perde il tono e, in francese, perde l'{fr est-ce que}.¦Une question rapportée cesse d'être une question : elle perd son signe, elle perd son ton et, en français, elle perd {fr est-ce que}.
+«¿Vienes?»¦«Você vem?»¦«Vieni?»¦« Tu viens ? »
+«¿Qué quieres?»¦«O que você quer?»¦«Cosa vuoi?»¦« Qu'est-ce que tu veux ? »
+No sé cuándo llega¦Não sei quando ele chega¦Non so quando arriva¦Je ne sais pas quand il arrive
+Una orden contada adelgaza: se queda en infinitivo con una palabrita delante, {pt para}, {it di}, {fr de}.¦Uma ordem contada emagrece: fica no infinitivo com uma palavrinha na frente, {pt para}, {it di}, {fr de}.¦Un ordine riferito dimagrisce: resta all'infinito con una parolina davanti, {pt para}, {it di}, {fr de}.¦Un ordre rapporté maigrit : il reste à l'infinitif avec un petit mot devant, {pt para}, {it di}, {fr de}.
+«Siéntate»¦«Sente-se»¦«Siediti»¦« Assieds-toi »
+«No llores»¦«Não chore»¦«Non piangere»¦« Ne pleure pas »
+Me aconsejó salir¦Ele me aconselhou a sair¦Mi ha consigliato di uscire¦Il m'a conseillé de sortir
+Hicieron, {es hiciera}; {pt fizeram}, {pt fizesse}. El subjuntivo pasado vive en la casa del pretérito: si sabes entrar en una, estás en las dos.¦O passado de «eles» dá a chave: em espanhol, {es hiciera}; {pt fizeram}, {pt fizesse}. O subjuntivo passado mora na casa do pretérito: se você sabe entrar em uma, está nas duas.¦Il passato di «loro» dà la chiave: in spagnolo, {es hiciera}; {pt fizeram}, {pt fizesse}. Il congiuntivo passato vive nella casa del passato: se sai entrare in una, sei in tutte e due.¦Le passé de « ils » donne la clé : en espagnol, {es hiciera} ; {pt fizeram}, {pt fizesse}. Le subjonctif passé habite la maison du passé simple : si tu sais entrer dans l'une, tu es dans les deux.
+El primer verbo marca el paso y el segundo lo sigue: presente con presente, pasado con pasado. El francés va a su ritmo.¦O primeiro verbo marca o passo e o segundo o segue: presente com presente, passado com passado. O francês vai no seu ritmo.¦Il primo verbo segna il passo e il secondo lo segue: presente con presente, passato con passato. Il francese va al suo ritmo.¦Le premier verbe marque le pas et le second le suit : présent avec présent, passé avec passé. Le français va à son rythme.
+Me gustaría que vinieras¦Eu gostaria que você viesse¦Mi piacerebbe che venissi¦J'aimerais que tu viennes
+Tenía miedo de que lloviera¦Eu tinha medo de que chovesse¦Avevo paura che piovesse¦J'avais peur qu'il pleuve
+Era mejor que esperaras¦Era melhor que você esperasse¦Era meglio che aspettassi¦Il valait mieux que tu attendes
+Dos relojes: el hecho es de ayer, la opinión es de hoy. El participio mira atrás y el auxiliar opina.¦Dois relógios: o fato é de ontem, a opinião é de hoje. O particípio olha para trás e o auxiliar opina.¦Due orologi: il fatto è di ieri, l'opinione è di oggi. Il participio guarda indietro e l'ausiliare giudica.¦Deux horloges : le fait est d'hier, l'opinion est d'aujourd'hui. Le participe regarde en arrière et l'auxiliaire juge.
+Es raro que no haya llamado¦É estranho que não tenha ligado¦È strano che non abbia chiamato¦C'est bizarre qu'il n'ait pas appelé
+Espero que hayas dormido bien¦Espero que você tenha dormido bem¦Spero che tu abbia dormito bene¦J'espère que tu as bien dormi
+Como si es la puerta del teatro: al cruzarla, todo es mentira, y la mentira se conjuga en pasado.¦Como se é a porta do teatro: ao atravessá-la, tudo é mentira, e a mentira se conjuga no passado.¦Come se è la porta del teatro: quando la attraversi, tutto è finto, e la finzione si coniuga al passato.¦Comme si est la porte du théâtre : une fois franchie, tout est mensonge, et le mensonge se conjugue au passé.
+Como si nada¦Como se nada fosse¦Come se niente fosse¦Comme si de rien n'était
+Como si estuvieras en tu casa¦Como se estivesse em sua casa¦Come se fossi a casa tua¦Comme si tu étais chez toi
+En la península ibérica el pasado se sienta al final; de los Pirineos y los Alpes hacia allá, se sienta delante. {pt Deveria ter ligado}, {it avrei dovuto}, {fr j'aurais dû}.¦Na Península Ibérica o passado se senta no fim; dos Pireneus e dos Alpes para lá, senta-se na frente. {pt Deveria ter ligado}, {it avrei dovuto}, {fr j'aurais dû}.¦Nella penisola iberica il passato si siede in fondo; dai Pirenei e dalle Alpi in là, si siede davanti. {pt Deveria ter ligado}, {it avrei dovuto}, {fr j'aurais dû}.¦Dans la péninsule Ibérique, le passé s'assoit au fond ; au-delà des Pyrénées et des Alpes, il s'assoit devant. {pt Deveria ter ligado}, {it avrei dovuto}, {fr j'aurais dû}.
+No debí decirlo¦Eu não deveria ter dito isso¦Non avrei dovuto dirlo¦Je n'aurais pas dû le dire
+Podrías haber venido¦Você poderia ter vindo¦Saresti potuto venire¦Tu aurais pu venir
+Me habría gustado ir¦Eu teria gostado de ir¦Mi sarebbe piaciuto andarci¦J'aurais aimé y aller
+Tres escalones hacia lo imposible: que llueva, que lloviera, que hubiera llovido. Cuanto más atrás va el verbo, menos remedio tiene.¦Três degraus rumo ao impossível: que chova, que chovesse, que tivesse chovido. Quanto mais para trás vai o verbo, menos conserto tem.¦Tre gradini verso l'impossibile: che piova, che piovesse, che avesse piovuto. Più il verbo va indietro, meno c'è rimedio.¦Trois marches vers l'impossible : pourvu qu'il pleuve, s'il pleuvait, s'il avait plu. Plus le verbe recule, moins il y a de remède.
+Ojalá llueva (posible)¦Tomara que chova (possível)¦Speriamo che piova (possibile)¦Pourvu qu'il pleuve (possible)
+Ojalá fuera verdad (dudoso)¦Quem dera fosse verdade (duvidoso)¦Magari fosse vero (dubbio)¦Si seulement c'était vrai (douteux)
+Ojalá hubieras venido (tarde)¦Quem dera você tivesse vindo (tarde)¦Magari fossi venuto (tardi)¦Si seulement tu étais venu (trop tard)
+Pinta dos relojes en un papel, uno por mitad. Pon la hora en cada uno antes de conjugar nada.¦Desenhe dois relógios em um papel, um por metade. Ponha a hora em cada um antes de conjugar qualquer coisa.¦Disegna due orologi su un foglio, uno per metà. Metti l'ora in ognuno prima di coniugare qualcosa.¦Dessine deux horloges sur un papier, une par moitié. Mets l'heure sur chacune avant de conjuguer quoi que ce soit.
+Ayer y ayer¦Ontem e ontem¦Ieri e ieri¦Hier et hier
+Ayer y hoy¦Ontem e hoje¦Ieri e oggi¦Hier et aujourd'hui
+Siempre y ayer¦Sempre e ontem¦Sempre e ieri¦Toujours et hier
+Con condicional, regaña; sin él, adivina. {pt Deveria} y {pt deve}, {it avrebbe dovuto} y {it deve}, {fr il aurait dû} y {fr il a dû}.¦Com condicional, dá bronca; sem ele, adivinha. {pt Deveria} e {pt deve}, {it avrebbe dovuto} e {it deve}, {fr il aurait dû} e {fr il a dû}.¦Con il condizionale, sgrida; senza, indovina. {pt Deveria} e {pt deve}, {it avrebbe dovuto} e {it deve}, {fr il aurait dû} e {fr il a dû}.¦Avec le conditionnel, il gronde ; sans lui, il devine. {pt Deveria} et {pt deve}, {it avrebbe dovuto} et {it deve}, {fr il aurait dû} et {fr il a dû}.
+Seguro que fue así¦Com certeza foi assim¦Sicuramente è andata così¦C'est sûrement ce qui s'est passé
+Tenía que y no lo hizo¦Tinha que fazer e não fez¦Doveva e non l'ha fatto¦Il devait et ne l'a pas fait
+Quizá fue así¦Talvez tenha sido assim¦Forse è andata così¦C'est peut-être ce qui s'est passé
+Con {it benché} y {fr bien que} el verbo se viste de subjuntivo; con {it anche se} y {fr même si}, que llevan un «si» dentro, se queda en ropa de diario.¦Com {it benché} e {fr bien que} o verbo se veste de subjuntivo; com {it anche se} e {fr même si}, que levam um «se» dentro, fica com roupa do dia a dia.¦Con {it benché} e {fr bien que} il verbo si veste da congiuntivo; con {it anche se} e {fr même si}, che hanno un «se» dentro, resta con i vestiti di ogni giorno.¦Avec {it benché} et {fr bien que}, le verbe s'habille en subjonctif ; avec {it anche se} et {fr même si}, qui ont un « si » dedans, il reste en tenue de tous les jours.
+Aunque está lloviendo¦Embora esteja chovendo¦Anche se sta piovendo¦Bien qu'il pleuve
+Aunque lloviera¦Mesmo que chovesse¦Anche se piovesse¦Même s'il pleuvait
+A pesar de la lluvia¦Apesar da chuva¦Nonostante la pioggia¦Malgré la pluie
+Cuenta cuántas personas hay en la frase. Una: infinitivo. Dos: subjuntivo.¦Conte quantas pessoas há na frase. Uma: infinitivo. Duas: subjuntivo.¦Conta quante persone ci sono nella frase. Una: infinito. Due: congiuntivo.¦Compte combien de personnes il y a dans la phrase. Une : infinitif. Deux : subjonctif.
+Sin que lo sepa¦Sem que ele saiba¦Senza che lo sappia¦Sans qu'il le sache
+Hasta que vuelvas¦Até que você volte¦Finché non torni¦Jusqu'à ce que tu reviennes
+Sin decir nada¦Sem dizer nada¦Senza dire niente¦Sans rien dire
+Una flecha que apunta al futuro todavía no ha llegado: por eso, subjuntivo. {pt Para que}, {it perché}, {fr pour que}.¦Uma flecha que aponta para o futuro ainda não chegou: por isso, subjuntivo. {pt Para que}, {it perché}, {fr pour que}.¦Una freccia che punta al futuro non è ancora arrivata: per questo, congiuntivo. {pt Para que}, {it perché}, {fr pour que}.¦Une flèche qui vise le futur n'est pas encore arrivée : d'où le subjonctif. {pt Para que}, {it perché}, {fr pour que}.
+Para que no te pierdas¦Para que você não se perca¦Perché tu non ti perda¦Pour que tu ne te perdes pas
+De manera que se oiga¦De modo que se ouça¦In modo che si senta¦De façon qu'on entende
+Para no olvidarlo¦Para não esquecer¦Per non dimenticarlo¦Pour ne pas l'oublier
+Toda condición con letra pequeña va en subjuntivo. La única que se escapa es la francesa {fr au cas où}, que se fue con el condicional.¦Toda condição com letra miúda vai no subjuntivo. A única que escapa é a francesa {fr au cas où}, que foi embora com o condicional.¦Ogni condizione scritta in piccolo va al congiuntivo. L'unica che scappa è la francese {fr au cas où}, che se n'è andata con il condizionale.¦Toute condition en petits caractères se met au subjonctif. La seule qui s'échappe est la française {fr au cas où}, partie avec le conditionnel.
+Con tal de que vengas¦Contanto que você venha¦Purché tu venga¦Pourvu que tu viennes
+En caso de que llame¦Caso ele ligue¦Nel caso chiami¦Au cas où il appellerait
+A condición de que¦Com a condição de que¦A condizione che¦À condition que
+En la pasiva el participio es un adjetivo con todas las de la ley: mira al sujeto y se viste como él. {pt Construída}, {it costruita}, {fr construite}.¦Na passiva o particípio é um adjetivo com todas as letras: olha para o sujeito e se veste como ele. {pt Construída}, {it costruita}, {fr construite}.¦Nel passivo il participio è un aggettivo a tutti gli effetti: guarda il soggetto e si veste come lui. {pt Construída}, {it costruita}, {fr construite}.¦Au passif, le participe est un adjectif à part entière : il regarde le sujet et s'habille comme lui. {pt Construída}, {it costruita}, {fr construite}.
+Es leído por muchos¦É lido por muitos¦È letto da molti¦Il est lu par beaucoup
+Será publicado¦Será publicado¦Sarà pubblicato¦Il sera publié
+Fueron robadas¦Foram roubadas¦Sono state rubate¦Elles ont été volées
+Piensa en los carteles. {pt Aluga-se}, {it affittasi}, {fr à louer}: tres escaparates, la misma idea, nadie firma.¦Pense nos cartazes. {pt Aluga-se}, {it affittasi}, {fr à louer}: três vitrines, a mesma ideia, ninguém assina.¦Pensa ai cartelli. {pt Aluga-se}, {it affittasi}, {fr à louer}: tre vetrine, la stessa idea, nessuno firma.¦Pense aux écriteaux. {pt Aluga-se}, {it affittasi}, {fr à louer} : trois vitrines, la même idée, personne ne signe.
+¿Cómo se dice?¦Como se diz?¦Come si dice?¦Comment dit-on ?
+Se busca camarero¦Procura-se garçom¦Cercasi cameriere¦On cherche un serveur
+Se come frío¦Come-se frio¦Si mangia freddo¦Ça se mange froid
+{fr On} es el comodín francés: nosotros, la gente, alguien, uno. {it Si} es el italiano y lleva plural dentro. {pt A gente} empezó siendo «la gente» y hoy es «nosotros».¦{fr On} é o coringa francês: nós, as pessoas, alguém. {it Si} é o italiano e leva plural dentro. {pt A gente} começou sendo «o povo» e hoje é «nós».¦{fr On} è il jolly francese: noi, la gente, qualcuno, uno. {it Si} è quello italiano e ha il plurale dentro. {pt A gente} ha cominciato come «la gente» e oggi è «noi».¦{fr On} est le joker français : nous, les gens, quelqu'un. {it Si} est l'italien et porte un pluriel en lui. {pt A gente} a commencé par être « les gens » et veut dire aujourd'hui « nous ».
+Dicen que¦Dizem que¦Dicono che¦On dit que
+Me robaron¦Me roubaram¦Mi hanno derubato¦On m'a volé
+Uno nunca sabe¦Nunca se sabe¦Non si sa mai¦On ne sait jamais
+Pregunta si enseñas una foto o un vídeo. Foto: el resultado. Vídeo: la acción.¦Pergunte se você mostra uma foto ou um vídeo. Foto: o resultado. Vídeo: a ação.¦Chiediti se mostri una foto o un video. Foto: il risultato. Video: l'azione.¦Demande-toi si tu montres une photo ou une vidéo. Photo : le résultat. Vidéo : l'action.
+Ya está hecho¦Já está feito¦È già fatto¦C'est déjà fait
+Se hizo ayer¦Foi feito ontem¦È stato fatto ieri¦Ça a été fait hier
+Está incluido¦Está incluído¦È incluso¦C'est inclus
+{it Far} y {fr faire} van cosidos al segundo verbo: {it far vedere}, {fr faire voir}. Hacer ver es enseñar; hacer saber, avisar.¦{it Far} e {fr faire} vão costurados ao segundo verbo: {it far vedere}, {fr faire voir}. Fazer ver é mostrar; fazer saber, avisar.¦{it Far} e {fr faire} sono cuciti al secondo verbo: {it far vedere}, {fr faire voir}. Far vedere è mostrare; far sapere, avvisare.¦{it Far} et {fr faire} sont cousus au deuxième verbe : {it far vedere}, {fr faire voir}. Faire voir, c'est montrer ; faire savoir, prévenir.
+Me hizo esperar¦Ele me fez esperar¦Mi ha fatto aspettare¦Il m'a fait attendre
+Me corto el pelo (me lo cortan)¦Corto o cabelo (no salão)¦Mi faccio tagliare i capelli¦Je me fais couper les cheveux
+Hazme saber¦Me avise¦Fammi sapere¦Tiens-moi au courant
+{fr Laisse tomber}, literalmente «deja caer», es «olvídalo». {it Lascia stare} y {pt deixa pra lá} dicen lo mismo. Son tres frases para cerrar cualquier discusión.¦{fr Laisse tomber}, literalmente «deixe cair», é «esqueça». {it Lascia stare} e {pt deixa pra lá} dizem o mesmo. São três frases para encerrar qualquer discussão.¦{fr Laisse tomber}, letteralmente «lascia cadere», è «lascia perdere». {it Lascia stare} e {pt deixa pra lá} dicono lo stesso. Sono tre frasi per chiudere qualsiasi discussione.¦{fr Laisse tomber} veut dire « oublie ça ». {it Lascia stare} et {pt deixa pra lá} disent la même chose. Trois phrases pour clore n'importe quelle discussion.
+Déjalo en paz¦Deixe-o em paz¦Lascialo in pace¦Laisse-le tranquille
+No me dejan entrar¦Não me deixam entrar¦Non mi lasciano entrare¦On ne me laisse pas entrer
+Dejar caer¦Deixar cair¦Lasciar cadere¦Laisser tomber
+Los sentidos no necesitan pegamento: verbo e infinitivo, uno al lado del otro.¦Os sentidos não precisam de cola: verbo e infinitivo, um ao lado do outro.¦I sensi non hanno bisogno di colla: verbo e infinito, uno accanto all'altro.¦Les sens n'ont pas besoin de colle : verbe et infinitif, côte à côte.
+Lo oí llegar¦Eu o ouvi chegar¦L'ho sentito arrivare¦Je l'ai entendu arriver
+Los veo jugar¦Eu os vejo jogar¦Li vedo giocare¦Je les vois jouer
+Verbo detrás, {fr faire}; adjetivo detrás, {fr rendre}. {fr Ça me fait rire}, {fr ça me rend heureux}.¦Verbo atrás, {fr faire}; adjetivo atrás, {fr rendre}. {fr Ça me fait rire}, {fr ça me rend heureux}.¦Verbo dietro, {fr faire}; aggettivo dietro, {fr rendre}. {fr Ça me fait rire}, {fr ça me rend heureux}.¦Verbe derrière, {fr faire} ; adjectif derrière, {fr rendre}. {fr Ça me fait rire}, {fr ça me rend heureux}.
+Se puso nervioso¦Ficou nervoso¦Si è innervosito¦Il est devenu nerveux
+Se hizo médica¦Virou médica¦È diventata medico¦Elle est devenue médecin
+Se volvió loco¦Ficou louco¦È impazzito¦Il est devenu fou
+Me pone triste¦Me deixa triste¦Mi rende triste¦Ça me rend triste
+El gerundio responde a «¿cómo?». Si la pregunta es otra, seguramente necesitas otra cosa.¦O gerúndio responde a «como?». Se a pergunta é outra, provavelmente você precisa de outra coisa.¦Il gerundio risponde a «come?». Se la domanda è un'altra, probabilmente ti serve un'altra cosa.¦Le gérondif répond à « comment ? ». Si la question est autre, il te faut sans doute autre chose.
+Cantando¦Cantando¦Cantando¦En chantant
+Leyendo¦Lendo¦Leggendo¦En lisant
+Haciendo¦Fazendo¦Facendo¦En faisant
+Es el clic de una cámara: dos cosas en la misma foto. {pt Ao sair}, {it uscendo}, {fr en sortant}.¦É o clique de uma câmera: duas coisas na mesma foto. {pt Ao sair}, {it uscendo}, {fr en sortant}.¦È il clic di una macchina fotografica: due cose nella stessa foto. {pt Ao sair}, {it uscendo}, {fr en sortant}.¦C'est le clic d'un appareil photo : deux choses sur la même image. {pt Ao sair}, {it uscendo}, {fr en sortant}.
+Al verlo¦Ao vê-lo¦Vedendolo¦En le voyant
+Al fin y al cabo¦Afinal de contas¦In fin dei conti¦En fin de compte
+Cuenta personas: si cambian, las cuatro necesitan avisar. Tres avisan con «que»; una avisa con la terminación.¦Conte pessoas: se mudam, as quatro precisam avisar. Três avisam com «que»; uma avisa com a terminação.¦Conta le persone: se cambiano, tutte e quattro devono avvisare. Tre avvisano con «che»; una avvisa con la desinenza.¦Compte les personnes : si elles changent, les quatre doivent prévenir. Trois préviennent avec « que » ; une, avec la terminaison.
+Antes de que salgamos¦Antes de sairmos¦Prima che usciamo¦Avant que nous sortions
+Sin que lo sepan¦Sem eles saberem¦Senza che lo sappiano¦Sans qu'ils le sachent
+Es para que yo lo haga¦É para eu fazer¦È perché lo faccia io¦C'est pour que je le fasse
+Quédate con una por lengua y úsala siempre que discutas: {pt dito isto}, {it detto questo}, {fr cela dit}.¦Fique com uma por língua e use sempre que discutir: {pt dito isto}, {it detto questo}, {fr cela dit}.¦Tienine una per lingua e usala ogni volta che discuti: {pt dito isto}, {it detto questo}, {fr cela dit}.¦Gardes-en une par langue et utilise-la chaque fois que tu discutes : {pt dito isto}, {it detto questo}, {fr cela dit}.
+Dicho esto¦Dito isto¦Detto questo¦Cela dit
+Llegados a casa¦Chegados em casa¦Arrivati a casa¦Une fois rentrés
+Dadas las circunstancias¦Dadas as circunstâncias¦Date le circostanze¦Vu les circonstances
+Un foco tiene dos piezas: la que enciende y la que apunta. {pt É… que}, {it è… che}, {fr c'est… qui}.¦Um foco tem duas peças: a que acende e a que aponta. {pt É… que}, {it è… che}, {fr c'est… qui}.¦Un faro ha due pezzi: quello che accende e quello che punta. {pt É… que}, {it è… che}, {fr c'est… qui}.¦Un projecteur a deux pièces : celle qui allume et celle qui vise. {pt É… que}, {it è… che}, {fr c'est… qui}.
+Soy yo¦Sou eu¦Sono io¦C'est moi
+Fuiste tú¦Foi você¦Sei stato tu¦C'est toi qui l'as fait
+Son ellos los que mienten¦São eles que mentem¦Sono loro che mentono¦Ce sont eux qui mentent
+{fr Est-ce que} es este mismo foco, tan gastado que ya solo sirve para preguntar. {pt É que} va por el mismo camino.¦{fr Est-ce que} é esse mesmo foco, tão gasto que já só serve para perguntar. {pt É que} vai pelo mesmo caminho.¦{fr Est-ce que} è questo stesso faro, così consumato che ormai serve solo per chiedere. {pt É que} va per la stessa strada.¦{fr Est-ce que} est ce même projecteur, si usé qu'il ne sert plus qu'à poser des questions. {pt É que} prend le même chemin.
+Es hoy cuando¦É hoje que¦È oggi che¦C'est aujourd'hui que
+Es así como¦É assim que¦È così che¦C'est comme ça que
+¿Qué es lo que quieres?¦O que é que você quer?¦Cos'è che vuoi?¦Qu'est-ce que c'est que tu veux ?
+Lo viejo delante, lo nuevo al final. Lo último que se dice es lo primero que se recuerda.¦O velho na frente, o novo no final. O último que se diz é o primeiro que se lembra.¦Il vecchio davanti, il nuovo alla fine. L'ultima cosa che si dice è la prima che si ricorda.¦L'ancien devant, le nouveau à la fin. La dernière chose dite est la première qu'on retient.
+Eso ya lo sé¦Isso eu já sei¦Questo lo so già¦Ça, je le sais déjà
+Pago yo¦Quem paga sou eu¦Pago io¦C'est moi qui paie
+Yo, la verdad, no voy¦Eu, na verdade, não vou¦Io, a dire il vero, non vengo¦Moi, franchement, je n'y vais pas
+Exclamar es lo primero que se te va a escapar de verdad en otra lengua. Ten lista una por idioma: {pt que legal!}, {it che bello!}, {fr trop bien !}¦Exclamar é a primeira coisa que vai escapar de você de verdade em outra língua. Tenha pronta uma por idioma: {pt que legal!}, {it che bello!}, {fr trop bien !}¦Esclamare è la prima cosa che ti scapperà davvero in un'altra lingua. Tienine pronta una per idioma: {pt que legal!}, {it che bello!}, {fr trop bien !}¦S'exclamer est la première chose qui t'échappera vraiment dans une autre langue. Aies-en une prête par langue : {pt que legal!}, {it che bello!}, {fr trop bien !}
+¡Qué suerte!¦Que sorte!¦Che fortuna!¦Quelle chance !
+¡Cuánta gente!¦Quanta gente!¦Quanta gente!¦Que de monde !
+¡Cómo has crecido!¦Como você cresceu!¦Come sei cresciuto!¦Comme tu as grandi !
+El futuro es el tiempo de lo que no se ve. Mañana no se ve, y lo que pasa detrás de una puerta, tampoco.¦O futuro é o tempo do que não se vê. O amanhã não se vê, e o que acontece atrás de uma porta, também não.¦Il futuro è il tempo di quello che non si vede. Il domani non si vede, e nemmeno quello che succede dietro una porta.¦Le futur est le temps de ce qu'on ne voit pas. Demain ne se voit pas, et ce qui se passe derrière une porte non plus.
+Tendrá veinte años¦Deve ter vinte anos¦Avrà vent'anni¦Il doit avoir vingt ans
+¿Dónde estará?¦Onde será que está?¦Dove sarà?¦Où peut-il bien être ?
+Se habrá olvidado¦Deve ter esquecido¦Si sarà dimenticato¦Il a dû oublier
+Condicional sin «si» en una noticia: ponle un «dicen que» mental delante y sigue leyendo.¦Condicional sem «se» em uma notícia: ponha um «dizem que» mental na frente e continue lendo.¦Condizionale senza «se» in una notizia: metti davanti un «dicono che» mentale e continua a leggere.¦Conditionnel sans « si » dans une nouvelle : mets mentalement « on dit que » devant et continue à lire.
+Al parecer se fue¦Ao que parece foi embora¦A quanto pare se n'è andato¦Il paraît qu'il est parti
+Al parecer¦Ao que parece¦A quanto pare¦Apparemment
+{pt Deve}, {it devi}, {fr tu dois} empujan; {pt deveria}, {it dovresti}, {fr tu devrais} ofrecen una silla.¦{pt Deve}, {it devi}, {fr tu dois} empurram; {pt deveria}, {it dovresti}, {fr tu devrais} oferecem uma cadeira.¦{pt Deve}, {it devi}, {fr tu dois} spingono; {pt deveria}, {it dovresti}, {fr tu devrais} offrono una sedia.¦{pt Deve}, {it devi}, {fr tu dois} poussent ; {pt deveria}, {it dovresti}, {fr tu devrais} offrent une chaise.
+No hace falta¦Não precisa¦Non serve¦Ce n'est pas la peine
+No debes decirlo¦Você não deve dizer isso¦Non devi dirlo¦Tu ne dois pas le dire
+Más te vale¦É melhor para você¦Ti conviene¦Tu ferais mieux
+Tres preguntas: ¿me dejan?, ¿aprendí?, ¿me sale? {pt Posso}, {pt sei}, {pt consigo}. {it Posso}, {it so}, {it riesco}. {fr Je peux}, {fr je sais}, {fr j'arrive à}.¦Três perguntas: me deixam?, aprendi?, consigo? {pt Posso}, {pt sei}, {pt consigo}. {it Posso}, {it so}, {it riesco}. {fr Je peux}, {fr je sais}, {fr j'arrive à}.¦Tre domande: mi lasciano?, ho imparato?, mi viene? {pt Posso}, {pt sei}, {pt consigo}. {it Posso}, {it so}, {it riesco}. {fr Je peux}, {fr je sais}, {fr j'arrive à}.¦Trois questions : me laisse-t-on ? ai-je appris ? ça marche ? {pt Posso}, {pt sei}, {pt consigo}. {it Posso}, {it so}, {it riesco}. {fr Je peux}, {fr je sais}, {fr j'arrive à}.
+Tengo permiso¦Tenho permissão¦Ho il permesso¦J'ai la permission
+Aprendí a hacerlo¦Aprendi a fazer¦Ho imparato a farlo¦J'ai appris à le faire
+Me sale¦Consigo¦Mi riesce¦J'y arrive
+Judo: usa la fuerza del otro. {pt É verdade que}, {it è vero che}, {fr certes}, y entonces, el giro.¦Judô: use a força do outro. {pt É verdade que}, {it è vero che}, {fr certes}, e então, o giro.¦Judo: usa la forza dell'altro. {pt É verdade que}, {it è vero che}, {fr certes}, e poi, la mossa.¦Du judo : utilise la force de l'autre. {pt É verdade que}, {it è vero che}, {fr certes}, et là, la prise.
+Reconozco que¦Reconheço que¦Riconosco che¦Je reconnais que
+Eso no quita que¦Isso não impede que¦Questo non toglie che¦Il n'en reste pas moins que
+Aun así¦Mesmo assim¦Anche così¦Malgré tout
+Causa delante: {pt como}, {it siccome}, {fr comme}. Suenan a familia porque lo son.¦Causa na frente: {pt como}, {it siccome}, {fr comme}. Soam a família porque são.¦Causa davanti: {pt como}, {it siccome}, {fr comme}. Suonano come parenti perché lo sono.¦Cause devant : {pt como}, {it siccome}, {fr comme}. Ils ont un air de famille parce qu'ils en sont une.
+Ya que¦Já que¦Già che¦Puisque
+Dado que¦Dado que¦Dato che¦Étant donné que
+Por miedo a¦Por medo de¦Per paura di¦De peur de
+Los que acaban en {pt -tanto} pesan: {pt portanto}, {it pertanto}, {fr par conséquent}. Déjalos para escribir.¦Os que terminam em {pt -tanto} pesam: {pt portanto}, {it pertanto}, {fr par conséquent}. Deixe-os para escrever.¦Quelli che finiscono in {pt -tanto} pesano: {pt portanto}, {it pertanto}, {fr par conséquent}. Lasciali per quando scrivi.¦Ceux qui finissent en {pt -tanto} pèsent : {pt portanto}, {it pertanto}, {fr par conséquent}. Garde-les pour l'écrit.
+Comió tanto que¦Comeu tanto que¦Ha mangiato tanto che¦Il a tellement mangé que
+Por lo tanto¦Portanto¦Pertanto¦Par conséquent
+Es por eso que¦É por isso que¦È per questo che¦C'est pour ça que
+Un texto es una mano: el pulgar abre, tres dedos sostienen y el meñique cierra. Pon un conector en cada dedo y no lo sueltes hasta saberlo.¦Um texto é uma mão: o polegar abre, três dedos sustentam e o mindinho fecha. Ponha um conector em cada dedo e não solte até saber.¦Un testo è una mano: il pollice apre, tre dita sostengono e il mignolo chiude. Metti un connettivo su ogni dito e non lasciarlo finché non lo sai.¦Un texte est une main : le pouce ouvre, trois doigts soutiennent et le petit doigt ferme. Mets un connecteur sur chaque doigt et ne le lâche pas avant de le savoir.
+Por un lado… por otro¦Por um lado… por outro¦Da un lato… dall'altro¦D'un côté… de l'autre
+Mientras que¦Ao passo que¦Mentre, invece¦Tandis que
+En conclusión¦Em conclusão¦In conclusione¦En conclusion
+La cortesía aleja al otro para verlo entero: lo trata de él, {it Lei}, {pt o senhor}, o de muchos, {fr vous}.¦A cortesia afasta o outro para vê-lo inteiro: trata-o como ele, {it Lei}, {pt o senhor}, ou como muitos, {fr vous}.¦La cortesia allontana l'altro per vederlo intero: lo tratta da terza persona, {it Lei}, {pt o senhor}, o da molti, {fr vous}.¦La politesse éloigne l'autre pour le voir en entier : elle le traite comme un « il », {it Lei}, {pt o senhor}, ou comme plusieurs, {fr vous}.
+¿Puede repetir?¦Pode repetir?¦Può ripetere?¦Pouvez-vous répéter ?
+Siéntese¦Sente-se, por favor¦Si sieda¦Asseyez-vous
+¿Y usted?¦E o senhor?¦E Lei?¦Et vous ?
+Para pedir, el verbo da un paso atrás, como quien deja pasar: {pt queria}, {it vorrei}, {fr je voudrais}.¦Para pedir, o verbo dá um passo atrás, como quem deixa passar: {pt queria}, {it vorrei}, {fr je voudrais}.¦Per chiedere, il verbo fa un passo indietro, come chi lascia passare: {pt queria}, {it vorrei}, {fr je voudrais}.¦Pour demander, le verbe fait un pas en arrière, comme quelqu'un qui laisse passer : {pt queria}, {it vorrei}, {fr je voudrais}.
+¿Podría ayudarme?¦Poderia me ajudar?¦Potrebbe aiutarmi?¦Pourriez-vous m'aider ?
+¿Le molesta si…?¦Você se incomoda se…?¦Le dispiace se…?¦Ça vous dérange si… ?
+Me temo que no¦Receio que não¦Temo di no¦Je crains que non
+Aprende dos versiones de cada frase corta: la de escribir y la de oír. Di la primera hasta que la segunda te salga sola.¦Aprenda duas versões de cada frase curta: a de escrever e a de ouvir. Diga a primeira até que a segunda saia sozinha.¦Impara due versioni di ogni frase corta: quella da scrivere e quella da ascoltare. Di' la prima finché la seconda non ti esce da sola.¦Apprends deux versions de chaque phrase courte : celle qui s'écrit et celle qui s'entend. Dis la première jusqu'à ce que la seconde sorte toute seule.
+¿Estás bien?¦Você está bem?¦Stai bene?¦Ça va ?
+Hay gente¦Tem gente¦C'è gente¦Il y a du monde
+Un correo formal es un traje: se abotona arriba y abajo. {pt Prezada} y {pt atenciosamente}, {it gentile} y {it cordiali saluti}, {fr Madame} y {fr cordialement}.¦Um e-mail formal é um terno: abotoa-se em cima e embaixo. {pt Prezada} e {pt atenciosamente}, {it gentile} e {it cordiali saluti}, {fr Madame} e {fr cordialement}.¦Un'e-mail formale è un completo: si abbottona sopra e sotto. {pt Prezada} e {pt atenciosamente}, {it gentile} e {it cordiali saluti}, {fr Madame} e {fr cordialement}.¦Un courriel formel est un costume : il se boutonne en haut et en bas. {pt Prezada} et {pt atenciosamente}, {it gentile} et {it cordiali saluti}, {fr Madame} et {fr cordialement}.
+Adjunto le envío¦Segue em anexo¦Le invio in allegato¦Veuillez trouver ci-joint
+Le agradezco su ayuda¦Agradeço sua ajuda¦La ringrazio per il suo aiuto¦Je vous remercie de votre aide
+Atentamente¦Atenciosamente¦Cordiali saluti¦Cordialement
+Los sufijos traen el género puesto. Aprende el género del sufijo una vez y habrás aprendido el de mil palabras: {pt a -ção}, {it la -zione}, {fr la -tion}.¦Os sufixos trazem o gênero posto. Aprenda o gênero do sufixo uma vez e terá aprendido o de mil palavras: {pt a -ção}, {it la -zione}, {fr la -tion}.¦I suffissi hanno già addosso il genere. Impara il genere del suffisso una volta e avrai imparato quello di mille parole: {pt a -ção}, {it la -zione}, {fr la -tion}.¦Les suffixes portent déjà leur genre. Apprends le genre du suffixe une fois et tu auras appris celui de mille mots : {pt a -ção}, {it la -zione}, {fr la -tion}.
+Mover, movimiento¦Mover, movimento¦Muovere, movimento¦Mouvoir, mouvement
+Crear, creación¦Criar, criação¦Creare, creazione¦Créer, création
+Aprender, aprendizaje¦Aprender, aprendizagem¦Apprendere, apprendimento¦Apprendre, apprentissage
+Aprende las palabras por parejas, como los zapatos: {pt útil}, {pt inútil}; {it fortunato}, {it sfortunato}; {fr connu}, {fr inconnu}. Dos por el precio de una.¦Aprenda as palavras em pares, como os sapatos: {pt útil}, {pt inútil}; {it fortunato}, {it sfortunato}; {fr connu}, {fr inconnu}. Duas pelo preço de uma.¦Impara le parole a coppie, come le scarpe: {pt útil}, {pt inútil}; {it fortunato}, {it sfortunato}; {fr connu}, {fr inconnu}. Due al prezzo di una.¦Apprends les mots par paires, comme les chaussures : {pt útil}, {pt inútil} ; {it fortunato}, {it sfortunato} ; {fr connu}, {fr inconnu}. Deux pour le prix d'un.
+Desconocido¦Desconhecido¦Sconosciuto¦Inconnu
+Desagradable¦Desagradável¦Sgradevole¦Désagréable
+{fr Petit} hace el trabajo de todos los diminutivos: {fr un petit café}, {fr un petit peu}. {pt -inho} y {it -ino} se pegan detrás.¦{fr Petit} faz o trabalho de todos os diminutivos: {fr un petit café}, {fr un petit peu}. {pt -inho} e {it -ino} grudam atrás.¦{fr Petit} fa il lavoro di tutti i diminutivi: {fr un petit café}, {fr un petit peu}. {pt -inho} e {it -ino} si attaccano dietro.¦{fr Petit} fait le travail de tous les diminutifs : {fr un petit café}, {fr un petit peu}. {pt -inho} et {it -ino} se collent derrière.
+Un besito¦Um beijinho¦Un bacino¦Un petit bisou
+La casita¦A casinha¦La casetta¦La petite maison
+Un poquito¦Um pouquinho¦Un pochino¦Un petit peu
+Un {it bacione} y un {pt beijão} cierran cualquier mensaje a un amigo; en francés, {fr gros bisous}. Empieza por ahí.¦Um {it bacione} e um {pt beijão} fecham qualquer mensagem a um amigo; em francês, {fr gros bisous}. Comece por aí.¦Un {it bacione} e un {pt beijão} chiudono qualsiasi messaggio a un amico; in francese, {fr gros bisous}. Comincia da lì.¦Un {it bacione} et un {pt beijão} terminent n'importe quel message à un ami ; en français, {fr gros bisous}. Commence par là.
+Una palabrota¦Um palavrão¦Una parolaccia¦Un gros mot
+Un beso muy fuerte¦Um beijo bem forte¦Un bacione forte¦Un très gros bisou
+Un tiempo horrible¦Um tempo horrível¦Un tempaccio¦Un temps affreux
